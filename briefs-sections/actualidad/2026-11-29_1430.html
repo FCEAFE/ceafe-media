@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Sunday, 29 November 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Sunday, 29 November 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> World / Actualidad</li>
+<li><strong>Window covered:</strong> from about 19:05 on Saturday 28 November to about 13:10 on Sunday 29 November, Europe/Madrid: everything new since the Saturday 20:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Update: Spain votes in a snap general election; final polls give PP and Vox a majority</h2>
+<p>Spain is voting today, Sunday 29 November, in a snap general election. Prime Minister Pedro Sánchez called it after the right rejected his housing decrees in October. More than 38 million Spaniards are called to elect 350 deputies and 209 senators (Euronews; La Moncloa). The four main candidates are Sánchez (PSOE), Alberto Núñez Feijóo (PP), Santiago Abascal (Vox) and Ada Colau (Frente Amplio). Final polls put the PP and Vox together above the 176-seat majority (Clash Report).</p>
+<p><strong>Context:</strong> Euronews writes that the far right could enter government for the first time since the transition to democracy. Housing costs, corruption cases, two fatal train crashes this year, July&rsquo;s migrant rush in Ceuta and the April 2025 blackout dominated the campaign. For the first time, voters can identify themselves with the MiDNI digital ID app (La Moncloa).</p>
+<p><strong>Why it matters for Europe:</strong> Spain is the EU&rsquo;s fourth-largest economy. The result will shape Madrid&rsquo;s line on defence spending, EU fiscal rules and relations with Washington. A PP–Vox government would add to the national-sovereigntist voices in the Council at a time when no EU member state can act alone.</p>
+<p><strong>Key facts:</strong></p>
+<ul>
+<li>38,616,949 citizens entitled to vote; polling 09:00–20:00 (La Moncloa).</li>
+<li>350 Congress seats; majority 176. Polls: PP + Vox above 176 (Clash Report).</li>
+<li>Turnout data at 14:30 and 18:30 Madrid; results after 20:00 (La Moncloa).</li>
+</ul>
+<p><strong>What to watch:</strong> turnout at 14:30 and 18:30; results tonight (20:30 edition); whether the PP needs Vox in government or only for the investiture; reactions in EU capitals and Washington.</p>
+<p><strong>Sources:</strong> Euronews (Gael Camba) <a href="https://l.euronews.com/5DjC">https://l.euronews.com/5DjC</a> <a href="https://x.com/i/status/2126976920722272586">https://x.com/i/status/2126976920722272586</a>, Clash Report <a href="https://clashreport.com/world/articles/spain-election-2026-polls-pp-vox-8vgvtsakyeq/">https://clashreport.com/world/articles/spain-election-2026-polls-pp-vox-8vgvtsakyeq/</a> <a href="https://x.com/i/status/2126995493662203978">https://x.com/i/status/2126995493662203978</a>, La Moncloa / Interior Ministry <a href="https://x.com/i/status/2127006520457957857">https://x.com/i/status/2127006520457957857</a> <a href="https://x.com/i/status/2126952563807297869">https://x.com/i/status/2126952563807297869</a>, Anadolu <a href="https://x.com/i/status/2126971933157883971">https://x.com/i/status/2126971933157883971</a></p>
+<h2 id="s2">Switzerland votes to ease its arms-export law: re-export by European partners no longer needs Bern&rsquo;s consent</h2>
+<p>Swiss voters approved the amendment to the War Material Act on Sunday. A gfs.bern projection for SRG put the yes vote at 54% (swissinfo/Keystone-SDA). Provisional Federal Statistical Office data showed 55.3% yes, with 1,390 of 2,117 communes counted and turnout at 47.3% (Poliwave). Exports are now allowed in principle to the 36 states with export-control regimes similar to Switzerland&rsquo;s, even if they are involved in an armed conflict. The Federal Council keeps a veto, SECO still approves each export, and Ukraine stays excluded.</p>
+<p><strong>Context:</strong> Parliament passed the revision in December 2025; left-wing parties, the EVP and NGOs forced the referendum. Since the start of the Ukraine war, European partners have threatened to stop buying Swiss arms if they could not pass them on (SRF).</p>
+<p><strong>Why it matters for Europe:</strong> the change removes a long-standing source of friction for European armies that use Swiss components and munitions. Swiss industry becomes a more usable part of Europe&rsquo;s supply base. But European buyers still face a political approval step that does not exist inside the EU.</p>
+<p><strong>What to watch:</strong> the final result this afternoon; Federal Council implementation; reactions from European defence ministries.</p>
+<p><strong>Sources:</strong> swissinfo / Keystone-SDA <a href="https://www.swissinfo.ch/fre/mat%c3%a9riel-de-guerre%3a-les-suisses-acceptent-d%27assouplir-la-loi-%c3%a0-54%25/92455480">https://www.swissinfo.ch/fre/mat%c3%a9riel-de-guerre%3a-les-suisses-acceptent-d%27assouplir-la-loi-%c3%a0-54%25/92455480</a>, SRF <a href="https://www.srf.ch/news/abstimmungssonntag-die-aenderung-des-kriegsmaterialgesetzes-steht-auf-dem-pruefstand">https://www.srf.ch/news/abstimmungssonntag-die-aenderung-des-kriegsmaterialgesetzes-steht-auf-dem-pruefstand</a>, bluewin <a href="https://www.bluewin.ch/en/news/voters-approve-new-arms-export-rules-with-54-percent-in-favor-li.3691265">https://www.bluewin.ch/en/news/voters-approve-new-arms-export-rules-with-54-percent-in-favor-li.3691265</a>, Poliwave (FSO data) <a href="https://www.poliwave.com/ch/gen/live/votes-2026-11-29">https://www.poliwave.com/ch/gen/live/votes-2026-11-29</a></p>
+<h2 id="s3">Zelensky to Al Jazeera: ready for a ceasefire on the contact line, no recognition, no peace &ldquo;paid by Ukraine&rdquo;</h2>
+<p>In an interview broadcast on Sunday, President Volodymyr Zelensky said Ukraine is ready to pause the fighting along &ldquo;the contact line&rdquo; and &ldquo;go to diplomacy&rdquo;. He said Kyiv will never formally recognise Russia&rsquo;s annexation of occupied territory. He warned that Putin may &ldquo;go further&rdquo; if Kyiv offered land for peace. He urged Washington to tighten sanctions and to consider a major new military aid package (Al Jazeera).</p>
+<p><strong>Context:</strong> Zelensky said that in the past week Russia launched more than 1,960 attack drones, 1,600 guided bombs and 8 missiles (reposted by @F_CEAFE). The Kyiv Independent reports that Ukraine has banned reporting on damage to energy sites.</p>
+<p><strong>Why it matters for Europe:</strong> Kyiv&rsquo;s position is now a front-line freeze without legal recognition, addressed to Washington and the US Congress, not to Brussels. Europe pays for much of Ukraine&rsquo;s war effort but again is not named as a negotiating party.</p>
+<p><strong>What to watch:</strong> Moscow&rsquo;s reply; the US reaction; whether EU leaders back the contact-line formula.</p>
+<p><strong>Sources:</strong> Al Jazeera <a href="https://aje.news/n4mbbu">https://aje.news/n4mbbu</a> <a href="https://x.com/i/status/2126975705799938261">https://x.com/i/status/2126975705799938261</a>, Zelensky <a href="https://x.com/i/status/2126958339003187297">https://x.com/i/status/2126958339003187297</a>, Kyiv Independent <a href="https://x.com/i/status/2126956718416421165">https://x.com/i/status/2126956718416421165</a>, Anadolu <a href="https://x.com/i/status/2127009686662639764">https://x.com/i/status/2127009686662639764</a></p>
+<h2 id="s4">Poland would send troops to a Baltic state without waiting for Article 5, two ministers tell Onet</h2>
+<p>Two unnamed Polish ministers told the news site Onet that Poland would immediately send forces to Lithuania, Latvia or Estonia if Russia staged a limited &ldquo;armed provocation&rdquo;, such as seizing a small town. Warsaw would not wait for NATO to invoke Article 5. One said a late response would mean &ldquo;the de facto end of NATO&rdquo;. The other said Poland would probably send special forces rather than tanks. No minister has backed the plan on the record (Onet via Clash Report).</p>
+<p><strong>Context:</strong> the leak comes a week after three Kh-101 missiles crashed in eastern Poland on 20 November. Onet also said intelligence assessments show Russia is neither planning nor able to launch a full-scale attack on a NATO member.</p>
+<p><strong>Why it matters for Europe:</strong> frontline states doubt how fast NATO would react and are planning to act on their own. The EU&rsquo;s mutual-assistance clause (Article 42.7 TEU) does not appear in the reasoning.</p>
+<p><em>CEAFE: If Europe wants to sit as an equal, it has to pool what is today fragmented.</em></p>
+<p><strong>What to watch:</strong> official confirmation or denial; reactions in Vilnius, Riga and Tallinn; whether Article 42.7 enters the Polish debate.</p>
+<p><strong>Sources:</strong> Clash Report <a href="https://clashreport.com/defense/articles/poland-troops-baltics-article-5-wc8d7tkazw">https://clashreport.com/defense/articles/poland-troops-baltics-article-5-wc8d7tkazw</a> <a href="https://x.com/i/status/2127005905812410828">https://x.com/i/status/2127005905812410828</a>, Onet (original report, 27 Nov)</p>
+<h2 id="s5">US presses the Dominican Republic to keep Chinese kit out of its 5G network; Beijing hits back</h2>
+<p>US Ambassador Leah F. Campos said Washington has recommended that Dominican authorities require Vietnam&rsquo;s Viettel, winner of a 5G spectrum tender, to use only technology from countries party to the Budapest Convention on cybercrime. She said Viettel uses &ldquo;100% Chinese&rdquo; technology in Peru and warned that security doubts could deter US investment (Diario Libre). The Chinese Embassy accused the US of trying to hold back the country&rsquo;s technological development (Chinese Embassy; Infobae/EFE).</p>
+<p><strong>Why it matters for Europe:</strong> the US is using a Council of Europe convention as its test of a &ldquo;trusted&rdquo; supplier. A European legal instrument serves a US geopolitical goal. Europe needs its own supplier-security criteria, such as the EU 5G Toolbox, applied from Brussels rather than Washington.</p>
+<p><strong>What to watch:</strong> the regulator Indotel&rsquo;s next step; Viettel&rsquo;s choice of suppliers.</p>
+<p><strong>Sources:</strong> Diario Libre <a href="https://www.diariolibre.com/actualidad/nacional/2026/11/27/embajadora-leah-f-campos-sobre-viettel-republica-dominicana/3733783">https://www.diariolibre.com/actualidad/nacional/2026/11/27/embajadora-leah-f-campos-sobre-viettel-republica-dominicana/3733783</a>, Chinese Embassy <a href="https://do.china-embassy.gov.cn/esp/fyrth/202611/t20261128_12069012.htm">https://do.china-embassy.gov.cn/esp/fyrth/202611/t20261128_12069012.htm</a>, Infobae/EFE <a href="https://www.infobae.com/america/agencias/2026/11/28/embajada-china-en-rdominicana-acusa-a-eeuu-de-intentar-frenar-su-desarrollo-tecnologico/">https://www.infobae.com/america/agencias/2026/11/28/embajada-china-en-rdominicana-acusa-a-eeuu-de-intentar-frenar-su-desarrollo-tecnologico/</a>, Global Times <a href="https://x.com/i/status/2126961044014899261">https://x.com/i/status/2126961044014899261</a></p>
+<h2 id="s6">Update: Taiwan&rsquo;s local elections — DPP doubles its count, KMT holds Taipei; Beijing says &ldquo;reunification&rdquo; cannot be stopped</h2>
+<p>In Saturday&rsquo;s local elections the KMT won 11 of 22 city and county seats, down from 14 in 2022. The DPP won 10, double its 2022 tally, and an independent took Hsinchu City (CNA, RTI). Taipei Mayor Chiang Wan-an (KMT) was re-elected with about 53.7%. On Sunday the Taiwan Affairs Office said no change in Taiwan&rsquo;s political landscape can stop &ldquo;the historical trend&rdquo; of reunification.</p>
+<p><strong>Why it matters for Europe:</strong> the result weakens the China-friendly opposition (Bloomberg) and sets the stage for 2028. The EU&rsquo;s line remains &ldquo;peace and stability across the Strait&rdquo;, with no policy of its own beyond the G7 formula.</p>
+<p><strong>What to watch:</strong> official results on 4 December; PLA activity around the island.</p>
+<p><strong>Sources:</strong> Taiwan Affairs Office <a href="https://www.gwytb.gov.cn/xwdt/xwfb/wyly/202611/t20261129_12827288.htm">https://www.gwytb.gov.cn/xwdt/xwfb/wyly/202611/t20261129_12827288.htm</a>, CNA <a href="https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471">https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471</a>, RTI <a href="https://election2026.rti.org.tw/en/results.html">https://election2026.rti.org.tw/en/results.html</a>, SCMP <a href="https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says">https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says</a>, Bloomberg <a href="https://x.com/i/status/2126958196585644281">https://x.com/i/status/2126958196585644281</a></p>
+<h2 id="s7">South China Sea: PLA and coast guard patrol Scarborough Shoal; Manila rejects Beijing&rsquo;s criticism of Japan&rsquo;s help</h2>
+<p>The PLA Southern Theater Command said its naval and air forces carried out &ldquo;combat-readiness patrols&rdquo; around Scarborough Shoal (Huangyan Dao) on 29 November. The China Coast Guard held &ldquo;law-enforcement patrols&rdquo; in the same waters (China Daily, Xinhua; reposted by @F_CEAFE). The Philippine Coast Guard said one of its aircraft challenged a Chinese research vessel off Ilocos Norte. Manila rejected Beijing&rsquo;s criticism of Japan&rsquo;s security help.</p>
+<p><strong>Why it matters for Europe:</strong> Japan is now a security provider to Manila. European navies that sail there (France, Italy, Germany, the Netherlands) go as individual states, not as a European force.</p>
+<p><strong>What to watch:</strong> further incidents at the shoal; Tokyo–Manila defence steps.</p>
+<p><strong>Sources:</strong> China Daily <a href="https://www.chinadaily.com.cn/a/202611/29/WS6b0c08b9e4b03ebf8519f3db.html">https://www.chinadaily.com.cn/a/202611/29/WS6b0c08b9e4b03ebf8519f3db.html</a>, China Military Bugle <a href="https://x.com/i/status/2126975889531650555">https://x.com/i/status/2126975889531650555</a>, Global Times <a href="https://x.com/i/status/2127003608436858887">https://x.com/i/status/2127003608436858887</a>, Philippine Coast Guard (Jay Tarriela) <a href="https://x.com/i/status/2126884812988575859">https://x.com/i/status/2126884812988575859</a>, DND Philippines <a href="https://x.com/i/status/2126963283945013452">https://x.com/i/status/2126963283945013452</a></p>
+<h2 id="s8">Update: Israel — Netanyahu and Eisenkot discuss a unity government; prosecutors open to talks on the trial</h2>
+<p>Caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met for about two hours on Sunday. They discussed a unity government in which Eisenkot would serve first as prime minister, under a rotation (AP, NBC). Eisenkot&rsquo;s mandate runs to 6 December. The Attorney General and State Prosecutor said they are ready for talks with Netanyahu&rsquo;s defence and expect to seek a one-week pause in hearings; no deal has been reached (Bloomberg).</p>
+<p><strong>Why it matters for Europe:</strong> a separate statement on Palestinian elections came from eight single states, three of them EU members, not from the EU as a whole, although the offer relies on an EU mission.</p>
+<p><strong>Sources:</strong> AP <a href="https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb">https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb</a>, NBC <a href="https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753">https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753</a>, Bloomberg <a href="https://x.com/i/status/2127004681956139317">https://x.com/i/status/2127004681956139317</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

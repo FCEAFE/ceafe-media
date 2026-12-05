@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Thursday, 3 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Thursday, 3 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Economy / Economía</li>
+<li><strong>Window covered:</strong> from about 13:00 to about 19:00 on Thursday 3 December, Europe/Madrid: everything new since the 14:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, official sources (Eurostat, the US Senate Banking Committee, court filings), followed outlets, the posts and reposts of @F_CEAFE and the CEAFE X archive. No new takeover of a European strategic company by a non-EU buyer in this window.</li>
+</ul>
+<h2 id="s1">Update: Huang tells the Senate he believes Nvidia chips are being smuggled; Warren accuses him of lying</h2>
+<p>Nvidia chief executive Jensen Huang testified on Thursday before the US Senate Banking Committee at a hearing on US export controls. &ldquo;Regretfully, I do believe that computers are being smuggled with our chips in it,&rdquo; he said (Al Jazeera). He described one case of a system maker whose employees diverted computer systems with Nvidia chips to China, without naming the firm (CNBC). In his written statement he said &ldquo;no company alone can stop smuggling&rdquo; and listed new compliance steps, including a Chief Compliance Officer and technology to detect smuggling. Senator Elizabeth Warren told him: &ldquo;You lied to the public and you lied to your investors&rdquo; (The Hill). She also accused the Commerce Department of clearing Nvidia exports. Trump attacked Warren on Truth Social for &ldquo;grilling&rdquo; Huang.</p>
+<p><strong>Why it matters for Europe:</strong> Nvidia becomes the test case for tougher enforcement of US chip controls everywhere, including in European data centres, which are already covered by the US remote-access rule of 16 November. Europe has no Nvidia of its own: what Washington decides on these chips decides what Europe&rsquo;s AI industry can buy and where it can use it.</p>
+<p><strong>What to watch:</strong> any referral to the Justice Department or the SEC; the Senate hearing with BIS Under Secretary Kessler on 10 December.</p>
+<p><strong>Sources:</strong> Huang testimony <a href="https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf">https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf</a> ; Warren statement <a href="https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing">https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-jensen-huang-hearing</a> ; The Hill <a href="https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/">https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/</a> ; CNBC <a href="https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html">https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html</a> ; Al Jazeera <a href="https://x.com/i/status/2128524324600729681">https://x.com/i/status/2128524324600729681</a> ; WSJ <a href="https://x.com/i/status/2128527681025146955">https://x.com/i/status/2128527681025146955</a> ; Trump <a href="https://truthsocial.com/@realDonaldTrump/117723302346950955">https://truthsocial.com/@realDonaldTrump/117723302346950955</a></p>
+<h2 id="s2">US chip curbs stall a $1.2bn loan for ByteDance&rsquo;s data centre in Brazil, with BNP Paribas and Santander in the syndicate</h2>
+<p>Banks are reassessing a $1.2 billion loan for ByteDance&rsquo;s planned 300 MW data centre in the Pecém port complex in Ceará, Brazil, Bloomberg reported on Thursday. The borrower is the Brazilian developer Omnia, and ByteDance is the contracted user. BNP Paribas, Bank of China, Citigroup, ICBC and Santander began syndicating the loan around September. The process stalled after Washington said last month that companies in Brazil need a US licence to buy advanced chips. Some banks have held back their commitments. Construction continues.</p>
+<p><strong>Why it matters for Europe:</strong> a US export rule decides whether a French and a Spanish bank finance a Brazilian project for a Chinese client. European banks follow US licensing rules in third countries, even where no EU rule applies.</p>
+<p><strong>What to watch:</strong> reactions from ByteDance, Beijing and Brasília; whether US licences are granted.</p>
+<p><strong>Sources:</strong> Bloomberg via InfoMoney <a href="https://www.infomoney.com.br/business/plano-bilionario-da-bytedance-no-ceara-esbarra-em-restricoes-dos-eua-entenda/">https://www.infomoney.com.br/business/plano-bilionario-da-bytedance-no-ceara-esbarra-em-restricoes-dos-eua-entenda/</a> ; Quartz <a href="https://qz.com/bytedance-brazil-data-center-loan-banks-chip-controls-120326">https://qz.com/bytedance-brazil-data-center-loan-banks-chip-controls-120326</a> ; Bloomberg <a href="https://x.com/i/status/2128542339006144512">https://x.com/i/status/2128542339006144512</a></p>
+<h2 id="s3">&ldquo;Made in Europe&rdquo; or &ldquo;Made with Europe&rdquo;: EU ministers still split on trusted partners</h2>
+<p>EU industry ministers failed on Thursday to agree which non-EU countries should count as trusted partners under the Industrial Accelerator Act (Reuters). The Commission&rsquo;s March proposal sets &ldquo;Made in EU&rdquo; and low-carbon requirements for steel, aluminium, cement and clean-tech products that receive public money. The Irish presidency&rsquo;s fourth draft includes countries with free-trade, customs-union or procurement agreements with the EU, and, for car parts, Switzerland, the UK, Japan and South Korea (EFE). Spain and France want a narrow core starting with the EU-27, in line with Italy, Germany, Greece, Cyprus and Portugal. The Netherlands, the Nordic and Baltic states and others back the broader &ldquo;Made with Europe&rdquo;. According to EFE, each camp can block a deal. Ambassadors try again on 9 December.</p>
+<p><strong>Background (CEAFE archive):</strong> in November 2025 @F_CEAFE reposted the European Parliament&rsquo;s approval of EDIP, which creates a &ldquo;Made in Europe&rdquo; defence market (https://x.com/i/status/1993673183749415363).</p>
+<p><strong>Why it matters for Europe:</strong> European preference in public money is the minimum condition for keeping steel, cement and clean tech in Europe. A core open from day one to Japanese, Korean and other non-EU suppliers would subsidise the competitors of the industry it is meant to protect. These contrasts explain why CEAFE insists that Europeans organise ourselves as a single actor, not as twenty-seven markets.</p>
+<p><strong>What to watch:</strong> Coreper on 9 December; a Council position before the end of 2026.</p>
+<p><strong>Sources:</strong> Reuters via Investing.com <a href="https://www.investing.com/news/economy-news/made-in-or-with-europe-eu-members-are-split-over-trusted-partners-5064602">https://www.investing.com/news/economy-news/made-in-or-with-europe-eu-members-are-split-over-trusted-partners-5064602</a> ; EFE via Swissinfo <a href="https://www.swissinfo.ch/spa/una-ue-dividida-busca-pactar-este-a%C3%B1o-su-ley-de-preferencia-a-industria-%27made-in-europe%27/92483895">https://www.swissinfo.ch/spa/una-ue-dividida-busca-pactar-este-a%C3%B1o-su-ley-de-preferencia-a-industria-%27made-in-europe%27/92483895</a> ; Reuters Tech <a href="https://x.com/i/status/2128537308970295358">https://x.com/i/status/2128537308970295358</a></p>
+<h2 id="s4">Euro-area factory-gate prices up 13.1% in a year as energy jumps 36.7%</h2>
+<p>Industrial producer prices rose 1.7% in October from September in both the euro area and the EU, Eurostat said on Thursday. Compared with October 2025, they were up 13.1% in the euro area and 12.7% in the EU. Energy drove the rise: +36.7% on the year in the euro area. Without energy, prices rose 3.9% on the year. The largest annual increases were in Ireland (+23.0%), Bulgaria (+21.8%) and Italy (+20.6%). At an LNG conference in Istanbul, the industry warned of &ldquo;demand destruction&rdquo;: European gas prices have trebled this year (Bloomberg). A German Economy Ministry official, Stefan Rolle, said part of the lost industrial demand &ldquo;will not come back&rdquo;.</p>
+<p><strong>Why it matters for Europe:</strong> energy costs are turning into industrial losses. Italy&rsquo;s steelmakers have halted production until 15 January (08:30 edition), and Berlin now says some industrial gas demand is gone for good. It is a war in which Europeans have no influence, and it is speeding up Europe&rsquo;s deindustrialisation.</p>
+<p><strong>What to watch:</strong> euro-area flash inflation; more shutdowns in energy-intensive industry.</p>
+<p><strong>Sources:</strong> Eurostat <a href="https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-03122026-ap">https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-03122026-ap</a> ; Bloomberg via Energy Connects <a href="https://www.energyconnects.com/news/gas-lng/2026/december/natural-gas-prices-are-so-high-that-even-sellers-are-worried/">https://www.energyconnects.com/news/gas-lng/2026/december/natural-gas-prices-are-so-high-that-even-sellers-are-worried/</a> ; Bloomberg <a href="https://x.com/i/status/2128507088435298580">https://x.com/i/status/2128507088435298580</a></p>
+<h2 id="s5">Hungary says it can stop buying Russian gas by November 2027, but sets no date for oil</h2>
+<p>Hungary will be ready by November 2027 to supply itself without Russian gas imports, Economy Minister István Kapitány told Euronews in Brussels on Thursday. The EU&rsquo;s REPowerEU plan sets the end of 2027 as the deadline. He named Romania&rsquo;s Neptun Deep field, more LNG through Croatia&rsquo;s Krk terminal and routes via Austria. He set no date for Russian oil, which Hungary and Slovakia still receive through the Druzhba pipeline.</p>
+<p><strong>Why it matters for Europe:</strong> replacing Russian pipeline gas with LNG priced on the Dutch TTF benchmark raises costs for Central European industry. And even if Europe buys Russian energy again one day, it will probably come with a US surcharge: US investors are trying to buy Nord Stream, the US–Ukraine minerals deal hands Washington Ukraine&rsquo;s energy infrastructure, and there are the Caucasus corridor and the 2 December agreements with Azerbaijan.</p>
+<p><strong>What to watch:</strong> Slovakia&rsquo;s position; the start of Neptun Deep; Russia&rsquo;s reaction.</p>
+<p><strong>Sources:</strong> Euronews <a href="https://www.euronews.com/2026/12/03/hungary-says-it-is-ready-to-ditch-russian-gas-by-november-2027">https://www.euronews.com/2026/12/03/hungary-says-it-is-ready-to-ditch-russian-gas-by-november-2027</a> ; <a href="https://x.com/i/status/2128519776444285185">https://x.com/i/status/2128519776444285185</a></p>
+<h2 id="s6">US importers sue for $31bn of refunds on Trump&rsquo;s expired Section 122 tariffs</h2>
+<p>Two US importers filed a proposed class action at the US Court of International Trade to recover more than $31 billion of 10% duties collected under Section 122 of the Trade Act between 24 February and 24 July 2026. The same court ruled on 7 May that the tariff was unlawful, but ordered refunds only for the plaintiffs in that case. The Federal Circuit stayed that judgment on 11 June, and the government&rsquo;s appeal is pending.</p>
+<p><strong>Why it matters for Europe:</strong> European exporters paid this 10% surcharge through their US importers. A US court has called it unlawful, yet the money stays in Washington while the appeal runs.</p>
+<p><strong>What to watch:</strong> the Federal Circuit ruling; class certification.</p>
+<p><strong>Sources:</strong> Liberty Justice Center <a href="https://libertyjusticecenter.org/pressrelease/liberty-justice-center-files-class-action-to-preserve-businesses-rights-to-refunds-of-unlawful-section-122-tariffs/">https://libertyjusticecenter.org/pressrelease/liberty-justice-center-files-class-action-to-preserve-businesses-rights-to-refunds-of-unlawful-section-122-tariffs/</a> ; Transport Topics (Bloomberg) <a href="https://www.ttnews.com/articles/trump-expired-tariffs-lawsuit">https://www.ttnews.com/articles/trump-expired-tariffs-lawsuit</a> ; Bloomberg <a href="https://x.com/i/status/2128536023172792337">https://x.com/i/status/2128536023172792337</a></p>
+<h2 id="s7">In brief</h2>
+<ul>
+<li><strong>EU research:</strong> Ursula von der Leyen announced in Munich an extra €700 million for the European Research Council under &ldquo;Choose Europe&rdquo; (https://x.com/i/status/2128513762663518233).</li>
+<li><strong>China:</strong> Beijing plans a ¥1 trillion green, low-carbon industry by 2030 (Xinhua, Chinese state agency, <a href="https://x.com/i/status/2128458648825561523">https://x.com/i/status/2128458648825561523</a>); the China–ASEAN free trade area 3.0 upgrade is in force (https://x.com/i/status/2128492815126827316).</li>
+<li><strong>Canada:</strong> Apollo Funds (US) and CPP Investments agreed to buy Capital Power in a C$14 billion all-cash deal (https://www.capitalpower.com/media/media_releases/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/).</li>
+<li><strong>Musk:</strong> Bloomberg reports Elon Musk wants to combine SpaceX and Tesla (headline, <a href="https://x.com/i/status/2128481958904635448">https://x.com/i/status/2128481958904635448</a>).</li>
+<li><strong>Rare earths:</strong> India&rsquo;s IREL plans to source rare-earth samples from Vietnam (Reuters, <a href="https://x.com/i/status/2128476905586200599">https://x.com/i/status/2128476905586200599</a>).</li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — lunes, 30 de noviembre de 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">lunes, 30 de noviembre de 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Sección:</strong> Economía / Economy</li>
+<li><strong>Periodo cubierto:</strong> desde las 07:00 aprox. hasta las 13:00 aprox. del lunes 30 de noviembre, hora de Madrid: todo lo nuevo desde la edición de las 08:30.</li>
+<li><strong>Elaborado a partir de:</strong> los informes de sección de CEAFE, las publicaciones y reposts de @F_CEAFE y el archivo de CEAFE en X.</li>
+</ul>
+<h2 id="s1">Actualización: Aranceles — los socios plantan cara a los aranceles de EE. UU. por «sobrecapacidad»: Singapur rechaza las conclusiones y la India negocia</h2>
+<p>El primer ministro de Singapur, Lawrence Wong, afirmó el lunes en un mensaje en vídeo que la acusación estadounidense de que Singapur tiene una «capacidad manufacturera excesiva» es «equivocada y errónea» y refleja «una comprensión superficial de cómo funciona la economía de Singapur» (transcripción de la Oficina del Primer Ministro). Recordó la secuencia: un arancel del 10 % tras el «Día de la Liberación» de 2025; tras la sentencia del Tribunal Supremo de EE. UU. que declaró ilegales esos aranceles, un 12,5 % justificado por el trabajo forzoso; y ahora una propuesta de hasta el 20 % justificada por el «exceso de capacidad». «Los motivos cambian, pero el muro arancelario no deja de crecer», dijo, y señaló que, según el tratado de libre comercio entre ambos países, el arancel debería ser cero. El representante comercial de EE. UU., Jamieson Greer, acusó el 25 de noviembre a 14 socios, entre ellos Singapur; la USTR propone un 20 % para Singapur, pero ofrece un 10 % si firma un Acuerdo de Comercio Recíproco (The Straits Times). Singapur impugnará las conclusiones en la consulta pública y las audiencias de la USTR que empiezan el 5 de enero de 2027, pero «no comprometerá» su autonomía política a cambio de un arancel más bajo (Oficina del Primer Ministro; CNA).</p>
+<p>En Nueva Delhi, el negociador jefe estadounidense y su adjunto iniciaron una nueva ronda sobre el acuerdo comercial entre la India y EE. UU., que se prolongará hasta el 2 de diciembre (Business Today). Washington ha propuesto aranceles de hasta el 25 % a los productos indios, que podrían bajar al 17 % con un acuerdo (Moneycontrol). Los ministros de Comercio de la UE se reunieron esta mañana por videoconferencia con Greer sobre la misma propuesta de la Sección 301 (nota de antecedentes del Consejo); en el momento de redactar no se había publicado ninguna declaración sobre el resultado.</p>
+<p><strong>Por qué importa a Europa:</strong> la misma herramienta apunta a la UE, y el patrón ya es evidente: un tipo «propuesto» alto y luego uno más bajo a cambio de un acuerdo bilateral en los términos de EE. UU. Singapur, una economía pequeña y abierta con un tratado de libre comercio de veinte años, dice abiertamente que Washington «siempre puede encontrar nuevos motivos». Cada país que negocia por separado obtiene un precio distinto, y ninguno tiene tamaño suficiente para cambiar el resultado por sí solo. Un nuevo argumento a favor de una posición única y firme de la UE, con verdadera reciprocidad.</p>
+<p><strong>Datos clave</strong></p>
+<ul>
+<li>Trayectoria de Singapur: 10 % (2025) → 12,5 % (por trabajo forzoso) → hasta un 20 % propuesto; 10 % si firma un acuerdo recíproco (Oficina del Primer Ministro; The Straits Times).</li>
+<li>Consulta y audiencias de la USTR a partir del 5 de enero de 2027 (The Straits Times).</li>
+<li>India: negociaciones hasta el 2 de diciembre; arancel propuesto de hasta el 25 %, 17 % con acuerdo (Business Today; Moneycontrol).</li>
+</ul>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>Bloomberg: <a href="https://x.com/i/status/2127336871298490743">https://x.com/i/status/2127336871298490743</a> ; negociaciones EE. UU.–India: <a href="https://x.com/i/status/2127325541527150753">https://x.com/i/status/2127325541527150753</a></li>
+<li>Oficina del Primer Ministro de Singapur (transcripción): <a href="https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-on-us-tariffs-nov-2026/">https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-on-us-tariffs-nov-2026/</a></li>
+<li>CNA: <a href="https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371">https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371</a></li>
+<li>The Straits Times: <a href="https://www.straitstimes.com/business/us-claims-of-singapores-excess-capacity-are-misguided-and-wrong-pm-wong">https://www.straitstimes.com/business/us-claims-of-singapores-excess-capacity-are-misguided-and-wrong-pm-wong</a></li>
+<li>Business Today: <a href="https://www.businesstoday.in/latest/economy/story/us-chief-negotiators-in-delhi-for-fresh-round-of-india-us-trade-talks-discussions-to-continue-till-dec-2-570227-2026-11-30">https://www.businesstoday.in/latest/economy/story/us-chief-negotiators-in-delhi-for-fresh-round-of-india-us-trade-talks-discussions-to-continue-till-dec-2-570227-2026-11-30</a></li>
+<li>Moneycontrol: <a href="https://www.moneycontrol.com/news/business/us-trade-negotiators-in-delhi-as-25-tariff-threat-puts-deal-in-focus-14091706.html">https://www.moneycontrol.com/news/business/us-trade-negotiators-in-delhi-as-25-tariff-threat-puts-deal-in-focus-14091706.html</a></li>
+<li>Nota de antecedentes del Consejo de la UE: <a href="https://www.consilium.europa.eu/media/jutimhyh/background-fac-trade-30112026.pdf">https://www.consilium.europa.eu/media/jutimhyh/background-fac-trade-30112026.pdf</a></li>
+</ul>
+<p><strong>Seguimiento:</strong> cualquier declaración de la UE o de la Comisión tras la reunión con Greer; resultado de la ronda con la India el 2 de diciembre; respuestas de otros socios antes de las audiencias del 5 de enero.</p>
+<hr>
+<h2 id="s2">Defensa comercial china — el MOFCOM renueva derechos antidumping de hasta el 220,9 % sobre el plástico PPS de EE. UU., Japón, Corea y Malasia</h2>
+<p>El Ministerio de Comercio chino (Anuncio n.º 62 de 2026 del MOFCOM) concluyó, tras una revisión por expiración, que el dumping de polisulfuro de fenileno (PPS) y el perjuicio a la industria china probablemente se repetirían si se retiraran los derechos. Estos se mantienen cinco años más a partir del 1 de diciembre de 2026. Tipos: empresas estadounidenses, 214,1–220,9 %; japonesas, 25,2–69,1 %; surcoreanas, 26,4–46,8 %; malasias, 23,3–40,5 % (MOFCOM; Xinhua). El PPS es un plástico técnico resistente al calor y a la corrosión que se usa en automoción, electrónica, química y aeroespacial (MOFCOM). El MOFCOM también autorizó que Syensqo Specialty Polymers USA, filial estadounidense del grupo belga Syensqo (el antiguo negocio de especialidades de Solvay), herede el tipo del 214,1 % de Solvay Specialty Polymers USA, y que la japonesa Daicel herede el 25,2 % de Polyplastics.</p>
+<p><strong>Por qué importa a Europa:</strong> una medida dirigida contra la producción estadounidense alcanza también a un grupo europeo a través de su planta en EE. UU. Las empresas europeas quedan cada vez más atrapadas entre dos sistemas de defensa comercial: los aranceles de EE. UU. a sus exportaciones y los derechos chinos a lo que producen en EE. UU. Los medios estatales chinos (Global Times) presentan la decisión como defensa comercial rutinaria.</p>
+<p><strong>Datos clave</strong></p>
+<ul>
+<li>Anuncio n.º 62/2026, de 30 de noviembre, en vigor el 1 de diciembre de 2026, durante cinco años (MOFCOM).</li>
+<li>Derechos impuestos inicialmente desde el 1 de diciembre de 2020; la revisión se abrió el 30 de noviembre de 2025 a petición de la industria china del PPS (Xinhua).</li>
+<li>Empresas estadounidenses citadas: Syensqo Specialty Polymers USA, 214,1 %; Fortron Industries, 220,9 %; resto, 220,9 % (MOFCOM).</li>
+</ul>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>Global Times (medio estatal chino): <a href="https://x.com/i/status/2127315300018507783">https://x.com/i/status/2127315300018507783</a></li>
+<li>MOFCOM (en chino): <a href="https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_bba6500932604fb6aa68a6f3b9afdf16.html">https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_bba6500932604fb6aa68a6f3b9afdf16.html</a></li>
+<li>Xinhua (medio estatal chino): <a href="https://english.news.cn/20261130/5e9d5ae1abfd433a9de1218bbda55adb/c.html">https://english.news.cn/20261130/5e9d5ae1abfd433a9de1218bbda55adb/c.html</a></li>
+</ul>
+<p><strong>Seguimiento:</strong> reacciones de Tokio, Seúl, Washington o Syensqo.</p>
+<hr>
+<h2 id="s3">Dependencia tecnológica — los bancos europeos y asiáticos gastarán más en «repatriar» sus datos de los proveedores de nube estadounidenses</h2>
+<p>Los grandes bancos europeos y asiáticos prevén aumentar un 51 % anual su gasto en devolver datos a sus propios centros o a proveedores de nube soberana, hasta una media de 196 millones de dólares por banco en 2029, según la empresa estadounidense de almacenamiento Everpure. La firma encuestó a 371 directivos y analizó los ingresos de grandes bancos del Reino Unido, Francia, Alemania, Australia, Japón, Corea del Sur, Singapur y la India (Reuters, vía The Business Times). La parte del presupuesto de TI dedicada a ello subiría del 8,7 % al 13,24 %. Los detonantes citados: la caída de Microsoft del 13 de noviembre, que dejó a bancos de todo el mundo sin correo; la filtración de documentos internos del Deutsche Bank, que investiga la autoridad alemana de protección de datos; y las tensiones geopolíticas. Un socio de Simmons &amp; Simmons advirtió de que leyes estadounidenses como la CLOUD Act aún pueden obligar a los proveedores con sede en EE. UU. a entregar datos almacenados en el extranjero, incluso en sus ofertas de «nube soberana europea».</p>
+<p><strong>Antecedentes (archivo CEAFE):</strong> en junio de 2020 @F_CEAFE destacó el proyecto franco-alemán de nube Gaia-X para fijar normas comunes de almacenamiento y tratamiento local de datos conforme a las reglas de la UE (https://x.com/i/status/1268582684693073921).</p>
+<p><em>CEAFE: La dependencia tecnológica y de defensa no es abstracta: se ve en el número de empresas, en el gasto y en la presencia sobre el terreno.</em></p>
+<p><strong>Por qué importa a Europa:</strong> confirma la dependencia del sector financiero europeo de tres hiperescaladores estadounidenses y los límites de las ofertas «soberanas» gestionadas por empresas de EE. UU. El cambio será gradual y estará limitado por la capacidad de los centros de datos, que también absorbe la demanda de IA (BCG).</p>
+<p><strong>Datos clave</strong></p>
+<ul>
+<li>+51 % anual; 196 millones de dólares por banco en 2029; del 8,7 % al 13,24 % del presupuesto de TI (Everpure, vía Reuters).</li>
+<li>Everpure no facilitó cifras de años anteriores (Reuters).</li>
+</ul>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>Reuters Tech (lista R&amp;D): <a href="https://x.com/i/status/2127302201097769165">https://x.com/i/status/2127302201097769165</a></li>
+<li>The Business Times (Reuters): <a href="https://www.businesstimes.com.sg/companies-markets/banking-finance/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers">https://www.businesstimes.com.sg/companies-markets/banking-finance/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers</a></li>
+</ul>
+<p><strong>Seguimiento:</strong> esquema europeo de certificación de la nube (EUCS) y Ley de Desarrollo de la Nube y la IA.</p>
+<hr>
+<h2 id="s4">Seguridad energética — Japón triplica sus reservas conjuntas de crudo con los Emiratos ante el riesgo persistente en el Golfo</h2>
+<p>Japón y los Emiratos Árabes Unidos acordaron el lunes en Tokio que Japón asignará a los Emiratos hasta 16 millones de barriles de nueva capacidad de almacenamiento de crudo, además de los 8 millones actuales, y que prevé comprar hasta 8 millones de barriles de crudo emiratí para su reserva nacional, en función de las condiciones de mercado (CNA/Reuters). El acuerdo siguió a la reunión del ministro de Economía, Ryosei Akazawa, con el consejero delegado de ADNOC, Sultan Al Jaber. A principios de mes Japón cerró un acuerdo similar con Arabia Saudí (de 8 a 24 millones de barriles). En los mercados, el Brent y el WTI subieron el lunes, pero van camino de una caída de alrededor del 20 % en noviembre, su primera pérdida mensual desde junio, porque las exportaciones del Golfo continúan pese a los ataques (CNBC). El UKMTO recibió con retraso el aviso de un petrolero alcanzado en babor por un proyectil desconocido a 13 millas náuticas al noreste de Limah (Omán) cuando salía del estrecho de Ormuz, sin víctimas; también fue alcanzado un remolcador frente a Dibba (EAU) (UKMTO vía CGTN; Devdiscourse).</p>
+<p><strong>Por qué importa a Europa:</strong> los importadores asiáticos compran seguridad física con almacenamiento de los productores en su propio territorio. El World Energy Outlook 2026 de la AIE (19 de noviembre), que la agencia volvió a difundir hoy, cifra las pérdidas acumuladas de suministro del Golfo en 2.800 millones de barriles de petróleo y 60 bcm de gas a noviembre de 2026. Europa no tiene acuerdos comparables de reservas conjuntas con productores del Golfo y depende ahora sobre todo del GNL estadounidense.</p>
+<p><strong>Datos clave</strong></p>
+<ul>
+<li>Reservas emiratíes en Japón: de 8 a hasta 24 millones de barriles; Japón comprará hasta 8 millones (CNA/Reuters).</li>
+<li>Brent/WTI: en torno al -20 % en noviembre (CNBC).</li>
+<li>Oman LNG prevé electrificar sus instalaciones para elevar su capacidad a 13 millones de toneladas anuales (titular de Reuters).</li>
+</ul>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>Bloomberg: <a href="https://x.com/i/status/2127348190143758796">https://x.com/i/status/2127348190143758796</a> ; Reuters (petróleo): <a href="https://x.com/i/status/2127334368666333186">https://x.com/i/status/2127334368666333186</a> ; Al Jazeera English (UKMTO): <a href="https://x.com/i/status/2127361467498299505">https://x.com/i/status/2127361467498299505</a> ; Reuters (Oman LNG): <a href="https://x.com/i/status/2127344424560545825">https://x.com/i/status/2127344424560545825</a> ; AIE: <a href="https://x.com/i/status/2127353314819842127">https://x.com/i/status/2127353314819842127</a></li>
+<li>CNA (Reuters): <a href="https://www.channelnewsasia.com/business/japan-uae-agree-triple-joint-oil-stockpiling-capacity-in-japan-6592541">https://www.channelnewsasia.com/business/japan-uae-agree-triple-joint-oil-stockpiling-capacity-in-japan-6592541</a></li>
+<li>CNBC: <a href="https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html">https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html</a></li>
+<li>Devdiscourse (Reuters): <a href="https://www.devdiscourse.com/article/international/4013987-tanker-tug-struck-by-unidentified-projectiles-in-strait-of-hormuz-ukmto-says">https://www.devdiscourse.com/article/international/4013987-tanker-tug-struck-by-unidentified-projectiles-in-strait-of-hormuz-ukmto-says</a></li>
+<li>AIE, WEO 2026: <a href="https://www.iea.org/reports/world-energy-outlook-2026">https://www.iea.org/reports/world-energy-outlook-2026</a></li>
+</ul>
+<p><strong>Imágenes</strong></p>
+<ul>
+<li>Base nacional de reservas de petróleo de Shirashima (Kyodo/Reuters, vía CNA): <a href="https://dam.mediacorp.sg/image/upload/s--CU-pmc3v--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-30T101956Z_1_LYNXMPEMAT0S6_RTROPTP_3_IRAN-CRISIS-JAPAN-OIL.JPG?itok=2HQM2y5Z">https://dam.mediacorp.sg/image/upload/s--CU-pmc3v--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-30T101956Z_1_LYNXMPEMAT0S6_RTROPTP_3_IRAN-CRISIS-JAPAN-OIL.JPG?itok=2HQM2y5Z</a></li>
+</ul>
+<p><strong>Seguimiento:</strong> OPEP+ y el Brent al cierre de mes; incidentes en Ormuz (sección de Conflictos).</p>
+<hr>
+<h2 id="s5">Inflación europea — Italia se mantiene en el 5,5 % y Polonia baja al 3,1 % antes del dato adelantado de Eurostat</h2>
+<p>El dato provisional de Istat sitúa la inflación italiana de noviembre en el 5,5 % interanual, igual que en octubre, y en el -0,3 % mensual; la subyacente es del 1,8 % (Istat). Bloomberg señala que es la más alta entre las grandes economías europeas y complica el equilibrio del Gobierno entre disciplina fiscal y ayudas para las facturas de luz y calefacción. El dato adelantado de Polonia es del 3,1 % interanual (-0,2 % mensual), la segunda bajada mensual seguida, ayudada por el tope del Gobierno a los precios de la gasolina (GUS; Bloomberg). El dato adelantado de noviembre de Eurostat para la zona del euro se publica esta semana (octubre: 4,0 %, energía +21,0 %).</p>
+<p><strong>Por qué importa a Europa:</strong> la diferencia entre la inflación general (5,5 %) y la subyacente (1,8 %) en Italia muestra que la inflación se debe a la energía: el coste de la crisis del Golfo y de la dependencia energética europea.</p>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>Bloomberg (Italia): <a href="https://x.com/i/status/2127345676002472123">https://x.com/i/status/2127345676002472123</a> ; Bloomberg (Polonia): <a href="https://x.com/i/status/2127330585018314951">https://x.com/i/status/2127330585018314951</a></li>
+<li>Istat: <a href="https://www.istat.it/en/press-release/consumer-prices-provisional-data-november-2026/">https://www.istat.it/en/press-release/consumer-prices-provisional-data-november-2026/</a></li>
+<li>GUS: <a href="https://publikacje.new.stat.gov.pl/en/publications-portal/flash-estimate-consumer-price-index-november-2026">https://publikacje.new.stat.gov.pl/en/publications-portal/flash-estimate-consumer-price-index-november-2026</a></li>
+</ul>
+<hr>
+<h2 id="s6">India — el PIB crece un 7,9 % en julio-septiembre y el banco central anuncia más subidas de tipos</h2>
+<p>El PIB real de la India creció un 7,9 % interanual en julio-septiembre (segundo trimestre del año fiscal 2026-27), hasta 81,39 lakh crore de rupias; el PIB nominal creció un 12,5 % (MoSPI). Según Bloomberg, el banco central apunta a nuevas subidas de tipos para frenar la inflación, y el bono indio a diez años marcó máximos de dos semanas.</p>
+<p><strong>Por qué importa a Europa:</strong> la India es la gran economía que más crece y negocia acuerdos comerciales a la vez con EE. UU. y con la UE; su crecimiento la convierte en un mercado que Europa no puede dejar en manos de los términos de Washington.</p>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>Bloomberg (India): <a href="https://x.com/i/status/2127353229465846043">https://x.com/i/status/2127353229465846043</a> ; <a href="https://x.com/i/status/2127338128964714740">https://x.com/i/status/2127338128964714740</a></li>
+<li>Nota de prensa del MoSPI: <a href="https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf">https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf</a></li>
+</ul>
+<hr>
+<h2 id="s7">Breves</h2>
+<ul>
+<li><strong>Mercados de capitales en África (actualización):</strong> la refinería nigeriana Dangote Petroleum Refinery and Petrochemicals captó 2,798 billones de nairas (unos 2.050 millones de dólares) en la mayor salida a bolsa de África; amplió la oferta un 30 %, hasta 5.330 millones de acciones, tras recibir peticiones por 11.150 millones de unos 3,69 millones de inversores; cotiza en la Bolsa de Nigeria desde el 1 de diciembre (Nairametrics; CNBC Africa). Reuters: <a href="https://x.com/i/status/2127336877510259119">https://x.com/i/status/2127336877510259119</a> ; <a href="https://nairametrics.com/2026/11/30/dangote-refinery-allots-5-33-billion-shares-as-ipo-attracts-3-69-million-investors/">https://nairametrics.com/2026/11/30/dangote-refinery-allots-5-33-billion-shares-as-ipo-attracts-3-69-million-investors/</a> ; <a href="https://www.cnbcafrica.com/2026/nigerias-dangote-oil-refinery-says-ipo-gets-272-subscription-rate">https://www.cnbcafrica.com/2026/nigerias-dangote-oil-refinery-says-ipo-gets-272-subscription-rate</a></li>
+<li><strong>Detalle del PMI chino (Xinhua, medio estatal chino):</strong> el subíndice de producción vuelve a la expansión (50,5) y el PMI de manufacturas de alta tecnología es de 50,9; el PMI general, 49,4 (tratado a las 08:30). <a href="https://x.com/i/status/2127361599396876538">https://x.com/i/status/2127361599396876538</a> ; NBS: <a href="https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html">https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html</a></li>
+<li><strong>China y los aranceles (Global Times, medio estatal chino):</strong> un portavoz afirma que el impacto de las medidas arancelarias en las fricciones comerciales mundiales cayó a su nivel más bajo desde enero de 2025 tras los consensos entre China y EE. UU. <a href="https://x.com/i/status/2127333539888959586">https://x.com/i/status/2127333539888959586</a> (fuente primaria no verificada)</li>
+<li><strong>Controles de chips de EE. UU.:</strong> Global Times recoge la advertencia de Hassett de endurecer los controles si se confirma la llegada de chips avanzados a China (tratado a las 20:30 del 29 de noviembre y a las 08:30). <a href="https://x.com/i/status/2127327809102098835">https://x.com/i/status/2127327809102098835</a></li>
+<li><strong>Nvidia y bolsas asiáticas:</strong> CNN y Bloomberg sobre la recuperación de los valores de IA; la bolsa surcoreana sube un 24 % en lo que va de 2026. <a href="https://x.com/i/status/2127354131346026901">https://x.com/i/status/2127354131346026901</a> ; <a href="https://x.com/i/status/2127365807982162231">https://x.com/i/status/2127365807982162231</a></li>
+<li><strong>Infraestructura de IA:</strong> Queensland aplaza la evaluación de un gran centro de datos con Anthropic como inquilino principal (Reuters Tech, lista R&amp;D): <a href="https://x.com/i/status/2127326066683322551">https://x.com/i/status/2127326066683322551</a> ; MediaTek negocia un préstamo sindicado de 45.000 millones de dólares taiwaneses (1.400 millones de dólares) para chips de IA a medida (Bloomberg): <a href="https://x.com/i/status/2127329316937625614">https://x.com/i/status/2127329316937625614</a></li>
+<li><strong>Sanciones a Rusia:</strong> el primer ministro paquistaní, Sharif, busca comercio con Putin pese a las sanciones de EE. UU. (Al Jazeera English): <a href="https://x.com/i/status/2127336753996632269">https://x.com/i/status/2127336753996632269</a> ; Bloomberg Opinion (Denning) critica el acuerdo de EE. UU. sobre los activos de Lukoil: <a href="https://x.com/i/status/2127344420169113610">https://x.com/i/status/2127344420169113610</a></li>
+<li><strong>Normas de la UE y comercio:</strong> la prima de la harina de soja argentina sobre la brasileña indica que las normas de la UE ya están cambiando el comercio (Reuters): <a href="https://x.com/i/status/2127346949296648671">https://x.com/i/status/2127346949296648671</a> ; Euronews sobre el suministro de materiales avanzados en la UE: <a href="https://x.com/i/status/2127363793751564423">https://x.com/i/status/2127363793751564423</a></li>
+<li><strong>Economía de EE. UU.:</strong> @F_CEAFE reenvió a Hassett afirmando un crecimiento real del PIB del 4,3 %: <a href="https://x.com/i/status/2127364322599051477">https://x.com/i/status/2127364322599051477</a></li>
+<li><strong>Remisión a Industria de Defensa:</strong> las empresas de defensa británicas esperan mientras corre el plazo de 1.000 días para estar listas para la guerra (Reuters Tech, lista R&amp;D): <a href="https://x.com/i/status/2127359523316736362">https://x.com/i/status/2127359523316736362</a></li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Economía. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

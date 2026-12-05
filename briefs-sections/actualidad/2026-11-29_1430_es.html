@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — domingo, 29 de noviembre de 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">domingo, 29 de noviembre de 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Sección:</strong> Actualidad / World</li>
+<li><strong>Periodo cubierto:</strong> desde las 19:05 aprox. del sábado 28 de noviembre hasta las 13:10 aprox. del domingo 29 de noviembre, hora de Madrid: todo lo nuevo desde la edición del sábado a las 20:30.</li>
+<li><strong>Elaborado a partir de:</strong> los informes de sección de CEAFE, las publicaciones y reposts de @F_CEAFE y el archivo de CEAFE en X.</li>
+</ul>
+<h2 id="s1">Actualización: España vota en elecciones generales anticipadas; las últimas encuestas dan mayoría a PP y Vox</h2>
+<p>España vota hoy, domingo 29 de noviembre, en unas elecciones generales anticipadas. El presidente del Gobierno, Pedro Sánchez, las convocó después de que la derecha tumbara sus decretos de vivienda en octubre. Más de 38 millones de españoles están llamados a elegir 350 diputados y 209 senadores (Euronews; La Moncloa). Los cuatro candidatos principales son Sánchez (PSOE), Alberto Núñez Feijóo (PP), Santiago Abascal (Vox) y Ada Colau (Frente Amplio). Las últimas encuestas sitúan a PP y Vox juntos por encima de la mayoría absoluta de 176 escaños (Clash Report).</p>
+<p><strong>Antecedentes:</strong> Euronews escribe que la extrema derecha podría entrar en el Gobierno por primera vez desde la Transición. La campaña giró en torno al precio de la vivienda, los casos de corrupción, los dos accidentes ferroviarios mortales de este año, la llegada masiva de migrantes a Ceuta en julio y el apagón de abril de 2025. Por primera vez se puede votar identificándose con la aplicación MiDNI (La Moncloa).</p>
+<p><strong>Por qué importa a Europa:</strong> España es la cuarta economía de la UE. El resultado marcará la posición de Madrid sobre el gasto en defensa, las reglas fiscales europeas y la relación con Washington. Un Gobierno de PP y Vox sumaría otra voz soberanista nacional en el Consejo, justo cuando ningún Estado miembro de la UE puede actuar solo.</p>
+<p><strong>Datos clave:</strong></p>
+<ul>
+<li>38.616.949 ciudadanos con derecho a voto; colegios abiertos de 09:00 a 20:00 (La Moncloa).</li>
+<li>350 escaños en el Congreso; mayoría absoluta, 176. Encuestas: PP + Vox por encima de 176 (Clash Report).</li>
+<li>Datos de participación a las 14:30 y a las 18:30; resultados a partir de las 20:00 (La Moncloa).</li>
+</ul>
+<p><strong>Qué vigilar:</strong> la participación a las 14:30 y a las 18:30; los resultados de esta noche (edición de las 20:30); si el PP necesita a Vox dentro del Gobierno o solo para la investidura; las reacciones en las capitales europeas y en Washington.</p>
+<p><strong>Fuentes:</strong> Euronews (Gael Camba) <a href="https://l.euronews.com/5DjC">https://l.euronews.com/5DjC</a> <a href="https://x.com/i/status/2126976920722272586">https://x.com/i/status/2126976920722272586</a>, Clash Report <a href="https://clashreport.com/world/articles/spain-election-2026-polls-pp-vox-8vgvtsakyeq/">https://clashreport.com/world/articles/spain-election-2026-polls-pp-vox-8vgvtsakyeq/</a> <a href="https://x.com/i/status/2126995493662203978">https://x.com/i/status/2126995493662203978</a>, La Moncloa / Ministerio del Interior <a href="https://x.com/i/status/2127006520457957857">https://x.com/i/status/2127006520457957857</a> <a href="https://x.com/i/status/2126952563807297869">https://x.com/i/status/2126952563807297869</a>, Anadolu <a href="https://x.com/i/status/2126971933157883971">https://x.com/i/status/2126971933157883971</a></p>
+<h2 id="s2">Suiza aprueba flexibilizar su ley de exportación de armas: los socios europeos ya no necesitan el permiso de Berna para reexportar</h2>
+<p>Los suizos aprobaron el domingo la reforma de la Ley de Material de Guerra. Una proyección de gfs.bern para la SRG situaba el sí en el 54 % (swissinfo/Keystone-SDA). Los datos provisionales de la Oficina Federal de Estadística daban un 55,3 % de síes, con 1.390 de 2.117 municipios escrutados y una participación del 47,3 % (Poliwave). A partir de ahora se permiten en principio las exportaciones a los 36 Estados con regímenes de control similares al suizo, aunque estén implicados en un conflicto armado. El Consejo Federal conserva un veto, la SECO sigue autorizando cada exportación y Ucrania queda excluida.</p>
+<p><strong>Antecedentes:</strong> el Parlamento aprobó la reforma en diciembre de 2025; la izquierda, el EVP y varias ONG forzaron el referéndum. Desde el inicio de la guerra de Ucrania, varios socios europeos habían amenazado con dejar de comprar armas suizas si no podían transferirlas (SRF).</p>
+<p><strong>Por qué importa a Europa:</strong> la reforma elimina un viejo foco de fricción para los ejércitos europeos que usan componentes y munición suizos. La industria suiza pasa a ser una parte más utilizable de la base de suministro europea. Pero los compradores europeos siguen sometidos a una autorización política que no existe dentro de la UE.</p>
+<p><strong>Qué vigilar:</strong> el resultado definitivo esta tarde; la aplicación por el Consejo Federal; las reacciones de los ministerios de Defensa europeos.</p>
+<p><strong>Fuentes:</strong> swissinfo / Keystone-SDA <a href="https://www.swissinfo.ch/fre/mat%c3%a9riel-de-guerre%3a-les-suisses-acceptent-d%27assouplir-la-loi-%c3%a0-54%25/92455480">https://www.swissinfo.ch/fre/mat%c3%a9riel-de-guerre%3a-les-suisses-acceptent-d%27assouplir-la-loi-%c3%a0-54%25/92455480</a>, SRF <a href="https://www.srf.ch/news/abstimmungssonntag-die-aenderung-des-kriegsmaterialgesetzes-steht-auf-dem-pruefstand">https://www.srf.ch/news/abstimmungssonntag-die-aenderung-des-kriegsmaterialgesetzes-steht-auf-dem-pruefstand</a>, bluewin <a href="https://www.bluewin.ch/en/news/voters-approve-new-arms-export-rules-with-54-percent-in-favor-li.3691265">https://www.bluewin.ch/en/news/voters-approve-new-arms-export-rules-with-54-percent-in-favor-li.3691265</a>, Poliwave (datos de la OFS) <a href="https://www.poliwave.com/ch/gen/live/votes-2026-11-29">https://www.poliwave.com/ch/gen/live/votes-2026-11-29</a></p>
+<h2 id="s3">Zelenski a Al Jazeera: dispuesto a un alto el fuego en la línea de contacto, sin reconocimiento y sin una paz «pagada por Ucrania»</h2>
+<p>En una entrevista emitida el domingo, el presidente Volodímir Zelenski dijo que Ucrania está dispuesta a detener los combates a lo largo de «la línea de contacto» y «pasar a la diplomacia». Afirmó que Kiev nunca reconocerá formalmente la anexión rusa de los territorios ocupados. Advirtió de que Putin podría «ir más allá» si Kiev ofreciera tierra a cambio de paz. Pidió a Washington endurecer las sanciones y estudiar un gran paquete nuevo de ayuda militar (Al Jazeera).</p>
+<p><strong>Antecedentes:</strong> Zelenski dijo que en la última semana Rusia lanzó más de 1.960 drones de ataque, 1.600 bombas guiadas y 8 misiles (reposteado por @F_CEAFE). The Kyiv Independent informa de que Ucrania ha prohibido informar sobre los daños en instalaciones energéticas.</p>
+<p><strong>Por qué importa a Europa:</strong> la posición de Kiev es ahora congelar el frente sin reconocimiento jurídico, y se dirige a Washington y al Congreso de EE. UU., no a Bruselas. Europa paga buena parte del esfuerzo bélico ucraniano, pero de nuevo no figura como parte negociadora.</p>
+<p><strong>Qué vigilar:</strong> la respuesta de Moscú; la reacción de EE. UU.; si los líderes de la UE respaldan la fórmula de la línea de contacto.</p>
+<p><strong>Fuentes:</strong> Al Jazeera <a href="https://aje.news/n4mbbu">https://aje.news/n4mbbu</a> <a href="https://x.com/i/status/2126975705799938261">https://x.com/i/status/2126975705799938261</a>, Zelenski <a href="https://x.com/i/status/2126958339003187297">https://x.com/i/status/2126958339003187297</a>, Kyiv Independent <a href="https://x.com/i/status/2126956718416421165">https://x.com/i/status/2126956718416421165</a>, Anadolu <a href="https://x.com/i/status/2127009686662639764">https://x.com/i/status/2127009686662639764</a></p>
+<h2 id="s4">Polonia enviaría tropas a un país báltico sin esperar al artículo 5, según dos ministros a Onet</h2>
+<p>Dos ministros polacos, sin identificar, dijeron al portal Onet que Polonia enviaría fuerzas de inmediato a Lituania, Letonia o Estonia si Rusia organizara una «provocación armada» limitada, como tomar una pequeña localidad. Varsovia no esperaría a que la OTAN invocara el artículo 5. Uno de ellos dijo que una respuesta tardía supondría «el fin de facto de la OTAN». El otro precisó que Polonia probablemente enviaría fuerzas especiales y no carros de combate. Ningún ministro ha respaldado el plan públicamente (Onet, vía Clash Report).</p>
+<p><strong>Antecedentes:</strong> la filtración llega una semana después de que tres misiles Kh-101 cayeran en el este de Polonia el 20 de noviembre. Onet añade que, según los servicios de inteligencia, Rusia no planea ni puede lanzar un ataque a gran escala contra un miembro de la OTAN.</p>
+<p><strong>Por qué importa a Europa:</strong> los Estados de primera línea dudan de la rapidez de la respuesta de la OTAN y se preparan para actuar por su cuenta. La cláusula de asistencia mutua de la UE (artículo 42.7 del TUE) no aparece en su razonamiento.</p>
+<p><em>CEAFE: Si Europa quiere sentarse de igual a igual, tiene que sumar lo que hoy está fragmentado.</em></p>
+<p><strong>Qué vigilar:</strong> una confirmación o desmentido oficial; las reacciones de Vilna, Riga y Tallin; si el artículo 42.7 entra en el debate polaco.</p>
+<p><strong>Fuentes:</strong> Clash Report <a href="https://clashreport.com/defense/articles/poland-troops-baltics-article-5-wc8d7tkazw">https://clashreport.com/defense/articles/poland-troops-baltics-article-5-wc8d7tkazw</a> <a href="https://x.com/i/status/2127005905812410828">https://x.com/i/status/2127005905812410828</a>, Onet (información original, 27 de noviembre)</p>
+<h2 id="s5">EE. UU. presiona a la República Dominicana para dejar fuera de su 5G la tecnología china; Pekín responde</h2>
+<p>La embajadora de EE. UU., Leah F. Campos, dijo que Washington ha recomendado a las autoridades dominicanas exigir a la vietnamita Viettel, ganadora de una subasta de espectro 5G, que use solo tecnología de países firmantes del Convenio de Budapest sobre ciberdelincuencia. Afirmó que Viettel usa tecnología «100 % china» en Perú y advirtió de que las dudas de seguridad pueden frenar la inversión estadounidense. Cerró con «lo barato sale caro» (Diario Libre). La Embajada china acusó a EE. UU. de intentar frenar el desarrollo tecnológico del país (Embajada china; Infobae/EFE).</p>
+<p><strong>Por qué importa a Europa:</strong> EE. UU. usa un convenio del Consejo de Europa como prueba de proveedor «de confianza». Un instrumento jurídico europeo sirve así a un objetivo geopolítico estadounidense. Europa necesita sus propios criterios de seguridad de proveedores, como la caja de herramientas 5G de la UE, aplicados desde Bruselas y no desde Washington.</p>
+<p><strong>Qué vigilar:</strong> el próximo paso del regulador Indotel; la elección de proveedores de Viettel.</p>
+<p><strong>Fuentes:</strong> Diario Libre <a href="https://www.diariolibre.com/actualidad/nacional/2026/11/27/embajadora-leah-f-campos-sobre-viettel-republica-dominicana/3733783">https://www.diariolibre.com/actualidad/nacional/2026/11/27/embajadora-leah-f-campos-sobre-viettel-republica-dominicana/3733783</a>, Embajada de China <a href="https://do.china-embassy.gov.cn/esp/fyrth/202611/t20261128_12069012.htm">https://do.china-embassy.gov.cn/esp/fyrth/202611/t20261128_12069012.htm</a>, Infobae/EFE <a href="https://www.infobae.com/america/agencias/2026/11/28/embajada-china-en-rdominicana-acusa-a-eeuu-de-intentar-frenar-su-desarrollo-tecnologico/">https://www.infobae.com/america/agencias/2026/11/28/embajada-china-en-rdominicana-acusa-a-eeuu-de-intentar-frenar-su-desarrollo-tecnologico/</a>, Global Times <a href="https://x.com/i/status/2126961044014899261">https://x.com/i/status/2126961044014899261</a></p>
+<h2 id="s6">Actualización: elecciones locales en Taiwán — el DPP duplica sus alcaldías, el KMT retiene Taipéi; Pekín dice que la «reunificación» es imparable</h2>
+<p>En las elecciones locales del sábado, el KMT ganó 11 de las 22 alcaldías y presidencias de condado, frente a 14 en 2022. El DPP ganó 10, el doble que hace cuatro años, y un independiente se impuso en la ciudad de Hsinchu (CNA, RTI). El alcalde de Taipéi, Chiang Wan-an (KMT), fue reelegido con cerca del 53,7 %. El domingo, la Oficina de Asuntos de Taiwán afirmó que ningún cambio en el panorama político de la isla puede frenar «la tendencia histórica» de la reunificación.</p>
+<p><strong>Por qué importa a Europa:</strong> el resultado debilita a la oposición más cercana a Pekín (Bloomberg) y prepara el terreno para 2028. La línea de la UE sigue siendo «paz y estabilidad en el Estrecho», sin una política propia más allá de la fórmula del G7.</p>
+<p><strong>Qué vigilar:</strong> los resultados oficiales el 4 de diciembre; la actividad del EPL alrededor de la isla.</p>
+<p><strong>Fuentes:</strong> Oficina de Asuntos de Taiwán <a href="https://www.gwytb.gov.cn/xwdt/xwfb/wyly/202611/t20261129_12827288.htm">https://www.gwytb.gov.cn/xwdt/xwfb/wyly/202611/t20261129_12827288.htm</a>, CNA <a href="https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471">https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471</a>, RTI <a href="https://election2026.rti.org.tw/en/results.html">https://election2026.rti.org.tw/en/results.html</a>, SCMP <a href="https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says">https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says</a>, Bloomberg <a href="https://x.com/i/status/2126958196585644281">https://x.com/i/status/2126958196585644281</a></p>
+<h2 id="s7">Mar de China Meridional: el EPL y la guardia costera patrullan Scarborough; Manila rechaza las críticas de Pekín a la ayuda japonesa</h2>
+<p>El Mando del Teatro Sur del EPL anunció que sus fuerzas navales y aéreas realizaron el 29 de noviembre «patrullas de preparación para el combate» en torno al bajo de Scarborough (Huangyan Dao). La guardia costera china hizo «patrullas de aplicación de la ley» en las mismas aguas (China Daily, Xinhua; reposteado por @F_CEAFE). La guardia costera filipina dijo que uno de sus aviones dio el alto a un buque de investigación chino frente a Ilocos Norte. Manila rechazó las críticas de Pekín a la ayuda de seguridad japonesa.</p>
+<p><strong>Por qué importa a Europa:</strong> Japón ya actúa como proveedor de seguridad de Manila. Las armadas europeas que navegan por la zona (Francia, Italia, Alemania, Países Bajos) lo hacen como Estados sueltos, no como una fuerza europea.</p>
+<p><strong>Qué vigilar:</strong> nuevos incidentes en el bajo; nuevos pasos de defensa entre Tokio y Manila.</p>
+<p><strong>Fuentes:</strong> China Daily <a href="https://www.chinadaily.com.cn/a/202611/29/WS6b0c08b9e4b03ebf8519f3db.html">https://www.chinadaily.com.cn/a/202611/29/WS6b0c08b9e4b03ebf8519f3db.html</a>, China Military Bugle <a href="https://x.com/i/status/2126975889531650555">https://x.com/i/status/2126975889531650555</a>, Global Times <a href="https://x.com/i/status/2127003608436858887">https://x.com/i/status/2127003608436858887</a>, Guardia Costera de Filipinas (Jay Tarriela) <a href="https://x.com/i/status/2126884812988575859">https://x.com/i/status/2126884812988575859</a>, DND de Filipinas <a href="https://x.com/i/status/2126963283945013452">https://x.com/i/status/2126963283945013452</a></p>
+<h2 id="s8">Actualización: Israel — Netanyahu y Eisenkot negocian un gobierno de unidad; la fiscalía, abierta a hablar sobre el juicio</h2>
+<p>El primer ministro en funciones, Benjamín Netanyahu, y el líder de la oposición, Gadi Eisenkot, se reunieron unas dos horas el domingo. Hablaron de un gobierno de unidad con rotación en el que Eisenkot sería primero primer ministro (AP, NBC). El mandato de Eisenkot vence el 6 de diciembre. La fiscal general y el fiscal del Estado se declararon dispuestos a negociar con la defensa de Netanyahu y prevén pedir una pausa de una semana en las vistas; no hay acuerdo (Bloomberg).</p>
+<p><strong>Por qué importa a Europa:</strong> una declaración aparte sobre elecciones palestinas la firmaron ocho Estados sueltos, tres de ellos de la UE, y no la UE en su conjunto, aunque la oferta se apoya en una misión europea.</p>
+<p><strong>Fuentes:</strong> AP <a href="https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb">https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb</a>, NBC <a href="https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753">https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753</a>, Bloomberg <a href="https://x.com/i/status/2127004681956139317">https://x.com/i/status/2127004681956139317</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Actualidad. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

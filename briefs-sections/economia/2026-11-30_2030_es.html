@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — lunes, 30 de noviembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">lunes, 30 de noviembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Sección:</strong> Economía / Economy</li>
+<li><strong>Periodo cubierto:</strong> desde las 13:00 aprox. hasta las 19:30 aprox. del lunes 30 de noviembre, hora de Madrid: todo lo nuevo desde la edición de las 14:30.</li>
+<li><strong>Elaborado a partir de:</strong> los informes de sección de CEAFE, las publicaciones y reposts de @F_CEAFE y el archivo de CEAFE en X.</li>
+</ul>
+<h2 id="s1">Actualización: Controles a la exportación y aranceles — los ministros de la UE a Greer: «los controles entre aliados deben acordarse, no imponerse»; Bruselas rechaza la Ley MATCH y la premisa de la «sobrecapacidad»</h2>
+<p>Los 27 ministros de Comercio de la UE, reunidos en Bruselas bajo la Presidencia irlandesa, mantuvieron el lunes por la tarde una videoconferencia con el representante comercial de EE. UU., Jamieson Greer. Después, el comisario de Comercio, Maroš Šefčovič, expresó su «seria preocupación» por la Ley MATCH (Multilateral Alignment of Technology Controls on Hardware), un proyecto en el Congreso que restringiría el acceso a los equipos estadounidenses de fabricación de chips a los países que no igualen los controles más duros de Washington frente a China. «Los controles entre aliados deben acordarse, no imponerse», dijo; los controles europeos son eficaces y «no hay fugas»; la UE está dispuesta a cooperar, pero «en pie de igualdad» (Euronews). La ley afectaría a la neerlandesa ASML, que Euronews describe como «una de las últimas bazas tecnológicas de Europa frente a China»; los Países Bajos se oponen por razones de soberanía nacional. El ministro francés de Comercio, Nicolas Forissier, que planteó el asunto, afirmó: «No descartamos ninguna opción. Todos los instrumentos de la UE siguen disponibles, pero no reaccionaremos de forma impulsiva» (Euronews).</p>
+<p>Sobre los aranceles de la Sección 301, Šefčovič declaró: «Rechazamos rotundamente la premisa de que Europa sea una fuente de sobrecapacidad. Al contrario, estamos entre las economías más expuestas a ella», aunque añadió que los esfuerzos por estabilizar la relación comercial con EE. UU. «están dando fruto» (Euronews; Newsquawk; Bloomberg Government). Según Euronews, los nuevos aranceles estadounidenses del 15 % sobre los derechos de nación más favorecida ponen en duda el acuerdo de Turnberry (julio de 2025), que limita al 15 % los aranceles de EE. UU. a la mayoría de los productos europeos. La misión de EE. UU. ante la UE dijo además a Euronews que Washington se opone al impuesto digital europeo propuesto por el presidente del Consejo Europeo, António Costa, en la negociación presupuestaria. Los ministros trataron también el futuro instrumento europeo de diversificación comercial y la relación con el CPTPP (Presidencia irlandesa).</p>
+<p><em>Estos contrastes explican por qué CEAFE insiste en que los europeos nos organicemos como un solo actor, no como veintisiete mercados.</em></p>
+<p><strong>Por qué importa a Europa:</strong> es la declaración oficial más clara de la UE hasta ahora contra el alcance extraterritorial de los controles estadounidenses. La Ley MATCH condicionaría el acceso a los equipos de EE. UU. a la política europea de exportación hacia China: una decisión nacional neerlandesa se fijaría, en la práctica, en Washington. ASML es uno de los pocos puntos de influencia de Europa; perder su control costaría autonomía y una baza negociadora. Al mismo tiempo, Bruselas vuelve a encajar nuevos aranceles mientras dice que la relación «da fruto». Solo una posición europea firme y común, con los instrumentos que dice tener disponibles, tiene peso: ningún Estado miembro por sí solo, ni siquiera los Países Bajos, puede resistir esta presión.</p>
+<p><strong>Datos clave</strong></p>
+<ul>
+<li>Consejo de Asuntos Exteriores (Comercio), Bruselas, 30 de noviembre; videoconferencia con Greer; último Consejo de Comercio de la Presidencia irlandesa (Ministerio irlandés de Asuntos Exteriores y Comercio).</li>
+<li>Ley MATCH: restricciones a equipos estadounidenses de fabricación de chips para los países que no igualen los controles de EE. UU. sobre China; ASML expuesta (Euronews).</li>
+<li>Francia: «No descartamos ninguna opción» (Forissier, según Euronews).</li>
+<li>Euronews: nuevos aranceles del 15 % sobre la tarifa NMF; tope de Turnberry del 15 % para la mayoría de los productos de la UE.</li>
+<li>Medios estatales chinos (Global Times, 29 de noviembre): la Ley MATCH «puede ahondar la brecha con los Países Bajos y Europa» y acelerar la autosuficiencia china.</li>
+</ul>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>Euronews (Peggy Corlin, 30 nov., 17:57 CET): <a href="https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe">https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe</a></li>
+<li>Titular de Newsquawk: <a href="https://www.newsquawk.com/headlines/eu-trade-commissioner-sefcovic-says-efforts-to-restore-stability-in-eu-us-trade-relations-are-bearing-fruit-but-rejects-the-premise-that-the-eu-is-a-source-of-overcapacity-and-expresses-serious-concerns-over-the-us-match-act">https://www.newsquawk.com/headlines/eu-trade-commissioner-sefcovic-says-efforts-to-restore-stability-in-eu-us-trade-relations-are-bearing-fruit-but-rejects-the-premise-that-the-eu-is-a-source-of-overcapacity-and-expresses-serious-concerns-over-the-us-match-act</a></li>
+<li>Bloomberg Government: <a href="https://news.bgov.com/international-trade/eu-has-serious-concerns-about-uss-match-act-sefcovic-says">https://news.bgov.com/international-trade/eu-has-serious-concerns-about-uss-match-act-sefcovic-says</a> (solo titular; de pago)</li>
+<li>Presidencia irlandesa de la UE: <a href="https://www.gov.ie/en/department-of-foreign-affairs/press-releases/minister-mcentee-chairs-final-meeting-of-eu-trade-ministers-under-irelands-eu-presidency/">https://www.gov.ie/en/department-of-foreign-affairs/press-releases/minister-mcentee-chairs-final-meeting-of-eu-trade-ministers-under-irelands-eu-presidency/</a></li>
+<li>Nota de antecedentes del Consejo: <a href="https://www.consilium.europa.eu/media/jutimhyh/background-fac-trade-30112026.pdf">https://www.consilium.europa.eu/media/jutimhyh/background-fac-trade-30112026.pdf</a></li>
+<li>Global Times (medio estatal chino), #GTVoice sobre la Ley MATCH: <a href="https://x.com/i/status/2127060529747574958">https://x.com/i/status/2127060529747574958</a> (repost de @F_CEAFE: <a href="https://x.com/i/status/2127380244772638898">https://x.com/i/status/2127380244772638898</a>)</li>
+</ul>
+<p><strong>Imágenes</strong></p>
+<ul>
+<li>Foto de Euronews: sede de ASML en Veldhoven (AP): <a href="https://images.euronews.com/articles/stories/10/01/43/94/1200x675_cmsv2_677c8fae-1bd4-5cfb-ae3c-3c93e3480cc6-10014394.jpg">https://images.euronews.com/articles/stories/10/01/43/94/1200x675_cmsv2_677c8fae-1bd4-5cfb-ae3c-3c93e3480cc6-10014394.jpg</a></li>
+</ul>
+<p><strong>Seguimiento:</strong> si Greer o la USTR responden en público; tramitación de la Ley MATCH en el Congreso; comparecencias de Jensen Huang (Nvidia) en el Congreso esta semana (Reuters: los inversores quieren oír que la empresa «sabe adónde van sus chips», <a href="https://x.com/i/status/2127390942101450823">https://x.com/i/status/2127390942101450823</a>); audiencias de la Sección 301 desde el 5 de enero de 2027.</p>
+<hr>
+<h2 id="s2">Controles a la exportación — China controlará desde el 29 de diciembre la exportación de robots con patas avanzados, articulaciones, software y tecnología</h2>
+<p>El Ministerio de Comercio chino y la Administración General de Aduanas publicaron el lunes el Anuncio n.º 63 de 2026, que incorpora determinados productos de robots con patas a la lista de control de exportación de doble uso a partir del 29 de diciembre de 2026, con aprobación del Consejo de Estado. Quedan controlados: los robots con patas que cumplan cualquiera de los umbrales (por ejemplo, peso total con batería ≥80 kg, funcionamiento estable a ≥55 °C o ≤−30 °C, comunicaciones por radio o satélite, velocidad ≥20 km/h, autonomía ≥15 km, salto ≥60 cm, escalada ≥30 cm; umbrales más altos para los robots de ruedas y patas); las articulaciones integradas con par &gt;200 N·m y densidad de par &gt;100 N·m/kg; los sistemas operativos de robots, la simulación, las plataformas nube-borde y el software de captura de datos y entrenamiento de modelos; y diez familias de tecnologías, desde las manos diestras hasta la operación en enjambre (MOFCOM). Se exime la tecnología de control de movimiento para investigación básica. Los exportadores deberán pedir licencia, y la aduana retendrá las mercancías cuyas declaraciones resulten dudosas (MOFCOM).</p>
+<p>Un portavoz del MOFCOM dijo que estos productos «pueden emplearse en usos militares como el reconocimiento y la desactivación de explosivos» y tienen un claro carácter de doble uso; la medida sigue la «práctica internacional habitual», se aprobarán las solicitudes conformes y se informó antes a los países con los que China tiene mecanismos de diálogo sobre control de exportaciones (MOFCOM; Xinhua). Global Times (medio estatal chino) cita a un experto según el cual los controles ayudan a mitigar los riesgos de la robótica avanzada.</p>
+<p><strong>Por qué importa a Europa:</strong> China construye un arsenal completo de control de exportaciones inspirado en el estadounidense, tras las tierras raras y los minerales críticos. Los envíos de robots cuadrúpedos y articulaciones chinos de gama alta a usuarios europeos (industria, inspección, seguridad, investigación) necesitarán licencia de exportación china. Europa queda atrapada entre dos sistemas de control y no tiene una palanca comparable frente a ninguno.</p>
+<p><strong>Datos clave</strong></p>
+<ul>
+<li>Anuncio MOFCOM–Aduanas n.º 63/2026, de 30 de noviembre; en vigor el 29 de diciembre de 2026 (MOFCOM).</li>
+<li>Códigos 2B905.a/b, 2D905 y 2E905; quedan fuera los robots de una o dos patas que no puedan ensamblarse en productos controlados (MOFCOM).</li>
+<li>Titular de Bloomberg: «China restringe la exportación de robots humanoides avanzados por motivos de seguridad» (de pago).</li>
+</ul>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>Anuncio del MOFCOM (chino): <a href="https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_ab666c4987634b348266a49ced981fc8.html">https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_ab666c4987634b348266a49ced981fc8.html</a></li>
+<li>Preguntas y respuestas del portavoz del MOFCOM (chino): <a href="https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html">https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html</a></li>
+<li>Xinhua (medio estatal chino): <a href="https://english.news.cn/20261130/9deceabc0eff45c7b768fa5a417642dd/c.html">https://english.news.cn/20261130/9deceabc0eff45c7b768fa5a417642dd/c.html</a> ; X: <a href="https://x.com/i/status/2127382500884578764">https://x.com/i/status/2127382500884578764</a></li>
+<li>China Daily (medio estatal chino): <a href="https://www.chinadaily.com.cn/a/202611/30/WS6b0d78b3e4b03ebf8519f7d7.html">https://www.chinadaily.com.cn/a/202611/30/WS6b0d78b3e4b03ebf8519f7d7.html</a></li>
+<li>Global Times (medio estatal chino): <a href="https://x.com/i/status/2127388293415506288">https://x.com/i/status/2127388293415506288</a> ; <a href="https://x.com/i/status/2127403702533460030">https://x.com/i/status/2127403702533460030</a></li>
+<li>Reuters Tech: <a href="https://x.com/i/status/2127450144442331471">https://x.com/i/status/2127450144442331471</a> ; Bloomberg: <a href="https://x.com/i/status/2127436288089268591">https://x.com/i/status/2127436288089268591</a> ; <a href="https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns">https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns</a></li>
+</ul>
+<p><strong>Seguimiento:</strong> reacciones de EE. UU., la UE y los fabricantes (Unitree y otros); posibles retrasos de licencias para compradores occidentales después del 29 de diciembre; relación con medidas estadounidenses sobre la robótica china.</p>
+<hr>
+<h2 id="s3">Petróleo — Irak estudiaría suspender su pertenencia a la OPEP; Bagdad lo niega y Riad dice que la OPEP no se rompe</h2>
+<p>Reuters, citando a tres fuentes, informó el lunes de que Irak estudia suspender su pertenencia a la OPEP, o abandonarla, tras chocar con Arabia Saudí por la revisión de capacidad de producción que fijará las cuotas de 2027; un alto cargo energético iraquí dijo que Bagdad se inclina por la suspensión (vía CNBC; Al-Monitor). Irak considera demasiado baja una estimación preliminar de 4,9 millones de barriles diarios (Shafaq News). Después, el Ministerio de Petróleo iraquí negó cualquier plan de suspensión o salida y cualquier disputa con Arabia Saudí, y calificó las diferencias de «puramente técnicas» (Agencia Iraquí de Noticias; Shafaq News). El ministro saudí de Energía, el príncipe Abdulaziz bin Salmán, dijo a CNBC que la OPEP no se está rompiendo y que el grupo aplazó a junio de 2027 su decisión de producción por la incertidumbre en Oriente Medio, incluidas las amenazas en Ormuz y Bab el-Mandeb.</p>
+<p><strong>Antecedentes (archivo CEAFE):</strong> el 27 de noviembre de 2026 @F_CEAFE compartió la información de Reuters según la cual EE. UU. había presionado a Venezuela e Irak para que se plantearan salir de la OPEP (https://x.com/i/status/2126213852572639277).</p>
+<p><strong>Por qué importa a Europa:</strong> Emiratos salió de la OPEP en mayo (CNBC); un cártel más débil y sin cuotas para 2027 significa precios del petróleo más volátiles para una UE todavía expuesta a la guerra del Golfo. Europa no tiene voz ni ante los productores ni ante EE. UU., que presiona a la alianza (Reuters vía CNBC).</p>
+<p><strong>Datos clave</strong></p>
+<ul>
+<li>La reunión de la OPEP+ del 29 de noviembre terminó sin cuotas para 2027; decisión aplazada a junio de 2027 (CNBC).</li>
+<li>Siete miembros de la OPEP+ expresaron su preocupación por los «ataques a infraestructuras energéticas» y las perturbaciones de las rutas marítimas (Al-Monitor).</li>
+<li>Irak es miembro fundador de la OPEP (Bagdad, 1960).</li>
+</ul>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>Exclusiva de Reuters (X): <a href="https://x.com/i/status/2127440152028987799">https://x.com/i/status/2127440152028987799</a> (reuters.com devuelve 401; reproducción en CNBC)</li>
+<li>CNBC: <a href="https://www.cnbc.com/2026/11/30/iraq-reportedly-considers-suspending-opec-membership-amid-capacity-clash.html">https://www.cnbc.com/2026/11/30/iraq-reportedly-considers-suspending-opec-membership-amid-capacity-clash.html</a> ; <a href="https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html">https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html</a></li>
+<li>Al-Monitor: <a href="https://www.al-monitor.com/originals/2026/11/iraq-leans-toward-opec-suspension-after-capacity-review-dispute-what-know">https://www.al-monitor.com/originals/2026/11/iraq-leans-toward-opec-suspension-after-capacity-review-dispute-what-know</a></li>
+<li>Shafaq News: <a href="https://shafaq.com/en/Economy/Iraq-denies-OPEC-exit-plans-dispute-with-Saudi-Arabia">https://shafaq.com/en/Economy/Iraq-denies-OPEC-exit-plans-dispute-with-Saudi-Arabia</a></li>
+<li>Agencia Iraquí de Noticias: <a href="https://www.video-agencyia.iq/EN/Detail/10347">https://www.video-agencyia.iq/EN/Detail/10347</a></li>
+<li>Bloomberg, «Los dos desafíos de la OPEP»: <a href="https://x.com/i/status/2127388455206269031">https://x.com/i/status/2127388455206269031</a></li>
+</ul>
+<p><strong>Seguimiento:</strong> conversaciones de Irak con el consultor independiente; precios del crudo el martes; incidentes en Ormuz (la UKMTO informó de un petrolero alcanzado por un proyectil al norte de Jasab el 27 de noviembre: <a href="https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_228-26.pdf?rev=95670ae3c02c47ef978e2c089e342b21">https://www.ukmto.org/-/media/ukmto/products/20261130-ukmto_warning_228-26.pdf?rev=95670ae3c02c47ef978e2c089e342b21</a> ; Al Jazeera <a href="https://x.com/i/status/2127421142210138422">https://x.com/i/status/2127421142210138422</a>).</p>
+<hr>
+<h2 id="s4">GNL — nueva capacidad exportadora en EE. UU. y Argentina, mientras Rusia se asegura Turquía ante la prohibición europea</h2>
+<p>Cheniere aprobó la decisión final de inversión (FID) de la fase 1 de la ampliación de Sabine Pass (Luisiana): un tren (el 7) de unos 6,5–7,0 millones de toneladas anuales (mtpa), construido por Bechtel y respaldado por contratos a largo plazo, con un préstamo de 3.250 millones de dólares que cubre la mitad del coste (Cheniere). Bloomberg lo vincula a las interrupciones de suministro por la guerra en Oriente Medio. En Buenos Aires, Eni, YPF y la emiratí XRG aprobaron la FID de Argentina LNG, un proyecto flotante de 12 mtpa en Vaca Muerta con primer gas en 2030; YPF tiene el 36 % y Eni y XRG el 32 % cada una, y el desarrollo completo supera los 50.000 millones de dólares (Eni); Bloomberg habla de un proyecto de 24.000 millones. Por otra parte, la rusa Gazprom y la turca BOTAŞ prorrogaron tres años su contrato de gas por gasoducto con los mismos volúmenes, y Novatek enviará GNL a Turquía desde el 1 de enero de 2027, la fecha en que la UE prohíbe el GNL ruso con contratos a largo plazo (Interfax; Euronews).</p>
+<p><strong>Por qué importa a Europa:</strong> Europa ya es el mayor comprador de GNL estadounidense; cada nuevo tren en EE. UU. profundiza esa dependencia, con precios fijados en un mercado donde el gas es mucho más barato dentro de EE. UU. Argentina LNG es un caso poco frecuente de empresa europea (Eni) con una gran participación en nuevo suministro fuera de EE. UU. Mientras, el gas ruso sigue fluyendo hacia Turquía, vecina de Europa, y, según Novatek, cada vez más hacia China.</p>
+<p><strong>Datos clave</strong></p>
+<ul>
+<li>Cheniere: la fase 1 aumenta más de un 10 % su capacidad de licuefacción; prevé más de 30.000 millones de dólares de caja disponible hasta 2030 (Cheniere).</li>
+<li>Argentina LNG: 12 mtpa; primer gas en 2030; producción potencial superior a 500.000 barriles equivalentes diarios con condensados (Eni).</li>
+<li>Rusia suministró 21 bcm de gas por gasoducto a Turquía en 2025 y casi 15 bcm entre enero y octubre de 2026 (Interfax). La cuota rusa en las importaciones de gas de la UE bajó del 45 % (2021) a cerca del 13 % (2025) (Consejo de la UE, vía Euronews).</li>
+<li>Prohibición europea del gas ruso por gasoducto con contratos a largo plazo desde el 30 de septiembre de 2027 (Euronews).</li>
+</ul>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>Comunicado de Cheniere: <a href="https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on">https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on</a> ; Bloomberg: <a href="https://x.com/i/status/2127442591327068216">https://x.com/i/status/2127442591327068216</a></li>
+<li>Comunicado de Eni (PDF): <a href="https://www.eni.com/content/dam/enicom/documents/press-release/migrated/2026-en/11/PR-Eni-FID-ArgLNG.pdf">https://www.eni.com/content/dam/enicom/documents/press-release/migrated/2026-en/11/PR-Eni-FID-ArgLNG.pdf</a> ; Bloomberg: <a href="https://x.com/i/status/2127448856321278289">https://x.com/i/status/2127448856321278289</a></li>
+<li>Euronews: <a href="https://www.euronews.com/2026/11/30/russia-extends-gas-supply-deal-with-turkiye-as-eu-phases-out-russian-imports">https://www.euronews.com/2026/11/30/russia-extends-gas-supply-deal-with-turkiye-as-eu-phases-out-russian-imports</a> ; X: <a href="https://x.com/i/status/2127445353507242081">https://x.com/i/status/2127445353507242081</a></li>
+<li>Interfax (27 nov.): <a href="https://interfax.com/newsroom/top-stories/120061/">https://interfax.com/newsroom/top-stories/120061/</a></li>
+<li>Türkiye Today: <a href="https://www.turkiyetoday.com/business/gazprom-botas-extend-russian-gas-supply-deal-by-3-years-3233338">https://www.turkiyetoday.com/business/gazprom-botas-extend-russian-gas-supply-deal-by-3-years-3233338</a></li>
+</ul>
+<p><strong>Seguimiento:</strong> datos de la Comisión sobre las cuotas de importación de GNL de 2026; volúmenes de Novatek a Turquía; plan de electrificación de Oman LNG para llegar a 13 mtpa (Reuters: <a href="https://x.com/i/status/2127407341410636263">https://x.com/i/status/2127407341410636263</a>).</p>
+<hr>
+<h2 id="s5">Precios en la eurozona — Lagarde: inflación del 4,0 % en octubre y se mantiene el «enfoque mesurado»; el dato adelantado alemán de noviembre baja al 2,6 %</h2>
+<p>En su última comparecencia ante la comisión ECON del Parlamento Europeo, la presidenta del BCE, Christine Lagarde, dijo que la inflación general de la eurozona subió al 4,0 % en octubre (3,8 % en septiembre), impulsada por una inflación energética del 21,0 %, mientras la subyacente subió al 2,6 % y los salarios no muestran por ahora una reacción significativa. Tras las subidas de junio y septiembre y la pausa de octubre, «un enfoque mesurado de las decisiones de política sigue siendo apropiado»; las nuevas proyecciones llegarán el 17 de diciembre (BCE). Sobre política industrial advirtió de que «veintisiete políticas nacionales separadas amenazan con fragmentar el mercado único» y de que «Europa necesita actuar de verdad como Europa» (BCE). El dato adelantado de Destatis sitúa la inflación alemana de noviembre en el 2,6 % (2,8 % en octubre), IPCA del 2,7 %, subyacente del 2,2 % y energía +9,6 % interanual, con la ayuda de una rebaja fiscal de los carburantes hasta finales de diciembre (Destatis; Reuters vía StreetInsider).</p>
+<p><strong>Por qué importa a Europa:</strong> el choque energético de la guerra del Golfo mantiene la inflación europea en torno al doble del objetivo y empuja los tipos al alza, mientras el gas es mucho más barato en EE. UU.; es una brecha de competitividad para la industria europea. La tesis de Lagarde sobre la política industrial coincide con la de CEAFE: solo a escala de la UE puede Europa competir.</p>
+<p><strong>Datos clave</strong></p>
+<ul>
+<li>PIB de la eurozona en el tercer trimestre: +0,4 % trimestral; paro del 6,5 % en septiembre (BCE).</li>
+<li>Alemania: IPC −0,5 % mensual en noviembre; datos definitivos el 10 de diciembre (Destatis).</li>
+<li>El dato adelantado de Eurostat para noviembre se publica esta semana.</li>
+</ul>
+<p><strong>Fuentes</strong></p>
+<ul>
+<li>BCE, comparecencia de Lagarde en ECON: <a href="https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html">https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html</a> ; Bloomberg: <a href="https://x.com/i/status/2127418656229380298">https://x.com/i/status/2127418656229380298</a></li>
+<li>Destatis, nota de prensa n.º 417: <a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html">https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html</a> ; Bloomberg: <a href="https://x.com/i/status/2127390993221660917">https://x.com/i/status/2127390993221660917</a></li>
+<li>Reuters (vía StreetInsider): <a href="https://www.streetinsider.com/Reuters/German+inflation+slows+slightly+in+November/27411327.html">https://www.streetinsider.com/Reuters/German+inflation+slows+slightly+in+November/27411327.html</a></li>
+</ul>
+<p><strong>Seguimiento:</strong> dato adelantado de Eurostat de noviembre; reunión del BCE y proyecciones del 17 de diciembre.</p>
+<hr>
+<h2 id="s6">Breves</h2>
+<ul>
+<li><strong>TLC China–ASEAN 3.0:</strong> entra en vigor el 1 de diciembre y amplía la cooperación a la economía digital y verde y a las cadenas de suministro (Xinhua: <a href="https://x.com/i/status/2127416526315925616">https://x.com/i/status/2127416526315925616</a> ; Global Times: <a href="https://x.com/i/status/2127417157168627957">https://x.com/i/status/2127417157168627957</a> ; MOFCOM: <a href="https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_6f60762e184145c4beda3aa4c692c260.html">https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_6f60762e184145c4beda3aa4c692c260.html</a>). Global Times defiende además el superávit comercial chino de 1,04 billones de dólares entre enero y octubre (https://x.com/i/status/2127392722030051657).</li>
+<li><strong>Proveedores japoneses del automóvil hacia la defensa:</strong> Aster, proveedor de Toyota, ahora «impulsa» drones de la estadounidense Anduril (según TaiwanPlus); la defensa supone una décima parte de sus ingresos (TaiwanPlus, <a href="https://x.com/i/status/2127360195525574789">https://x.com/i/status/2127360195525574789</a>; repost de @F_CEAFE <a href="https://x.com/i/status/2127377612414620053">https://x.com/i/status/2127377612414620053</a>).</li>
+<li><strong>India:</strong> la producción industrial de octubre subió un 13,2 % interanual por la manufactura y la generación eléctrica (Reuters Tech: <a href="https://x.com/i/status/2127389728278274223">https://x.com/i/status/2127389728278274223</a>; reuters.com no consultado, 401).</li>
+<li><strong>Canadá:</strong> PIB del tercer trimestre +2,2 % anualizado, por encima de lo previsto (Bloomberg: <a href="https://x.com/i/status/2127403558018375700">https://x.com/i/status/2127403558018375700</a>).</li>
+<li><strong>Operación en EE. UU. (no afecta a Europa estratégica):</strong> Targa comprará Kinetik por 13.300 millones de dólares, procesamiento de gas en el Pérmico (Reuters: <a href="https://x.com/i/status/2127441324412370954">https://x.com/i/status/2127441324412370954</a>).</li>
+<li><strong>AIE:</strong> propone tratar los mayores costes de los nuevos proyectos de minerales críticos como una «prima de seguridad mineral» para financiar la diversificación (https://x.com/i/status/2127406116233515180); <strong>OCDE:</strong> Perspectivas Económicas el 4 de diciembre y Perspectivas Mundiales de Inversión los días 8 y 9 (https://x.com/i/status/2127432575798886828).</li>
+<li><strong>FMI:</strong> blog de Georgieva «El mundo no puede permitirse equivocarse con la IA» (https://www.imf.org/en/blogs/articles/2026/10/15/the-world-cant-afford-to-get-ai-wrong; repost de @F_CEAFE <a href="https://x.com/i/status/2127435286170984568">https://x.com/i/status/2127435286170984568</a>).</li>
+<li><strong>Exteriores chino (30 nov.):</strong> preguntado por Bloomberg por los planes del PP de endurecer las condiciones a la inversión china en España, Guo Jiakun dijo que la cooperación económica y comercial «sirve a los intereses comunes de ambos países» (https://www.mfa.gov.cn/eng/xw/fyrbt/202611/t20261130_12069900.html).</li>
+<li><strong>Espacio (solo referencia cruzada; corresponde a CEAFE Industria de Defensa):</strong> Isar Aerospace prepara el cohete reutilizable Spectrum Super Heavy (hasta 50 t a órbita baja, 2031) y una fábrica en Baviera para 40 cohetes al año (SpaceNews <a href="https://x.com/i/status/2127439018593788169">https://x.com/i/status/2127439018593788169</a>; Söder <a href="https://x.com/i/status/2127380439740358964">https://x.com/i/status/2127380439740358964</a>); Kepler capta 430 millones de dólares para su constelación óptica de retransmisión de datos (https://x.com/i/status/2127372344482046052).</li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Economía. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

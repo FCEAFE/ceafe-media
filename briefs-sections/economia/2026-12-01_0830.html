@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Tuesday, 1 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Tuesday, 1 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Economy / Economía</li>
+<li><strong>Window covered:</strong> from about 19:00 on Monday 30 November to about 07:00 on Tuesday 1 December, Europe/Madrid: everything new since the 20:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Accenture to take 70% of Volkswagen&rsquo;s engineering firm IAV, which plans to expand into defence</h2>
+<p>Accenture and Volkswagen Group announced on Monday 30 November that Accenture will acquire a 70% majority stake in IAV GmbH, the Berlin-based automotive engineering and software company. Volkswagen keeps 30%, down from about 50%, and remains an anchor client. The price was not disclosed. IAV had revenue of €911 million in 2024 (Bloomberg) and agreed this summer to cut more than 2,000 jobs (Reuters). Under the new owner it will expand &ldquo;into sectors critical to Germany&rsquo;s and Europe&rsquo;s competitiveness and sovereignty, including aerospace, industrial equipment, energy and defense&rdquo; (Accenture). The deal still needs regulatory approval.</p>
+<p><strong>Buyer:</strong> Accenture plc (Ireland; listed on the New York Stock Exchange). <strong>Target:</strong> IAV GmbH (Germany). <strong>Seller:</strong> Volkswagen AG. <strong>Amount:</strong> not disclosed.</p>
+<p><strong>Who controls the buyer.</strong> Accenture is an Irish company based in Dublin, but it is listed on the New York Stock Exchange. It files the same reports with the SEC as a US company: the annual 10-K and the proxy statement. It is subject to the Sarbanes-Oxley Act and NYSE rules. According to its 10-K, it pays US tax on its US operations and is subject to US export controls and sanctions. Its US subsidiary, Accenture Federal Services, works for the federal government and brings in 7% of group revenue. Its six largest institutional shareholders are US asset managers holding 32.77% between them (13F filings as of 30 September 2026): BlackRock, 10.44%; Vanguard, 10.01% across its two managers; State Street, 5.67%; Charles Schwab, 3.93%; and Geode, 2.72%.</p>
+<p>Europe keeps losing its technological and industrial jewels. After Tesla&rsquo;s planned purchase of EMAG assets and Red Cat&rsquo;s offer for Steyr Motors, it is now IAV&rsquo;s turn. So our economy can only get worse, and so can our weight in the world.</p>
+<p>CEAFE advocates an EU fund that takes stakes in these companies when they run into financial difficulty, so that they stay under the European flag. Several countries already do this. In France, after Atos ran into trouble, the state took a preference share with veto rights in its subsidiary Bull in 2024, and in March 2026 it bought 100% of Bull. At Airbus, France, Germany and Spain hold 25.7% of the capital through SOGEPA, GZBV and SEPI, bound by a shareholders&rsquo; agreement.</p>
+<p><strong>Sources:</strong> Accenture <a href="https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture">https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture</a>, Volkswagen Group <a href="https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905">https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905</a>, IAV <a href="https://www.iav.com/news/statement-by-iav-ceo-jorg-astalosch-on-the-agreement-between-accenture-and-the-volkswagen-group/">https://www.iav.com/news/statement-by-iav-ceo-jorg-astalosch-on-the-agreement-between-accenture-and-the-volkswagen-group/</a>, Reuters via Euronext <a href="https://live.euronext.com/en/financial-news/accenture-buy-majority-stake-volkswagens-iav">https://live.euronext.com/en/financial-news/accenture-buy-majority-stake-volkswagens-iav</a>, Reuters <a href="https://x.com/i/status/2127462868652101803">https://x.com/i/status/2127462868652101803</a>, Bloomberg <a href="https://x.com/i/status/2127382181982912630">https://x.com/i/status/2127382181982912630</a>, Accenture 10-K (SEC) <a href="https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm">https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm</a>, 13F BlackRock <a href="https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/0002012383-26-003985-index.html">https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/0002012383-26-003985-index.html</a>, 13F Vanguard Capital Management <a href="https://www.sec.gov/Archives/edgar/data/2100119/000210011926001711/0002100119-26-001711-index.html">https://www.sec.gov/Archives/edgar/data/2100119/000210011926001711/0002100119-26-001711-index.html</a>, 13F Vanguard Portfolio Management <a href="https://www.sec.gov/Archives/edgar/data/2100121/000210012126001150/0002100121-26-001150-index.html">https://www.sec.gov/Archives/edgar/data/2100121/000210012126001150/0002100121-26-001150-index.html</a>, 13F State Street <a href="https://www.sec.gov/Archives/edgar/data/93751/000009375126000747/0000093751-26-000747-index.html">https://www.sec.gov/Archives/edgar/data/93751/000009375126000747/0000093751-26-000747-index.html</a>, 13F Charles Schwab <a href="https://www.sec.gov/Archives/edgar/data/884546/000088454626000417/0000884546-26-000417-index.html">https://www.sec.gov/Archives/edgar/data/884546/000088454626000417/0000884546-26-000417-index.html</a>, 13F Geode <a href="https://www.sec.gov/Archives/edgar/data/1214717/000121471726000012/0001214717-26-000012-index.html">https://www.sec.gov/Archives/edgar/data/1214717/000121471726000012/0001214717-26-000012-index.html</a>, French Ministry of the Economy (Bull, 2024) <a href="https://presse.economie.gouv.fr/letat-decide-lacquisition-dune-action-de-preference-dans-bull-sa-filiale-francaise-datos/">https://presse.economie.gouv.fr/letat-decide-lacquisition-dune-action-de-preference-dans-bull-sa-filiale-francaise-datos/</a>, French Ministry of the Economy (Bull, 2026) <a href="https://presse.economie.gouv.fr/letat-finalise-lacquisition-de-bull-et-positionne-la-france-a-la-pointe-du-calcul-haute-performance-et-de-lia/">https://presse.economie.gouv.fr/letat-finalise-lacquisition-de-bull-et-positionne-la-france-a-la-pointe-du-calcul-haute-performance-et-de-lia/</a>, Airbus <a href="https://www.airbus.com/en/investors/share-price-and-information">https://www.airbus.com/en/investors/share-price-and-information</a></p>
+<h2 id="s2">US warns its companies about China&rsquo;s new decrees; Decree 835 already used against EU investigations</h2>
+<p>The US State Department, the Department of Homeland Security and the Office of the US Trade Representative issued a joint &ldquo;China Business Advisory&rdquo; on 30 November. It warns that six new State Council decrees are &ldquo;not routine regulatory changes&rdquo; but &ldquo;a significant deterioration in China&rsquo;s business environment&rdquo;. Decree 835 allows penalties against companies that comply with US sanctions and export controls; the others cover supply chains (834), outbound technology and data transfers (837), critical minerals (839), entry and exit bans (841) and semiconductor-design IP (842). The advisory says Beijing first used Decree 835 against Europe: in May and August 2026 it barred cooperation with the EU Foreign Subsidies Regulation probes into Nuctech and JD.com. Within hours, China&rsquo;s Ministry of Commerce published the full text of its export controls on legged robots, in force from 29 December.</p>
+<p><strong>Background (CEAFE archive):</strong> in June 2023 @F_CEAFE reposted the Commission&rsquo;s welcome of the political agreement on the EU Anti-Coercion Instrument (https://x.com/i/status/1666049786364002304).</p>
+<p><strong>Why it matters for Europe:</strong> European companies are caught between US export controls and Chinese penalties for complying with them, and Brussels&rsquo; own trade-defence probes are already being obstructed. The EU Blocking Statute and the Anti-Coercion Instrument exist but are little used; only an EU-level response can protect European firms.</p>
+<p><strong>What to watch:</strong> China&rsquo;s reply at today&rsquo;s Foreign Ministry briefing; whether the Commission refers to Decree 835 in its FSR cases.</p>
+<p><strong>Sources:</strong> US State Department <a href="https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/">https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/</a>, AP <a href="https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0">https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0</a>, CNBC <a href="https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html">https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html</a>, BBC <a href="https://www.bbc.com/news/articles/cm8x012rged9o">https://www.bbc.com/news/articles/cm8x012rged9o</a>, Bloomberg <a href="https://x.com/i/status/2127500473880006948">https://x.com/i/status/2127500473880006948</a></p>
+<h2 id="s3">US chip controls spread: Malaysia asks for the list of Nvidia importers; Nvidia adds GPU tracking</h2>
+<p>Malaysia&rsquo;s trade minister Johari Abdul Ghani told parliament on 1 December that Kuala Lumpur does not know who imports Nvidia&rsquo;s advanced chips: &ldquo;Give us the list of companies or data centres in Malaysia importing these Nvidia chips. Only then can we enforce the rules&rdquo; (The Edge Malaysia; Bloomberg). Earlier he said: &ldquo;As long as you want to do business with the US, you have to follow its laws. Even though we may not have similar laws&rdquo; (NST). Nvidia announced on 30 November that non-US &ldquo;neocloud&rdquo; providers must use its Fleet Intelligence system to verify GPU identity and location for audits by the US Bureau of Industry and Security. CEO Jensen Huang faces a closed-door House interview today and a Senate Banking Committee hearing on 3 December (AP).</p>
+<p><strong>Background (CEAFE archive):</strong> in February 2026 @F_CEAFE reposted the House Foreign Affairs Committee&rsquo;s support for the administration&rsquo;s action against Chinese chip theft (https://x.com/i/status/2026373191103373554).</p>
+<p><strong>Why it matters for Europe:</strong> a sovereign state now says openly that it enforces another country&rsquo;s laws. GPU location tracking for US audits will reach data centres abroad, including European ones, a data-sovereignty question the EU should settle before building its AI gigafactories on US hardware.</p>
+<p><strong>What to watch:</strong> Huang&rsquo;s testimony on 3 December; whether Washington hands Malaysia the buyer list.</p>
+<p><strong>Sources:</strong> The Edge Malaysia <a href="https://theedgemalaysia.com/node/828028">https://theedgemalaysia.com/node/828028</a>, NST <a href="https://www.nst.com.my/business/economy/2026/11/1588989/johari-urges-nvidia-disclose-chip-buyers-tighten-checks-against-re">https://www.nst.com.my/business/economy/2026/11/1588989/johari-urges-nvidia-disclose-chip-buyers-tighten-checks-against-re</a>, Bloomberg <a href="https://x.com/i/status/2127618722336518504">https://x.com/i/status/2127618722336518504</a>, Nvidia <a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs">https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs</a>, CNBC <a href="https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html">https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html</a>, AP <a href="https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e">https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e</a></p>
+<h2 id="s4">Update: MATCH Act: the EU backs the Netherlands: controls &ldquo;must be agreed, not imposed&rdquo;</h2>
+<p>After Monday&rsquo;s trade council, Bloomberg reported that the EU stepped up its campaign against the US MATCH Act, telling US Trade Representative Jamieson Greer that the bill would cause economic harm. The Dutch government is seeking EU support against the bill, which could force the Netherlands to tighten controls on ASML. MEP Bernd Lange, chair of the European Parliament&rsquo;s trade committee, on the new US duties: &ldquo;The United States announced additional tariffs based on structural overcapacity, which is totally not the case with the European Union&rdquo; (Euronews).</p>
+<p><strong>Background (CEAFE archive):</strong> in May 2026 @F_CEAFE reposted that the Dutch government was pushing back against new US restrictions on ASML exports to China (https://x.com/i/status/2058658083702734962); on 30 November it reposted Bloomberg&rsquo;s report on The Hague seeking EU support (https://x.com/i/status/2127470995305017783).</p>
+<p><strong>Why it matters for Europe:</strong> a single member state cannot resist Washington on ASML; by turning to Brussels, The Hague confirms that only a joint EU position carries weight.</p>
+<p><strong>What to watch:</strong> the bill&rsquo;s progress in Congress; any EU countermeasures.</p>
+<p><strong>Sources:</strong> Bloomberg <a href="https://x.com/i/status/2127482855882121491">https://x.com/i/status/2127482855882121491</a>, Bloomberg <a href="https://x.com/i/status/2127470995305017783">https://x.com/i/status/2127470995305017783</a>, Euronews <a href="https://x.com/i/status/2127477085467742618">https://x.com/i/status/2127477085467742618</a></p>
+<h2 id="s5">STMicroelectronics commits €9.7bn in Italy to 2034; EU AI envoy gives Europe 12–18 months to catch up</h2>
+<p>The Franco-Italian chipmaker STMicroelectronics signed a framework agreement at Italy&rsquo;s industry ministry on 30 November, committing about €9.7bn of investment and more than 2,500 extra jobs in Italy by 2034 (MIMIT). €5.1bn goes to the silicon-carbide campus in Catania, with state aid of up to €2bn (Il Sole 24 Ore). Minister Adolfo Urso said the plan aims &ldquo;to contribute to the strategic autonomy of our continent&rdquo;. Separately, the EU&rsquo;s Special Envoy for Industrial AI, Jim Hagemann Snabe, handed President von der Leyen an industrial AI blueprint, warning that Europe has 12–18 months to catch up with the US and China, with defence and space among the priority sectors (Euronews).</p>
+<p><strong>Background (CEAFE archive):</strong> in July 2022 @F_CEAFE reposted the GlobalFoundries–STMicroelectronics agreement for a jointly operated 300 mm chip plant in France (https://x.com/i/status/1546813529117925376).</p>
+<p><strong>Why it matters for Europe:</strong> a European-owned firm investing in Europe, partly with EU instruments: the opposite path to the IAV sale.</p>
+<p><strong>What to watch:</strong> the STM workers&rsquo; referendum; the Chips Act 2.0 proposal; the Commission&rsquo;s response to the AI blueprint.</p>
+<p><strong>Sources:</strong> MIMIT <a href="https://www.mimit.gov.it/it/notizie-stampa/stm-firmato-accordo-sul-piano-industriale-9-7-miliardi-di-investimenti-e-oltre-2-500-occupati-in-piu">https://www.mimit.gov.it/it/notizie-stampa/stm-firmato-accordo-sul-piano-industriale-9-7-miliardi-di-investimenti-e-oltre-2-500-occupati-in-piu</a>, Il Sole 24 Ore <a href="https://www.ilsole24ore.com/art/stm-firmato-l-accordo-mimit-piano-97-miliardi-fino-2034-AJWUmTXC">https://www.ilsole24ore.com/art/stm-firmato-l-accordo-mimit-piano-97-miliardi-fino-2034-AJWUmTXC</a>, Reuters <a href="https://x.com/i/status/2127510534136184904">https://x.com/i/status/2127510534136184904</a>, Euronews <a href="https://www.euronews.com/2026/11/30/europe-has-12-18-months-to-catch-up-with-us-and-china-in-ai-race-says-eu-envoy">https://www.euronews.com/2026/11/30/europe-has-12-18-months-to-catch-up-with-us-and-china-in-ai-race-says-eu-envoy</a>, European Commission <a href="https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en">https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en</a></p>
+<h2 id="s6">US LNG keeps flowing to Europe as Europe&rsquo;s premium over Asia hits a four-year high</h2>
+<p>Bloomberg reports that US LNG exports are set to keep flowing mainly to Europe, as the premium European buyers pay over Asian ones widens to the most in four years. Disruption in the Strait of Hormuz has pushed tanker rates to records: shipowners ordered 217 supertankers by September, more than double the 93 ordered in all of 2025 (Al Jazeera). In the US, the Nuclear Regulatory Commission licensed Global Laser Enrichment&rsquo;s Paducah plant on 30 November, the first US enrichment licence in nearly 15 years and the first for laser enrichment (GLE).</p>
+<p><strong>Background (CEAFE archive):</strong> in June 2023 @F_CEAFE answered the US State Department with EIA data showing the US as Europe&rsquo;s largest LNG supplier for the second year running (https://x.com/i/status/1665300726455607296).</p>
+<p><strong>Why it matters for Europe:</strong> dependence on Russian gas has turned into dependence on US LNG at a premium, which hurts European industry; in enrichment, where Europe (Urenco, Orano) still leads, the US is building its own capacity.</p>
+<p><strong>What to watch:</strong> the TTF–JKM spread; the EU ban on Russian LNG from 1 January 2027.</p>
+<p><strong>Sources:</strong> Bloomberg <a href="https://x.com/i/status/2127628801249005961">https://x.com/i/status/2127628801249005961</a>, Al Jazeera <a href="https://x.com/i/status/2127621210884407318">https://x.com/i/status/2127621210884407318</a>, GLE <a href="https://www.gle-us.com/wp-content/uploads/2026/11/NRC-Issues-PLEF-License.pdf">https://www.gle-us.com/wp-content/uploads/2026/11/NRC-Issues-PLEF-License.pdf</a>, Reuters <a href="https://x.com/i/status/2127601121162137761">https://x.com/i/status/2127601121162137761</a></p>
+<h2 id="s7">In brief</h2>
+<ul>
+<li><strong>South Korea:</strong> November exports doubled to a record $121.64bn; chips were $62.98bn; exports to the EU rose only 24.4%, to $6.64bn; Korea is the fourth country to pass $1tn in annual exports, after China, the US and Germany (MOTIR; Yonhap <a href="https://en.yna.co.kr/view/AEN20261201002800320">https://en.yna.co.kr/view/AEN20261201002800320</a>).</li>
+<li><strong>Australia–EU FTA:</strong> the Greens will back the deal, giving Labor the Senate votes to ratify it in early 2027 (ABC <a href="https://www.abc.net.au/news/2026-12-01/greens-back-eu-fta-sidelining-coalition/107444236">https://www.abc.net.au/news/2026-12-01/greens-back-eu-fta-sidelining-coalition/107444236</a>).</li>
+<li><strong>Nvidia in Israel:</strong> more than 200,000 Blackwell/Rubin GPUs by 2030 with partners including the Netherlands-based Nebius (Nvidia <a href="https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout">https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout</a>).</li>
+<li><strong>Iraq</strong> denies it is considering leaving OPEC (Anadolu).</li>
+<li><strong>China:</strong> robot makers&rsquo; shares fell sharply after the legged-robot export controls (Reuters <a href="https://x.com/i/status/2127626270489895026">https://x.com/i/status/2127626270489895026</a>).</li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

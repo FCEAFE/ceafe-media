@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Thursday, 3 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Thursday, 3 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Economy / Economía</li>
+<li><strong>Window covered:</strong> from about 18:45 on Wednesday 2 December to about 06:40 on Thursday 3 December, Europe/Madrid: everything new since the 20:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Italy&rsquo;s steelmakers extend production halts to 15 January over high electricity prices</h2>
+<p>Italian steelmakers are extending their year-end shutdowns until 15 January 2027 because electricity and gas prices have made production uneconomic, about two weeks longer than the usual halt. Antonio Gozzi, president of the steel federation Federacciai, said that in November &ldquo;the surge in energy costs was so severe that we shut down the vast majority of our plants&rdquo;, and that &ldquo;from December through January 15, the Italian steel industry will be at a standstill&rdquo;. He said Economy Minister Giancarlo Giorgetti was &ldquo;extremely concerned&rdquo;, because the government&rsquo;s 1% GDP growth target for 2026 will probably be missed (Bloomberg; ANSA; Reuters).</p>
+<p>Electric-arc furnaces make more than 80% of Italy&rsquo;s steel. Italy&rsquo;s wholesale power price (PUN) averaged €115.9/MWh in 2025, €230.8/MWh in October 2026 and reached €293.9/MWh on 10 November. Federacciai asks for electricity at €50/MWh for half of energy-intensive firms&rsquo; needs and a temporary suspension of the ETS for power generation.</p>
+<p><strong>Background (CEAFE archive):</strong> in March 2025 @F_CEAFE posted that high electricity prices are a barrier to profitability and investment for steel, with UK steelmakers paying £66/MWh in 2024/25 against £50 in Germany and £43 in France (https://x.com/i/status/1906036369484664954).</p>
+<p><strong>Why it matters for Europe:</strong> steel is a strategic industry, and when one of the EU&rsquo;s largest producers switches off its mills for six weeks, energy prices are deciding where Europe still makes things. The gap in energy costs with the US, where cheap gas and faster permits attract new plants, erodes the competitiveness of European industry. The lag is not inevitable: it is the result of acting separately on a board that is already continental or global.</p>
+<p><strong>What to watch:</strong> which plants stay fully shut; Rome&rsquo;s response to Federacciai&rsquo;s requests; steelmakers in other member states.</p>
+<p><strong>Sources:</strong> @business <a href="https://x.com/i/status/2128154768656744894">https://x.com/i/status/2128154768656744894</a> (reposted by @F_CEAFE <a href="https://x.com/i/status/2128218154023125383">https://x.com/i/status/2128218154023125383</a>), Bloomberg <a href="https://www.bloomberg.com/news/articles/2026-12-02/italian-steelmaker-shutdowns-threaten-government-growth-goal">https://www.bloomberg.com/news/articles/2026-12-02/italian-steelmaker-shutdowns-threaten-government-growth-goal</a>, ANSA <a href="https://www.ansa.it/english/news/business/2026/11/30/italian-steel-industry-at-a-standstill-until-mid-january-says-federacciai_90cc0f7a-1470-49c6-9f8b-3ea99eb69ac0.html">https://www.ansa.it/english/news/business/2026/11/30/italian-steel-industry-at-a-standstill-until-mid-january-says-federacciai_90cc0f7a-1470-49c6-9f8b-3ea99eb69ac0.html</a>, Reuters via Euronext <a href="https://live.euronext.com/en/financial-news/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-says">https://live.euronext.com/en/financial-news/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-says</a>, Energy CuE <a href="https://www.energycue.it/2026/12/02/acciaierie-italiane-ferme-fino-al-15-gennaio-per-il-caro-elettricita/">https://www.energycue.it/2026/12/02/acciaierie-italiane-ferme-fino-al-15-gennaio-per-il-caro-elettricita/</a></p>
+<h2 id="s2">Update: Nvidia&rsquo;s top lawyer says Chinese firms edited the US conditions for H200 sales to China</h2>
+<p>Nvidia general counsel Tim Teter sat for a transcribed interview of about 10 hours with the House Foreign Affairs Committee and the Select Committee on China on 2 December. According to the Republican majority, Teter said that in early 2026 BIS Under Secretary Jeffrey Kessler sent him proposed national-security conditions for H200 sales to China; Teter shared them with Alibaba, ByteDance and perhaps Tencent and Baidu, which suggested edits. Ranking Democrat Gregory Meeks said Teter told them that President Trump personally negotiated a government cut of H200 sales with Jensen Huang, collected as a 25% tariff on H200 exports. Chairman Brian Mast said Teter&rsquo;s account &ldquo;absolutely&rdquo; contradicted Huang&rsquo;s.</p>
+<p><strong>Background (CEAFE archive):</strong> in April 2026 @F_CEAFE posted that the US commerce chief said no Nvidia H200 chips had yet been sold to China (https://x.com/i/status/2047280277777437153).</p>
+<p><strong>Why it matters for Europe:</strong> US export controls, which also bind European firms such as ASML and EU data centres, are negotiated deal by deal in Washington, including a share of the revenue for the US government. Europe has no voice in rules that decide whom its own companies may sell to.</p>
+<p><strong>What to watch:</strong> the Senate Banking hearing with Kessler on 10 December; any BIS change to H200 licences.</p>
+<p><strong>Sources:</strong> House Foreign Affairs (majority) <a href="https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee">https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee</a>, House Foreign Affairs (minority) <a href="https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-following-transcribed-interview-with-nvidia-general-counsel-tim-teter/">https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-following-transcribed-interview-with-nvidia-general-counsel-tim-teter/</a>, ABC News <a href="https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889">https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889</a>, Global Times (reposted by @F_CEAFE) <a href="https://x.com/i/status/2128218132246671444">https://x.com/i/status/2128218132246671444</a>, @Reuters <a href="https://x.com/i/status/2128320819302641704">https://x.com/i/status/2128320819302641704</a></p>
+<h2 id="s3">Singapore&rsquo;s DayOne drops a Megaspeed unit in Malaysia after the US blacklisting</h2>
+<p>DayOne Data Centers, based in Singapore, is terminating its contracts with Speedmatrix, the Malaysian unit of Singapore&rsquo;s Megaspeed International, which rented 18 MW of capacity from it (Bloomberg, via The Straits Times). DayOne began contacting its lenders on 24 November, right after Megaspeed and its units were added to the US Entity List, and will end the relationship within 90 days. Its planned US IPO is on hold. It is at least the second landlord to drop Megaspeed, after Bain Capital-owned Bridge Data Centres in February.</p>
+<p><strong>Background (CEAFE archive):</strong> on 17 November @F_CEAFE shared the joint statement of the US Departments of Commerce and Justice on the Megaspeed investigation (https://x.com/i/status/2122574837348745537).</p>
+<p><strong>Why it matters for Europe:</strong> a listing in Washington makes private companies in Singapore and Malaysia break contracts within weeks, under pressure from their banks. The same reach applies to European data centres under the US remote-access rule of 16 November.</p>
+<p><strong>What to watch:</strong> other South-East Asian cloud operators; licence applications within the 90 days.</p>
+<p><strong>Sources:</strong> @ReutersTech <a href="https://x.com/i/status/2128356095231975454">https://x.com/i/status/2128356095231975454</a>, The Straits Times <a href="https://www.straitstimes.com/asia/se-asia/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs">https://www.straitstimes.com/asia/se-asia/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs</a>, The Edge Malaysia <a href="https://theedgemalaysia.com/node/828324">https://theedgemalaysia.com/node/828324</a></p>
+<h2 id="s4">Update: the USTR cites Audi&rsquo;s US plant against VW&rsquo;s German closures</h2>
+<p>US Trade Representative Jamieson Greer told Fox Business that tariffs are bringing manufacturing back: &ldquo;We have Audi opening factories in the U.S. for the first time while Volkswagen — Audi&rsquo;s parent company — closes factories in Germany.&rdquo; @F_CEAFE reposted the clip. Audi announced on 25 October a plant in Georgia worth about $4bn, with 4,500 jobs and capacity for up to 200,000 vehicles a year. tagesschau (SWR), citing Correctiv and BILD, reports that the Audi supervisory board could approve it on Monday 7 December and the VW board on Thursday 10 December (not confirmed by the companies). Audi&rsquo;s Neckarsulm plant, with about 15,000 workers, is among the VW sites under review.</p>
+<p><strong>Why it matters for Europe:</strong> a US official states openly that tariffs are meant to move European factories to America. Investment and jobs follow the market and the tariff wall, and Germany pays.</p>
+<p><strong>What to watch:</strong> the Audi and VW board votes next week; IG Metall&rsquo;s response.</p>
+<p><strong>Sources:</strong> @F_CEAFE repost <a href="https://x.com/i/status/2128285285347987675">https://x.com/i/status/2128285285347987675</a> (original <a href="https://x.com/i/status/2128243694062989641">https://x.com/i/status/2128243694062989641</a>), Audi <a href="https://www.audi.com/en/media-releases/audi-to-establish-first-us-production-site-in-georgia-investing-4-billion-and-creating-4500-jobs-18420">https://www.audi.com/en/media-releases/audi-to-establish-first-us-production-site-in-georgia-investing-4-billion-and-creating-4500-jobs-18420</a>, tagesschau <a href="https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-doch-frueher-als-geplant-vw-will-ueber-audi-werk-in-den-usa-entscheiden-100.html">https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-doch-frueher-als-geplant-vw-will-ueber-audi-werk-in-den-usa-entscheiden-100.html</a></p>
+<h2 id="s5">ExxonMobil inspects a Venezuelan heavy-oil project in which Russia holds 40%</h2>
+<p>ExxonMobil inspected Petromonagas, a heavy-crude project in Venezuela&rsquo;s Orinoco Belt in which Russia&rsquo;s state-owned Roszarubezhneft holds 40%, Reuters reported, citing sources. The visit was part of an infrastructure assessment linked to Exxon&rsquo;s talks with Venezuela&rsquo;s oil ministry and PDVSA; no decision has been taken. Separately, Chevron plans to raise capital spending next year as it increases output in Venezuela (Bloomberg).</p>
+<p><strong>Background (CEAFE archive):</strong> in November 2026 @F_CEAFE shared the State Department&rsquo;s clip of President Trump: &ldquo;When you add up the United States&rsquo; oil and Venezuela&rsquo;s, we have over 50% of the world&rsquo;s oil&rdquo; (https://x.com/i/status/2117537666681946237).</p>
+<p><strong>Why it matters for Europe:</strong> Washington decides who gets which energy assets, including those with Russian stakes. The risk for Europe is that even if it buys Russian energy again, it will probably come with a US surcharge: the US is trying to buy Nord Stream, the US–Ukraine minerals deal hands it Ukraine&rsquo;s energy infrastructure, and it is adding the Caucasus corridor and the 2 December agreements with Azerbaijan.</p>
+<p><strong>What to watch:</strong> any OFAC licence; Russia&rsquo;s reaction; Exxon–PDVSA terms.</p>
+<p><strong>Sources:</strong> @Reuters <a href="https://x.com/i/status/2128295703789129742">https://x.com/i/status/2128295703789129742</a>, @Reuters <a href="https://x.com/i/status/2128358609255862345">https://x.com/i/status/2128358609255862345</a>, Al Arabiya (Reuters) <a href="https://english.alarabiya.net/business/energy/2026/12/03/exxon-inspects-large-venezuela-oil-project-in-which-russia-has-a-stake-sources-say">https://english.alarabiya.net/business/energy/2026/12/03/exxon-inspects-large-venezuela-oil-project-in-which-russia-has-a-stake-sources-say</a>, @business <a href="https://x.com/i/status/2128314560658444712">https://x.com/i/status/2128314560658444712</a></p>
+<h2 id="s6">In brief</h2>
+<ul>
+<li><strong>US energy policy:</strong> Congress passed the permitting bill to speed up approvals for projects from solar farms to gas pipelines; it goes to President Trump. <a href="https://x.com/i/status/2128231515918098708">https://x.com/i/status/2128231515918098708</a></li>
+<li><strong>Russian fuel:</strong> Russia&rsquo;s pump gasoline prices rose at the fastest weekly pace in three months, with rationing back at some stations (Bloomberg, reposted by @F_CEAFE). <a href="https://x.com/i/status/2128288177458663768">https://x.com/i/status/2128288177458663768</a></li>
+<li><strong>Euro area:</strong> unemployment at 6.6% (Eurostat, 2 December). <a href="https://ec.europa.eu/eurostat/news/euro-indicators">https://ec.europa.eu/eurostat/news/euro-indicators</a></li>
+<li><strong>Post-quantum cryptography:</strong> eight US companies (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle) issued a joint statement on moving to post-quantum cryptography. <a href="https://x.com/i/status/2128337212819357795">https://x.com/i/status/2128337212819357795</a></li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

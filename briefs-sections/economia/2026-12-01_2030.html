@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Tuesday, 1 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Tuesday, 1 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Economy / Economía</li>
+<li><strong>Window covered:</strong> from about 13:00 to about 19:00 on Tuesday 1 December, Europe/Madrid: everything new since the 14:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Berlin delays the Uniper IPO to April; only non-EU bidders remain for 75% of the nationalised gas company</h2>
+<p>Germany has pushed back a possible stock-market listing of Uniper from the first quarter of 2027 to April, to give the remaining bidders more time to make binding offers for a controlling stake, Bloomberg reported on Tuesday (via Investing.com). Under the parallel sale track, bidders have until February to bid for 75% of the company. The final round has been narrowed to Norway’s Equinor, Britain’s Centrica and a consortium of Brookfield Asset Management and the Canada Pension Plan Investment Board (Bloomberg; FAZ, 29 Nov). FAZ notes that the only German bidder, RWE, bidding as junior partner of the US investor KKR, and Daniel Křetínský’s Czech EP Group were eliminated in the first round. As a result, no company from the European Union is left among the candidates.</p>
+<p><strong>Background (CEAFE archive):</strong> Uniper was Nord Stream 2&rsquo;s German financier: in March 2020 @F_CEAFE posted that the pipeline &ldquo;will be launched despite implementation delays — Uniper&rdquo; (https://x.com/i/status/1237624021430173697); in August 2022 it reposted Reuters on Uniper&rsquo;s $12.5bn first-half loss &ldquo;mainly due to lower Russian gas supplies&rdquo; (https://x.com/i/status/1559905089934032896), the loss that led to its nationalisation.</p>
+<p><strong>Why it matters for Europe:</strong> Berlin spent billions rescuing Uniper in the 2022 gas crisis, when Russian supply stopped. Now EU state-aid rules require it to cut its stake to at most 25% plus one share by the end of 2028. This critical energy company may pass to non-EU owners, as FAZ warns, comparing it with the Commerzbank case. The lesson is the one CEAFE keeps drawing: once a strategic company is in trouble, Europe has no common tool to keep it in European hands. An EU fund able to take stakes in such companies would avoid having to choose between a fire sale and foreign control, as France does with Bpifrance and as Airbus’s founding states do through their holdings.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Buyer: not yet chosen (finalists Equinor, Norway; Centrica, UK; Brookfield–CPP Investments consortium, Canada). Target: Uniper SE, Germany. Seller: German federal government (over 99% owner since 2022). Amount: an IPO could value Uniper at about €12bn (Bloomberg sources).</li>
+<li>Binding bids for a 75% stake are due by February 2027; IPO now targeted for April 2027 instead of Q1 (Bloomberg).</li>
+<li>The EU Commission requires Germany to reduce its holding to at most 25% plus one share by the end of 2028; Berlin plans to keep about 25% (FAZ; Investing.com).</li>
+<li>Free float is under 1%, so a listing would in practice be a new market debut, the largest German IPO since Porsche in 2022 (Investing.com).</li>
+<li>The finance ministry says jobs and keeping Uniper’s German footprint will weigh in the decision; the works council favours an IPO to keep the company independent (Investing.com; FAZ).</li>
+</ul>
+<p><strong>What to watch:</strong> binding bids (February); whether any finalist is US-controlled (Brookfield&rsquo;s filings); German finance ministry decision in H1 2027.</p>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>Bloomberg post: <a href="https://x.com/i/status/2127774742140563778">https://x.com/i/status/2127774742140563778</a> — “Germany Said to Delay €12 Billion Uniper IPO to Allow Stake Bids” (bloomberg.com, paywalled).</li>
+<li>Investing.com reprint of Bloomberg, 1 Dec 2026: <a href="https://www.investing.com/news/stock-market-news/germany-delays-12b-uniper-ipo-to-april-to-allow-final-stake-bids--bloomberg-5058807">https://www.investing.com/news/stock-market-news/germany-delays-12b-uniper-ipo-to-april-to-allow-final-stake-bids--bloomberg-5058807</a></li>
+<li>FAZ, 29 Nov 2026: <a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/uniper-reprivatisierung-droht-der-ausverkauf-des-kritischen-energieversorgers-ins-ausland-accg-201714099.html">https://www.faz.net/aktuell/wirtschaft/unternehmen/uniper-reprivatisierung-droht-der-ausverkauf-des-kritischen-energieversorgers-ins-ausland-accg-201714099.html</a></li>
+<li>Aktien.news, 1 Dec 2026: <a href="https://www.aktien.news/uniper-verkauf-rwe-und-kretinsky-konzern-scheiden-in-erster-bieterrunde-aus">https://www.aktien.news/uniper-verkauf-rwe-und-kretinsky-konzern-scheiden-in-erster-bieterrunde-aus</a></li>
+</ul>
+<h2 id="s2">Update: Jensen Huang tells Congress that Nvidia broke no export law and that Megaspeed did not divert chips to China</h2>
+<p>Nvidia’s reinstated chief executive Jensen Huang testified on Tuesday behind closed doors before the House Foreign Affairs Committee and the House China select committee (AP; WIRED). In a five-page statement he said: “NVIDIA has complied with all applicable export control and national security laws; NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China; Megaspeed did not divert chips to China, to the best of my knowledge.” He said he did not believe Alice Huang, a former Megaspeed executive with whom he had an affair, was a Chinese intelligence asset, and that he never received a defensive briefing about her (CNBC; AP). He defended selling American chips abroad: “We cannot make the same mistake we made with 5G and cede AI infrastructure leadership to China”, but added that “national security must set the boundaries” (opening statement).</p>
+<p><strong>Why it matters for Europe:</strong> the hearings will shape how hard Washington tightens the rules on who may buy and run American AI chips, including in European data centres, which fall under the BIS remote-access rule of 16 November. Huang’s own principle, “America should always have access to the most advanced chips first”, shows how Europe ranks in this order: behind the US, and dependent on licences decided in Washington.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Investigators were expected to ask why chips kept reaching Megaspeed subsidiaries after Nvidia put Megaspeed on its no-sell list in 2025, including $800m of Blackwell and H200 chips that reached a Megaspeed subsidiary in Malaysia between October 2025 and February 2026, as reported by The New York Times (WIRED).</li>
+<li>BIS rules updated in May 2025 require chip sellers to verify customers and ownership, so “wilful blindness” is no defence (WIRED).</li>
+<li>Nvidia shares rose ahead of the hearing after the report that Trump is considering a US stake (Bloomberg, covered 14:30).</li>
+<li>Senate Banking hearing on 3 December (covered 14:30).</li>
+</ul>
+<p><strong>What to watch:</strong> Senate Banking (3 Dec); any BIS action on Megaspeed’s Southeast Asian entities; Beijing’s reaction at the MFA briefing on 2 Dec.</p>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>NYT post: <a href="https://x.com/i/status/2127795092253483125">https://x.com/i/status/2127795092253483125</a> ; WSJ post: <a href="https://x.com/i/status/2127765295158755429">https://x.com/i/status/2127765295158755429</a> ; Bloomberg post: <a href="https://x.com/i/status/2127762148478660875">https://x.com/i/status/2127762148478660875</a> ; WaPo post: <a href="https://x.com/i/status/2127778686522798408">https://x.com/i/status/2127778686522798408</a></li>
+<li>CNBC, 1 Dec 2026: <a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html">https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html</a></li>
+<li>AP, 1 Dec 2026: <a href="https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e">https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e</a></li>
+<li>Opening statement (Forbes Middle East reprint): <a href="https://analytics.forbesmiddleeast.com/innovation/technology/read-jensen-huangs-opening-statement-to-congress-in-full">https://analytics.forbesmiddleeast.com/innovation/technology/read-jensen-huangs-opening-statement-to-congress-in-full</a></li>
+<li>WIRED: <a href="https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/">https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/</a></li>
+</ul>
+<h2 id="s3">Ford will stop building cars in Cologne in June 2028, ending almost a century of car production in Germany</h2>
+<p>Ford announced on Tuesday that it will end vehicle production at its Cologne-Niehl plant in June 2028, affecting about 2,300 jobs, mainly in assembly (Ford press release). The plant builds the electric Explorer and Capri and has made cars since 1931 (AP). Ford said “no amount of effort on the factory floor can close the cost gap we face in Germany”, citing high labour, energy and material costs, regulatory costs and competition from Chinese manufacturers “that operate at significantly lower cost and receive government support” (Ford). In an SEC filing, Ford expects pre-tax charges of up to $2.2bn, about $500m of them in 2026 (Form 8-K). @F_CEAFE reposted the FT report at 12:48 Madrid.</p>
+<p><strong>Why it matters for Europe:</strong> a US carmaker is leaving manufacturing in Europe’s largest economy and keeping only engineering, parts and sales. Ford names energy costs first among its reasons, and Europe pays far more for gas than the US (a US government chart put the gap at about 11 times in October). Ford spent about £1.5bn turning the plant into an EV factory able to build 250,000 cars a year (BBC). Its future European models are being developed with Renault and Geely, so a Chinese group now shapes part of what Ford sells in Europe. Every closure of this kind makes Europe’s industry smaller, and with it Europe’s weight in the world.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>About 2,300 positions affected; component and parts manufacturing at Niehl continues after June 2028 (Ford).</li>
+<li>Charges up to $2.2bn: about $600m non-cash, up to $1.6bn cash, mostly paid in 2028 (Ford Form 8-K, plan approved 30 Nov 2026).</li>
+<li>Ford will invest $45m to modernise its Cologne-Merkenich campus (engineering, parts, German sales) and sets up a task force with the city of Cologne and North Rhine-Westphalia for the site (Ford).</li>
+<li>Next-generation passenger cars are being developed with Renault Group and Geely Auto (Ford).</li>
+</ul>
+<p><strong>What to watch:</strong> reaction of the German government and IG Metall; whether the site is offered to another carmaker (including Chinese ones).</p>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>@F_CEAFE repost of FT: <a href="https://x.com/i/status/2127746669995299162">https://x.com/i/status/2127746669995299162</a> (original <a href="https://x.com/i/status/2127705511235555435">https://x.com/i/status/2127705511235555435</a>)</li>
+<li>Ford press release, 1 Dec 2026: <a href="https://www.fromtheroad.ford.com/eur/en/articles/2026/cologne-vehicle-production-announcement">https://www.fromtheroad.ford.com/eur/en/articles/2026/cologne-vehicle-production-announcement</a></li>
+<li>Ford Form 8-K: <a href="https://www.sec.gov/Archives/edgar/data/37996/000003799626000197/f-20261130.htm">https://www.sec.gov/Archives/edgar/data/37996/000003799626000197/f-20261130.htm</a></li>
+<li>AP: <a href="https://apnews.com/article/ford-model-a-china-competition-germany-jobs-31479c84ffe689ed84d930142045c568">https://apnews.com/article/ford-model-a-china-competition-germany-jobs-31479c84ffe689ed84d930142045c568</a></li>
+<li>CNBC: <a href="https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html">https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html</a> ; BBC: <a href="https://www.bbc.com/news/articles/crly5z4ppvjko">https://www.bbc.com/news/articles/crly5z4ppvjko</a></li>
+<li>FT (paywalled): <a href="https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586">https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586</a></li>
+</ul>
+<h2 id="s4">France threatens a blocking minority if Japanese and Korean car parts count as &ldquo;Made in Europe&rdquo;</h2>
+<p>French Industry Minister Sébastien Martin said on Tuesday that France could rally a blocking minority against the EU’s Industrial Accelerator Act if Japan and South Korea are included in its “Made in Europe” rules (Politico Europe). The latest compromise text from the Irish Council presidency would let car components made in Japan and South Korea count as European, and lowers to 75% the share of a fleet that must be built in the area, against 80% in the Franco-German deal of October (Politico; Capital). “A European area that extends as far as South Korea or Japan is no longer a European area,” Martin said (Reuters via Euronext). EU industry ministers meet in Brussels on Thursday. On the same day, EU quotas on imports of hybrid cars came into force: 350,000 Chinese hybrids over four years under the October deal with Beijing, with country quotas also for Japan, South Korea, the UK, the US and others to comply with WTO rules (Euronews). @F_CEAFE reposted Politico’s report at 16:45 Madrid.</p>
+<p><strong>Why it matters for Europe:</strong> European preference only works if “European” means produced in Europe. Opening the label to parts from Japan and Korea, and then perhaps Turkey or Morocco, as Martin warns, would empty the rule of effect. Taxpayers’ money for social leasing and public purchases would go on supporting supply chains outside the Union. Paris says Germany, Spain and Italy share its view (Capital).</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>A blocking minority needs at least four member states representing more than 35% of the EU population (Politico).</li>
+<li>Franco-German position (October 2026): at least 80% of a fleet produced in the area and 70% European components per vehicle, excluding batteries (Capital).</li>
+<li>Council and Parliament positions slip; final negotiations move into 2027 (Politico). Capital expects a possible Council mandate on 9 December.</li>
+<li>Hybrid quotas from 1 December 2026; the EU runs a €1bn-a-day trade deficit with China, and Chinese imports rose 25% over the past year (Euronews).</li>
+<li>The Commission is expected to present next week a new instrument against import surges and another to reduce dependence on China for strategic goods (Euronews).</li>
+</ul>
+<p><strong>What to watch:</strong> Competitiveness Council on Thursday; the Commission’s import-surge instrument next week; Chinese reaction.</p>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>@F_CEAFE repost of Politico Europe: <a href="https://x.com/i/status/2127791214145495174">https://x.com/i/status/2127791214145495174</a> (original <a href="https://x.com/i/status/2127743220075450547">https://x.com/i/status/2127743220075450547</a>)</li>
+<li>Politico Europe, 1 Dec 2026: <a href="https://www.politico.eu/article/france-threatens-to-block-made-in-europe-if-korea-and-japan-are-included/">https://www.politico.eu/article/france-threatens-to-block-made-in-europe-if-korea-and-japan-are-included/</a></li>
+<li>Reuters via Euronext: <a href="https://live.euronext.com/en/financial-news/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry">https://live.euronext.com/en/financial-news/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry</a></li>
+<li>Capital.fr: <a href="https://www.capital.fr/auto/voitures-made-in-europe-la-france-refuse-les-pieces-japonaises-et-coreennes-1532305">https://www.capital.fr/auto/voitures-made-in-europe-la-france-refuse-les-pieces-japonaises-et-coreennes-1532305</a></li>
+<li>Euronews post: <a href="https://x.com/i/status/2127753081844564471">https://x.com/i/status/2127753081844564471</a> ; article: <a href="https://l.euronews.com/h3Hv">https://l.euronews.com/h3Hv</a></li>
+</ul>
+<h2 id="s5">Australia and the US move to push Chinese investors out of the Browns Range heavy rare earths mine</h2>
+<p>9News reported on Tuesday, in an exclusive by Andrew Probyn, that “Australia teams up with the US to squeeze China out of an outback mine vital to hi-tech defence”; @F_CEAFE reposted it at 16:49 Madrid. The mine is Northern Minerals’ Browns Range project in Western Australia, rich in dysprosium and terbium, used in high-temperature magnets for missiles, submarines, fighter jets, EV motors and wind turbines (9News, July and October 2026). Canberra has twice ordered Chinese-linked investors to sell about 17.6% of the company and later suspended the voting rights of three of them; the government has not ruled out nationalisation (9News; The Oregon Group). Northern Minerals is now negotiating a possible equity investment with the federal government and an international investor (Business News, 1 Dec; full article paywalled).</p>
+<p><strong>Why it matters for Europe:</strong> the US and Australia are building a supply of heavy rare earths outside China, with state money and investment screening that is actually enforced. Europe needs the same metals for its defence and energy industries. It still depends on Chinese processing and has no comparable joint fund. If Europe does not take part, it will end up buying from a US–Australian supply chain on terms set by others.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Browns Range could supply about 8% of current global dysprosium and terbium; feasibility study capex A$592m (The Oregon Group).</li>
+<li>China produced 91% of refined magnet rare earths and 94% of sintered permanent magnets in 2024; prices outside China rose four- to fivefold after Beijing’s April 2025 export controls (The Oregon Group).</li>
+<li>The project was earmarked for joint funding under the Albanese–Trump critical minerals agreement of October 2025 (9News, July 2026).</li>
+<li>The 9News report itself was not retrievable; details of the new US–Australian step are not confirmed from the text.</li>
+</ul>
+<p><strong>What to watch:</strong> identity of the “international investor”; whether US EXIM or the Pentagon takes a stake; MOFCOM/MFA reaction.</p>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>@F_CEAFE repost: <a href="https://x.com/i/status/2127792174242693181">https://x.com/i/status/2127792174242693181</a> (original @andrewprobyn <a href="https://x.com/i/status/2127711878772326474">https://x.com/i/status/2127711878772326474</a>)</li>
+<li>9News, Oct 2026: <a href="https://www.nine.com.au/australia-news/labor-considers-nationalising-northern-minerals-to-ward-off-china-20261014-p615jt.html">https://www.nine.com.au/australia-news/labor-considers-nationalising-northern-minerals-to-ward-off-china-20261014-p615jt.html</a></li>
+<li>The Oregon Group, 15 Oct 2026: <a href="https://theoregongroup.com/commodities/rare-earths/australia-weighs-nationalising-northern-minerals-over-china-linked-stakes/">https://theoregongroup.com/commodities/rare-earths/australia-weighs-nationalising-northern-minerals-over-china-linked-stakes/</a></li>
+<li>Business News, 1 Dec 2026 (paywalled): <a href="https://www.businessnews.com.au/article/Northern-Minerals-in-deal-talks-with-fed-govt-international-investor">https://www.businessnews.com.au/article/Northern-Minerals-in-deal-talks-with-fed-govt-international-investor</a></li>
+</ul>
+<h2 id="s6">Canada sanctions 41 entities and one person in Russia&rsquo;s missile programme</h2>
+<p>Foreign Minister Anita Anand announced on Tuesday, on the margins of the NATO foreign ministers’ meeting in Brussels, sanctions on 41 entities and one individual involved in developing and producing missiles for Russia, including suppliers of research, materials and technical components (Global Affairs Canada). In the past month Canada has sanctioned 104 individuals and entities supporting Russia’s war effort (Global Affairs Canada).</p>
+<p><strong>Why it matters for Europe:</strong> allies continue to tighten sanctions on Russia’s missile supply chains while OFAC has issued no new action since 23 November. The EU’s own packages need unanimity, so G7 partners such as Canada often move faster than Brussels.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Measures under the Special Economic Measures (Russia) Regulations; since 2014 Canada has sanctioned more than 3,600 individuals and entities and over 700 vessels (Global Affairs Canada).</li>
+<li>OFAC: no new recent action since 23 November; BIS: no new press release (checked at about 18:45 Madrid).</li>
+</ul>
+<p><strong>What to watch:</strong> EU and UK announcements around the NATO ministerial.</p>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>Reuters posts: <a href="https://x.com/i/status/2127797381957615705">https://x.com/i/status/2127797381957615705</a> ; <a href="https://x.com/i/status/2127731954376221036">https://x.com/i/status/2127731954376221036</a></li>
+<li>Global Affairs Canada, 1 Dec 2026: <a href="https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html">https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html</a></li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

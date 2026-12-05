@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Thursday, 3 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Thursday, 3 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Economy / Economía</li>
+<li><strong>Window covered:</strong> from about 07:00 to about 13:00 on Thursday 3 December, Europe/Madrid: everything new since the 08:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, company and government releases, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Update: Safran signs to buy 70.1% of Theon for €47 a share and will bid for the rest</h2>
+<p>Safran, the sellers Venetus and CHRE Investments, and Theon announced on 3 December a memorandum of understanding for Safran to buy 70.1% of Theon at €47.00 a share in cash. That is a 62% premium to the three-month average price. Safran will then launch a mandatory tender offer at the same price to own 100% and delist the company; Theon&rsquo;s board unanimously supports it. The equity value is about €3.65 billion and the enterprise value about €3.92 billion.</p>
+<ul>
+<li><strong>Buyer:</strong> Safran (France) · <strong>Target:</strong> Theon International (Cyprus-incorporated, listed in Amsterdam, operations in Greece and Germany) · <strong>Sellers:</strong> Venetus and CHRE Investments · <strong>Amount:</strong> about €3.65 billion (equity, 100%).</li>
+</ul>
+<p>Theon makes night-vision and thermal-imaging systems. It has about 1,000 employees at 18 sites, customers in more than 70 countries, 2025 sales of €443 million and a backlog of €2.3 billion at 30 September. It holds Europe&rsquo;s largest night-vision contract, through OCCAR. Completion of the first stake is expected in the second half of 2027, subject to merger-control and FDI approvals.</p>
+<p>CEAFE considers it positive, because the company stays European.</p>
+<p><strong>Background (CEAFE archive):</strong> on 2 December @F_CEAFE reposted Safran&rsquo;s confirmation of advanced talks (https://x.com/i/status/2128091961131233695).</p>
+<p><strong>Why it matters for Europe:</strong> a cross-border consolidation inside the EU creates a European leader in defence optronics, under European control and growing on European programmes. Only consolidation at European scale can match the US and Asian primes.</p>
+<p><strong>What to watch:</strong> FDI approvals in Greece, Cyprus and Germany; the timing of the tender offer.</p>
+<p><strong>Sources:</strong> Safran <a href="https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03">https://www.safran-group.com/pressroom/safran-acquire-701-stake-theon-intention-acquire-full-ownership-2026-12-03</a> ; Bloomberg Law <a href="https://news.bloomberglaw.com/mergers-and-acquisitions/safran-to-buy-military-goggle-maker-theon-for-3-7-billion-2">https://news.bloomberglaw.com/mergers-and-acquisitions/safran-to-buy-military-goggle-maker-theon-for-3-7-billion-2</a> ; @SAFRAN <a href="https://x.com/i/status/2128377305118712280">https://x.com/i/status/2128377305118712280</a> ; @F_CEAFE reposts <a href="https://x.com/i/status/2128387498132811862">https://x.com/i/status/2128387498132811862</a> and <a href="https://x.com/i/status/2128418688801841457">https://x.com/i/status/2128418688801841457</a></p>
+<h2 id="s2">STMicroelectronics buys Portugal&rsquo;s PICadvanced to grow silicon photonics for AI data centres</h2>
+<p>STMicroelectronics has agreed to buy PICadvanced, a photonics specialist founded in 2014 in Aveiro, Portugal. PICadvanced designs photonic and electronic integrated circuits and offers optical packaging, testing and prototyping. ST says the deal strengthens its silicon-photonics platforms, made on 300 mm wafers in Crolles, France, for optical links in AI infrastructure. It is ST&rsquo;s first presence in Portugal. Closing is expected by the end of 2026.</p>
+<ul>
+<li><strong>Buyer:</strong> STMicroelectronics (France/Italy, incorporated in the Netherlands) · <strong>Target:</strong> PICadvanced (Portugal) · <strong>Amount:</strong> not disclosed.</li>
+</ul>
+<p>CEAFE considers it positive, because the company stays European.</p>
+<p><strong>Why it matters for Europe:</strong> optical interconnects are a bottleneck technology for AI data centres. Keeping that know-how inside a European group strengthens a European chip value chain.</p>
+<p><strong>What to watch:</strong> price and headcount, if disclosed; any link to the EU Chips Act pilot lines.</p>
+<p><strong>Sources:</strong> STMicroelectronics <a href="https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html">https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html</a> ; @ST_World <a href="https://x.com/i/status/2128387857819599024">https://x.com/i/status/2128387857819599024</a></p>
+<h2 id="s3">US Congress agrees to ban Chinese-linked cars until at least 2042; Beijing: &ldquo;stop politicizing trade issues&rdquo;</h2>
+<p>Senators Elissa Slotkin and Bernie Moreno and Representatives John Moolenaar and Debbie Dingell announced a bipartisan deal on the Connected Vehicle Security Act (H.R. 8730). The House is due to vote in the week of 7 December, with a two-thirds majority needed. The bill bans the import, manufacture and sale of vehicles linked to China and other &ldquo;foreign adversaries&rdquo;, including through joint ventures. It also bans Chinese connected-vehicle software and, from 1 January 2030, hardware. A carmaker counts as Chinese-linked above 20% Chinese ownership, and above 15% from 2030. Reuters says the ban would last until at least 2042. China&rsquo;s foreign ministry spokesperson Mao Ning said protectionism &ldquo;will only harm the interests of U.S. companies and consumers&rdquo; and asked the US to &ldquo;stop politicizing trade issues&rdquo;.</p>
+<p><strong>Background (CEAFE archive):</strong> in January 2024 @F_CEAFE reposted US Commerce Secretary Gina Raimondo&rsquo;s warning that Chinese electric vehicles pose national-security risks (https://x.com/i/status/1752503786260607122).</p>
+<p><strong>Why it matters for Europe:</strong> European carmakers with Chinese shareholders or Chinese software and parts will need US waivers or new suppliers to sell in the US. Washington closes its market by law while it asks Europe to buy US energy and weapons and to open up to US firms. No member state, on its own, has the scale of the powers it hopes to sit beside at the same table.</p>
+<p><strong>What to watch:</strong> the House and Senate votes; any countermeasure by China&rsquo;s commerce ministry; the effect on European brands with Chinese owners.</p>
+<p><strong>Sources:</strong> H.R. 8730 text <a href="https://docs.house.gov/billsthisweek/20261207/H8730_SUS_01_xml.pdf">https://docs.house.gov/billsthisweek/20261207/H8730_SUS_01_xml.pdf</a> ; Senator Slotkin <a href="https://www.slotkin.senate.gov/2026/12/03/slotkin-moreno-reach-bipartisan-bicameral-agreement-to-ban-chinese-vehicles-in-america/">https://www.slotkin.senate.gov/2026/12/03/slotkin-moreno-reach-bipartisan-bicameral-agreement-to-ban-chinese-vehicles-in-america/</a> ; Reuters via Investing.com <a href="https://www.investing.com/news/stock-market-news/us-house-set-to-vote-on-chinese-car-ban-next-week-5062084">https://www.investing.com/news/stock-market-news/us-house-set-to-vote-on-chinese-car-ban-next-week-5062084</a> ; China MFA <a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261203_12072713.html">https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261203_12072713.html</a> ; Global Times (Chinese state media) <a href="https://x.com/i/status/2128405703358566575">https://x.com/i/status/2128405703358566575</a></p>
+<h2 id="s4">Iran hosts the ECO summit to soften the US naval blockade</h2>
+<p>Iran hosts a two-day summit of the Economic Cooperation Organization (ECO) in Tehran from Thursday, more than three months after Washington launched &ldquo;Operation Economic Outcast&rdquo; and a naval blockade of its southern ports. About 18 delegations are expected, including Pakistan&rsquo;s prime minister. Leaders are due to endorse a 2035 roadmap for regional integration and advance the ECO Trade Agreement. Türkiye now takes 22% of Iran&rsquo;s non-oil trade, according to Iran&rsquo;s chamber of industry (via Al Jazeera). Iranian food prices rose 112.6% year on year in October.</p>
+<p><strong>Why it matters for Europe:</strong> Türkiye and the Central Asian suppliers that Europe courts for energy and raw materials are ECO members, and US secondary pressure reaches them too. It is a war in which Europeans have no influence, but whose costs reach our energy bills.</p>
+<p><strong>What to watch:</strong> the summit declaration; any OFAC designations of entities in ECO countries.</p>
+<p><strong>Sources:</strong> Al Jazeera <a href="https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group">https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group</a> ; @AJEnglish <a href="https://x.com/i/status/2128447235373335013">https://x.com/i/status/2128447235373335013</a></p>
+<h2 id="s5">In brief</h2>
+<ul>
+<li><strong>Nvidia and China:</strong> asked about chips diverted to China, Mao Ning said China&rsquo;s position on US export controls &ldquo;is consistent&rdquo;; Jensen Huang is due before the Senate Banking Committee. <a href="https://x.com/i/status/2128439098419359960">https://x.com/i/status/2128439098419359960</a></li>
+<li><strong>US–Philippines:</strong> a five-year economic agreement with an initial US commitment of over $126 million for the Luzon Economic Corridor and critical minerals (reposted by @F_CEAFE). <a href="https://ph.usembassy.gov/united-states-and-philippines-ink-landmark-economic-agreement/">https://ph.usembassy.gov/united-states-and-philippines-ink-landmark-economic-agreement/</a></li>
+<li><strong>BYD in Hungary:</strong> BYD will increase its investment and expand its bus factory (Reuters). <a href="https://x.com/i/status/2128386291347673353">https://x.com/i/status/2128386291347673353</a></li>
+<li><strong>China services trade:</strong> +8.7% year on year to ¥6.4 trillion in January–October (Global Times, Chinese state media). <a href="https://x.com/i/status/2128424480074866889">https://x.com/i/status/2128424480074866889</a></li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

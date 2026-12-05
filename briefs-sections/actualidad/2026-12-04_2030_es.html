@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — viernes, 4 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">viernes, 4 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Sección:</strong> Actualidad / World</li>
+<li><strong>Periodo cubierto:</strong> desde las 12:45 aprox. hasta las 19:00 aprox. del viernes 4 de diciembre, hora de Madrid: todo lo nuevo desde la edición de las 14:30.</li>
+<li><strong>Elaborado a partir de:</strong> los informes de sección de CEAFE, las listas de @F_CEAFE «Estados Def-AE / OOII», «EU» y «Actualidad», comunicados oficiales (GOV.UK, Elíseo, Casa Blanca, ministerios de Exteriores eslovaco, polaco y ruso), BBC, POLITICO, AP, Reuters, el Miami Herald, TASR, Al Jazeera, Anadolu, TASS (medio estatal ruso), The Washington Post, las publicaciones y reposts de @F_CEAFE y el archivo de CEAFE en X.</li>
+</ul>
+<h2 id="s1">Actualización: Londres y París califican la «transcripción» Macron–Burnham de burdo intento de desinformación; el Kremlin dice que es difícil negociar con los europeos</h2>
+<p>Downing Street y el Elíseo publicaron el viernes por la tarde una declaración conjunta sobre la supuesta transcripción de una llamada entre Emmanuel Macron y Andy Burnham difundida por Moscú. «Negamos rotundamente la existencia de esa llamada y todas las acusaciones relacionadas con este burdo intento de desinformación», escribieron. Calificaron las acusaciones rusas y la convocatoria de sus embajadores de «nuevo mínimo del Kremlin» y de «táctica evidente para distraer» de los esfuerzos por «una paz justa y duradera en Ucrania». También pidieron «un alto el fuego inmediato en Ucrania» y que Rusia se comprometa con «la próxima ronda de conversaciones con Ucrania, EE. UU. y el equipo negociador de Europa». El portavoz de la Comisión, Christian Wigand, dijo que la historia está «sacada del manual de propaganda de Rusia» (BBC). El portavoz del Kremlin, Dmitri Peskov, respondió que es «muy difícil negociar» sabiendo cuál es la postura de Londres y París, y que «no hace falta en las conversaciones nadie cuyo objetivo sea alargarlas hasta 2029» (BBC).</p>
+<p><strong>Antecedentes:</strong> la historia estaba en la edición de las 14:30, cuando Moscú y París convocaron a sus respectivos representantes. Según la BBC, el texto apareció primero en Medium, en japonés, desde una cuenta sin historial previo que ya ha sido suspendida. La supuesta llamada, del 16 de octubre, hablaba de que Ucrania combatiría hasta 2029 y de que Rusia perdería Kaliningrado y Crimea. El embajador británico, Nigel Casey, dijo: «Sí, claro que es falso» (BBC).</p>
+<p><strong>Por qué importa para Europa:</strong> ambos gobiernos niegan la llamada y nadie ha aportado pruebas de ella. Lo que cuenta es el efecto político. Moscú usa el episodio para sostener que los europeos no deben sentarse a la mesa sobre Ucrania, mientras Washington trata con Londres, París y Berlín uno a uno. De nuevo, dos capitales nacionales, una de ellas fuera de la UE, hablan por Europa en lugar de la Unión. CEAFE defiende una negociación paneuropea entre Rusia, la UE y Ucrania que atienda también las exigencias de seguridad rusas, conforme al principio de indivisibilidad de la seguridad.</p>
+<p><strong>Qué vigilar:</strong> si se invita al equipo negociador europeo a la próxima ronda; la rueda de prensa de María Zajárova del 9 de diciembre; el G20 de Miami del 14 y 15 de diciembre, donde Serguéi Lavrov encabezará la delegación rusa (TASS).</p>
+<p><strong>Fuentes:</strong> GOV.UK <a href="https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026">https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026</a> ; Elíseo <a href="https://www.elysee.fr/emmanuel-macron/2026/12/04/declaration-conjointe-de-downing-street-et-du-palais-de-lelysee">https://www.elysee.fr/emmanuel-macron/2026/12/04/declaration-conjointe-de-downing-street-et-du-palais-de-lelysee</a> ; BBC <a href="https://www.bbc.co.uk/news/articles/ck987p066nllo">https://www.bbc.co.uk/news/articles/ck987p066nllo</a> ; Ministerio de Exteriores ruso <a href="https://x.com/i/status/2128891332080853296">https://x.com/i/status/2128891332080853296</a> ; Reuters <a href="https://x.com/i/status/2128875763726168286">https://x.com/i/status/2128875763726168286</a> ; Al Jazeera <a href="https://x.com/i/status/2128903911386046881">https://x.com/i/status/2128903911386046881</a> ; TASS (medio estatal ruso) <a href="https://x.com/i/status/2128910626743365814">https://x.com/i/status/2128910626743365814</a></p>
+<h2 id="s2">El Grupo de Visegrado se reúne con Washington en Bratislava: cuatro Estados miembros hablan de «relaciones UE–EE. UU.» sin la UE</h2>
+<p>Bratislava acogió la primera reunión «V4+EE. UU.» a nivel político. Los sherpas de asuntos europeos de Eslovaquia, Chequia, Hungría y Polonia se reunieron con la subsecretaria de Estado de EE. UU. para Asuntos Políticos, Allison Hooker. El Ministerio de Exteriores eslovaco dijo que acordaron prioridades de cooperación en seguridad energética, resiliencia económica, protección de infraestructuras críticas, ciberseguridad, tecnologías emergentes, defensa y conectividad. Los cuatro reiteraron que la seguridad europea descansa en el «compromiso continuado de EE. UU. con Europa» y elogiaron los «insustituibles esfuerzos diplomáticos» de la Administración estadounidense sobre Ucrania (TASR). El Ministerio de Exteriores polaco lo presentó como «¡Europa Central y EE. UU. en la misma mesa!», con conversaciones sobre «relaciones UE–EE. UU., energía y seguridad económica». Eslovaquia trató además con Hooker la cooperación nuclear civil y el gas natural licuado y el petróleo estadounidenses.</p>
+<p><strong>Antecedentes:</strong> el archivo de CEAFE en X recoge que el propio Grupo de Visegrado se dividió por Ucrania en marzo de 2022, cuando se canceló una reunión del V4 por la postura de Hungría (repost de @F_CEAFE del Kyiv Independent). Esta semana, Donald Tusk y Johann Wadephul preparaban además viajes separados a Pekín (edición de las 14:30).</p>
+<p><strong>Por qué importa para Europa:</strong> cuatro Estados miembros hablaron con Washington de «relaciones UE–EE. UU.» sin la UE en la mesa. La energía, el comercio y las relaciones comerciales «recíprocas» son competencias de la UE o muy cercanas a ellas. Los Estados miembros que tratan con EE. UU. en pequeños grupos lo hacen como clientes, y el peso de la Unión queda sin usar. La conclusión se repite: o Europa actúa unida, o cada país queda relegado a un papel secundario.</p>
+<p><strong>Qué vigilar:</strong> una posible reacción de la Comisión; acuerdos energéticos o nucleares de EE. UU. con el V4 antes de la cumbre de los Tres Mares en Bratislava, el 28 y 29 de abril de 2027.</p>
+<p><strong>Fuentes:</strong> Ministerio de Exteriores polaco <a href="https://x.com/i/status/2128884364259770448">https://x.com/i/status/2128884364259770448</a> ; TASR <a href="https://www.teraz.sk/najnovsie/v-bratislave-sa-uskutocnilo-rokovanie-v/1012910-clanok.html">https://www.teraz.sk/najnovsie/v-bratislave-sa-uskutocnilo-rokovanie-v/1012910-clanok.html</a> ; TASR en inglés <a href="https://newsnow.tasr.sk/estok-slovakia-and-us-reaffirm-strategic-partnership-in-talks-in-bratislava/">https://newsnow.tasr.sk/estok-slovakia-and-us-reaffirm-strategic-partnership-in-talks-in-bratislava/</a> ; archivo de CEAFE <a href="https://x.com/i/status/1508754985915457541">https://x.com/i/status/1508754985915457541</a></p>
+<h2 id="s3">Actualización: la Casa Blanca dice que la Doctrina Monroe ha sido «revitalizada»; @F_CEAFE: ahora incluye Groenlandia y Panamá</h2>
+<p>Un «Mensaje presidencial en el 203.º aniversario de la Doctrina Monroe» de la Casa Blanca afirma que «el Corolario Trump ha revitalizado la Doctrina Monroe y ha consolidado el liderazgo estadounidense en todo el hemisferio». @F_CEAFE comentó en una publicación propia: «Ahora incluye #Groenlandia y #Panamá». En La Habana, una o dos avionetas lanzaron el viernes por la mañana octavillas sobre el centro de la ciudad que pedían elecciones libres (AP, Miami Herald). El presidente cubano, Miguel Díaz-Canel, lo calificó de «flagrante violación del espacio aéreo cubano». No se ha establecido quién pilotaba los aparatos. En Sudamérica, el presidente brasileño, Lula, dijo que «nadie —ni Xi Jinping, ni Obama, ni Clinton, ni Trump— va a ayudar a los países de Sudamérica».</p>
+<p><strong>Antecedentes:</strong> en abril de 2025, @F_CEAFE ya compartió un informe sobre cómo EE. UU. intensificaba una «Doctrina Monroe del siglo XXI» en América Latina. Groenlandia es un hilo constante del archivo de CEAFE durante 2026.</p>
+<p><strong>Por qué importa para Europa:</strong> una doctrina de dominio hemisférico que ahora abarca Groenlandia alcanza al Reino de un Estado miembro de la UE, Dinamarca. Copenhague no puede gestionarlo sola en conversaciones bilaterales con Washington, y Bruselas no debería dejarlo en manos de Copenhague. EE. UU. pide a Europa que no sea proteccionista mientras reclama para sí una zona de influencia.</p>
+<p><strong>Qué vigilar:</strong> las reacciones danesa y de la UE a la mención de Groenlandia; las medidas de respuesta de Cuba.</p>
+<p><strong>Fuentes:</strong> @F_CEAFE <a href="https://x.com/i/status/2128834161066619089">https://x.com/i/status/2128834161066619089</a> ; Casa Blanca <a href="https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/">https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/</a> ; Díaz-Canel, reposteado por @F_CEAFE <a href="https://x.com/i/status/2128897037223469566">https://x.com/i/status/2128897037223469566</a> ; AP <a href="https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de">https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de</a> ; Lula <a href="https://x.com/i/status/2128889770935808402">https://x.com/i/status/2128889770935808402</a> ; archivo de CEAFE <a href="https://x.com/i/status/1910549553721336283">https://x.com/i/status/1910549553721336283</a></p>
+<h2 id="s4">Japón se prepara para elevar a 70 billones de yenes su presupuesto de defensa a cinco años</h2>
+<p>Japón ultima un plan para elevar a 70 billones de yenes su presupuesto de defensa a cinco años, según fuentes citadas por Reuters. En el mismo periodo, Japón hizo despegar cazas ante dos aviones de patrulla chinos Y-9 y un dron TB-001 que volaban entre Okinawa y Miyako y entre Yonaguni y Taiwán (Estado Mayor Conjunto de Japón).</p>
+<p><strong>Por qué importa para Europa:</strong> las potencias asiáticas se rearman a escala nacional con planes a largo plazo. El esfuerzo europeo equivalente solo alcanza un tamaño comparable cuando se planifica y financia en común, como con SAFE.</p>
+<p><strong>Qué vigilar:</strong> la decisión del Gobierno y el desglose del plan.</p>
+<p><strong>Fuentes:</strong> Reuters <a href="https://x.com/i/status/2128904719993118844">https://x.com/i/status/2128904719993118844</a> ; Estado Mayor Conjunto de Japón vía @TaiwanMonitor <a href="https://x.com/i/status/2128871567778058242">https://x.com/i/status/2128871567778058242</a></p>
+<h2 id="s5">Gaza: la fuerza de estabilización liderada por EE. UU. dice que cientos de soldados internacionales se desplegarán en 60 días</h2>
+<p>El comandante de la Fuerza Internacional de Estabilización para Gaza, liderada por EE. UU., dijo que cientos de soldados internacionales se preparan para desplegarse en un plazo de 60 días (The Washington Post). Jared Kushner también se refirió al plan.</p>
+<p><strong>Por qué importa para Europa:</strong> la fuerza se diseña y se dirige desde Washington. Europa, vecina de la región, vuelve a no tener un papel protagonista en el diseño del dispositivo de seguridad.</p>
+<p><strong>Qué vigilar:</strong> qué países aportan tropas y si habrá algún papel para las misiones de la UE (EUBAM Rafah).</p>
+<p><strong>Fuentes:</strong> The Washington Post <a href="https://x.com/i/status/2128893356910555278">https://x.com/i/status/2128893356910555278</a> ; Jared Kushner <a href="https://x.com/i/status/2128907930774782034">https://x.com/i/status/2128907930774782034</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Actualidad. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

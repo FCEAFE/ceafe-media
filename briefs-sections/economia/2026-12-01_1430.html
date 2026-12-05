@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Tuesday, 1 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Tuesday, 1 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Economy / Economía</li>
+<li><strong>Window covered:</strong> from about 07:00 to about 13:00 on Tuesday 1 December, Europe/Madrid: everything new since the 08:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Trump floats a US government stake in Nvidia, a year after taking 10% of Intel</h2>
+<p>Semafor reports that President Trump has privately raised the idea of the US government taking an equity stake in Nvidia. Several senior White House officials and advisers said the idea &ldquo;should be taken seriously&rdquo;, but Trump has not yet raised it with the company. Last month he told the New York Post he had &ldquo;thought about&rdquo; such a stake. The US government took 10% of Intel last year. Nvidia shares rose more than 3% before the New York open (Bloomberg Law).</p>
+<p>Washington takes stakes in its own strategic champions, while European strategic firms keep being sold to US buyers, as with Accenture–IAV this morning. We see once again how a power with global reach operates at a scale that no European state can match on its own. CEAFE advocates an EU fund that takes stakes in European strategic companies when they run into difficulty, so that they stay under the European flag.</p>
+<p><strong>Why it matters for Europe:</strong> the US itself treats public shareholding in strategic technology as normal policy, and could tie it to export decisions that affect European buyers of AI chips.</p>
+<p><strong>What to watch:</strong> a White House or Nvidia statement; whether a stake is linked to export licences.</p>
+<p><strong>Sources:</strong> Semafor <a href="https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang">https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang</a> ; Bloomberg <a href="https://x.com/i/status/2127710552642249178">https://x.com/i/status/2127710552642249178</a> ; Bloomberg Law <a href="https://news.bloomberglaw.com/tech-and-telecom-law/trump-administration-weighs-taking-nvidia-stake-semafor-says">https://news.bloomberglaw.com/tech-and-telecom-law/trump-administration-weighs-taking-nvidia-stake-semafor-says</a></p>
+<h2 id="s2">China&rsquo;s MOFCOM opens a consultation against the EU&rsquo;s carbon border levy (CBAM)</h2>
+<p>On 1 December China&rsquo;s Commerce Ministry (MOFCOM) published Announcement No. 66 of 2026. It asks for comments on how CBAM, and the EU plan to extend it to downstream products, affect Chinese trade. It asks whether CBAM breaches EU–China agreements, blocks or discriminates against Chinese products, and what remedies MOFCOM should take. Comments are open from 1 to 31 December. MOFCOM says it acted on complaints from companies and industry groups. The same day, EU Council and Parliament agreed to strengthen CBAM.</p>
+<p><strong>Why it matters for Europe:</strong> the questions match those of a formal trade-barrier investigation, which could lead to Chinese counter-measures against EU exports. The EU faces pressure from both sides at once: Washington&rsquo;s Section 301 &ldquo;overcapacity&rdquo; hearings start on 5 January 2027.</p>
+<p><strong>What to watch:</strong> the Commission&rsquo;s response; whether MOFCOM opens a formal investigation in January.</p>
+<p><strong>Sources:</strong> MOFCOM <a href="https://www.mofcom.gov.cn/zcfb/gpmy/art/2026/art_40efe8bb9754445094a38201af6ced78.html">https://www.mofcom.gov.cn/zcfb/gpmy/art/2026/art_40efe8bb9754445094a38201af6ced78.html</a> ; Global Times <a href="https://x.com/i/status/2127681419501875527">https://x.com/i/status/2127681419501875527</a> ; SCMP <a href="https://www.scmp.com/economy/policy/article/3376446/beijing-launches-public-consultation-counter-impact-eus-carbon-border-levy">https://www.scmp.com/economy/policy/article/3376446/beijing-launches-public-consultation-counter-impact-eus-carbon-border-levy</a> ; @EUCouncil <a href="https://x.com/i/status/2127717152719315431">https://x.com/i/status/2127717152719315431</a></p>
+<h2 id="s3">Update: Beijing &ldquo;firmly rejects&rdquo; the US China Business Advisory</h2>
+<p>Foreign Ministry spokesperson Mao Ning answered the advisory issued on Monday by the US State Department, Homeland Security and USTR. &ldquo;The U.S. itself frequently rolls out various restrictive and discriminatory laws and regulations, while making unwarranted accusations against China&rsquo;s legitimate and lawful measures… We firmly reject this.&rdquo; Xinhua followed with an opinion piece, &ldquo;The China risk made in Washington&rdquo;. The advisory names six Chinese decrees that punish companies for complying with US sanctions and export controls, and cites two cases in which Chinese authorities barred cooperation with EU investigations (Anadolu).</p>
+<p><strong>Why it matters for Europe:</strong> European firms are caught between two legal systems that each punish obeying the other. The EU has an Anti-Coercion Instrument but has never used it against either side.</p>
+<p><strong>What to watch:</strong> any EU comment on the blocked EU investigations; Trump&rsquo;s expected meeting with Xi in Miami later this month.</p>
+<p><strong>Sources:</strong> Chinese MFA <a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261201_12070867.html">https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261201_12070867.html</a> ; Xinhua <a href="https://x.com/i/status/2127701157548327305">https://x.com/i/status/2127701157548327305</a> ; Anadolu <a href="https://www.aa.com.tr/en/asia-pacific/china-rejects-us-business-advisory-defends-foreign-related-regulations/4143753">https://www.aa.com.tr/en/asia-pacific/china-rejects-us-business-advisory-defends-foreign-related-regulations/4143753</a> ; @F_CEAFE repost <a href="https://x.com/i/status/2127683362102050918">https://x.com/i/status/2127683362102050918</a></p>
+<h2 id="s4">Megaspeed records show $13.3bn in Nvidia hardware deals, including with an Alibaba unit, Reuters reports</h2>
+<p>Reuters reports that internal records of Megaspeed, the Singapore firm at the centre of a chip-smuggling scandal, show $13.3 billion in contracts for Nvidia AI hardware in 2024 and 2025. The 110 entries are not all completed deals, and they do not show hardware reaching China. They include a $2.12 billion deposit for 615 systems and a $1.52 billion order for 440 Blackwell systems from Apex, Alibaba&rsquo;s Singapore subsidiary. Washington put Apex and Megaspeed on the Entity List on 23 November; Alibaba disputes it. Megaspeed denies wrongdoing. Nvidia CEO Jensen Huang testifies to the Senate Banking Committee on 3 December.</p>
+<p><strong>Why it matters for Europe:</strong> US control now reaches where a chip sits and who rents its computing power. Data centres in Asia, and in time in Europe, must police their customers on Washington&rsquo;s terms.</p>
+<p><strong>What to watch:</strong> Huang&rsquo;s testimony; new US action on Southeast Asian data centres.</p>
+<p><strong>Sources:</strong> Reuters <a href="https://x.com/i/status/2127680349035786574">https://x.com/i/status/2127680349035786574</a> ; Reuters via Investing.com <a href="https://www.investing.com/news/economy-news/exclusivemegaspeed-records-reveal-13-billion-in-nvidia-deals-with-alibaba-unit-inspurlinked-supplier-5057640">https://www.investing.com/news/economy-news/exclusivemegaspeed-records-reveal-13-billion-in-nvidia-deals-with-alibaba-unit-inspurlinked-supplier-5057640</a> ; RTÉ <a href="https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/">https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/</a></p>
+<h2 id="s5">Quandela raises €130m from European backers to mass-produce quantum chips in France and Germany</h2>
+<p>French photonic quantum computing firm Quandela has raised €130 million. New investors include ALC Capital, Equans and Habert Dassault Finance; Bpifrance, the EIC Fund, Crédit Mutuel Innovation and Omnes Capital also invested again. The money mainly funds manufacturing: output of components should rise from thousands to about a million a year, with a new Munich cleanroom around mid-2027 and a Paris-Saclay line three times larger. Between 80% and 90% of its components are European, and the target is 95% (Reuters).</p>
+<p><strong>Background (CEAFE archive):</strong> in January 2021 @F_CEAFE reposted France&rsquo;s then digital minister Cédric O naming Quandela among France&rsquo;s quantum players (https://x.com/i/status/1352566770935214081).</p>
+<p><strong>Why it matters for Europe:</strong> a European deep-tech firm financed by European public and private money, producing in two EU countries and raising its European supply share, stays under European control.</p>
+<p><strong>What to watch:</strong> the Munich cleanroom; error-corrected prototypes promised for 2028.</p>
+<p><strong>Sources:</strong> Reuters <a href="https://x.com/i/status/2127691685991764291">https://x.com/i/status/2127691685991764291</a> ; Quandela <a href="https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/">https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/</a> ; Tech.eu <a href="https://tech.eu/2026/12/01/french-quantum-computing-company-quandela-raises-eur130m">https://tech.eu/2026/12/01/french-quantum-computing-company-quandela-raises-eur130m</a></p>
+<h2 id="s6">Euro area inflation eases to 3.7% in November, but energy is still up 18.1%</h2>
+<p>Eurostat&rsquo;s flash estimate puts euro area inflation at 3.7% in November, down from 4.0% in October. Energy is up 18.1%, services 3.1%, food, alcohol and tobacco 1.7%, and other goods 1.1%. Bloomberg says it is the first slowdown in five months but probably still too high to stop the ECB from raising rates again.</p>
+<p><strong>Why it matters for Europe:</strong> energy is the main driver. Dependence on imported gas and LNG and the Gulf disruptions keep feeding prices, and higher rates would weigh on the industrial investment Europe needs.</p>
+<p><strong>What to watch:</strong> the ECB&rsquo;s next meeting; Spain&rsquo;s figure in the full release.</p>
+<p><strong>Sources:</strong> Eurostat <a href="https://x.com/i/status/2127704275958583395">https://x.com/i/status/2127704275958583395</a> ; Eurostat release <a href="https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-AP">https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-AP</a> ; Bloomberg <a href="https://x.com/i/status/2127709301066108946">https://x.com/i/status/2127709301066108946</a></p>
+<h2 id="s7">In brief</h2>
+<ul>
+<li><strong>Germany:</strong> Ford will end vehicle production in Cologne in June 2028, affecting about 2,300 jobs (dpa).</li>
+<li><strong>China–ASEAN:</strong> the free trade area 3.0 upgrade entered into force on 1 December (Xinhua, <a href="https://x.com/i/status/2127697691958489356">https://x.com/i/status/2127697691958489356</a>).</li>
+<li><strong>Malaysia</strong> asks the US for a list of Nvidia chip importers to enforce US export controls (SCMP, <a href="https://x.com/i/status/2127719782707503533">https://x.com/i/status/2127719782707503533</a>).</li>
+<li><strong>Oil:</strong> prices rose more than $1 on Gulf disruptions (Reuters, <a href="https://x.com/i/status/2127656483965821238">https://x.com/i/status/2127656483965821238</a>).</li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

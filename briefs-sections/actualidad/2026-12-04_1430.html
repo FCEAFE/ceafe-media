@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Friday, 4 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Friday, 4 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> World / Actualidad</li>
+<li><strong>Window covered:</strong> from about 07:00 to about 13:00 on Friday 4 December, Europe/Madrid: everything new since the 08:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, official statements (French Armed Forces Ministry, France Diplomatie, EEAS, Chinese and Russian foreign ministries), AP, Anadolu, Al Jazeera, Reuters, EU Perspectives, ANSA, Meduza, LRT, bne IntelliNews, Bloomberg, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Update: Paris shadow-fleet conference ends; France wants EU sanctions on ships carrying fuel into Russia</h2>
+<p>The France–UK ministerial conference on Russia&rsquo;s shadow fleet brought together 37 foreign delegations in Paris, the French Armed Forces Ministry said. Participants discussed more boardings and inspections at sea &ldquo;in full respect&rdquo; of the law of the sea, and action along the whole support chain: shipowners, operators, insurers and financial services. Foreign Minister Jean-Noël Barrot said Paris will ask the EU to sanction vessels that carry diesel and gasoline into Russia, the reverse of the crude-export traffic targeted so far. Any such listing needs the unanimity of the 27. Spain was represented by José Manuel Albares and Margarita Robles. The Spanish Defence Ministry said the frigate <em>Santa María</em> carried out this week the first flag-verification boarding of the EU&rsquo;s Operation Atalanta.</p>
+<p><strong>Background:</strong> story 1 of the 08:30 edition covered the opening of the conference, a France–UK format outside the EU.</p>
+<p><strong>Why it matters for Europe:</strong> the tools that work at sea are European: EU sanctions listings and an EU naval operation, Atalanta, that can verify flags. The political format, however, is again Franco-British, with the EU only a participant. Pressure should serve a negotiated end to the war in Ukraine, not an open-ended escalation at sea: boardings of Russian-linked tankers carry an obvious risk of incidents.</p>
+<p><strong>What to watch:</strong> the final statement; whether the Commission proposes the fuel-import listing; Russia&rsquo;s response.</p>
+<p><strong>Sources:</strong> French Armed Forces Ministry <a href="https://x.com/i/status/2128809722526491076">https://x.com/i/status/2128809722526491076</a> ; France Diplomatie <a href="https://www.diplomatie.gouv.fr/en/the-ministry-in-action/promoting-a-sovereign-europe/european-matters/war-in-ukraine-france-s-diplomatic-action/fighting-russia-s-shadow-fleet-to-support-ukraine">https://www.diplomatie.gouv.fr/en/the-ministry-in-action/promoting-a-sovereign-europe/european-matters/war-in-ukraine-france-s-diplomatic-action/fighting-russia-s-shadow-fleet-to-support-ukraine</a> ; Anadolu <a href="https://www.aa.com.tr/en/europe/no-intimidation-will-deter-us-from-supporting-ukraine-french-foreign-minister-says/4147746">https://www.aa.com.tr/en/europe/no-intimidation-will-deter-us-from-supporting-ukraine-french-foreign-minister-says/4147746</a> ; AP <a href="https://apnews.com/article/paris-shadow-fleet-1ac499830e322741ba81105fbfa8ab52">https://apnews.com/article/paris-shadow-fleet-1ac499830e322741ba81105fbfa8ab52</a> ; Spanish Defence Ministry <a href="https://x.com/i/status/2128820146323996901">https://x.com/i/status/2128820146323996901</a></p>
+<h2 id="s2">The EU and the UK sign an agreement for British experts to join EU civilian missions</h2>
+<p>EU High Representative Kaja Kallas and UK Foreign Secretary Ed Miliband signed in Paris a Framework Participation Agreement (FPA). It sets the legal rules for the United Kingdom to take part in the EU&rsquo;s civilian Common Security and Defence Policy (CSDP) missions. &ldquo;Europe&rsquo;s security is stronger when the EU and UK work together,&rdquo; Kallas wrote. The agreement deploys no one by itself: London will decide case by case, and it applies only after both sides complete their procedures and the Council concludes it (EU Perspectives). It follows the EU–UK summit of 20 November. The UK Conservatives say they would scrap the wider reset agreed by Prime Minister Andy Burnham.</p>
+<p><strong>Why it matters for Europe:</strong> this is the right way round. A non-member joins EU instruments on EU terms, under the Political and Security Committee, where only member states sit. It contrasts with the Franco-British and E5 formats, which sit outside the Union. Switzerland signed its own FPA in March; the UK now has the status of other third countries, the logical consequence of having left.</p>
+<p><strong>What to watch:</strong> the Council decision concluding the FPA; the first UK secondment to a mission.</p>
+<p><strong>Sources:</strong> Kallas, via EEAS <a href="https://x.com/i/status/2128771031510732919">https://x.com/i/status/2128771031510732919</a> ; EU Perspectives <a href="https://euperspectives.eu/2026/12/uk-and-eu-sign-deal-opening-civilian-missions-to-british-experts/">https://euperspectives.eu/2026/12/uk-and-eu-sign-deal-opening-civilian-missions-to-british-experts/</a> ; ANSA <a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/04/kallas-firmato-accordo-per-partecipazione-del-regno-unito-a-missioni-civili_4bbbdfaa-c527-45d0-b620-11d7e96ad780.html">https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/04/kallas-firmato-accordo-per-partecipazione-del-regno-unito-a-missioni-civili_4bbbdfaa-c527-45d0-b620-11d7e96ad780.html</a></p>
+<h2 id="s3">Tusk and Wadephul head to Beijing separately in the same week</h2>
+<p>China&rsquo;s Foreign Ministry announced that Polish Prime Minister Donald Tusk will pay an official visit to China from 7 to 9 December, at Premier Li Qiang&rsquo;s invitation. President Xi Jinping will meet him. German Foreign Minister Johann Wadephul will visit on 7 December to co-chair the ninth China–Germany Strategic Dialogue on Diplomacy and Security with Wang Yi. Spokesman Guo Jiakun recalled that Poland was among the first countries to sign Belt and Road cooperation documents. Asked by AFP whether Ukraine would be discussed, he did not say.</p>
+<p><strong>Background (CEAFE archive):</strong> as early as October 2019, after China&rsquo;s 70th-anniversary parade, @F_CEAFE wrote that EU member states &ldquo;cannot afford the fragmentation&rdquo; of their weapons systems and industry (https://x.com/i/status/1179624530807054336).</p>
+<p><strong>Why it matters for Europe:</strong> two of the Union&rsquo;s largest states go to Beijing on their own, while the EU disputes the US MATCH Act chip curbs (see Economy). China deals with each capital on its own terms. Here is another example of why Europeans need to act together.</p>
+<p><strong>What to watch:</strong> whether Tusk and Wadephul coordinate with Brussels; Chinese readouts on trade, investment and Ukraine.</p>
+<p><strong>Sources:</strong> Chinese MFA (state source) <a href="https://www.mfa.gov.cn/eng/xw/wsrc/202612/t20261204_12073295.html">https://www.mfa.gov.cn/eng/xw/wsrc/202612/t20261204_12073295.html</a> ; <a href="https://www.mfa.gov.cn/eng/xw/wsrc/202612/t20261204_12073296.html">https://www.mfa.gov.cn/eng/xw/wsrc/202612/t20261204_12073296.html</a> ; posts <a href="https://x.com/i/status/2128768395382550582">https://x.com/i/status/2128768395382550582</a> ; <a href="https://x.com/i/status/2128767979534090474">https://x.com/i/status/2128767979534090474</a></p>
+<h2 id="s4">Update: Moscow and Paris summon ambassadors over the alleged Macron–Burnham transcript</h2>
+<p>Britain&rsquo;s ambassador to Russia, Nigel Casey, was summoned to the Russian Foreign Ministry over an alleged transcript of a 16 October call between Emmanuel Macron and Andy Burnham; the French ambassador was also summoned (AP, citing Interfax). Casey said the transcript was fake: &ldquo;The question is why was it done.&rdquo; France then summoned Russia&rsquo;s chargé d&rsquo;affaires; Barrot called the document &ldquo;crude&rdquo; and &ldquo;ridiculous&rdquo;. The Kremlin cited the alleged call to argue that some negotiators want to prolong the war until 2029 (Anadolu). franceinfo notes that the screenshots circulating are dated &ldquo;16 October 2008&rdquo;, when neither leader held office.</p>
+<p><strong>Why it matters for Europe:</strong> an unauthenticated document now drives reciprocal summonses and gives Moscow an argument against European participation in peace talks. CEAFE backs a pan-European negotiation between Russia, the EU and Ukraine that also addresses Russia&rsquo;s security demands, so that leaks and counter-leaks do not decide who sits at the table.</p>
+<p><strong>What to watch:</strong> whether London summons Russia&rsquo;s envoy; any finding on the document&rsquo;s origin.</p>
+<p><strong>Sources:</strong> AP <a href="https://apnews.com/article/russia-ukraine-war-fake-conversation-britain-france-c606fcae1792b753814ccee4c27555ee">https://apnews.com/article/russia-ukraine-war-fake-conversation-britain-france-c606fcae1792b753814ccee4c27555ee</a> ; Al Jazeera <a href="https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know">https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know</a> ; Anadolu <a href="https://www.aa.com.tr/en/world/france-to-summon-russian-envoy-over-fake-macron-burnham-exchange-on-ukraine/4147517">https://www.aa.com.tr/en/world/france-to-summon-russian-envoy-over-fake-macron-burnham-exchange-on-ukraine/4147517</a> ; Russian MFA (official Russian source) <a href="https://x.com/i/status/2128758236622799265">https://x.com/i/status/2128758236622799265</a> ; franceinfo <a href="https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html">https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html</a></p>
+<h2 id="s5">Northern flank: Russia expands bases near Finland, Lithuania pauses extra border troops, 45% of Finns doubt the US</h2>
+<p>Commercial satellite imagery shows Russia expanding several military sites along NATO&rsquo;s northeastern flank since Finland and Sweden joined the Alliance, Reuters reports, including a new military town near Novaya Vilga and training areas near Korzunovo, close to Norway. Lithuania has suspended the deployment of additional troops to the Kaliningrad border; Defence Minister Robertas Kaunas said the threat assessment is unchanged (Meduza, LRT). A survey published by the Finnish government found that 45% of Finns doubt the US would help European allies in a war, up from 35% in 2025 (bne IntelliNews).</p>
+<p><strong>Why it matters for Europe:</strong> citizens of the flank increasingly doubt the US guarantee on which their defence rests. Figures that illustrate, once again, why European sovereignty is only credible if it is exercised together. Lithuania&rsquo;s pause shows that de-escalation steps are possible, which CEAFE welcomes.</p>
+<p><strong>What to watch:</strong> NATO&rsquo;s and Helsinki&rsquo;s comment on the imagery; Russia&rsquo;s response.</p>
+<p><strong>Sources:</strong> Reuters via Investing.com <a href="https://www.investing.com/news/world-news/analysisrussia-expands-military-sites-near-finland-as-tensions-with-europe-mount-5066397">https://www.investing.com/news/world-news/analysisrussia-expands-military-sites-near-finland-as-tensions-with-europe-mount-5066397</a> (post <a href="https://x.com/i/status/2128783877309112469">https://x.com/i/status/2128783877309112469</a>) ; Meduza <a href="https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border">https://meduza.io/en/news/2026/12/04/lithuania-suspends-deployment-of-additional-troops-to-the-kaliningrad-border</a> ; LRT <a href="https://www.lrt.lt/en/news-in-english/19/3134260/lithuania-calms-fears-as-russia-accuses-europe-of-plotting-kaliningrad-blockade">https://www.lrt.lt/en/news-in-english/19/3134260/lithuania-calms-fears-as-russia-accuses-europe-of-plotting-kaliningrad-blockade</a> ; bne IntelliNews <a href="https://www.intellinews.com/45-of-finns-now-doubt-the-us-would-defend-nato-allies-in-a-war-poll-491046/">https://www.intellinews.com/45-of-finns-now-doubt-the-us-would-defend-nato-allies-in-a-war-poll-491046/</a> ; Bloomberg, reposted by @F_CEAFE <a href="https://x.com/i/status/2128769070778786221">https://x.com/i/status/2128769070778786221</a></p>
+<h2 id="s6">In brief</h2>
+<ul>
+<li><strong>Sweden:</strong> a new government led by Ulf Kristersson took office; Ebba Busch is the new foreign minister (https://x.com/i/status/2128816635796459804).</li>
+<li><strong>Georgia:</strong> the Commission is set to extend until March 2029 the suspension of visa-free travel for Georgian official passport holders (Euronews, <a href="https://www.euronews.com/2026/12/04/exclusive-eu-set-to-extend-visa-restrictions-on-georgian-officials-until-2029">https://www.euronews.com/2026/12/04/exclusive-eu-set-to-extend-visa-restrictions-on-georgian-officials-until-2029</a>).</li>
+<li><strong>United States / Greenland:</strong> the White House message on the 203rd anniversary of the Monroe Doctrine cites &ldquo;an unprecedented agreement with Denmark and Greenland&rdquo; securing &ldquo;permanent basing rights for our military&rdquo; (https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/).</li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

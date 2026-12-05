@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Sunday, 29 November 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Sunday, 29 November 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> World / Actualidad</li>
+<li><strong>Window covered:</strong> from about 13:10 to about 19:15 on Sunday 29 November, Europe/Madrid: everything new since the 14:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Update: Spain&rsquo;s snap election — turnout at 18:00 runs 14.6 points above 2023</h2>
+<p>Turnout in Spain&rsquo;s snap general election reached 67.71% at 18:00 local time. That is 14.58 percentage points above the same hour in 2023, according to Anadolu Agency, which cites the official count. At 14:00 turnout was 45.74%, 5.26 points above 2023 (Anadolu); Euronews gives 40.48% for 14:00 in 2023. According to a post by Henry de Laguérie (reposted by MEP Aurore Lalucq), it was the highest 14:00 turnout recorded since the end of the dictatorship. The government deployed more than 100,000 police officers: 30,036 from the National Police, 50,373 from the Guardia Civil and 20,318 regional and local officers (La Moncloa). Polls close at 20:00; this edition closes before the first official results, which the 0830 edition will cover.</p>
+<p><strong>Context:</strong> the 14:30 edition set out the race: Pedro Sánchez (PSOE) against Alberto Núñez Feijóo (PP), with final polls giving the PP and Vox together more than 176 seats. Reuters, France 24 and Al Jazeera all frame the vote around whether the far right enters national government for the first time since the return of democracy. Dpa says the vote &ldquo;could end&rdquo; Sánchez&rsquo;s nearly eight and a half years in power.</p>
+<p><strong>Why it matters for Europe:</strong> a fourth-largest EU economy that changes government will reset Madrid&rsquo;s line on defence spending, EU fiscal rules and relations with Washington. A government that depends on Vox would add one more national-sovereigntist voice in the Council at a time when, in CEAFE&rsquo;s view, no member state is big enough to act alone.</p>
+<p><strong>Key facts:</strong></p>
+<ul>
+<li>Turnout 18:00: 67.71% (+14.58 pp vs 2023); 14:00: 45.74% (+5.26 pp) (Anadolu).</li>
+<li>More than 38.6 million eligible voters (Anadolu); majority 176 of 350 seats.</li>
+<li>More than 100,000 officers on duty (Moncloa / Interior Ministry).</li>
+</ul>
+<p><strong>What to watch:</strong> exit polls and the official count after 20:00; whether the PP needs Vox inside government or only for the investiture; reactions from Brussels, EU capitals and Washington.</p>
+<p><strong>Sources:</strong> Anadolu Agency (Turkish state agency) <a href="https://x.com/i/status/2127086304521228339">https://x.com/i/status/2127086304521228339</a> , <a href="https://x.com/i/status/2127045501761544335">https://x.com/i/status/2127045501761544335</a> ; La Moncloa <a href="https://x.com/i/status/2127058034551849358">https://x.com/i/status/2127058034551849358</a> , <a href="https://x.com/i/status/2127093588194381971">https://x.com/i/status/2127093588194381971</a> ; Euronews <a href="https://x.com/i/status/2127073032208253253">https://x.com/i/status/2127073032208253253</a> ; France 24 <a href="https://x.com/i/status/2127081385764819409">https://x.com/i/status/2127081385764819409</a> ; Reuters <a href="https://x.com/i/status/2127066303647174803">https://x.com/i/status/2127066303647174803</a> ; dpa <a href="https://x.com/i/status/2127077293986095297">https://x.com/i/status/2127077293986095297</a> ; Al Jazeera <a href="https://x.com/i/status/2127084334179893613">https://x.com/i/status/2127084334179893613</a> ; Henry de Laguérie via Aurore Lalucq <a href="https://x.com/i/status/2127036485132046343">https://x.com/i/status/2127036485132046343</a></p>
+<h2 id="s2">Breton: Europe is under attack from &ldquo;three neo-empires&rdquo; and must pool its budget</h2>
+<p>Former Commissioner Thierry Breton said Europe faces &ldquo;an existential issue&rdquo;: &ldquo;today it is attacked by three neo-empires… the better to vassalise us&rdquo;. The EU budget, he said, must not be weakened but strengthened, and investment pooled. He added that France must &ldquo;regain its voice within Europe&rdquo; (posts from his interview, 29 Nov; our translation). Polish Foreign Minister Radosław Sikorski said &ldquo;the European Union, Brussels, will not invade Poland&rdquo;. He said President Nawrocki&rsquo;s personal relationship with Trump &ldquo;may protect us from some of the attacks directed at other countries&rdquo;. His view is that Putin &ldquo;still hopes to break the Ukrainians this winter&rdquo; and that Soviet-style diplomacy is &ldquo;to demand 1,000% in the hope that the other side will give you 50%&rdquo;. Former German Chancellor Olaf Scholz said Washington had &ldquo;great concern&rdquo; about Russian plans for tactical nuclear weapons and warned Moscow through &ldquo;all channels&rdquo;. He said Putin wants &ldquo;to go back to the 17th, 18th or 19th century&rdquo;, where a few big powers &ldquo;decide everything alone&rdquo;, and that Russia and Ukraine, Europe&rsquo;s two largest states, &ldquo;will&rdquo; have a relationship (Clash Report clips).</p>
+<p><strong>Why it matters for Europe:</strong> Breton&rsquo;s line, a common budget and pooled investment against outside empires, matches CEAFE&rsquo;s thesis. Sikorski&rsquo;s reliance on a &ldquo;personal relationship&rdquo; with Trump is the bilateral &ldquo;special relationship&rdquo; approach that the editorial line questions: a state that counts on its president&rsquo;s personal ties with Washington acts as a client, not as part of a Union able to defend itself. Scholz&rsquo;s own point, that Putin wants a world where a few big powers decide alone, is the best argument for Europeans to be one of those powers together.</p>
+<p><strong>Sources:</strong> Thierry Breton <a href="https://x.com/i/status/2127063052201726281">https://x.com/i/status/2127063052201726281</a> , <a href="https://x.com/i/status/2127061668912050526">https://x.com/i/status/2127061668912050526</a> ; Clash Report (Sikorski) <a href="https://x.com/i/status/2127083152275275851">https://x.com/i/status/2127083152275275851</a> , <a href="https://x.com/i/status/2127082576078643531">https://x.com/i/status/2127082576078643531</a> , <a href="https://x.com/i/status/2127080928912584709">https://x.com/i/status/2127080928912584709</a> ; Clash Report (Scholz) <a href="https://x.com/i/status/2127088687687282874">https://x.com/i/status/2127088687687282874</a> , <a href="https://x.com/i/status/2127087459892658663">https://x.com/i/status/2127087459892658663</a> , <a href="https://x.com/i/status/2127088173058490417">https://x.com/i/status/2127088173058490417</a></p>
+<h2 id="s3">Update: Israel — Eisenkot moves towards a minority government after talks with Netanyahu stall</h2>
+<p>Prime Minister-designate Gadi Eisenkot told the &ldquo;change bloc&rdquo; he will press ahead with a minority government after unity talks with caretaker Prime Minister Benjamin Netanyahu stalled (Anadolu, citing Israeli media; Euronews). Reuters reports that Netanyahu had offered Eisenkot a power-sharing deal. Haaretz writes that the Bennett and Eisenkot parties could strike a coalition deal by Monday, and that the Attorney General agreed to talks on Netanyahu&rsquo;s trial pending a review of the judges&rsquo; comments. For the first time, a Palestinian accused of a lethal attack will face a possible death sentence; a far-right minister called it &ldquo;historic&rdquo; (Times of Israel, France 24). UN Secretary-General António Guterres said he was &ldquo;shocked and saddened&rdquo; by the killing of two MSF staff in an Israeli strike on an MSF clinic in Gaza City on 27 November. MSF says the two men were unarmed watchmen, that the clinic was clearly marked and that its location had been shared with the Israeli military; this brings to 17 the MSF staff killed in Gaza since October 2023. Israeli authorities alleged links to Hamas (UN News). In the West Bank, settlers set fire to 30 Palestinian vehicles in Surif near Hebron, and journalists were assaulted, including the Spanish reporter Laura de Chiclana (Anadolu; Times of Israel, which reports no arrests).</p>
+<p><strong>Why it matters for Europe:</strong> the attack on a Spanish journalist and the killing of humanitarian staff will test the EU&rsquo;s response on the Association Agreement, on election day in Spain.</p>
+<p><strong>What to watch:</strong> a coalition deal on Monday; Spain&rsquo;s reaction to the attack on its reporter; the death-penalty case.</p>
+<p><strong>Sources:</strong> Anadolu Agency <a href="https://x.com/i/status/2127038413312311391">https://x.com/i/status/2127038413312311391</a> , <a href="https://x.com/i/status/2127062532322193807">https://x.com/i/status/2127062532322193807</a> , <a href="https://x.com/i/status/2127083918792998956">https://x.com/i/status/2127083918792998956</a> , <a href="https://x.com/i/status/2127092745831375056">https://x.com/i/status/2127092745831375056</a> ; Reuters <a href="https://x.com/i/status/2127100319028920534">https://x.com/i/status/2127100319028920534</a> ; Euronews <a href="https://x.com/i/status/2127080220817563768">https://x.com/i/status/2127080220817563768</a> ; Haaretz <a href="https://x.com/i/status/2127028591326036177">https://x.com/i/status/2127028591326036177</a> , <a href="https://x.com/i/status/2127043690476490970">https://x.com/i/status/2127043690476490970</a> ; Times of Israel <a href="https://x.com/i/status/2127069850304409909">https://x.com/i/status/2127069850304409909</a> , <a href="https://x.com/i/status/2127045763176018423">https://x.com/i/status/2127045763176018423</a> ; France 24 <a href="https://x.com/i/status/2127083856629264607">https://x.com/i/status/2127083856629264607</a> ; UN News <a href="https://news.un.org/en/story/2026/11/1168896">https://news.un.org/en/story/2026/11/1168896</a> (https://x.com/i/status/2127087305521496375)</p>
+<h2 id="s4">Ukraine war: Russian strikes halt Ukraine&rsquo;s steel production for the first time since independence</h2>
+<p>Russian missile strikes have halted Ukraine&rsquo;s steel production for the first time since independence, and analysts fear &ldquo;zombie cities&rdquo; around the mills (Clash Report). Ukraine&rsquo;s Defence Ministry says that since January at least 62 Russian attacks have hit Ukrainian food plants and warehouses, nearly twice as many as in all previous years of the full-scale invasion combined. Zelensky said Russia launched more than 1,960 drones, 1,600 guided bombs and 8 missiles in the past week; overnight strikes killed one person and injured five, including a child (Anadolu). He also held a coordination call on air defence and thanked Norway, saying that some agreements &ldquo;are still in the process of being fulfilled&rdquo;. Ukraine says it struck the Novoshakhtinsk refinery (Rostov region) for the second time in five days and a Samara oil pumping station. In NATO member Türkiye, a Ukrainian-made Fire Point FP-1 attack drone crashed and exploded overnight in Sırt village, Çayeli district, Rize province, breaking a house window; no one was hurt. The Rize Governor&rsquo;s Office identified the drone; Ukraine has not commented (Clash Report).</p>
+<p><strong>Why it matters for Europe:</strong> the loss of steel output weakens Ukraine&rsquo;s industrial base and its post-war reconstruction, which Europe is expected to fund. A Ukrainian long-range drone falling in a NATO country shows the spill-over risk around the Black Sea.</p>
+<p><strong>Sources:</strong> Clash Report <a href="https://clashreport.com/world/articles/ukraine-steel-plants-zombie-cities-vmln0w2k4ic">https://clashreport.com/world/articles/ukraine-steel-plants-zombie-cities-vmln0w2k4ic</a> (https://x.com/i/status/2127027360495276035), <a href="https://clashreport.com/defense/articles/rize-ukrainian-fp1-kamikaze-drone-werzt76o8g">https://clashreport.com/defense/articles/rize-ukrainian-fp1-kamikaze-drone-werzt76o8g</a> (https://x.com/i/status/2127076690803257534) ; Ukraine MoD <a href="https://x.com/i/status/2127010134098424091">https://x.com/i/status/2127010134098424091</a> , <a href="https://x.com/i/status/2127046865069695003">https://x.com/i/status/2127046865069695003</a> ; Zelensky <a href="https://x.com/i/status/2127039374084719096">https://x.com/i/status/2127039374084719096</a> ; Anadolu <a href="https://x.com/i/status/2127039883915219314">https://x.com/i/status/2127039883915219314</a></p>
+<h2 id="s5">Update: South China Sea — PLA says its trainers drove away a Philippine aircraft</h2>
+<p>A video released by the PLA Southern Theater Command showed JL-10 trainer aircraft &ldquo;driving away&rdquo; a Philippine aircraft; a Chinese military expert told the Global Times that the JL-10&rsquo;s low-speed capability suits intercepting slow turboprops (reposted by @F_CEAFE). Philippine Coast Guard spokesman Jay Tarriela replied that this is &ldquo;the same script&rdquo; the Southern Theater Command read on 2 September, 30 October and the same date last year. He noted that Scarborough Shoal (Bajo de Masinloc) is 124 nautical miles from Zambales and nearly 500 from Hainan, and pointed to the 2016 arbitral award. He said Beijing&rsquo;s offer of talks requires Manila to set aside UNCLOS and the award. The Global Times disputed his claims about a Chinese research vessel. Separately, Reuters reports that Vice President Sara Duterte will testify in her impeachment trial.</p>
+<p><strong>Why it matters for Europe:</strong> UNCLOS and the 2016 award are the legal order the EU says it defends; several EU navies sail in the region.</p>
+<p><strong>Sources:</strong> Global Times (Chinese state media), reposted by @F_CEAFE <a href="https://x.com/i/status/2127003608436858887">https://x.com/i/status/2127003608436858887</a> (https://x.com/i/status/2127022974041538576) ; Jay Tarriela <a href="https://x.com/i/status/2127071483331739792">https://x.com/i/status/2127071483331739792</a> , <a href="https://x.com/i/status/2127073606232690866">https://x.com/i/status/2127073606232690866</a> ; Global Times <a href="https://x.com/i/status/2127060775206564137">https://x.com/i/status/2127060775206564137</a> ; Reuters <a href="https://x.com/i/status/2127075151376154846">https://x.com/i/status/2127075151376154846</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

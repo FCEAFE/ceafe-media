@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Sunday, 29 November 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Sunday, 29 November 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Economy / Economía</li>
+<li><strong>Window covered:</strong> from about 13:10 to about 19:15 on Sunday 29 November, Europe/Madrid: everything new since the 14:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Update: US export controls — Hassett says they will be &ldquo;tightened up&rdquo; if Nvidia&rsquo;s newest chips reached China, while Washington presses Europe over ASML</h2>
+<p>Kevin Hassett, director of the National Economic Council, said US export controls will be &ldquo;tightened up&rdquo; if it is confirmed that some of the most advanced chips have landed in Chinese hands (Bloomberg). Bloomberg also reports that Nvidia&rsquo;s reinstated CEO Jensen Huang now faces members of Congress &ldquo;concerned about Chinese espionage and chip smuggling&rdquo;. China&rsquo;s state-run Global Times wrote that the US &ldquo;is pressing its allies to tighten chip controls on China, but the MATCH Act risks deepening the rift with the Netherlands and Europe. The consequences go beyond ASML.&rdquo; On the same afternoon @F_CEAFE reposted two related posts. One says Trump will break ground on a &ldquo;massive Arizona chip plant expansion projected to generate 21,000 jobs&rdquo; (@RapidResponse47, White House rapid-response account). The other warns that &ldquo;Poland will find itself in the same position with Palantir as UK&rdquo;: &ldquo;you can&rsquo;t independently modify the software, if you want upgrades and future development you&rsquo;ll have to go back&rdquo; to the US supplier (@ramshackle78).</p>
+<p><strong>Context:</strong> France joined the Netherlands against the MATCH Act on 28 Nov (14:30 and 20:30 editions of 28 Nov).</p>
+<p><strong>Why it matters for Europe:</strong> this is the US double standard the editorial line describes. Washington builds chip plants at home and creates US jobs, while asking European firms such as ASML to give up Chinese sales, and it sells software that European states cannot modify on their own. A European answer would need reciprocity and European preference in defence software. One more case showing that only a Union acting as one can answer Washington on equal terms; no single member state has that weight.</p>
+<p><strong>What to watch:</strong> any new US rule or MATCH Act vote; the Dutch and EU response; China&rsquo;s reaction (MOFCOM); Poland&rsquo;s Palantir contracts.</p>
+<p><strong>Sources:</strong> Bloomberg <a href="https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says">https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says</a> (https://x.com/i/status/2127063818404545014), <a href="https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress">https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress</a> (https://x.com/i/status/2127101566490456436) (paywalled, post text used); Global Times (Chinese state media) <a href="https://x.com/i/status/2127060529747574958">https://x.com/i/status/2127060529747574958</a> ; @F_CEAFE reposts <a href="https://x.com/i/status/2127023181445624115">https://x.com/i/status/2127023181445624115</a> , <a href="https://x.com/i/status/2127023326405275669">https://x.com/i/status/2127023326405275669</a></p>
+<h2 id="s2">Update: OPEC+ decides not to decide — capacity review put off to March, new baselines in June 2027</h2>
+<p>At its online meeting, OPEC+ chose to “continue consultations and assess market developments”, citing “uncertainty”. It said a decision on new baseline capacities, which set each member’s quota, will be taken “on 6 June 2027, or earlier, if market conditions may permit”. It added that “some participating countries requested further deliberations”, to be concluded by the end of March 2027 (OPEC statement via Al Arabiya and AFP). Delegates said the group keeps targets for the first quarter of 2027 unchanged, although the statement listed no 2027 quotas (Reuters via Devdiscourse). Iraq rejected its capacity figure: the review puts it below 5 million b/d, while Baghdad says it can produce 5.2 million (AFP, citing Bloomberg). Kazakhstan also wants a higher figure (The National). The seven core members warned that shipping and insurance costs exceed “one third of the commodity value” (The National). Rystad Energy’s Jorge Leon: OPEC+ “will enter 2027 underproducing against its quotas by more than two million barrels per day, yet oversupplying the market by 1.5 million” (AFP).</p>
+<p><strong>Why it matters for Europe:</strong> quotas stay frozen while the IEA expects a surplus, which eases pressure on prices. Freight and insurance at more than a third of the cargo’s value, however, keep Europe’s import bill high. Europe has no say in this market.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>OPEC+ crude output October 2026: 41.23 million b/d, up 2.04 million b/d on September, about 97% of February’s 42.72 million b/d (OPEC MOMR via The National).</li>
+<li>Capacity study by DeGolyer and MacNaughton (US), two years of work (AFP).</li>
+<li>The UAE left OPEC+ “six months ago” over quotas (AFP, quoting Rystad).</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Bloomberg: <a href="https://x.com/i/status/2127073886487347391">https://x.com/i/status/2127073886487347391</a> ; <a href="https://x.com/i/status/2127065083863785544">https://x.com/i/status/2127065083863785544</a></li>
+<li>Washington Post: <a href="https://x.com/i/status/2127092742626902227">https://x.com/i/status/2127092742626902227</a></li>
+<li>Al Arabiya (statement): <a href="https://english.alarabiya.net/business/energy/2026/11/29/opec-puts-off-applying-baseline-production-levels-statement">https://english.alarabiya.net/business/energy/2026/11/29/opec-puts-off-applying-baseline-production-levels-statement</a></li>
+<li>AFP (via Yahoo Finance): <a href="https://finance.yahoo.com/energy/articles/opec-puts-off-contentious-production-162851638.html">https://finance.yahoo.com/energy/articles/opec-puts-off-contentious-production-162851638.html</a></li>
+<li>Reuters (reprint, Devdiscourse): <a href="https://www.devdiscourse.com/article/international/4013634-opec-agrees-to-delay-oil-capacity-assessment">https://www.devdiscourse.com/article/international/4013634-opec-agrees-to-delay-oil-capacity-assessment</a></li>
+<li>The National: <a href="https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/">https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/</a></li>
+</ul>
+<p><strong>Follow-up:</strong> Brent and TTF at Monday’s open; Iraq’s stance; the JMMC review.</p>
+<hr>
+<h2 id="s3">Resource nationalism: Niger penalises China&rsquo;s CNPC and takes back undeveloped Agadem fields</h2>
+<p>Foreign Minister Bakary Yaou Sangaré announced on state television late on Saturday 28 November that a 45-day ultimatum had expired. It was set on 13 October for CNPC Niger Petroleum (CNPC-NP), the refinery operator SORAZ and the pipeline company WAPCO to implement an 18 May 2026 partnership protocol. He listed measures: penalties for failing to repatriate export revenue, withdrawal of all undeveloped Agadem deposits, an end to the State paying maintenance and financing costs of the Niger–Benin export pipeline, immediate reimbursement of sums “unduly borne”, fees for use of the Agadem–SORAZ pipeline, withdrawal of work visas where the law is broken, and legal action over environmental damage. Niamey remains open to talks with a CNODC delegation sent to Niamey (ANP). The government estimates more than XOF 3 trillion (about US$5bn) in export proceeds held outside Niger since exports began in 2024 (bne IntelliNews; Bloomberg). No response from CNPC or Beijing had been identified by 29 November (bne IntelliNews).</p>
+<p><strong>Why it matters for Europe:</strong> a Sahel junta that expelled the French is now turning on its Chinese partner. Its oil is still exported, so this is a dispute over who captures the rent, not a break with China. Europe has lost its position in a region that holds uranium and oil. It is now a spectator to a contest between Beijing, Moscow and the local regimes.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>May 2026 protocol: export pipeline tariff cut from US$27 to US$15 per barrel; Niger took a 45% stake in WAPCO (bne IntelliNews; Bloomberg).</li>
+<li>CNPC holds 60% of SORAZ, the Nigerien State 40% (EITI, via bne IntelliNews).</li>
+<li>Niger–Benin pipeline: about 1,950–2,000 km, commissioned in 2024.</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Bloomberg: <a href="https://x.com/i/status/2127008450727080341">https://x.com/i/status/2127008450727080341</a></li>
+<li>Agence Nigérienne de Presse (French): <a href="https://anp.ne/partenariat-cnpc-np-soraz-wapco-et-etat-du-niger-le-gouvernement-prend-des-mesures-face-au-non-respect-des-engagements-par-la-partie-chinoise/">https://anp.ne/partenariat-cnpc-np-soraz-wapco-et-etat-du-niger-le-gouvernement-prend-des-mesures-face-au-non-respect-des-engagements-par-la-partie-chinoise/</a></li>
+<li>bne IntelliNews: <a href="https://www.intellinews.com/niger-announces-penalties-against-chinese-oil-partners-withdraws-undeveloped-agadem-deposits-489313/">https://www.intellinews.com/niger-announces-penalties-against-chinese-oil-partners-withdraws-undeveloped-agadem-deposits-489313/</a></li>
+<li>Le Figaro/AFP (French): <a href="https://www.lefigaro.fr/international/le-niger-sanctionne-trois-societes-petrolieres-chinoises-20261129">https://www.lefigaro.fr/international/le-niger-sanctionne-trois-societes-petrolieres-chinoises-20261129</a></li>
+</ul>
+<p><strong>Follow-up:</strong> CNPC or Chinese MFA response; whether crude exports through Benin continue.</p>
+<hr>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

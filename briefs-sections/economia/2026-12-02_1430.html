@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Wednesday, 2 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Wednesday, 2 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Economy / Economía</li>
+<li><strong>Window covered:</strong> from about 07:00 to about 13:00 on Wednesday 2 December, Europe/Madrid: everything new since the 08:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">France’s TotalEnergies buys the assets of insolvent German solar leader Enerparc</h2>
+<p>TotalEnergies said on 2 December that it had signed an agreement with the insolvency administrator to buy the assets of Enerparc AG of Hamburg, which it calls Germany’s No. 1 solar company. The deal gives TotalEnergies 2 GW of operating solar plants paid under Germany’s EEG support scheme and a 5 GW pipeline of mid- and late-stage projects at once. It also takes over Enerparc’s aggregation and trading business, which will be merged into its German unit Quadra Energy. TotalEnergies has an exclusive right to buy the remaining assets, including another 3 GW in operation or under construction, once it has worked with lenders and contractors on their profitability. The price was not disclosed. Completion needs merger-control approval.</p>
+<p>Enerparc filed for insolvency at the Hamburg court in early September after failing to finance solar-plus-storage projects, pv magazine reports. The administrator ran an international process with more than ten binding offers. About 600 jobs are at stake; how many are kept will be negotiated with the works council.</p>
+<p>Here a European group, not a US fund, picked up a strategic energy asset in distress, so the plants, the pipeline and the trading know-how stay in European hands. Contrast this with recent cases in the tracker, such as Accenture–IAV and Tesla–EMAG. CEAFE considers it positive, because the company stays European.</p>
+<p><strong>Why it matters for Europe:</strong> Germany’s solar build-out relies on developers that borrowed before securing buyers for their power, and falling auction prices are now pushing them under (Handelsblatt). Who buys these portfolios decides who controls a growing share of Europe’s generation and grid-balancing capacity.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Buyer: TotalEnergies SE, Paris, France. Target: assets of Enerparc AG, Hamburg, Germany. Seller: insolvency administrator Stefan Denkhaus. Amount: not disclosed (TotalEnergies; pv magazine).</li>
+<li>Now: 2 GW operating (EEG) + 5 GW pipeline + aggregation and trading business; option: further 3 GW operating or under construction (TotalEnergies, 2 Dec 2026).</li>
+<li>TotalEnergies’ existing German power business: 7 GW solar and onshore wind (VSB, acquired 2025), 7 GW battery storage (Kyon Energy, 2024), Quadra Energy (2023), and a 5 GW offshore wind cluster with RWE (TotalEnergies).</li>
+<li>Enerparc had announced a €1bn financing package months before its insolvency for projects in Germany, France and Spain (Handelsblatt).</li>
+</ul>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>Bloomberg post: <a href="https://x.com/i/status/2128052838190239957">https://x.com/i/status/2128052838190239957</a></li>
+<li>TotalEnergies release, 2 Dec 2026: <a href="https://totalenergies.com/newsroom/allemagne-totalenergies-renforce-son-business-electricite-avec-lacquisition-des-actifs-solaires-denerparc-533582/?lang=eng">https://totalenergies.com/newsroom/allemagne-totalenergies-renforce-son-business-electricite-avec-lacquisition-des-actifs-solaires-denerparc-533582/?lang=eng</a></li>
+<li>pv magazine, 2 Dec 2026: <a href="https://www.pv-magazine.com/2026/12/02/totalenergies-acquires-enerparc/">https://www.pv-magazine.com/2026/12/02/totalenergies-acquires-enerparc/</a></li>
+<li>Reuters via AOL, 2 Dec 2026: <a href="https://www.aol.com/articles/totalenergies-buys-enerparcs-solar-assets-083914000.html">https://www.aol.com/articles/totalenergies-buys-enerparcs-solar-assets-083914000.html</a></li>
+<li>Handelsblatt, 2 Dec 2026: <a href="https://www.handelsblatt.com/unternehmen/energie/energie-total-energies-kauft-insolventen-solarparkbetreiber-enerparc/100274399.html">https://www.handelsblatt.com/unternehmen/energie/energie-total-energies-kauft-insolventen-solarparkbetreiber-enerparc/100274399.html</a> (partly paywalled)</li>
+</ul>
+<p><strong>What to watch:</strong> Bundeskartellamt/EU merger clearance; whether TotalEnergies exercises the 3 GW option; jobs kept. The buyer is not US, so no ALERT and no entry in the US takeovers file.</p>
+<h2 id="s2">The UK sanctions the makers of Rassvet, Russia’s answer to Starlink, ahead of the EU</h2>
+<p>At the NATO foreign ministers’ meeting in Brussels on 2 December, Foreign Secretary Ed Miliband announced 17 new Russia designations (16 entities and one person). Five of the entities develop Rassvet, a satellite system meant to improve Russian military communications, long-range strikes and drone operations. The UK says it is the first NATO country to sanction Rassvet’s lead developer and operator. The Kyiv Independent names Rassvet itself and its parent, Bureau 1440. The package also covers eight suppliers of goods on the G7 Common High Priority list, two Russian ICT companies, an alleged GRU officer, Maksim Filchenkov, accused of buying technology in Tokyo while posing as an Aeroflot employee, and Maison du Commerce du Togo, operator of the AMANI AI payment service linked to the Kremlin-backed A7 network.</p>
+<p><strong>Background (CEAFE archive):</strong> in March 2026 @F_CEAFE reposted Russia&rsquo;s announcement of the first 16 mass-produced Rassvet satellites (https://x.com/i/status/2036389777088409758); on 1 November it reposted that Russia had lost a second satellite of the planned network (https://x.com/i/status/2116833027158319299).</p>
+<p><strong>Why it matters for Europe:</strong> Rassvet would make Russian drones harder to jam and give them in-flight course corrections, in a war fought on Europe’s border. Once again London moves first and alone, while the EU’s 27 members, with far more economic weight, have not listed the same targets. Sanctions work when Europeans act together, and the delay leaves gaps that procurement networks use.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>17 additions to the UK Russia sanctions list on 2 Dec 2026: asset freezes, trust-services and director-disqualification sanctions; the Togo entity also faces internet-services and correspondent-banking sanctions (UK Sanctions Notice).</li>
+<li>Named entities include JSC Uralredmet, JSC Geofizika Cosmos (ICT) and Bureau 1440 LLC (Sanctions Notice; Kyiv Independent).</li>
+<li>UK estimate: international sanctions have deprived Russia of nearly $500bn (since February 2022); some dual-use goods cost Russia up to six times the world price; component costs for its defence sector are up 30% over three years (FCDO).</li>
+<li>No matching EU or US listing found today; the UK’s “first NATO country” claim implies none so far.</li>
+</ul>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>Reuters post: <a href="https://x.com/i/status/2128045273783976435">https://x.com/i/status/2128045273783976435</a></li>
+<li>GOV.UK (FCDO), 2 Dec 2026: <a href="https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions">https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions</a></li>
+<li>UK Sanctions Notice, Russia, 2 Dec 2026: <a href="https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf">https://assets.publishing.service.gov.uk/media/6b0fadd6839d4e6143e04111/Sanctions_Notice__Russia__2_December_2026.pdf</a></li>
+<li>Kyiv Independent: <a href="https://kyivindependent.com/new-uk-sanctions-follow-russia-into-outer-space-in-bid-to-thwart-moscows-answer-to-starlink/">https://kyivindependent.com/new-uk-sanctions-follow-russia-into-outer-space-in-bid-to-thwart-moscows-answer-to-starlink/</a></li>
+<li>BBC: <a href="https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o">https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o</a> (not fetched in full)</li>
+</ul>
+<p><strong>What to watch:</strong> EU alignment in its next Russia package; Moscow’s response; Rassvet launch schedule (Industria de Defensa).</p>
+<h2 id="s3">EU gas storage falls at the fastest pace in ten years as Yamal LNG imports peak before the ban</h2>
+<p>Bloomberg, using Gas Infrastructure Europe data, reports that EU gas storage had fallen 10.5 percentage points from its pre-winter peak by early December, the biggest drop for the time of year since 2016. Storage stands at about 64% full against a five-year seasonal average of 83%; Germany, with the largest capacity, is at about 51% and the Netherlands at 54.8% (NU.nl; RD). Cold weather and low wind in November raised gas burn for heating and power, after the war in the Middle East disrupted summer refilling. A Wood Mackenzie analyst told Bloomberg that stocks are very low for the time of year (Dutch reprints). Net withdrawals in November were 114.8 TWh, the highest since at least 2015, from a peak fill of 74.96% at the end of October (oEnergetice, based on GIE data).</p>
+<p>At the same time the EU is importing more Russian Arctic LNG than ever before the ban on long-term contracts from 1 January 2027. Euronews, citing Urgewald’s analysis of Kpler data, puts EU spending on Yamal LNG at €10.3bn in January–November 2026, about €3bn more than in all of 2025. EU terminals were expected to receive 18 cargoes (1.30 Mt, about €1.56bn) in November, up from 10 in October. France took 43% of the volume in January–November and 10 of the 18 November cargoes.</p>
+<p><strong>Why it matters for Europe:</strong> Europe is entering the coldest months with the lowest storage in a decade and is about to cut off a supplier that still provides a large share of its LNG. The gap will be filled mainly with US LNG bought at market prices, which adds to Europe’s energy dependence on Washington just as it uses tariffs and export controls as levers.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>EU storage: −10.5 points from the pre-winter peak by early Dec 2026; ~64% full vs 83% five-year average (Bloomberg via NU.nl/RD/RTL).</li>
+<li>Dutch TTF gas price around €83/MWh on Wednesday afternoon, 2 Dec 2026 (NU.nl).</li>
+<li>Yamal LNG: EU ports took 80% of Yamal deliveries by volume in January–November 2026; Novatek has signed ~0.5 Mt/yr for southern Vietnam from 2027 and plans deliveries to Turkey from January (Euronews/Urgewald).</li>
+<li>Vitol says LNG buyers face a lasting supply-risk premium while the Middle East war disrupts flows (Bloomberg post, 2 Dec).</li>
+</ul>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>Bloomberg posts: <a href="https://x.com/i/status/2128032708802511019">https://x.com/i/status/2128032708802511019</a> ; <a href="https://x.com/i/status/2128010062211711344">https://x.com/i/status/2128010062211711344</a> ; Euronews post: <a href="https://x.com/i/status/2128008171822133755">https://x.com/i/status/2128008171822133755</a></li>
+<li>Euronews, 2 Dec 2026: <a href="https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms">https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms</a></li>
+<li>NU.nl, 2 Dec 2026: <a href="https://www.nu.nl/economie/6418517/europese-gasvoorraden-slinken-snelst-in-tien-jaar-kwetsbaar-voor-winter.html">https://www.nu.nl/economie/6418517/europese-gasvoorraden-slinken-snelst-in-tien-jaar-kwetsbaar-voor-winter.html</a></li>
+<li>RD (ANP), 2 Dec 2026: <a href="https://www.rd.nl/a/europese-gasvoorraden-slinken-in-snelste-tempo-in-tien-jaar">https://www.rd.nl/a/europese-gasvoorraden-slinken-in-snelste-tempo-in-tien-jaar</a></li>
+<li>oEnergetice, 2 Dec 2026: <a href="https://oenergetice.cz/en/natural-gas/europe-is-draining-its-gas-storage-fastest-since-at-least-2015">https://oenergetice.cz/en/natural-gas/europe-is-draining-its-gas-storage-fastest-since-at-least-2015</a></li>
+<li>Bloomberg original (paywalled): <a href="https://www.bloomberg.com/news/articles/2026-12-02/europe-s-gas-buffers-are-plunging-at-fastest-pace-in-a-decade">https://www.bloomberg.com/news/articles/2026-12-02/europe-s-gas-buffers-are-plunging-at-fastest-pace-in-a-decade</a></li>
+</ul>
+<p><strong>What to watch:</strong> GIE/AGSI weekly levels; TTF price; how France replaces Yamal cargoes after 1 January; Commission storage-target flexibility.</p>
+<h2 id="s4">Update: the US Justice Department subpoenas Nvidia as a witness in the Megaspeed and Super Micro chip-diversion probes</h2>
+<p>The morning brief noted Bloomberg’s report of subpoenas. NBC News and Reuters now add detail. The Justice Department served Nvidia with subpoenas in the last two to three weeks in criminal export-control probes. Nvidia is treated as a witness, not a target. Prosecutors want information on the alleged diversion of Super Micro Computer products and on Megaspeed, the Singapore-based Nvidia cloud partner that Reuters says recorded $13.3bn in contracts for Nvidia AI hardware subject to US controls on China. Megaspeed says it has never been a Super Micro customer. Commerce added Megaspeed to the Entity List last week (The Hill). Senator John Kennedy said “around 50 percent of the compute in China is using Nvidia chips” and he wants to know how that happened (The Hill).</p>
+<p>China’s reaction came through the Global Times. Its comment on the Huang hearing calls it proof of “Washington’s cold war drive to slam the door on China’s access to advanced chips”. MFA spokesperson Mao Ning did not address chips at the 2 December briefing.</p>
+<p><strong>Why it matters for Europe:</strong> Washington is enforcing its chip controls worldwide through criminal cases against third-country intermediaries. European data-centre and cloud firms that rent US chips face the same reach and should expect similar demands.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Subpoenas served over the past two to three weeks; Nvidia: “We cooperate with all government requests for information” (NBC News; Reuters via Investing.com).</li>
+<li>Commerce opened its Megaspeed inquiry in 2024, requested Nvidia records in May 2025 and ran an on-site end-use check in Singapore in June 2025; the DOJ then took the criminal lead (DOJ–Commerce joint statement, 17 Nov 2026).</li>
+<li>Senate Banking: Lutnick is to appear at a rescheduled hearing, date not set; Under Secretary Kessler asked to testify on 10 Dec (CNBC; already in the 08:30 brief).</li>
+</ul>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>Reuters Tech post: <a href="https://x.com/i/status/2128013042172530742">https://x.com/i/status/2128013042172530742</a> ; Washington Post post: <a href="https://x.com/i/status/2128081796235468839">https://x.com/i/status/2128081796235468839</a> ; Global Times post: <a href="https://x.com/i/status/2128064131123327203">https://x.com/i/status/2128064131123327203</a></li>
+<li>NBC News, 1 Dec 2026 (US time): <a href="https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280">https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280</a></li>
+<li>Reuters via Investing.com, updated 2 Dec 2026: <a href="https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-source-says-5060216">https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-source-says-5060216</a></li>
+<li>The Hill: <a href="https://thehill.com/homenews/administration/6252218-lutnick-refuses-ai-testimony-kennedy/">https://thehill.com/homenews/administration/6252218-lutnick-refuses-ai-testimony-kennedy/</a> ; <a href="https://thehill.com/homenews/senate/6253104-lutnick-reverses-decision-to-pull-out-of-senate-hearing/">https://thehill.com/homenews/senate/6253104-lutnick-reverses-decision-to-pull-out-of-senate-hearing/</a></li>
+<li>DOJ–Commerce statement, 17 Nov 2026: <a href="https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation">https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation</a></li>
+<li>MFA briefing, 2 Dec 2026: <a href="https://www.mfa.gov.cn/eng/xw/fyrbt/202612/t20261202_12071859.html">https://www.mfa.gov.cn/eng/xw/fyrbt/202612/t20261202_12071859.html</a></li>
+</ul>
+<p><strong>What to watch:</strong> any indictment; Senate Banking hearing on 10 Dec; MOFCOM/MFA response if Chinese firms are named.</p>
+<h2 id="s5">Update: ASML sells only 12.5% in the US, yet Washington claims a say over the rest</h2>
+<p>At 08:12 Madrid @F_CEAFE reposted a post by Claire Martel on US pressure on ASML. Her figures match ASML’s own SEC filing. ASML’s 2025 Form 20-F gives US net sales of €4.089bn out of €32.667bn, or 12.5%. Close to 90% of its sales are therefore outside the US. Martel explains the lever: the EUV light source, the heart of the machine, is made in San Diego by Cymer, ASML’s US subsidiary. As long as a US-made part is in the machine, US rules can reach the whole export.</p>
+<p>The Dutch firm is Europe’s main technology champion, and US-origin parts let Washington decide its sales to third countries. Europe needs its own capacity in the critical subsystems, not just final assembly.</p>
+<p><strong>Why it matters for Europe:</strong> This is the same mechanism as the LEAP-1C engine case in the 08:30 edition. A US-controlled core inside a European product gives Washington a veto over European exports.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>ASML 2025: total net sales €32.667bn; US €4.089bn = 12.5% (ASML Form 20-F, segment note).</li>
+<li>Cymer (San Diego) has been an ASML subsidiary since 2013 and makes the EUV light sources.</li>
+<li>Thread: US bill to tighten ASML export controls (30 Nov–1 Dec briefs).</li>
+</ul>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>@F_CEAFE repost: <a href="https://x.com/i/status/2128024459764232667">https://x.com/i/status/2128024459764232667</a> → original <a href="https://x.com/i/status/2127684518802833858">https://x.com/i/status/2127684518802833858</a></li>
+<li>ASML Form 20-F 2025, geographic segment note (SEC): <a href="https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R71.htm">https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R71.htm</a></li>
+</ul>
+<h2 id="s6">Japan passes a law to pay for crude imports that avoid the Strait of Hormuz</h2>
+<p>Japan’s Diet enacted a law on 2 December creating subsidies, from 2027, for oil wholesalers and trading houses that buy crude via routes avoiding the Strait of Hormuz. JOGMEC will run the scheme, funded by levies on oil companies, and it can cover pipeline fees and extra shipping costs (Kyodo; Nikkei; Ship &amp; Bunker). The same morning Iran’s IRGC said tankers had hit mines in the strait (Al Jazeera).</p>
+<p><strong>Why it matters for Europe:</strong> Japan, as dependent on imported energy as Europe, is turning supply security into law and public money. The EU has no equivalent tool for its own gas and crude routes.</p>
+<p><strong>Sources:</strong></p>
+<ul>
+<li>Japan Times post: <a href="https://x.com/i/status/2128036837713199142">https://x.com/i/status/2128036837713199142</a> ; Al Jazeera post: <a href="https://x.com/i/status/2128061898553958741">https://x.com/i/status/2128061898553958741</a></li>
+<li>Kyodo: <a href="https://english.kyodonews.net/articles/-/93249">https://english.kyodonews.net/articles/-/93249</a></li>
+<li>Japan Times, 2 Dec 2026: <a href="https://www.japantimes.co.jp/news/2026/12/02/japan/crude-oil-diversification-law/">https://www.japantimes.co.jp/news/2026/12/02/japan/crude-oil-diversification-law/</a> (not fetched in full)</li>
+<li>Ship &amp; Bunker: <a href="https://shipandbunker.com/news/apac/171267-japan-passes-law-to-provide-financial-support-for-crude-imports-outside-strait-of-hormuz">https://shipandbunker.com/news/apac/171267-japan-passes-law-to-provide-financial-support-for-crude-imports-outside-strait-of-hormuz</a></li>
+</ul>
+<h2 id="s7">Briefly noted</h2>
+<ul>
+<li><strong>Mining M&amp;A (non-European):</strong> South Africa’s Gold Fields raised the cash part of its bid for Australia’s Northern Star from A$7.25 to A$9.75 per share (plus 0.3125 Gold Fields shares), A$3.6bn more in cash (JSE SENS, 2 Dec); Bloomberg says Northern Star may reject it. <a href="https://x.com/i/status/2128040259241840874">https://x.com/i/status/2128040259241840874</a> ; <a href="https://senspdf.jse.co.za/documents/SENS_20261202_S607736.pdf">https://senspdf.jse.co.za/documents/SENS_20261202_S607736.pdf</a></li>
+<li><strong>China–EU trade:</strong> on 2 December MOFCOM reposted on X its 26 November answers (already covered on 26 Nov): it opposes the USTR Section 301 “excess capacity” tariff proposal against 14 economies; says the EU hybrid-vehicle safeguard (about 192,000 units in 200 days) should respect earlier consultations; welcomes the EU’s delisting of Yusha Group and is reviewing EU firms’ requests to leave China’s Export Control Restricted Namelist. <a href="https://x.com/i/status/2128045306512359580">https://x.com/i/status/2128045306512359580</a> ; <a href="https://x.com/i/status/2128045344265007468">https://x.com/i/status/2128045344265007468</a> ; <a href="https://x.com/i/status/2128044891884441781">https://x.com/i/status/2128044891884441781</a></li>
+<li><strong>China MFA, 2 Dec:</strong> Premier Li Qiang’s “1+10” dialogue with heads of international economic organisations (China as “super buyer” and “super seller”); Luxembourg’s Xavier Bettel to visit 3–7 Dec. <a href="https://www.mfa.gov.cn/eng/xw/fyrbt/202612/t20261202_12071859.html">https://www.mfa.gov.cn/eng/xw/fyrbt/202612/t20261202_12071859.html</a></li>
+<li><strong>Russia:</strong> Putin says GDP grew 0.8% in January–September 2026 (Xinhua). <a href="https://x.com/i/status/2128034081896337452">https://x.com/i/status/2128034081896337452</a></li>
+<li><strong>Inflation:</strong> Swiss inflation slowed in November for the first time in four months (Bloomberg). <a href="https://x.com/i/status/2128051599830335907">https://x.com/i/status/2128051599830335907</a></li>
+<li><strong>Space:</strong> Thales Alenia Space and Cisco (US) to design a European orbital data-centre network for the early 2030s (SpaceNews). <a href="https://x.com/i/status/2128083453883122057">https://x.com/i/status/2128083453883122057</a></li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>
