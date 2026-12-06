@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Monday, 30 November 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Monday, 30 November 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Economy / Economía</li>
+<li><strong>Window covered:</strong> from about 19:15 on Sunday 29 November to about 07:00 on Monday 30 November, Europe/Madrid: everything new since the 20:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">US export controls — Gigabyte traces the Blackwell rack found in Shanghai to a Malaysian customer</h2>
+<p>Taiwan’s Gigabyte Technology said at a press conference on Monday morning (Taipei time) that the serial numbers of the GB300 server rack reported by Bloomberg at a Shanghai data centre linked to Alice Huang match a sample unit it shipped to a Malaysian customer in late 2025. Spokesman Vincent Liu said the shipment had the required export licence, that the customer had signed a written commitment not to re-export, and that the company “does not know” how the machine reached Shanghai. Gigabyte will halt shipments to the customer, which it did not name, if a breach is confirmed (CNA/Reuters; EFE). It declined to say whether Megaspeed, the Singapore firm blacklisted by BIS last week, is a customer. It said it has had no request from the US Commerce Department or Taiwanese prosecutors (TrendForce; CNA/Reuters). Gigabyte shares fell nearly 6% on Monday morning while the Taiwan benchmark rose 2.5% (CNA/Reuters).</p>
+<p><strong>Why it matters for Europe:</strong> the leak runs through Southeast Asia, the hub that BIS is now targeting. The answer from Washington, announced on Sunday by Kevin Hassett, is to tighten controls further. Every new layer of “know-your-customer” rules falls on the whole supply chain, including European integrators and cloud operators. They must comply with rules that Washington writes and enforces alone.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>GB300 NVL72 rack: 72 Blackwell Ultra GPUs and 36 Grace CPUs; identified by Bloomberg through a public warranty database (TrendForce, citing Bloomberg).</li>
+<li>Shanghai Shuoyao reportedly pledged the rack as collateral for a RMB 96 million (about US$14 million) loan from Shanghai Innovation Bank (TrendForce, citing Bloomberg).</li>
+<li>Reuters last week: Chinese central-bank records list up to US$270 million in AI computing equipment pledged by companies linked to Alice Huang (CNA/Reuters).</li>
+<li>The Malaysian customer is a recent one and accounts for less than 10% of Gigabyte’s revenue; Southeast Asia is about 20% of its shipments on average (EFE; TrendForce).</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Reuters Tech (R&amp;D list): <a href="https://x.com/i/status/2127251786838712382">https://x.com/i/status/2127251786838712382</a> ; Reuters: <a href="https://x.com/i/status/2127253809072054712">https://x.com/i/status/2127253809072054712</a></li>
+<li>CNA (Reuters): <a href="https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546">https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546</a></li>
+<li>TrendForce: <a href="https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen/">https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen/</a></li>
+<li>Infobae (EFE, Spanish): <a href="https://www.infobae.com/america/agencias/2026/11/30/la-taiwanesa-gigabyte-dice-que-envio-a-malasia-un-servidor-de-nvidia-que-estaria-en-china/">https://www.infobae.com/america/agencias/2026/11/30/la-taiwanesa-gigabyte-dice-que-envio-a-malasia-un-servidor-de-nvidia-que-estaria-en-china/</a></li>
+<li>DIGITIMES (paywalled, headline only): <a href="https://www.digitimes.com/news/a20261130PD223/gigabyte-nvidia-shanghai-data-center.html">https://www.digitimes.com/news/a20261130PD223/gigabyte-nvidia-shanghai-data-center.html</a></li>
+<li>Hassett follow-ups: Washington Post <a href="https://x.com/i/status/2127164455024755040">https://x.com/i/status/2127164455024755040</a> ; Japan Times <a href="https://x.com/i/status/2127210609909301293">https://x.com/i/status/2127210609909301293</a></li>
+</ul>
+<p><strong>Follow-up:</strong> the customer’s identity; any BIS inquiry or Entity List addition in Malaysia; Nvidia GTC in Washington from Tuesday; any MOFCOM or MFA comment.</p>
+<hr>
+<h2 id="s2">Extraterritorial sanctions — ICC member states meet in The Hague to blunt US sanctions on the court’s suppliers</h2>
+<p>The 125 states parties of the International Criminal Court open their annual Assembly today (30 November to 7 December) in The Hague. It was moved from New York because of US sanctions and visa restrictions (HRW). The main issue is how to delay or mitigate the US sanctions announced last month. They punish companies and individuals that provide services to the court, and a general licence for winding down contracts expires on 7 April 2027 (Reuters via The Straits Times; HRW). Member states are expected to agree who will lead any talks with Washington. Diplomats told Reuters there are no concrete plans to amend the Rome Statute, but one idea floated would exempt military personnel on international missions, including US troops. The Netherlands, as host, wants to use the April deadline to find a diplomatic solution, backed by Australia, Canada, Denmark, Germany, France, Italy, Japan and the UK (swissinfo).</p>
+<p><strong>Why it matters for Europe:</strong> this is extraterritorial pressure on an institution based in an EU member state, most of whose members are European states. The pressure works through European companies’ dependence on US banks, the dollar and US software. The court has already had to move its IT systems from Microsoft to a European provider and change its insurance (HRW). The case shows how far Europe’s digital and financial dependence on the US limits its sovereignty.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>US general licences: three without expiry (IT services, pensions, detention); one six-month wind-down licence to 7 April 2027 (HRW).</li>
+<li>The ICC has avoided transactions with a “US nexus” and paid staff in advance (HRW).</li>
+<li>The US is not an ICC member; Trump has called the ICC a “rogue institution” (Reuters).</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Reuters: <a href="https://x.com/i/status/2127255070974636392">https://x.com/i/status/2127255070974636392</a> ; Japan Times: <a href="https://x.com/i/status/2127250660584296734">https://x.com/i/status/2127250660584296734</a></li>
+<li>The Straits Times (Reuters): <a href="https://www.straitstimes.com/asia/international-criminal-court-meets-under-cloud-of-us-sanctions">https://www.straitstimes.com/asia/international-criminal-court-meets-under-cloud-of-us-sanctions</a></li>
+<li>swissinfo: <a href="https://www.swissinfo.ch/eng/swiss-politics/international-criminal-court-fights-for-its-survival/92458084">https://www.swissinfo.ch/eng/swiss-politics/international-criminal-court-fights-for-its-survival/92458084</a></li>
+<li>Human Rights Watch briefing note (23 Nov): <a href="https://www.hrw.org/news/2026/11/23/human-rights-watch-briefing-note-for-the-twenty-fifth-session-of-the-international">https://www.hrw.org/news/2026/11/23/human-rights-watch-briefing-note-for-the-twenty-fifth-session-of-the-international</a></li>
+<li>AP: <a href="https://apnews.com/article/icc-trump-sanctions-world-court-duterte-7a064d2a7f458974bceaf5dbd83f6063">https://apnews.com/article/icc-trump-sanctions-world-court-duterte-7a064d2a7f458974bceaf5dbd83f6063</a></li>
+</ul>
+<p><strong>Follow-up:</strong> who leads the talks; whether the EU discusses activating its Blocking Statute (no official step found).</p>
+<hr>
+<h2 id="s3">Update: Tariffs — EU trade ministers meet USTR Greer today over the Section 301 “overcapacity” tariff</h2>
+<p>The Foreign Affairs Council (Trade) meets in Brussels from 10:00, chaired by Ireland’s Helen McEntee. USTR Jamieson Greer joins by videoconference in the afternoon (Council of the EU; Irish DFAT). Before the session, ministers have breakfast with OECD Secretary-General Mathias Cormann on “overconcentration and structural excess capacity”. The Council will also discuss economic security and trade diversification ahead of a Commission package (Council of the EU). On 25 November USTR named the EU among 14 partners causing overcapacity and proposed a 15% tariff. The Commission “strongly” rejected the premise, saying Europe is “among those most exposed to overcapacity” (Politico Europe). Ministers are also expected to raise US duties of up to 50% on EU products containing steel (Politico Europe).</p>
+<p><strong>Background (CEAFE archive):</strong> @F_CEAFE has followed Section 301 since USTR&rsquo;s China tariffs in November 2022 (https://x.com/i/status/1597310616922124288); ten of its 14 posts on the tool date from 2026, as Washington extended it from China to its allies.</p>
+<p><em>CEAFE: What these figures reveal is an asymmetry of power, not a difference in talent or political will.</em></p>
+<p><strong>Why it matters for Europe:</strong> Washington uses a new legal basis to rebuild the tariff wall that its Supreme Court struck down. It puts the EU on the same list as China, while the EU has stuck to the 15% ceiling agreed in July 2025. The EU is negotiating a deal it has already conceded.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Proposed tariff on the EU: 15%, possibly up to 20% if consultations are judged inadequate (ILKHA, citing USTR); not in force; hearings from 25 January 2027 (ILKHA).</li>
+<li>A 10% US tariff on the EU over forced-labour import rules has applied since the 2025 “reciprocal” tariffs were struck down; the higher rate, not both, would apply (Politico Europe).</li>
+<li>Earliest entry into force: January 2027 (senior US official, via Politico Europe).</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Council of the EU, FAC (Trade) 30 Nov 2026: <a href="https://www.consilium.europa.eu/en/meetings/fac/2026/11/30/">https://www.consilium.europa.eu/en/meetings/fac/2026/11/30/</a></li>
+<li>Irish DFAT press release: <a href="https://www.gov.ie/en/department-of-foreign-affairs/press-releases/minister-mcentee-chairs-final-meeting-of-eu-trade-ministers-under-irelands-eu-presidency/">https://www.gov.ie/en/department-of-foreign-affairs/press-releases/minister-mcentee-chairs-final-meeting-of-eu-trade-ministers-under-irelands-eu-presidency/</a></li>
+<li>Politico Europe (25 Nov): <a href="https://www.politico.eu/article/eu-rejects-donald-trump-case-for-new-tariffs/">https://www.politico.eu/article/eu-rejects-donald-trump-case-for-new-tariffs/</a></li>
+<li>ILKHA: <a href="https://www.ilkha.com/english/economy/eu-rejects-new-us-tariff-proposals-urges-washington-to-honour-15-yuzde-trade-deal-578280">https://www.ilkha.com/english/economy/eu-rejects-new-us-tariff-proposals-urges-washington-to-honour-15-yuzde-trade-deal-578280</a></li>
+</ul>
+<p><strong>Follow-up:</strong> conclusions and Šefčovič press conference this afternoon; any US move on steel derivatives before year-end.</p>
+<hr>
+<h2 id="s4">Oil — Brent heads for a 20% monthly fall as Gulf exports continue despite attacks in Hormuz</h2>
+<p>Brent was at $94.94 a barrel and WTI at $82.96 at 01:29 GMT (02:29 Madrid) on Monday. Both are heading for a drop of about 20% in November, their first monthly decline since June, after peaks above $110 in October (CNBC/Reuters). Gulf producers kept exporting about 15 million b/d in September and October, the most since February, before the Iran war (Kpler, via CNBC). Iran’s IRGC claimed that a third tanker exploded off Ghanam Island in the Strait of Hormuz on Sunday afternoon after hitting a naval mine (Al Jazeera). Houthi forces said they attacked Saudi Arabia’s Jeddah port and two gas facilities in the Eastern Province (CNBC/Reuters). Separately, Bloomberg reports that China’s LNG imports are set to fall year on year in November because of costly spot cargoes and high inventories.</p>
+<p><strong>Why it matters for Europe:</strong> lower crude prices bring some relief for Europe’s import bill, but the risk is still on the shipping lanes. Europe has no naval or diplomatic weight in the Strait and depends on what Washington, Tehran and Riyadh decide.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>February Brent contract: $90.46 (January contract expires today) (CNBC/Reuters).</li>
+<li>UKMTO: Hormuz transits rose in the past week; incidents rose from four to seven (CNBC/Reuters).</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Reuters: <a href="https://x.com/i/status/2127271445466055071">https://x.com/i/status/2127271445466055071</a> ; Al Jazeera: <a href="https://x.com/i/status/2127244822948040754">https://x.com/i/status/2127244822948040754</a> ; <a href="https://x.com/i/status/2127137939704680812">https://x.com/i/status/2127137939704680812</a></li>
+<li>CNBC (Reuters): <a href="https://www.cnbc.com/2026/11/30/oil-middle-east-exports-wti-brent-hormuz.html">https://www.cnbc.com/2026/11/30/oil-middle-east-exports-wti-brent-hormuz.html</a></li>
+<li>Bloomberg (China LNG): <a href="https://x.com/i/status/2127266434266919113">https://x.com/i/status/2127266434266919113</a></li>
+</ul>
+<p><strong>Follow-up:</strong> Brent at the European open; insurance and freight rates; Saudi response to the Houthi attacks.</p>
+<hr>
+<h2 id="s5">Trade disputes — India rejects Volkswagen’s defence in a record US$1.2bn customs case; Mumbai court rules today</h2>
+<p>In a non-public filing seen by Reuters on Sunday, India’s tax authority called “misleading” Volkswagen’s claim that rivals such as Mercedes-Benz, BMW and Kia import parts the same way. It cited Mercedes and Hyundai as following the rules. Authorities accuse Volkswagen of declaring Audi, Skoda and VW car kits as separate parts over 12 years, paying 5–15% duty instead of the 30–35% due on kits. The Bombay High Court is due to rule on Monday on whether a 12-year review is lawful (Reuters via Mint). Volkswagen denies the charges and calls the case a matter of “life and death” for its Indian business, where it has about 2% of the market (Reuters).</p>
+<p><strong>Why it matters for Europe:</strong> the largest import-tax demand in India’s history hits a European champion. Europe’s car industry is squeezed at once by Chinese competition, US tariffs and now Indian customs authorities.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Demand: about US$1.2 billion in back duties (Reuters).</li>
+<li>Case opened by Indian authorities in 2024 (Reuters).</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Reuters: <a href="https://x.com/i/status/2127231170127581318">https://x.com/i/status/2127231170127581318</a></li>
+<li>Mint (Reuters): <a href="https://www.livemint.com/companies/india-says-vws-claim-rivals-import-car-parts-the-same-way-is-misleading-11795936865271.html">https://www.livemint.com/companies/india-says-vws-claim-rivals-import-car-parts-the-same-way-is-misleading-11795936865271.html</a></li>
+<li>Autocar Professional: <a href="https://www.autocarpro.in/news/volkswagens-$12-bn-customs-dispute-bombay-high-court-expected-to-rule-on-12-year-import-scrutiny-136229">https://www.autocarpro.in/news/volkswagens-$12-bn-customs-dispute-bombay-high-court-expected-to-rule-on-12-year-import-scrutiny-136229</a></li>
+</ul>
+<p><strong>Follow-up:</strong> the Bombay High Court ruling today.</p>
+<hr>
+<h2 id="s6">Spain — markets weigh a PP–Vox government after Sunday’s general election</h2>
+<p>The conservative PP won the most seats and, with the far-right Vox, defeated Pedro Sánchez’s PSOE (AP; @F_CEAFE shared a live-results link overnight). Analysts quoted by Cinco Días see the three sectors with most at stake as banks (the PP promised to scrap the extraordinary bank tax), utilities (end of the nuclear-closure timetable) and property (looser planning rules). The Ibex starts the week close to record levels above 20,000 points, and many investors say the outcome was already priced in. Wellington Management notes that banks and utilities make up more than 70% of the MSCI Spain index (Cinco Días). Final seat counts should be checked against the Interior Ministry’s results before publication.</p>
+<p><strong>Why it matters for Europe:</strong> a change of government in the euro area’s fourth-largest economy affects energy policy (nuclear) and bank taxation. Political outcome and coalition details belong to the other sections.</p>
+<p><strong>Sources</strong></p>
+<ul>
+<li>@F_CEAFE post: <a href="https://x.com/i/status/2127204045798728099">https://x.com/i/status/2127204045798728099</a></li>
+<li>AP: <a href="https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c">https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c</a> (could not be fetched; headline from search)</li>
+<li>Cinco Días (Spanish): <a href="https://cincodias.elpais.com/mercados-financieros/2026-11-30/estos-son-los-valores-que-se-pueden-ver-impulsados-por-un-gobierno-del-pp-y-vox.html">https://cincodias.elpais.com/mercados-financieros/2026-11-30/estos-son-los-valores-que-se-pueden-ver-impulsados-por-un-gobierno-del-pp-y-vox.html</a></li>
+<li>Expansión (Spanish): <a href="https://www.expansion.com/inversion/2026/11/30/cambio-gobierno-combinacion-favorable-mercado-espanol.html">https://www.expansion.com/inversion/2026/11/30/cambio-gobierno-combinacion-favorable-mercado-espanol.html</a></li>
+</ul>
+<hr>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

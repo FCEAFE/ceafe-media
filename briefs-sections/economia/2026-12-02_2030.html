@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Wednesday, 2 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Wednesday, 2 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Economy / Economía</li>
+<li><strong>Window covered:</strong> from about 12:45 to about 18:45 on Wednesday 2 December, Europe/Madrid: everything new since the 14:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">The US Treasury moves to cut a Pakistani bank&rsquo;s UAE branches off from the dollar, on day 100 of its Iran campaign</h2>
+<p>On 2 December, the 100th day of &ldquo;Operation Economic Outcast&rdquo;, the US Treasury&rsquo;s Financial Crimes Enforcement Network (FinCEN) proposed a rule that would sever the United Arab Emirates branches of United Bank Limited (UBL), a Pakistan-based bank, from US correspondent banking. OFAC also sanctioned Omer Farooq Butt, a UAE-based Pakistani national who, Treasury says, used his position at UBL UAE to help Iran evade sanctions. Treasury estimates that since January 2024 UBL UAE has processed over $775 million for companies that may be part of Iranian shadow-banking networks. The measure covers only the UAE branches; UBL and Mr Butt had no immediate comment (Reuters).</p>
+<p>Treasury says that since the operation began on 24 August it has sanctioned over 280 targets (more than 250 persons and 30 vessels), and over 1,700 Iran-related targets since February 2025, and that the rial fell to about 3 million per dollar in late November, a drop of more than 60% in under a year. In Brussels, Rubio said Iran&rsquo;s economy &ldquo;is devastated&rdquo; and that Trump &ldquo;sees no need for military action at this point in time&rdquo; (State Department). Iran&rsquo;s central bank says it still has enough hard currency for basic goods and medicine (Al Jazeera).</p>
+<p><strong>Background (CEAFE archive):</strong> on 4 September 2026 @F_CEAFE shared Treasury Secretary Scott Bessent&rsquo;s post that &ldquo;The European Union has officially joined Operation Economic Outcast&rdquo; (https://x.com/i/status/2095803098522407140).</p>
+<p><strong>Why it matters for Europe:</strong> the dollar lets Washington decide which banks in third countries may trade with whom, and any bank that needs dollar clearing obeys. European banks and firms follow the same rules, as they did after the US left the Iran nuclear deal in 2018, when the EU&rsquo;s INSTEX channel failed to protect EU trade. It is a war in which Europeans have no influence, yet European companies carry the compliance risk.</p>
+<p><strong>What to watch:</strong> comments on the FinCEN proposal; any UAE or Pakistani reaction; whether EU banks with UAE operations adjust.</p>
+<p><strong>Sources:</strong> US Treasury <a href="https://home.treasury.gov/news/press-releases/sb0702">https://home.treasury.gov/news/press-releases/sb0702</a> and <a href="https://home.treasury.gov/news/press-releases/sb0701">https://home.treasury.gov/news/press-releases/sb0701</a>, @USTreasury <a href="https://x.com/i/status/2128156198516015494">https://x.com/i/status/2128156198516015494</a>, FinCEN <a href="https://www.fincen.gov/sites/default/files/100/United-Bank-Ltd-NPRM.pdf">https://www.fincen.gov/sites/default/files/100/United-Bank-Ltd-NPRM.pdf</a>, OFAC <a href="https://ofac.treasury.gov/recent-actions">https://ofac.treasury.gov/recent-actions</a>, Reuters via StreetInsider <a href="https://www.streetinsider.com/Reuters/Exclusive-US+Treasury+moves+to+block+UAE+branches+of+Pakistans+United+Bank+Limited+over+Iran+transactions/27425864.html">https://www.streetinsider.com/Reuters/Exclusive-US+Treasury+moves+to+block+UAE+branches+of+Pakistans+United+Bank+Limited+over+Iran+transactions/27425864.html</a>, State Department <a href="https://x.com/i/status/2128105245347660138">https://x.com/i/status/2128105245347660138</a>, Al Jazeera <a href="https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered">https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered</a></p>
+<h2 id="s2">Update: the Commission proposes to drop the EU&rsquo;s 90% gas-storage target after 2027, following Germany</h2>
+<p>The European Commission presented an energy-security package on 2 December. It would replace the fixed 90% gas-storage filling target, in force until the end of 2027, with a more flexible &ldquo;supply standard&rdquo; based on each member state&rsquo;s needs, including power producers&rsquo; gas needs and safeguards for critical industry. Energy Commissioner Dan Jørgensen said the system would no longer be &ldquo;top-down, one-size-fits-all&rdquo;. The package adds joint national risk assessments, an obligation to assess the risk of depending on too few gas suppliers, and updated oil-stockholding rules. Germany had already announced that its national filling requirements expire on 31 March 2027, replaced by a strategic reserve covering 30 days of supply.</p>
+<p>At 14:30 we reported that EU storage is falling at the fastest pace for the season in a decade. Euronews cites a Council assessment putting EU storage at just over 72% in early October 2026, the lowest for the season since records began in 2011, and German storage at 51–52.1% from late November to early December 2026. Bloomberg reported that European power prices for Thursday surged as wind output dropped and frost increased reliance on gas-fired plants.</p>
+<p><strong>Background (CEAFE archive):</strong> in July 2025 @F_CEAFE shared the Council&rsquo;s two-year extension of the gas-storage regulation (https://x.com/i/status/1946126113605911020); on 1 November 2026, the FT&rsquo;s report that Germany had failed to meet its winter storage target (https://x.com/i/status/2116829954058940711).</p>
+<p><strong>Why it matters for Europe:</strong> the storage target was one of the main common safeguards adopted after Russia&rsquo;s invasion of Ukraine in 2022. Returning the decision to each capital, after Germany moved first on its own, weakens the joint protection that large storage holders gave the whole bloc, while Europe relies heavily on US LNG. Figures that illustrate, once again, why European sovereignty is only credible if it is exercised together.</p>
+<p><strong>What to watch:</strong> the positions of the Council and Parliament; Germany&rsquo;s strategic-reserve law; LNG supply in January, when the EU ban on Russian LNG starts on 1 January 2027.</p>
+<p><strong>Sources:</strong> European Commission <a href="https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en">https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en</a>, Euronews <a href="https://www.euronews.com/2026/12/02/eu-to-scrap-mandatory-gas-storage-targets-in-energy-security-overhaul">https://www.euronews.com/2026/12/02/eu-to-scrap-mandatory-gas-storage-targets-in-energy-security-overhaul</a>, S&amp;P Global <a href="https://www.spglobal.com/energy/en/news-research/latest-news/lng/120226-ec-pushes-for-more-flexibility-after-gas-storage-law-lapses">https://www.spglobal.com/energy/en/news-research/latest-news/lng/120226-ec-pushes-for-more-flexibility-after-gas-storage-law-lapses</a>, Bloomberg <a href="https://x.com/i/status/2128167360200614006">https://x.com/i/status/2128167360200614006</a>, Reuters <a href="https://x.com/i/status/2128134592104382899">https://x.com/i/status/2128134592104382899</a></p>
+<h2 id="s3">Germany&rsquo;s AIXTRON buys South Korean ALD-equipment maker ISAC Research</h2>
+<p>AIXTRON SE of Herzogenrath, Germany, a maker of deposition equipment for the semiconductor industry, signed an agreement on 2 December to buy 100% of ISAC Research of Daejeon, South Korea, a manufacturer of atomic layer deposition (ALD) equipment. AIXTRON says it holds the number one position in its MOCVD markets (gallium nitride and silicon carbide power electronics, micro-LEDs, lasers) and that adding ALD lets customers combine both process steps. ISAC, founded in 2012, had 2025 revenue in the high single-digit millions of euros, about 70 staff and more than 100 systems sold. Closing is expected in the first half of 2027, subject to regulatory approval.</p>
+<p><strong>Buyer:</strong> AIXTRON SE (Germany) / <strong>Target:</strong> ISAC Research (South Korea) / <strong>Seller:</strong> not named / <strong>Amount:</strong> mid-double-digit million euros, in cash.</p>
+<p><strong>Background:</strong> the flow runs the other way from most cases in CEAFE&rsquo;s takeover tracker (Accenture–IAV, Tesla–EMAG, Red Cat–Steyr Motors); at 14:30, the European buyers were Safran (THEON) and TotalEnergies (Enerparc).</p>
+<p><strong>Why it matters for Europe:</strong> chipmaking equipment is one of the few links of the semiconductor chain where Europe has world leaders (ASML, AIXTRON, ASM). A European firm that buys foreign technology and keeps control in Europe strengthens that base, at a time when US export controls already reach into European toolmakers&rsquo; sales.</p>
+<p><strong>What to watch:</strong> Korean regulatory approval; AIXTRON&rsquo;s ALD product plans.</p>
+<p><strong>Sources:</strong> AIXTRON <a href="https://www.aixtron.com/en/press/press-releases/AIXTRON%20to%20acquire%20ALD%20company%20ISAC%20Research_n8088087">https://www.aixtron.com/en/press/press-releases/AIXTRON%20to%20acquire%20ALD%20company%20ISAC%20Research_n8088087</a>, Semiconductor Today <a href="https://www.semiconductor-today.com/news_items/2026/dec/aixtron-021226.shtml">https://www.semiconductor-today.com/news_items/2026/dec/aixtron-021226.shtml</a> and <a href="https://x.com/i/status/2128129063613046952">https://x.com/i/status/2128129063613046952</a></p>
+<h2 id="s4">Chinese state media hit back at Germany&rsquo;s &ldquo;raw materials offensive&rdquo;</h2>
+<p>Global Times (Chinese state media) published a commentary on 2 December calling Germany&rsquo;s new raw-materials approach the &ldquo;wrong medicine&rdquo;. It describes the plan by German industry associations, among them the automotive (VDA), security and defence (BDSV), mechanical engineering (VDMA) and electrical (ZVEI) federations, to set up a &ldquo;German Raw Materials Trading House&rdquo; from mid-2027 to pool companies&rsquo; needs, buy critical raw materials and build strategic reserves, together with the upgrade of Germany&rsquo;s federal geosciences institute into a raw-materials agency and the use of the raw-materials fund, modelled on Japan&rsquo;s JOGMEC. The paper argues that blaming supply limits on &ldquo;over-dependence on China&rdquo; is mistaken. The German cabinet reset its raw-materials foreign policy on 11 November, and industry presented its &ldquo;Future Model for Raw Material Security&rdquo; on 23 November.</p>
+<p><strong>Background:</strong> no earlier @F_CEAFE posts on the German trading house were found in the archive; on 1 December @F_CEAFE shared Global Times&rsquo;s post on China&rsquo;s $1.04 trillion goods-trade surplus for January–October (https://x.com/i/status/2127747290311848374).</p>
+<p><strong>Why it matters for Europe:</strong> Germany&rsquo;s plan is national, while China&rsquo;s export controls on rare earths, gallium, germanium and tungsten hit the whole single market. A trading house run by one member state adds to RESourceEU and the Critical Raw Materials Act instead of joining them. This is not about diminishing this country, but about measuring its real weight against those already operating at a continental or global scale.</p>
+<p><strong>What to watch:</strong> whether MOFCOM or China&rsquo;s Foreign Ministry comment officially; EU-level joint purchasing under RESourceEU.</p>
+<p><strong>Sources:</strong> Global Times (Chinese state media) <a href="https://www.globaltimes.cn/page/202612/1375504.shtml">https://www.globaltimes.cn/page/202612/1375504.shtml</a> and <a href="https://x.com/i/status/2128155059481674214">https://x.com/i/status/2128155059481674214</a>, BMWE <a href="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261111-bundesregierung-rohstoffaussenpolitik.html">https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261111-bundesregierung-rohstoffaussenpolitik.html</a>, VDA <a href="https://www.vda.de/en/press/press-releases/2026/261123_PM_Securing-Raw-Materials-Strengthening-Germanys-Industrial-Base-Industry-and-Government-Join-Forces-to-Implement-the-Framework-for-Raw-Material-Security">https://www.vda.de/en/press/press-releases/2026/261123_PM_Securing-Raw-Materials-Strengthening-Germanys-Industrial-Base-Industry-and-Government-Join-Forces-to-Implement-the-Framework-for-Raw-Material-Security</a></p>
+<h2 id="s5">Hungary: Magyar launches a &ldquo;New Deal&rdquo; fund and wants state control of MBH Bank</h2>
+<p>Hungarian Prime Minister Péter Magyar said on 2 December that his government will launch a development fund of trillions of forints, the &ldquo;Hungarian New Deal&rdquo;, from 2027, channelling EU money into infrastructure, energy, green-transition and affordable-housing projects. Households will be able to invest savings through banks, tax-free and liquid; Magyar told Forbes they could earn 4%. He said households hold over 10 trillion forints (about $29.6bn) in demand deposits earning little or no interest. Magyar also said the state should hold a majority of MBH Bank, Hungary&rsquo;s second-largest lender; the state has 15.01%, and Lőrinc Mészáros, a businessman close to former premier Viktor Orbán, indirectly owns 45.75% (Reuters).</p>
+<p><strong>Background (CEAFE archive):</strong> in April 2026 @F_CEAFE shared Magyar&rsquo;s first statements as election winner (https://x.com/i/status/2043753812553269529).</p>
+<p><strong>Why it matters for Europe:</strong> the government that replaced Orbán&rsquo;s is using EU funds and national savings for investment and has put euro adoption back on its agenda, with a deficit target of 4.9% of GDP next year (from about 7.5%): the reverse of the previous course, when EU funds were frozen.</p>
+<p><strong>What to watch:</strong> how the MBH stake would be acquired; the fund&rsquo;s legal design.</p>
+<p><strong>Sources:</strong> Reuters via Euronext <a href="https://live.euronext.com/en/financial-news/hungarys-pm-magyar-unveils-new-deal-fund-spur-growth-2027">https://live.euronext.com/en/financial-news/hungarys-pm-magyar-unveils-new-deal-fund-spur-growth-2027</a>, Hungarian government <a href="https://kormany.hu/hirek/jovore-jon-a-magyar-new-deal-orszagfejlesztesi-alapot-hoz-letre-a-kormany">https://kormany.hu/hirek/jovore-jon-a-magyar-new-deal-orszagfejlesztesi-alapot-hoz-letre-a-kormany</a>, Reuters <a href="https://x.com/i/status/2128174914536411416">https://x.com/i/status/2128174914536411416</a></p>
+<h2 id="s6">Briefly noted</h2>
+<ul>
+<li><strong>Export controls (Update):</strong> Nvidia General Counsel Tim Teter entered a private briefing with lawmakers on export-control compliance, a day after Jensen Huang acknowledged that some chips were diverted (Bloomberg; France 24). <a href="https://x.com/i/status/2128161062570672635">https://x.com/i/status/2128161062570672635</a></li>
+<li><strong>Industrial policy:</strong> Renault called for flexibility in the EU&rsquo;s &ldquo;Made in Europe&rdquo; rules to accommodate EVs (Reuters). <a href="https://x.com/i/status/2128114510548353277">https://x.com/i/status/2128114510548353277</a></li>
+<li><strong>Research:</strong> the Commission proposed the European Research Area Act, the first binding EU instrument for a single market in research, and presented an EU Fusion Strategy with two new facilities alongside ITER. <a href="https://x.com/i/status/2128134340370723199">https://x.com/i/status/2128134340370723199</a> ; <a href="https://x.com/i/status/2128101968816062571">https://x.com/i/status/2128101968816062571</a></li>
+<li><strong>Russia&rsquo;s oil:</strong> seaborne exports fell again in the four weeks to 29 November, as storms hampered Pacific and Black Sea ports (Bloomberg). <a href="https://x.com/i/status/2128109462669963501">https://x.com/i/status/2128109462669963501</a></li>
+<li><strong>US-controlled buyer abroad:</strong> India&rsquo;s Jio is forming a $480m enterprise-AI venture with Accenture (Reuters). <a href="https://x.com/i/status/2128144714264121746">https://x.com/i/status/2128144714264121746</a></li>
+<li><strong>Macro:</strong> the Bank of England&rsquo;s Catherine Mann expects the Middle East supply shock to cause persistent UK inflation (Bloomberg) <a href="https://x.com/i/status/2128129600580468875">https://x.com/i/status/2128129600580468875</a>; Brazil&rsquo;s economy contracted more than forecast in Q3 <a href="https://x.com/i/status/2128101920573186387">https://x.com/i/status/2128101920573186387</a>; Premier Li Qiang said China remains committed to integrating with the world economy (Global Times) <a href="https://x.com/i/status/2128169826887827691">https://x.com/i/status/2128169826887827691</a>.</li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

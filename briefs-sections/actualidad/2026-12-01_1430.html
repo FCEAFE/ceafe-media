@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Tuesday, 1 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Tuesday, 1 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> World / Actualidad</li>
+<li><strong>Window covered:</strong> from about 07:00 to about 13:00 on Tuesday 1 December, Europe/Madrid: everything new since the 08:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">&ldquo;NATO 3.0&rdquo;: Washington praises Rutte&rsquo;s Europe-pays model; allies will not shoot down Russian missiles over Ukraine</h2>
+<p>Elbridge Colby, the US Under Secretary of War for Policy, posted a 14-part thread overnight. He said NATO &ldquo;is moving rapidly to a new model of NATO 3.0 under the leadership of President Trump and key European leaders like Secretary General Mark Rutte. This is a historic success.&rdquo; He quoted Rutte&rsquo;s recent words to the NATO Parliamentary Assembly: Germany plans to spend 3.5% of GDP on core defence &ldquo;already in 2029&rdquo;, a doubling in eight years. Rutte also said it is &ldquo;still a bit strange&rdquo; that 600 million people in European NATO territory rely so much on a country of 340 million &ldquo;to defend ourselves against 140 million Russians&rdquo;. @F_CEAFE reposted ten posts of the thread.</p>
+<p>At his pre-ministerial press conference in Brussels, Rutte said there is no consensus among allies to shoot down Russian missiles and drones over Ukraine (Bloomberg; ANSA). Poland had asked NATO to consider it on 25 November. To Moscow he said: &ldquo;We are stronger than you… The cost for you will continue to rise.&rdquo; He said Russia is losing around 50,000 men a month, killed or seriously wounded. On the margins, Canada sanctioned 41 more entities and one individual linked to Russia&rsquo;s missile production. Foreign ministers meet on 2 December, with Rubio in Brussels.</p>
+<p><strong>Background (CEAFE archive):</strong> Colby&rsquo;s &ldquo;NATO 3.0&rdquo; was covered on 22 November (14:30) and in the 30 November 20:30 Kubilius story. On 22 November Colby also opposed &ldquo;measures that exclude American companies&rdquo; from European markets.</p>
+<p>Rutte&rsquo;s own arithmetic says it: 600 million Europeans depend on 340 million Americans because they act as 27 or 32 separate buyers. &ldquo;NATO 3.0&rdquo; asks Europe to pay more, not to decide more. The EU as a whole can bear comparison; each capital on its own cannot. That is the difference that matters.</p>
+<figure class="brief-figure">
+<img src="charts/gasto_militar_ue_en.png" alt="Military spending: the US, China, the EU-27 and three EU member states" />
+<figcaption>Military spending: the US, China, the EU-27 and three EU member states</figcaption>
+</figure>
+
+<p><strong>Why it matters for Europe:</strong> European defence spending is rising fast, and who captures that money is being decided now. A European pillar that buys US systems keeps the dependence Rutte calls strange. The refusal to intercept missiles over Ukraine shows the limits of what 32 allies agree by consensus.</p>
+<p><strong>What to watch:</strong> Rubio&rsquo;s remarks in Brussels on 2 December, especially on purchases from US industry; the NATO-Ukraine Council; whether Poland acts outside NATO.</p>
+<p><strong>Sources:</strong> Colby thread <a href="https://x.com/i/status/2127620262950846820">https://x.com/i/status/2127620262950846820</a> ; @F_CEAFE repost <a href="https://x.com/i/status/2127713536948257208">https://x.com/i/status/2127713536948257208</a> ; NATO ministerial programme <a href="https://www.nato.int/en/news-and-events/events/event-programmes/2026/12/meeting-of-nato-ministers-of-foreign-affairs">https://www.nato.int/en/news-and-events/events/event-programmes/2026/12/meeting-of-nato-ministers-of-foreign-affairs</a> ; LaPresse <a href="https://uk.lapresse.it/world-en/2026/12/01/nato-rutte-warns-russia-alliance-is-defensive-but-we-are-stronger-than-you/">https://uk.lapresse.it/world-en/2026/12/01/nato-rutte-warns-russia-alliance-is-defensive-but-we-are-stronger-than-you/</a> ; ANSA <a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/01/rutte-non-ce-accordo-sullabbattere-missili-e-droni-nei-cieli-dellucraina_d80cde49-1a87-418d-803d-6e2a14a83d4e.html">https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/01/rutte-non-ce-accordo-sullabbattere-missili-e-droni-nei-cieli-dellucraina_d80cde49-1a87-418d-803d-6e2a14a83d4e.html</a> ; Bloomberg <a href="https://x.com/i/status/2127731948126638376">https://x.com/i/status/2127731948126638376</a> ; Rutte clip <a href="https://x.com/i/status/2127720890255253740">https://x.com/i/status/2127720890255253740</a> ; Global Affairs Canada <a href="https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html">https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html</a></p>
+<h2 id="s2">UN rights office: &ldquo;reasonable grounds&rdquo; that Israel committed war crimes in Lebanon</h2>
+<p>The UN human rights office (OHCHR) published a report of more than 150 pages on 1 December. It finds &ldquo;reasonable grounds to believe&rdquo; that Israel committed war crimes in Lebanon, and that some conduct &ldquo;may amount to crimes against humanity&rdquo;. It covers 2 March to 15 June 2026. Israeli forces &ldquo;systematically raze[d] whole villages&rdquo;: 60 villages and 23,000 homes, not justified by military necessity, according to the report. More than 200,000 civilians were displaced indefinitely. It also finds that Hezbollah&rsquo;s rocket attacks on Israeli towns were war crimes. Investigators interviewed more than 350 victims and witnesses.</p>
+<p>Israel&rsquo;s Foreign Ministry rejected the &ldquo;biased report&rdquo;: &ldquo;Hezbollah terrorists get a free pass, while states that defend themselves are wrongfully and deliberately condemned.&rdquo; AP notes the report is not legally binding but could be used by prosecutors.</p>
+<p><strong>Why it matters for Europe:</strong> EU member states serve in UNIFIL and in the EU support mission for Lebanon. The findings will weigh on the EU–Israel Association Agreement debate at the next Foreign Affairs Council.</p>
+<p><strong>What to watch:</strong> EU and member-state reactions; any use by the ICC or national prosecutors; the US position.</p>
+<p><strong>Sources:</strong> OHCHR <a href="https://www.ohchr.org/en/stories/2026/12/suffering-lebanon-un-human-rights-report-documents-widespread-systematic-violations">https://www.ohchr.org/en/stories/2026/12/suffering-lebanon-un-human-rights-report-documents-widespread-systematic-violations</a> ; AP <a href="https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c">https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c</a> ; @IsraelMFA <a href="https://x.com/i/status/2127699971247861947">https://x.com/i/status/2127699971247861947</a></p>
+<h2 id="s3">West Bank: settlers torch churches; Italy opens the door to EU sanctions on settlement products</h2>
+<p>Overnight, settlers set fire to the Melkite Greek Catholic church in Taybeh and the Latin church in Aboud, near Ramallah, and defaced the Russian Orthodox church of St Chariton. They sprayed slogans such as &ldquo;Religious war&rdquo; (la Repubblica; Times of Israel/AFP). Prime Minister Netanyahu called the acts &ldquo;shameful&rdquo;. President Herzog and Foreign Minister Saar also condemned them. US Ambassador Mike Huckabee called for arrests.</p>
+<p>Italy&rsquo;s Foreign Minister Antonio Tajani spoke of &ldquo;a full-blown persecution of the Palestinian civilian population&rdquo;. He said that at the next EU Foreign Affairs Council Italy will consider stronger sanctions on violent settlers and &ldquo;joining the measures regarding products originating from the settlements&rdquo;. Haaretz calls it a possible shift in Rome&rsquo;s long-standing opposition. The UK and Australia sanctioned eight Israeli settlement companies a few days ago (Euronews).</p>
+<p>The EU is Israel&rsquo;s first trading partner, but that leverage only counts when member states line up together. A large member moving from veto to &ldquo;consider&rdquo; shows how much depends on unity.</p>
+<p><strong>Why it matters for Europe:</strong> sanctions on settlement products need a common EU position. Italy&rsquo;s move changes the numbers before the next Foreign Affairs Council.</p>
+<p><strong>What to watch:</strong> the Council agenda; Germany&rsquo;s and Hungary&rsquo;s positions; arrests by Israeli police.</p>
+<p><strong>Sources:</strong> ANSA <a href="https://www.ansa.it/english/news/politics/2026/12/01/italy-condemns-israeli-settler-attacks-on-churches-in-west-bank_e26619ec-b158-4a97-acc5-c2a249a78680.html">https://www.ansa.it/english/news/politics/2026/12/01/italy-condemns-israeli-settler-attacks-on-churches-in-west-bank_e26619ec-b158-4a97-acc5-c2a249a78680.html</a> ; Times of Israel <a href="https://www.timesofisrael.com/liveblog_entry/italy-fm-says-israel-could-face-further-sanctions-over-settler-violence/">https://www.timesofisrael.com/liveblog_entry/italy-fm-says-israel-could-face-further-sanctions-over-settler-violence/</a> ; @IsraeliPM <a href="https://x.com/i/status/2127684430055575903">https://x.com/i/status/2127684430055575903</a> ; Euronews <a href="https://x.com/i/status/2127714241021120622">https://x.com/i/status/2127714241021120622</a> ; Anadolu footage <a href="https://x.com/i/status/2127709290085724301">https://x.com/i/status/2127709290085724301</a></p>
+<h2 id="s4">European Parliament defence committee calls for &ldquo;greater ambition&rdquo; in EU defence</h2>
+<p>The European Parliament&rsquo;s Security and Defence Committee (SEDE) adopted Nathalie Loiseau&rsquo;s (Renew) annual report on the common security and defence policy on 1 December, under the title &ldquo;MEPs call for greater ambition in EU defence&rdquo;. The rapporteur called the Defence Omnibus a welcome first step but &ldquo;far from sufficient&rdquo;. She asked for simpler and faster procurement, large-scale arms production, a European security council and protected defence funds in the next EU budget. The plenary debate is due in February 2027.</p>
+<p>The same day, at the Telecoms Council, Germany&rsquo;s digital minister Karsten Wildberger called the agenda &ldquo;about sovereignty &amp; growth&rdquo;, including faster data-centre roll-out under the Cloud and AI Development Act. On 30 November Rubio ordered US diplomats to push back on that act and on France&rsquo;s SecNumCloud. Council and Parliament also agreed to strengthen the carbon border levy (CBAM); see Economy.</p>
+<p><strong>Why it matters for Europe:</strong> the report asks for what the EU lacks in defence: one market, one procurement system and one budget line. It comes on the same day Washington applauds a &ldquo;NATO 3.0&rdquo; in which Europe pays.</p>
+<p><strong>What to watch:</strong> the full text and any amendments on European preference; Commission follow-up on the cloud act; the US reaction.</p>
+<p><strong>Sources:</strong> @EP_Defence <a href="https://x.com/i/status/2127724823887622476">https://x.com/i/status/2127724823887622476</a> ; epvotes dossier <a href="https://epvotes.com/dossiers/2026-2060-implementation-common-security-defence-policy-annual-report">https://epvotes.com/dossiers/2026-2060-implementation-common-security-defence-policy-annual-report</a> ; @germanyintheeu <a href="https://x.com/i/status/2127723224771305568">https://x.com/i/status/2127723224771305568</a> ; @EUCouncil <a href="https://x.com/i/status/2127717152719315431">https://x.com/i/status/2127717152719315431</a></p>
+<h2 id="s5">Update: Israel: Eisenkot speaks to Trump; AP says Netanyahu backed off an Iran strike</h2>
+<p>Gadi Eisenkot, who holds the mandate to form Israel&rsquo;s next government, spoke with Donald Trump for the first time on Monday night, according to his Yashar party. They discussed Iran, disarming Hamas, Gaza and &ldquo;expanding&rdquo; the Abraham Accords. AP, citing officials from two Middle Eastern countries, reported that Netanyahu sought US permission to strike Iran this week and backed off after resistance in the administration. A regional security official said Israel had been &ldquo;a step away&rdquo;. Netanyahu&rsquo;s office called reports of Iran talks with Eisenkot &ldquo;completely false&rdquo;.</p>
+<p><strong>Why it matters for Europe:</strong> new Israel–Iran fighting would hit Hormuz shipping and European energy prices again. European officials also worked to prevent the strike, according to AP.</p>
+<p><strong>What to watch:</strong> the swearing-in of an Eisenkot government, targeted for this week; Trump&rsquo;s Iran decision, which he has put off until the new year.</p>
+<p><strong>Sources:</strong> AP <a href="https://apnews.com/article/israel-iran-us-netanyahu-trump-strike-war-28df857a8d51388d7fc00c06fbdd1bd7">https://apnews.com/article/israel-iran-us-netanyahu-trump-strike-war-28df857a8d51388d7fc00c06fbdd1bd7</a> ; Axios <a href="https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government">https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government</a> ; Iran International <a href="https://www.iranintl.com/en/202612016818">https://www.iranintl.com/en/202612016818</a> ; Reuters <a href="https://x.com/i/status/2127726925858656756">https://x.com/i/status/2127726925858656756</a></p>
+<h2 id="s6">Update: Kim Jong Un holds talks with Xi Jinping in Beijing</h2>
+<p>Kim Jong Un arrived in Beijing by armoured train and held talks with Xi Jinping at the Great Hall of the People (Xinhua; Kyodo). Reuters says it is the first state visit to China by a North Korean leader in more than four decades. Xinhua had given no content of the talks at the time of writing.</p>
+<p><strong>Why it matters for Europe:</strong> North Korean munitions and troops have supported Russia&rsquo;s war in Ukraine, so closer Beijing–Pyongyang ties also affect Europe&rsquo;s security.</p>
+<p><strong>What to watch:</strong> the joint readouts (KCNA, Xinhua) and any reference to Russia or Ukraine.</p>
+<p><strong>Sources:</strong> Xinhua <a href="https://english.news.cn/20261201/b81e1527b1064a858518d9a8dd44ce06/c.html">https://english.news.cn/20261201/b81e1527b1064a858518d9a8dd44ce06/c.html</a> ; Reuters <a href="https://x.com/i/status/2127700482957127686">https://x.com/i/status/2127700482957127686</a> ; Kyodo <a href="https://english.kyodonews.net/articles/-/93064">https://english.kyodonews.net/articles/-/93064</a></p>
+<h2 id="s7">In brief</h2>
+<ul>
+<li><strong>China</strong> extends visa-free entry for France and 48 other countries until 31 December 2028 (Chinese MFA, <a href="https://x.com/i/status/2127696242474131730">https://x.com/i/status/2127696242474131730</a>).</li>
+<li><strong>Taiwan:</strong> a senior Chinese official met a KMT delegation after its election defeat and repeated the call for &ldquo;reunification&rdquo; (Japan Times, <a href="https://x.com/i/status/2127728496638058553">https://x.com/i/status/2127728496638058553</a>).</li>
+<li><strong>Pakistan–Russia:</strong> PM Shehbaz Sharif in Moscow; Lavrov held talks with Ishaq Dar (https://x.com/i/status/2127705586284519716).</li>
+<li><strong>Sudan:</strong> Kallas proposed free passage of Ukrainian grain to Sudan through the Black Sea (https://x.com/i/status/2127707109550703074).</li>
+<li><strong>Japan and Germany:</strong> the air forces discussed cooperation, calling Euro-Atlantic and Indo-Pacific security &ldquo;inseparable&rdquo;.</li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

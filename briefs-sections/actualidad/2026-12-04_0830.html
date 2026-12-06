@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Friday, 4 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Friday, 4 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> World / Actualidad</li>
+<li><strong>Window covered:</strong> from about 19:00 on Thursday 3 December to about 07:00 on Friday 4 December, Europe/Madrid: everything new since the 20:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, official statements (French Foreign Ministry, EEAS, Russian Foreign Ministry), followed outlets, the posts and reposts of @F_CEAFE, Donald Trump&rsquo;s Truth Social and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">France and the UK host some 40 countries in Paris against Russia&rsquo;s shadow fleet — a format outside the EU</h2>
+<p>Representatives of around 40 countries meet in Paris today, Friday 4 December, for a ministerial conference on Russia&rsquo;s shadow fleet and sanctions evasion. The French Foreign Ministry confirms the meeting; AFP says it starts at 10:00 Madrid time. It is co-organised by France and the United Kingdom. French Foreign Minister Jean-Noël Barrot and Defence Minister Catherine Vautrin chair it with their British counterparts, Ed Miliband and Wes Streeting. The EEAS confirmed that EU High Representative Kaja Kallas will attend. Poland&rsquo;s Foreign Minister Radosław Sikorski will also take part. According to Euronews, the shadow fleet of ageing tankers with opaque ownership still carries around two-thirds of Russia&rsquo;s seaborne oil exports. More than 670 vessels are already under EU sanctions, and France has intercepted six since September 2025.</p>
+<p><strong>Background (CEAFE archive):</strong> on 1 December @F_CEAFE reposted Kaja Kallas on the first boarding of a suspected Russian shadow-fleet tanker by the EU naval operation Atalanta (https://x.com/i/status/2127848840208204183).</p>
+<p><strong>Why it matters for Europe:</strong> sanctions enforcement at sea concerns European waters directly. Yet the conference is co-led by the United Kingdom, a non-member, outside the EU framework, and the Union attends as a guest. EU member states organising Europe&rsquo;s response through such formats only weaken the Union. CEAFE also holds that any pressure must serve a negotiated end to the Ukraine war, not escalation at sea. An invitation to an international table does not change the proportions: size does matter here, and it is measured in capacity.</p>
+<p><strong>What to watch:</strong> the conference conclusions; any common rules on inspections and flag states; Moscow&rsquo;s response.</p>
+<p><strong>Sources:</strong> French Foreign Ministry <a href="https://www.diplomatie.gouv.fr/en/the-ministry-in-action/promoting-a-sovereign-europe/european-matters/war-in-ukraine-france-s-diplomatic-action/fighting-russia-s-shadow-fleet-to-support-ukraine">https://www.diplomatie.gouv.fr/en/the-ministry-in-action/promoting-a-sovereign-europe/european-matters/war-in-ukraine-france-s-diplomatic-action/fighting-russia-s-shadow-fleet-to-support-ukraine</a> ; Euronews <a href="https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos">https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos</a> (post <a href="https://x.com/i/status/2128725814409568383">https://x.com/i/status/2128725814409568383</a>) ; AFP via Hindustan Times <a href="https://www.hindustantimes.com/world-news/france-uk-co-host-talks-with-40-nations-regarding-russias-shadow-fleet-101796348324625.html">https://www.hindustantimes.com/world-news/france-uk-co-host-talks-with-40-nations-regarding-russias-shadow-fleet-101796348324625.html</a> ; Polish Foreign Ministry <a href="https://x.com/i/status/2128589388028506364">https://x.com/i/status/2128589388028506364</a></p>
+<h2 id="s2">Update: Witkoff and Kushner meet the British, French and German security advisers; Lavrov rules out dialogue with Macron and Burnham</h2>
+<p>US envoy Steve Witkoff wrote on Thursday evening that he and Jared Kushner held &ldquo;a productive meeting with the National Security Advisors of the United Kingdom, France, and Germany&rdquo;. He said they work &ldquo;with our E5, EU, and NATO partners to bring an end to the war in Ukraine&rdquo;. @F_CEAFE reposted the message. Hours earlier, Russian Foreign Minister Sergey Lavrov said Moscow has &ldquo;every reason to believe&rdquo; the alleged transcript of a 16 October call between President Emmanuel Macron and UK Prime Minister Andy Burnham is authentic. He added that Russia sees &ldquo;simply no possibility of any dialogue&rdquo; with them or their teams. @F_CEAFE also reposted former German Chancellor Angela Merkel, who said America&rsquo;s interest is &ldquo;to weaken the European Union as much as possible&rdquo; and to deal with each country separately.</p>
+<p><strong>Background (CEAFE archive):</strong> in December 2025 @F_CEAFE reposted Donald Trump naming Witkoff and Kushner to the Ukraine working group (https://x.com/i/status/2005427159868035381); on 3 December he reposted Merkel finding it &ldquo;strange&rdquo; that Kushner and Witkoff speak with Putin while no European does (https://x.com/i/status/2128467038502899980).</p>
+<p><strong>Why it matters for Europe:</strong> Washington runs the peace process and talks to three capitals one by one, one of them outside the EU. Moscow refuses to talk to two of them. The Union as such is not at the table, which is the divide-and-rule pattern Merkel describes. CEAFE backs a pan-European Russia–EU–Ukraine negotiation that also addresses Russia&rsquo;s security demands, under the principle of indivisible security, with a militarily neutral Ukraine and incentives as well as pressure.</p>
+<p><strong>What to watch:</strong> whether European capitals coordinate through the EU or keep the bilateral channel with Washington; Paris&rsquo;s and London&rsquo;s reply to Lavrov.</p>
+<p><strong>Sources:</strong> @SEPeaceMissions <a href="https://x.com/i/status/2128608927399006218">https://x.com/i/status/2128608927399006218</a> (repost by @F_CEAFE <a href="https://x.com/i/status/2128622837556727827">https://x.com/i/status/2128622837556727827</a>) ; Russian Foreign Ministry <a href="https://t.me/MFARussia/33807">https://t.me/MFARussia/33807</a> and <a href="https://x.com/i/status/2128599074622345267">https://x.com/i/status/2128599074622345267</a> ; Anadolu <a href="https://v.aa.com.tr/4147316">https://v.aa.com.tr/4147316</a> ; Merkel via @ClashReport <a href="https://x.com/i/status/2128448313967993240">https://x.com/i/status/2128448313967993240</a></p>
+<h2 id="s3">Poland tells NATO its air defence is &ldquo;far insufficient&rdquo; and plans a 500,000-strong army</h2>
+<p>Poland&rsquo;s Chief of the General Staff, General Wiesław Kukuła, wrote to NATO counterparts on 30 November that the Alliance&rsquo;s air-defence capabilities are &ldquo;far insufficient&rdquo;, Reuters reports. He asked allies for more resources after the reported incursion of three Russian Kh-101 cruise missiles into Polish airspace. Russia has given no version of the incident so far. Separately, Defence Minister Władysław Kosiniak-Kamysz said Poland plans to raise its armed forces from 225,000 to 500,000 troops. That would make them the largest land army in Europe. @F_CEAFE reposted the announcement.</p>
+<figure class="brief-figure">
+<img src="charts/polonia_en.png" alt="Poland at the G20: its real weight against the US, China and the EU" />
+<figcaption>Poland at the G20: its real weight against the US, China and the EU</figcaption>
+</figure>
+
+<p><strong>Background (CEAFE archive):</strong> on 3 December @F_CEAFE wrote that &ldquo;Poland only knows how to buy US weapons — without limit&rdquo; and that this money transfer leads to total dependency (https://x.com/i/status/2128387287482597475).</p>
+<p><strong>Why it matters for Europe:</strong> the letter shows that no member state, however large its defence budget, can cover its own airspace alone. Poland has built much of its air defence on US systems, which ties it to US production queues and export permits. A European integrated air and missile defence, built by European industry, would meet the same need with European jobs and control. Acting together is not a political ornament: it is the only way to reach a scale that others already have.</p>
+<p><strong>What to watch:</strong> NATO&rsquo;s reply to the letter; any Russian statement on the missiles; how Poland plans to finance and equip the larger army.</p>
+<p><strong>Sources:</strong> Reuters via @ClashReport <a href="https://x.com/i/status/2128728738737102984">https://x.com/i/status/2128728738737102984</a> ; The Japan Times <a href="https://x.com/i/status/2128683218333294931">https://x.com/i/status/2128683218333294931</a> ; Reuters via @mazzenilsson <a href="https://x.com/i/status/2128631543098712341">https://x.com/i/status/2128631543098712341</a> ; NEXTA <a href="https://x.com/i/status/2128524662560715072">https://x.com/i/status/2128524662560715072</a> (repost by @F_CEAFE <a href="https://x.com/i/status/2128566848165904406">https://x.com/i/status/2128566848165904406</a>)</p>
+<h2 id="s4">Moscow threatens reciprocity after the US detains a Channel One correspondent</h2>
+<p>US immigration authorities (ICE) detained Mikhail Akinchenko, a correspondent of Russian state broadcaster Channel One, on Wednesday, Al Jazeera reports, citing AP. The Department of Homeland Security says he violated US sanctions by receiving payments from the network, sanctioned since 2022, and is &ldquo;subject to removal&rdquo;. Foreign Ministry spokeswoman Maria Zakharova said Moscow is &ldquo;outraged&rdquo; and that no reason had been given. She warned that Russia would act &ldquo;in accordance with the principle of reciprocity&rdquo; unless he is released. @F_CEAFE reposted her statement.</p>
+<p><strong>Why it matters for Europe:</strong> US sanctions law is applied to a journalist on US soil. It can trigger tit-for-tat measures against Western reporters in Moscow, Europeans included. It also shows that US–Russian contacts on Ukraine coexist with frictions Europe does not control.</p>
+<p><strong>What to watch:</strong> any Russian measure against US media in Moscow; the immigration court&rsquo;s decision.</p>
+<p><strong>Sources:</strong> Al Jazeera <a href="https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter">https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter</a> ; Russian Foreign Ministry <a href="https://t.me/MFARussia/33804">https://t.me/MFARussia/33804</a> and <a href="https://x.com/i/status/2128529141440131483">https://x.com/i/status/2128529141440131483</a> (repost by @F_CEAFE <a href="https://x.com/i/status/2128601912052170836">https://x.com/i/status/2128601912052170836</a>)</p>
+<h2 id="s5">Venezuela: Edmundo González returns to Caracas after 27 months of exile in Spain</h2>
+<p>Edmundo González, the former Venezuelan opposition presidential candidate, returned to Caracas late on 3 December after about 27 months in exile in Spain, Reuters and Anadolu report. He had left citing risks to his safety. Al Jazeera describes a hero&rsquo;s welcome at Simón Bolívar airport.</p>
+<p><strong>Background (CEAFE archive):</strong> in September 2024 @F_CEAFE reposted the European Parliament calling on the EU to support González (https://x.com/i/status/1836832136118288755); in January 2026 he quoted Emmanuel Macron hoping González would lead the transition (https://x.com/i/status/2007521171831710085).</p>
+<p><strong>Why it matters for Europe:</strong> Spain hosted González, and the EU has a direct stake in Venezuela&rsquo;s transition: migration, Spanish and European investment, and energy. Europe should set its own Venezuela policy rather than follow the US approach to the Western Hemisphere, now framed by the State Department under the Monroe Doctrine.</p>
+<p><strong>What to watch:</strong> the Venezuelan government&rsquo;s response; any EU or Spanish statement.</p>
+<p><strong>Sources:</strong> Reuters <a href="https://x.com/i/status/2128718460997808630">https://x.com/i/status/2128718460997808630</a> ; Anadolu <a href="https://x.com/i/status/2128723475171074208">https://x.com/i/status/2128723475171074208</a> ; Al Jazeera <a href="https://x.com/i/status/2128692015063802070">https://x.com/i/status/2128692015063802070</a> ; France 24 <a href="https://x.com/i/status/2128699859683455226">https://x.com/i/status/2128699859683455226</a></p>
+<h2 id="s6">In brief</h2>
+<ul>
+<li><strong>Donald Trump:</strong> on Truth Social he presented &ldquo;the first &lsquo;80 Star Letter&rsquo;&rdquo; of twenty four-star generals and admirals and wrote that every military leader agrees &ldquo;we need immediate Defense Funding, to the max!&rdquo; (https://truthsocial.com/@realDonaldTrump/117724883736686390); Defence Secretary Pete Hegseth posted the letter (https://x.com/i/status/2128647959390679134).</li>
+<li><strong>Germany:</strong> set to approve €1 billion in arms exports to Israel this year (Haaretz, headline, <a href="https://x.com/i/status/2128659347794166172">https://x.com/i/status/2128659347794166172</a>).</li>
+<li><strong>EU:</strong> Ursula von der Leyen met Giorgia Meloni in Rome on the next long-term EU budget (https://x.com/i/status/2128568549002412257); interior ministers agreed the 2027 migration solidarity pool (https://x.com/i/status/2128556189462216957).</li>
+<li><strong>UN:</strong> the General Assembly adopted Japan&rsquo;s resolution on the elimination of nuclear weapons with 148 votes (MOFA Japan, <a href="https://x.com/i/status/2128674733143228927">https://x.com/i/status/2128674733143228927</a>).</li>
+<li><strong>Korea / China:</strong> Kim Jong Un says his visit to China took ties &ldquo;to a new stage&rdquo; (Reuters, <a href="https://x.com/i/status/2128685923759992857">https://x.com/i/status/2128685923759992857</a>).</li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

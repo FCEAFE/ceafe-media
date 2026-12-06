@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — viernes, 4 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">viernes, 4 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Sección:</strong> Economía / Economy</li>
+<li><strong>Periodo cubierto:</strong> desde las 12:45 aprox. hasta las 19:00 aprox. del viernes 4 de diciembre, hora de Madrid: todo lo nuevo desde la edición de las 14:30.</li>
+<li><strong>Elaborado a partir de:</strong> el informe de Economía de CEAFE, la lista «R&amp;D» de @F_CEAFE, fuentes oficiales (Gobierno neerlandés, Casa Blanca, OCDE, Departamento de Seguridad Nacional de EE. UU.), POLITICO, NL Times, Reuters, AP, Bloomberg, The Business Times, Moneycontrol, The Washington Post, Al Jazeera, Anadolu, NPR, Global Times (medio estatal chino), SFG Media, roic.ai, las publicaciones y reposts de @F_CEAFE y el archivo de CEAFE en X. En este periodo no hay ninguna nueva adquisición de una empresa estratégica europea por un comprador no europeo.</li>
+</ul>
+<h2 id="s1">Actualización: el primer ministro neerlandés, Rob Jetten, califica la Ley MATCH de EE. UU. de «extremadamente imprudente e innecesaria»</h2>
+<p>El primer ministro neerlandés, Rob Jetten, calificó de «extremadamente imprudente e innecesaria» la ley estadounidense que restringiría el acceso de China a las herramientas de fabricación de chips (POLITICO, NL Times). Tras el Consejo de Ministros del viernes, dijo que la Ley MATCH permitiría a Washington interferir en empresas europeas. Calificó la defensa de ASML de «interés compartido» y anunció que el Gobierno escribirá al Congreso de EE. UU. La ley daría a los Países Bajos y Japón 150 días para copiar los controles estadounidenses sobre equipos de fabricación de chips, y se prevé incluirla en la ley de defensa de EE. UU. Ese mismo día, el Pentágono anunció exenciones caso por caso para que los contratistas de defensa estadounidenses sigan usando minerales críticos chinos después de la prohibición que entra en vigor el 1 de enero de 2027 (Moneycontrol, Bloomberg vía Clash Report).</p>
+<p><strong>Antecedentes:</strong> la edición de las 08:30 informó del plan de incluir la Ley MATCH en la ley de defensa, y la de las 14:30, de la petición de FME, la patronal tecnológica neerlandesa de la que forma parte ASML, de que la UE colabore con China contra ella. El archivo de CEAFE en X recoge cómo ASML canceló envíos a China a petición de Washington en enero de 2024, y cómo Pekín se declaró «insatisfecho» en septiembre de 2024 con los nuevos controles de exportación neerlandeses.</p>
+<p><strong>Por qué importa para Europa:</strong> que un primer ministro neerlandés en ejercicio se oponga abiertamente a una ley estadounidense muestra cuánto dañan ya a la industria europea los controles extraterritoriales de EE. UU. La UE ha obedecido estas normas incluso cuando la perjudican, porque pierde mercados. Mientras tanto, EE. UU. se concede a menudo exenciones para que sus propias empresas sigan comerciando, como Chevron en la Venezuela de Maduro con una licencia del Tesoro estadounidense, y ahora con los minerales chinos para los proveedores del Pentágono.</p>
+<p><strong>Qué vigilar:</strong> la carta neerlandesa al Congreso; el texto final y la votación de la ley de defensa de EE. UU.; una posible posición de la Comisión.</p>
+<p><strong>Fuentes:</strong> POLITICO <a href="https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act/">https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act/</a> ; Gobierno neerlandés <a href="https://www.rijksoverheid.nl/documenten/2026/12/04/letterlijke-tekst-persconferentie-na-ministerraad-4-december-2026">https://www.rijksoverheid.nl/documenten/2026/12/04/letterlijke-tekst-persconferentie-na-ministerraad-4-december-2026</a> ; Moneycontrol <a href="https://www.moneycontrol.com/world/us-to-allow-chinese-critical-minerals-despite-trump-ban-article-14096470.html">https://www.moneycontrol.com/world/us-to-allow-chinese-critical-minerals-despite-trump-ban-article-14096470.html</a> ; Bloomberg vía @ClashReport <a href="https://x.com/i/status/2128893575085617328">https://x.com/i/status/2128893575085617328</a> ; archivo de CEAFE <a href="https://x.com/i/status/1742010694671765659">https://x.com/i/status/1742010694671765659</a> , <a href="https://x.com/i/status/1832892714976714988">https://x.com/i/status/1832892714976714988</a></p>
+<h2 id="s2">Trump inaugura las obras de la quinta fase del campus de TSMC en Arizona, parte de un plan de 265.000 millones de dólares en EE. UU.</h2>
+<p>Donald Trump asistió el 4 de diciembre al inicio de las obras de la quinta fase del campus de Taiwan Semiconductor Manufacturing Co. (TSMC) en Phoenix, Arizona (AP; Quartz). La ampliación forma parte de un plan de inversión en EE. UU. de 265.000 millones de dólares que incluye 12 plantas de fabricación y de encapsulado avanzado, además de un centro de I+D (Reuters). TSMC dice que emplea a 3.500 personas en Arizona. La Casa Blanca afirma que la ampliación sostiene más de 12.000 empleos en la construcción y creará 10.000 empleos directos y 11.000 indirectos (AP). La primera planta de Arizona ya produce en masa y la segunda debe arrancar en el tercer trimestre de 2027. TSMC recibió hasta 6.600 millones de dólares en subvenciones y hasta 5.000 millones en préstamos de la Ley CHIPS, y estudia una planta de 22.600 millones en Texas (Reuters). La Asociación de la Industria de Semiconductores de EE. UU. pidió ese mismo día al Congreso que prorrogue el crédito fiscal del 35 % a la inversión en fabricación avanzada.</p>
+<p><strong>Antecedentes:</strong> el archivo de CEAFE en X sigue el despliegue de TSMC en EE. UU. desde diciembre de 2022, cuando anunció que triplicaría con creces su inversión prevista en Arizona, y la ayuda de la Ley CHIPS anunciada por el Departamento de Comercio en abril de 2024.</p>
+<p><strong>Por qué importa para Europa:</strong> el primer fabricante mundial de chips construye 12 plantas en Estados Unidos; en Europa, su único proyecto es la empresa conjunta ESMC en Dresde. Washington combina subvenciones, créditos fiscales y presión arancelaria para atraer a su territorio la producción más avanzada. Los clientes europeos seguirán dependiendo de chips fabricados en Taiwán o en EE. UU., y de las normas de exportación estadounidenses sobre ellos. La dependencia tecnológica y de defensa no es abstracta: se ve en el número de empresas, en el gasto y en la presencia sobre el terreno.</p>
+<p><strong>Qué vigilar:</strong> el texto del discurso de Trump, incluido cualquier anuncio sobre aranceles a Taiwán o a los chips; la prórroga del crédito fiscal en el Congreso; la decisión de TSMC sobre Texas; cualquier novedad sobre ESMC en Dresde.</p>
+<p><strong>Fuentes:</strong> Reuters vía Investing.com <a href="https://www.investing.com/news/stock-market-news/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push-5066896">https://www.investing.com/news/stock-market-news/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push-5066896</a> ; AP vía PBS <a href="https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny">https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny</a> ; Quartz <a href="https://qz.com/trump-tsmc-arizona-chip-plant-groundbreaking-120426">https://qz.com/trump-tsmc-arizona-chip-plant-groundbreaking-120426</a> ; repost de @F_CEAFE <a href="https://x.com/i/status/2128896373986595230">https://x.com/i/status/2128896373986595230</a> ; SIA <a href="https://x.com/i/status/2128858302574399854">https://x.com/i/status/2128858302574399854</a> ; archivo de CEAFE <a href="https://x.com/i/status/1600393057857306624">https://x.com/i/status/1600393057857306624</a> , <a href="https://x.com/i/status/1777657163084595528">https://x.com/i/status/1777657163084595528</a></p>
+<h2 id="s3">China se dispone a diseñar su economía de 2027 en torno a las nuevas restricciones de EE. UU. a los chips de IA</h2>
+<p>El Politburó chino celebrará en diciembre su última reunión de 2026, seguida de la Conferencia Central de Trabajo Económico, que fija las tareas del año siguiente. Los analistas esperan que las autoridades den prioridad a la autosuficiencia en la cadena de suministro tecnológico, es decir, chips de IA nacionales, equipos de fabricación de chips y software, por delante de un gran estímulo a la demanda interna (Bloomberg, vía The Business Times). Llega después de que EE. UU. restringiera en noviembre el acceso de las empresas chinas a los chips de IA más avanzados. Goldman Sachs y otros esperan un objetivo de crecimiento para 2027 de alrededor del 4,5 %. En Washington, Trump respaldó a Jensen Huang, de Nvidia, tras una dura audiencia en el Senado sobre la gestión de los controles de exportación por parte de la empresa: «No vi nada delictivo» (Bloomberg).</p>
+<p><strong>Por qué importa para Europa:</strong> los controles de exportación de EE. UU. están rehaciendo los planes de la segunda economía del mundo. La respuesta china, sustituir los chips y las herramientas estadounidenses por los suyos, apunta al mismo mercado de equipos en el que venden ASML y otros proveedores europeos.</p>
+<p><strong>Qué vigilar:</strong> el comunicado del Politburó; la Conferencia Central de Trabajo Económico; la respuesta china a nuevas medidas de EE. UU.</p>
+<p><strong>Fuentes:</strong> Bloomberg vía The Business Times <a href="https://www.businesstimes.com.sg/international/global/china-set-map-out-2027-economic-plans-under-us-tech-curbs">https://www.businesstimes.com.sg/international/global/china-set-map-out-2027-economic-plans-under-us-tech-curbs</a> ; Bloomberg <a href="https://x.com/i/status/2128883313318219853">https://x.com/i/status/2128883313318219853</a> , <a href="https://x.com/i/status/2128867218242904081">https://x.com/i/status/2128867218242904081</a> ; Global Times (medio estatal chino) <a href="https://x.com/i/status/2128828727576649950">https://x.com/i/status/2128828727576649950</a></p>
+<h2 id="s4">Actualización: los hogares alemanes afrontan las mayores subidas de tarifas de gas y electricidad desde 2022</h2>
+<p>Los hogares alemanes afrontan la mayor subida de tarifas energéticas desde la crisis de 2022. Un análisis de Argon &amp; Co sobre las tarifas por defecto de las compañías locales calcula que el gas subirá de media un 13 % y la electricidad un 7,7 % en 2027 (Bloomberg). En Bremen, el gas sube alrededor de un 20 %, más de 500 euros al año por hogar. El comparador Verivox contaba el 26 de noviembre 361 subidas del gas y 329 de la electricidad, de un 14 % y un 8 % de media. La causa principal es el gas mayorista, que sube un 140 % antes de impuestos, por la guerra con Irán. El Bundestag rebajó el 27 de noviembre el impuesto eléctrico de los hogares al mínimo de la UE, un ahorro de unos 38 euros al año, solo para 2027.</p>
+<p><strong>Antecedentes:</strong> la edición de las 14:30 informó del precio eléctrico más alto en Alemania desde 2022 y de la decisión de Danone de dejar de fabricar yogur en Alemania.</p>
+<p><strong>Por qué importa para Europa:</strong> el choque energético ya llega a las facturas de los hogares. En octubre de 2026, el gas en Europa fue 9,5 veces más caro que en Estados Unidos (Administración de Información Energética de EE. UU., 10 de noviembre de 2026: TTF a 28,51 dólares por millón de BTU frente a 2,99 del Henry Hub), y hasta 11 veces según la publicación de Doug Burgum del 22 de octubre; son precios al contado, sin licuefacción ni transporte. Como demuestra la realidad, producir en la UE no es competitivo: supone cierres de plantas y paro, como el de Danone en Alemania.</p>
+<p><strong>Qué vigilar:</strong> las tarifas definitivas de red a mediados de diciembre; el tope de precios alemán de tres meses desde el 1 de enero; el nivel de las reservas de gas de la UE.</p>
+<p><strong>Fuentes:</strong> Bloomberg <a href="https://x.com/i/status/2128845561298100235">https://x.com/i/status/2128845561298100235</a> ; SFG Media <a href="https://sfg.media/en/a/germany-gas-electricity-prices-rise-2027-middle-east-war/">https://sfg.media/en/a/germany-gas-electricity-prices-rise-2027-middle-east-war/</a> ; roic.ai <a href="https://www.roic.ai/news/german-households-brace-for-sharpest-energy-tariff-hike-since-2022-crisis-12-04-2026">https://www.roic.ai/news/german-households-brace-for-sharpest-energy-tariff-hike-since-2022-crisis-12-04-2026</a> ; Doug Burgum <a href="https://x.com/SecretaryBurgum/status/2113289472779444497">https://x.com/SecretaryBurgum/status/2113289472779444497</a></p>
+<h2 id="s5">OCDE: la zona euro crece un 1,0 % en 2026, frente al 2,5 % de EE. UU. y el 4,6 % de China</h2>
+<p>Las Perspectivas Económicas de la OCDE del 4 de diciembre, «El crecimiento resiste, pero los colchones se agotan», prevén un crecimiento mundial del 3,2 % en 2026 y del 3,3 % en 2027 y 2028, sostenido por la inversión en inteligencia artificial pese al choque energético del conflicto de Oriente Próximo. Para Estados Unidos prevén un 2,5 % en 2026, un 2,4 % en 2027 y un 2,2 % en 2028. Para la zona euro, un 1,0 %, un 1,1 % y un 1,3 %, y para China, un 4,6 %, un 4,3 % y un 4,1 %. En la zona euro, la OCDE señala una inflación general del 4 % en octubre, un euro que se debilita y mayores costes de la deuda soberana desde julio, y pide endurecer la política monetaria.</p>
+<figure class="brief-figure">
+<img src="charts/peso_pib_ue_eeuu_china_es.png" alt="Peso económico: UE, EE. UU. y China" />
+<figcaption>Peso económico: UE, EE. UU. y China</figcaption>
+</figure>
+
+<p><strong>Por qué importa para Europa:</strong> la brecha es estructural: la zona euro crece menos de la mitad que EE. UU. en todos los años de la previsión, y paga mucho más por la energía. Datos que demuestran cómo el tamaño de los Estados europeos les impide competir en solitario frente a potencias globales de mucho mayor tamaño.</p>
+<p><strong>Qué vigilar:</strong> la reunión de diciembre del BCE; la estimación adelantada de inflación de Eurostat.</p>
+<p><strong>Fuentes:</strong> OCDE <a href="https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html">https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html</a> ; nota de la OCDE sobre la zona euro <a href="https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/euro-area_1218746e.html">https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/euro-area_1218746e.html</a> ; OCDE en X <a href="https://x.com/i/status/2128822941894783303">https://x.com/i/status/2128822941894783303</a> ; Euronews <a href="https://x.com/i/status/2128894065647514103">https://x.com/i/status/2128894065647514103</a></p>
+<h2 id="s6">EE. UU. detiene a un corresponsal de la televisión estatal rusa por cobrar de una cadena sancionada; Moscú amenaza con reciprocidad</h2>
+<p>El Departamento de Seguridad Nacional de EE. UU. detuvo el 2 de diciembre en Arlington, Virginia, a Mijaíl Akinchenko, corresponsal del Canal Uno, la televisión estatal rusa. El departamento dice que el Canal Uno está sancionado por EE. UU. desde 2022 y que recibir dinero de él a sabiendas sin una licencia de la OFAC, del Tesoro, viola la ley estadounidense de sanciones (IEEPA). Está retenido por las autoridades de inmigración a la espera de un proceso de expulsión (Anadolu; The Washington Post; Al Jazeera). La portavoz de Exteriores rusa, María Zajárova, dijo que si Washington no lo libera y pide disculpas, Rusia actuará «de acuerdo con el principio de reciprocidad». Trump dijo que no conocía el caso (NPR).</p>
+<p><strong>Por qué importa para Europa:</strong> EE. UU. aplica su ley de sanciones incluso a los salarios individuales que paga una empresa sancionada, mientras ofrece a Moscú acuerdos de inversión y alivio de sanciones para terminar la guerra. Los corresponsales occidentales en Moscú, también los europeos, pueden pagar las represalias.</p>
+<p><strong>Qué vigilar:</strong> el proceso de expulsión; cualquier medida rusa contra corresponsales estadounidenses.</p>
+<p><strong>Fuentes:</strong> The Washington Post <a href="https://x.com/i/status/2128900911829328202">https://x.com/i/status/2128900911829328202</a> , <a href="https://www.washingtonpost.com/world/2026/12/04/russia-threatens-retaliation-after-us-arrests-journalist-mikhail-akinchenko/">https://www.washingtonpost.com/world/2026/12/04/russia-threatens-retaliation-after-us-arrests-journalist-mikhail-akinchenko/</a> ; Al Jazeera <a href="https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter">https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter</a> ; Anadolu <a href="https://www.aa.com.tr/en/eurasia/russia-says-it-will-apply-principle-of-reciprocity-if-us-does-not-release-detained-reporter/4146924">https://www.aa.com.tr/en/eurasia/russia-says-it-will-apply-principle-of-reciprocity-if-us-does-not-release-detained-reporter/4146924</a> ; NPR <a href="https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko">https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Economía. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

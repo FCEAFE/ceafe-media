@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Saturday, 5 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Saturday, 5 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> World / Actualidad</li>
+<li><strong>Window covered:</strong> from about 19:05 on Friday 4 December to about 13:00 on Saturday 5 December, Europe/Madrid: everything new since the Friday 20:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, @F_CEAFE&rsquo;s X lists &ldquo;Estados Def-AE / OOII&rdquo;, &ldquo;EU&rdquo; and &ldquo;Actualidad&rdquo;, official statements (GOV.UK, EEAS, Russian MoD, Pakistan MOFA), TASS (Russian state media), Al Jazeera, Kyiv Independent, Politico Europe, The Guardian, Reuters and the posts and reposts of @F_CEAFE.</li>
+</ul>
+<h2 id="s1">Update: Lithuania stands down its extra Kaliningrad border troops; Moscow accuses London and Paris of a &ldquo;blockade&rdquo; plan</h2>
+<p>Lithuania has suspended the reinforcement of its border with Russia&rsquo;s Kaliningrad exclave, Defence Minister Robertas Kaunas told LRT. About 100 soldiers had been sent nearly two months ago to help border guards. The mission ended on 1 December after an intelligence review found no new Russian troop or equipment movements (Kyiv Independent, Kyiv Post). Russia&rsquo;s Ministry of Defence says that, &ldquo;according to foreign media reports&rdquo;, European leaders are discussing plans to destabilise the Kaliningrad region &ldquo;up to its blockade and possible annexation&rdquo;, with London and Paris forging a new &ldquo;coalition&rdquo; in the Baltic (Russian MoD, official Russian source). Reuters satellite analysis shows Russia expanding five military sites near Finland and Norway since October 2025. French Foreign Minister Jean-Noël Barrot visited Latvia and, on Saturday, Narva on the Estonian–Russian border.</p>
+<p><strong>Background:</strong> the Friday 20:30 edition led with the row over the purported &ldquo;Macron–Burnham transcript&rdquo;, which London and Paris call fabricated.</p>
+<p><strong>Why it matters for Europe:</strong> a frontline EU member state has de-escalated on the basis of its own intelligence. The Baltic is where an accident or a forged document can most quickly become a crisis, and London, outside the EU, and Paris are again acting as a pair. The security of the EU&rsquo;s eastern border is a matter for the whole Union, managed with the indivisibility of security in mind and with channels open to Moscow.</p>
+<p><strong>What to watch:</strong> any Russian step on Kaliningrad transit; NATO and EU statements on the Baltic; Barrot&rsquo;s remarks in Narva.</p>
+<p><strong>Sources:</strong> Kyiv Independent <a href="https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/">https://kyivindependent.com/lithuania-suspends-additional-troop-deployments-along-kaliningrad-border/</a> ; Kyiv Post <a href="https://www.kyivpost.com/post/92065">https://www.kyivpost.com/post/92065</a> ; Russian MoD <a href="https://x.com/i/status/2128882008810000781">https://x.com/i/status/2128882008810000781</a> ; <a href="https://x.com/i/status/2129119093940736474">https://x.com/i/status/2129119093940736474</a> ; TASS (state media) <a href="https://x.com/i/status/2129119025531691359">https://x.com/i/status/2129119025531691359</a> ; Japan Times / Reuters <a href="https://www.japantimes.co.jp/news/2026/12/05/world/russia-military-finland-analysis/">https://www.japantimes.co.jp/news/2026/12/05/world/russia-military-finland-analysis/</a> ; Barrot <a href="https://x.com/i/status/2129177760044286269">https://x.com/i/status/2129177760044286269</a></p>
+<h2 id="s2">Guterres in Doha: three European permanent seats on the Security Council are not justified</h2>
+<p>Speaking at the 24th Doha Forum, UN Secretary-General António Guterres said: &ldquo;Of the five permanent members, three are European. I am European, but I do not consider Europe so important as to justify having three of the five permanent members of the Security Council&rdquo; (TASS, state media). He noted that Africa and Latin America have no permanent seat and Asia only one, and said reform is &ldquo;absolutely necessary&rdquo;. He also said it is &ldquo;absolutely essential&rdquo; that the next secretary-general is independent (Al Jazeera). According to The New York Times, the UK is the only veto power still opposing the candidacy of the UAE diplomat Lana Nusseibeh, over the UAE&rsquo;s role in Sudan; the UK government has not confirmed this.</p>
+<p><strong>Why it matters for Europe:</strong> the three &ldquo;European&rdquo; seats are France, the UK, outside the EU since 2020, and Russia. The EU as such has no seat. Only one EU member state, France, holds a permanent seat in its national capacity. Guterres&rsquo;s remark warns that Europe&rsquo;s apparent over-representation is a relic that gives the Union no voice. A single EU seat and position is the way for Europeans to keep weight when reform comes.</p>
+<p><strong>What to watch:</strong> the Security Council straw polls for the next secretary-general; any EU or French response.</p>
+<p><strong>Sources:</strong> TASS (state media) <a href="https://tass.com/world/2230081">https://tass.com/world/2230081</a> and <a href="https://x.com/i/status/2129176391434293555">https://x.com/i/status/2129176391434293555</a> ; Al Jazeera <a href="https://x.com/i/status/2129119850777694319">https://x.com/i/status/2129119850777694319</a> ; Clash Report / NYT <a href="https://x.com/i/status/2129172842105188449">https://x.com/i/status/2129172842105188449</a></p>
+<h2 id="s3">MI6 chief: Britain seeks no &ldquo;strategic defeat&rdquo; of Russia and wants the war to end</h2>
+<p>In a rare public speech at the Doha Forum, the Chief of the Secret Intelligence Service, Blaise Metreweli, said she sees in 2027 &ldquo;a world of unpeace that is complex, contested and on an escalatory path&rdquo;. She said: &ldquo;Britain has no desire or plan to inflict &lsquo;strategic defeat&rsquo; on Russia… But we want this war to end.&rdquo; She gave British intelligence estimates of over 1.6 million Russian casualties and said Russia has taken &ldquo;just 0.3% of Ukraine this year&rdquo;; these figures cannot be independently verified. On Iran, she said &ldquo;a diplomatic settlement is the only way&rdquo; to restore freedom of navigation in Hormuz. Bloomberg reports that she called for crisis hotlines between the West and China on the dangers of artificial intelligence.</p>
+<p><strong>Why it matters for Europe:</strong> the head of the UK&rsquo;s foreign intelligence service publicly rules out &ldquo;strategic defeat&rdquo; as a goal and calls for the war to end. That is closer to a negotiated settlement than much of the rhetoric in EU capitals. Europe needs its own assessment and its own diplomatic channel with Moscow. A pan-European negotiation that takes into account the security demands of all parties is the realistic way to a lasting peace.</p>
+<p><strong>What to watch:</strong> reactions from the Kremlin and the Russian Foreign Ministry; whether EU leaders take up the &ldquo;no strategic defeat&rdquo; formula.</p>
+<p><strong>Sources:</strong> GOV.UK <a href="https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026">https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026</a> ; Politico Europe <a href="https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/">https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/</a> ; Bloomberg <a href="https://x.com/i/status/2129139998154793352">https://x.com/i/status/2129139998154793352</a> ; Clash Report <a href="https://x.com/i/status/2129159909845393650">https://x.com/i/status/2129159909845393650</a></p>
+<h2 id="s4">US envoys coordinate Ukraine&rsquo;s negotiating position with the E5, NATO and the EU; Trump wants &ldquo;billions&rdquo; in rare earths</h2>
+<p>Jared Kushner said that he and the US Special Envoy for Peace Missions held their weekly strategy meeting with representatives of Ukraine, &ldquo;the E5 (France, Germany, United Kingdom, Italy and Poland), NATO and the EU&rdquo;. They reviewed &ldquo;recent engagements with Russia&rdquo; and discussed &ldquo;post-war European security architecture, security guarantees, Ukraine&rsquo;s prosperity plan&rdquo;, in order to &ldquo;enter multilateral negotiations with a substantive and well-defined position&rdquo;. In a clip, Trump said he told Ukraine that &ldquo;Biden gave you $350 billion worth of weapons and cash… We want something for it&rdquo;, and that under the deal &ldquo;we take billions and billions of dollars of rare earth&rdquo; (Clash Report clip; no official transcript found).</p>
+<p><strong>Why it matters for Europe:</strong> Washington runs the process, and Europe sits at it as five national capitals plus &ldquo;the EU&rdquo;, with the UK, a non-EU state, among them. The E5 format sits outside the Union&rsquo;s framework, and EU member states that join it only weaken the Union. Trump&rsquo;s words also show what is at stake for the US: Ukraine&rsquo;s resources and infrastructure. Even if Europe one day buys Russian energy again, it will probably come with a US surcharge.</p>
+<p><strong>What to watch:</strong> dates and format of the &ldquo;multilateral negotiations&rdquo;; whether the EU gets a seat of its own.</p>
+<p><strong>Sources:</strong> Kushner <a href="https://x.com/i/status/2128957977973411874">https://x.com/i/status/2128957977973411874</a> ; Clash Report <a href="https://x.com/i/status/2129017451388236197">https://x.com/i/status/2129017451388236197</a></p>
+<h2 id="s5">Türkiye at the Doha Forum: &ldquo;We cannot outsource our own security&rdquo;</h2>
+<p>Turkish Foreign Minister Hakan Fidan told the Doha Forum: &ldquo;We shouldn&rsquo;t wait for the hegemon to do the heavy lifting in our region. We cannot outsource our own security and stability here.&rdquo; He cited the Makkah defence alliance as &ldquo;a product of such thinking&rdquo;, saying it is &ldquo;not to be against anybody&rdquo; but to build &ldquo;absolute trust&rdquo; among its members. Pakistan&rsquo;s Foreign Office devoted part of its weekly briefing to the alliance&rsquo;s framework and to the deployment of Pakistani troops in Saudi Arabia. Fidan also met Syrian President Ahmad al-Sharaa and the Emir of Qatar (Anadolu).</p>
+<p><strong>Why it matters for Europe:</strong> a middle power is openly building regional security without waiting for the &ldquo;hegemon&rdquo;, the US. It is the formula Europe has not yet applied to itself. No EU member state can do it alone, but the Union together could equip itself with the capabilities it needs and stop outsourcing its defence.</p>
+<p><strong>What to watch:</strong> membership and structure of the Makkah alliance; the number of Pakistani troops in Saudi Arabia.</p>
+<p><strong>Sources:</strong> Clash Report <a href="https://x.com/i/status/2129168241628946456">https://x.com/i/status/2129168241628946456</a> ; <a href="https://x.com/i/status/2129172290914959648">https://x.com/i/status/2129172290914959648</a> ; Pakistan MOFA <a href="https://x.com/i/status/2129135359812378999">https://x.com/i/status/2129135359812378999</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

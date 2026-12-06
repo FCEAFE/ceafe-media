@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Wednesday, 2 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Wednesday, 2 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> World / Actualidad</li>
+<li><strong>Window covered:</strong> from about 19:00 on Tuesday 1 December to about 07:00 on Wednesday 2 December, Europe/Madrid: everything new since the 20:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">NATO foreign ministers meet in Brussels: Rubio comes for &ldquo;burden-sharing&rdquo; and an &ldquo;integrated transatlantic defense industrial base&rdquo;</h2>
+<p>NATO foreign ministers meet today at NATO headquarters in Brussels for the last ministerial of 2026 (@NATO, 07:00 Madrid). The State Department says Secretary Marco Rubio will focus on &ldquo;burden-sharing and scaling the integrated transatlantic defense industrial base among NATO allies&rdquo; and meet Secretary General Mark Rutte (state.gov). Reuters expects him to face &ldquo;tough questions&rdquo; amid frustration over Washington&rsquo;s handling of the nearly five-year-old war in Ukraine and a potential US troop reduction in Europe. Overnight, @F_CEAFE reposted the UK Defence Journal&rsquo;s report on Rutte&rsquo;s plan for a 400% increase in air and missile defence and the purchase of &ldquo;at least 700 F-35 fighter jets&rdquo; by America&rsquo;s allies (note: the article dates from 10 June 2025, before The Hague summit). On the eve of the meeting Rubio said that &ldquo;the one thing I focus on&hellip; is the national security of the United States&rdquo; (@StateDept). Greece&rsquo;s Gerapetritis and other ministers confirmed attendance (@GreeceMFA).</p>
+<p>No member state, on its own, has the scale of the powers it hopes to sit beside at the same table.</p>
+<p><strong>Background (CEAFE archive):</strong> the burden-sharing debate is old. In November 2019 @F_CEAFE wrote: &ldquo;#PESCO MS should act as one inside #NATO, its European pillar. That way the transatlantic alliance has a future, solving the burden-sharing issue&rdquo; (https://x.com/i/status/1194296853338214403).</p>
+<p><strong>Why it matters for Europe:</strong> &ldquo;an integrated transatlantic defense industrial base&rdquo; and &ldquo;700 F-35s&rdquo; describe a market for US industry, not European sovereign capacity. NATO members that are also EU member states are asked to pay more while buying American, which is the opposite of a European preference.</p>
+<p><strong>Key facts:</strong> 2 December 2026, NATO HQ Brussels; Rubio–Rutte bilateral; NATO-Ukraine session expected; Rutte, June 2025: +400% air and missile defence, at least 700 F-35s for non-US allies; 5% GDP target (3.5% core).</p>
+<p><strong>Sources:</strong> <a href="https://x.com/i/status/2128006248423629017">https://x.com/i/status/2128006248423629017</a> (@NATO); <a href="https://www.state.gov/secretary-travel/secretary-rubios-travel-to-belgium-december-2-2026/">https://www.state.gov/secretary-travel/secretary-rubios-travel-to-belgium-december-2-2026/</a> ; <a href="https://x.com/i/status/2128001223433265662">https://x.com/i/status/2128001223433265662</a> (Reuters); <a href="https://x.com/i/status/2127893507054416165">https://x.com/i/status/2127893507054416165</a> (@F_CEAFE) → <a href="https://ukdefencejournal.org.uk/nato-to-boost-missile-defences-400-allies-to-buy-700-f-35s/">https://ukdefencejournal.org.uk/nato-to-boost-missile-defences-400-allies-to-buy-700-f-35s/</a> ; <a href="https://x.com/i/status/2127911747860279378">https://x.com/i/status/2127911747860279378</a> (@StateDept); <a href="https://x.com/i/status/2127856824087113737">https://x.com/i/status/2127856824087113737</a> (@GreeceMFA).</p>
+<p><strong>What to watch:</strong> the ministers&rsquo; communiqué or chair statement; any US announcement on troop levels in Europe; whether European procurement or &ldquo;Buy European&rdquo; rules come up.</p>
+<h2 id="s2">EU naval force boards a Russian shadow-fleet tanker for the first time; Western allies weigh more boardings</h2>
+<p>EU naval operation EUNAVFOR ATALANTA conducted its first-ever boarding of a suspected Russian shadow-fleet tanker in the Arabian Sea; the inspection confirmed that the vessel was sailing flagless, said the EU&rsquo;s High Representative Kaja Kallas, adding that &ldquo;the EU is tightening the net around Moscow&rsquo;s shadow fleet&rdquo; and pointing to Friday&rsquo;s conference hosted by France&rsquo;s Jean-Noël Barrot and the UK&rsquo;s Ed Miliband (@kajakallas, reposted by @F_CEAFE, @ExtSpoxEU and @jnbarrot). The Japan Times reports that Western allies will consider stepping up boardings and inspections at sea, which could raise tensions with Moscow. On NATO&rsquo;s eastern flank, Lithuanian President Gitanas Nausėda announced the redeployment of troops to the border with Russia&rsquo;s Kaliningrad region (TASS, Russian state agency), Polish jets intercepted a Russian aircraft about 50 km north of Ustka over international waters (Kyiv Independent), and Latvian Prime Minister Kulbergs said &ldquo;Europe must show its balls against Russia&rdquo; (Euronews).</p>
+<p><strong>Background (CEAFE archive):</strong> until now the action was national: in March 2025 @F_CEAFE reposted the Kyiv Independent on Germany seizing a Russian shadow-fleet tanker in the Baltic (Der Spiegel) (https://x.com/i/status/1903066435435319609), and in October 2025 on a tanker boarded by French commandos (https://x.com/i/status/1974422973420576778). This is the first boarding by an EU naval force.</p>
+<p><strong>Why it matters for Europe:</strong> this is the EU acting as a security actor with its own naval operation, not through NATO, a precedent for a common European capability at sea.</p>
+<p><strong>Sources:</strong> <a href="https://x.com/kajakallas/status/2127840283274457145">https://x.com/kajakallas/status/2127840283274457145</a> ; <a href="https://x.com/i/status/2127848840208204183">https://x.com/i/status/2127848840208204183</a> (@F_CEAFE); <a href="https://x.com/i/status/2127999136720879682">https://x.com/i/status/2127999136720879682</a> (Japan Times); <a href="https://x.com/i/status/2127940700847096293">https://x.com/i/status/2127940700847096293</a> (TASS); <a href="https://x.com/i/status/2127911351146209632">https://x.com/i/status/2127911351146209632</a> (Kyiv Independent); <a href="https://x.com/i/status/2127919383255056665">https://x.com/i/status/2127919383255056665</a> (Euronews).</p>
+<p><strong>What to watch:</strong> the Paris/London shadow-fleet conference on Friday; Russian reaction; any NATO decision today.</p>
+<h2 id="s3">Witkoff and Kushner face bipartisan pushback in the Senate; Kushner says he is &ldquo;coordinating&rdquo; Europe and Russia</h2>
+<p>US envoys Steve Witkoff and Jared Kushner briefed the Senate Foreign Relations Committee behind closed doors on 1 December. Witkoff said the goal &ldquo;remains a Ukraine that is sovereign, secure, and prosperous, backed by credible security guarantees&rdquo; and that &ldquo;difficult decisions remain for all parties&rdquo; (@SEPeaceMissions). Senators of both parties pushed back on their claim that the US never stopped intelligence sharing with Ukraine, which prompted Sen. Jeanne Shaheen to snap at them (Kyiv Independent; @clashreport); Sen. Chris Coons said the meeting did not clarify what is on the table (AP; Washington Post). Afterwards Kushner said: &ldquo;We&rsquo;ve been working on coordination between Europe and Russia. They haven&rsquo;t been speaking for four years, so both sides have a lot of distrust of each other&rdquo; (video via @clashreport, reposted by @F_CEAFE), and, asked whether both sides are morally equivalent, &ldquo;We&rsquo;d like to see the war end&rdquo; (@atrupar). Russia&rsquo;s TASS (state agency) quotes former Austrian foreign minister Karin Kneissl as saying Slovenian President Nataša Pirc Musar could be a &ldquo;suitable European negotiator&rdquo;.</p>
+<p><strong>Why it matters for Europe:</strong> a US envoy describes himself as the go-between for Europe and Russia, and Moscow&rsquo;s state media picks the European negotiator. Without one EU voice, others decide who speaks for Europe.</p>
+<p><strong>Sources:</strong> <a href="https://x.com/i/status/2127896136925274395">https://x.com/i/status/2127896136925274395</a> ; <a href="https://x.com/i/status/2127903432006676513">https://x.com/i/status/2127903432006676513</a> ; <a href="https://x.com/i/status/2127955470044332274">https://x.com/i/status/2127955470044332274</a> ; <a href="https://kyivindependent.com/trumps-ukraine-negotiators-face-bipartisan-pushback-during-closed-door-senate-briefing/">https://kyivindependent.com/trumps-ukraine-negotiators-face-bipartisan-pushback-during-closed-door-senate-briefing/</a> ; <a href="https://apnews.com/article/kushner-witkoff-russia-ukraine-war-talks-aa7684a961364bdc64522beede7dcbb6">https://apnews.com/article/kushner-witkoff-russia-ukraine-war-talks-aa7684a961364bdc64522beede7dcbb6</a> ; <a href="https://x.com/i/status/2127907413542277220">https://x.com/i/status/2127907413542277220</a> (@F_CEAFE RT); <a href="https://x.com/i/status/2127982208405459136">https://x.com/i/status/2127982208405459136</a> (TASS).</p>
+<p><strong>What to watch:</strong> Rubio at the NATO-Ukraine session today; any European response on a negotiator. Context: Russia&rsquo;s daylight strike on Kyiv on 1 December (40 missiles, four of them ballistic, and nearly 100 drones, per Zelensky via @DefenceU) damaged the UK ambassador&rsquo;s residence (see 20:30 edition); Germany expressed &ldquo;full solidarity&rdquo; with Ukraine and the UK (@GermanyDiplo).</p>
+<h2 id="s4">Update: Trump says Türkiye agreed to give up its S-400s; @F_CEAFE: Greece and Türkiye would &ldquo;have to follow Washington&rsquo;s instructions&rdquo;</h2>
+<p>Trump said Türkiye agreed to get rid of its Russian S-400 air-defence systems (Reuters) and, on the F-35: &ldquo;we&rsquo;re going to get Türkiye the F-35s, yeah&rdquo; (@clashreport). @F_CEAFE quoted it: &ldquo;As with the F-16, the US will end up selling the F-35 to both Greece and Turkey. Both would then have to follow Washington&rsquo;s instructions faithfully if they want to rely on their main weapon in a conflict. One more piece of evidence of the need for real European alternatives.&rdquo; He also reposted Turkish commentators warning about kill-switch risks and the cost of 90–100 F-35s to Türkiye&rsquo;s own KAAN fighter. Separately, Türkiye sold two patrol vessels to eastern Libya, raising the profile of ruler Khalifa Haftar (Defense News, posted by @F_CEAFE).</p>
+<p><strong>Background (CEAFE archive):</strong> in October 2019, when Türkiye was expelled from the F-35 programme over the S-400, @F_CEAFE wrote: &ldquo;The game of trading: S-400, F-35, Syria, the Kurds&hellip; not a say by the #EU &lsquo;cause there&rsquo;s still no a #EUdefence. And that&rsquo;s happening in our neighbourhood&rdquo; (https://x.com/i/status/1189073796210348033).</p>
+<p><strong>Why it matters for Europe:</strong> two NATO neighbours, one an EU member state, would fly the same US jet whose software and support Washington controls. Context: 20:30 edition, story 4.</p>
+<p><strong>Sources:</strong> <a href="https://x.com/i/status/2127935822099865942">https://x.com/i/status/2127935822099865942</a> (Reuters); <a href="https://x.com/i/status/2127847841057890400">https://x.com/i/status/2127847841057890400</a> (@F_CEAFE quote); <a href="https://twitter.com/clashreport/status/2127801299081068730">https://twitter.com/clashreport/status/2127801299081068730</a> ; <a href="https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile/">https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile/</a></p>
+<h2 id="s5">Update: Rubio&rsquo;s cable against European cloud rules, and a US &ldquo;Super Intelligence&rdquo; MoU with Azerbaijan</h2>
+<p>@F_CEAFE highlighted again that the 2018 US CLOUD Act lets US officials seek data from US-headquartered companies even when it is stored abroad, and that Rubio&rsquo;s 23 November cable named France&rsquo;s SecNumCloud and the EU&rsquo;s proposed Cloud and AI Development Act as rules that exclude US firms; diplomats must raise it by 19 December (Reuters via Investing.com; The Independent). The Commission says its act &ldquo;strikes the right balance between strengthening Europe&rsquo;s technological sovereignty and remaining open to like-minded partners&rdquo;. He also reposted a French post: &ldquo;Yesterday Washington wanted to decide who ASML sells to. Today it wants to decide where we store our data.&rdquo; Rubio signed MoUs with Azerbaijan&rsquo;s Foreign Minister Jeyhun Bayramov &ldquo;to advance cooperation in Super Intelligence and establish a critical minerals hub&rdquo; (@SecRubio). Context: 30 Nov 20:30 and 1 Dec briefs.</p>
+<p><strong>Sources:</strong> <a href="https://x.com/i/status/2127899078646251817">https://x.com/i/status/2127899078646251817</a> (@F_CEAFE); <a href="https://www.investing.com/news/world-news/exclusiverubio-tells-diplomats-to-defend-us-data-access-law-as-concern-over-american-reach-grows-5055356">https://www.investing.com/news/world-news/exclusiverubio-tells-diplomats-to-defend-us-data-access-law-as-concern-over-american-reach-grows-5055356</a> ; <a href="https://x.com/i/status/2127894626635829511">https://x.com/i/status/2127894626635829511</a> ; <a href="https://x.com/i/status/2127903116905550265">https://x.com/i/status/2127903116905550265</a> (@SecRubio; photo <a href="https://pbs.twimg.com/media/HYfUmrAaEAAgrjZ.jpg">https://pbs.twimg.com/media/HYfUmrAaEAAgrjZ.jpg</a>).</p>
+<h2 id="s6">Spain: Washington &ldquo;looks forward to cooperation&rdquo; with PP and Vox; Netanyahu hails Vox; Macron&rsquo;s party warns the PP</h2>
+<p>The State Department said it looks forward to cooperation after the Popular Party and Vox secured a majority (Fox News, posted by @StateDept). Israel&rsquo;s Netanyahu hailed Vox&rsquo;s result (Haaretz). French MEP Valérie Hayer (Renew) said the PP faces &ldquo;a historic choice&rdquo; with implications &ldquo;for the entire European centre-right&rdquo; if it allies with the far right (@ValerieHayer). @F_CEAFE tagged Alberto Núñez Feijóo and Santiago Abascal in a post with an image. Context: 30 Nov 08:30 edition (story 1).</p>
+<p><strong>Sources:</strong> <a href="https://x.com/i/status/2127847863375859821">https://x.com/i/status/2127847863375859821</a> ; <a href="https://www.foxnews.com/politics/spain-socialist-defeat-gives-trump-admin-opening-push-major-global-policy-shift">https://www.foxnews.com/politics/spain-socialist-defeat-gives-trump-admin-opening-push-major-global-policy-shift</a> ; <a href="https://x.com/i/status/2127942115711730140">https://x.com/i/status/2127942115711730140</a> (Haaretz); <a href="https://x.com/i/status/2127857239339983202">https://x.com/i/status/2127857239339983202</a> (@ValerieHayer); <a href="https://x.com/i/status/2127824096465731799">https://x.com/i/status/2127824096465731799</a> (@F_CEAFE; image <a href="https://pbs.twimg.com/media/HYeMn8BagAAbcWx.jpg">https://pbs.twimg.com/media/HYeMn8BagAAbcWx.jpg</a>).</p>
+<h2 id="s7">In brief</h2>
+<ul>
+<li><strong>Macron on AI and autonomy:</strong> &ldquo;I want to live in a world where I don&rsquo;t depend on anybody. This is exactly what I mean by strategic autonomy&rdquo;; the US and China put far more public money into AI infrastructure than Europe (@clashreport, reposted by @F_CEAFE; @EmmanuelMacron). Von der Leyen attends the European Tech Creators Summit in Paris today (@ComisionEuropea).</li>
+<li><strong>Poland and Palantir:</strong> Poland plans to buy Palantir&rsquo;s Maven Smart System for about $300 million under a programme called &ldquo;Saturn&rdquo;; @SouveraineTech mocks the clause that Polish forces would &ldquo;keep full control of their data&rdquo; (EU list).</li>
+<li><strong>EU grids:</strong> Council and Parliament reached a provisional deal on the grids package (@EUCouncilPress); deal to cut red tape for small packaging producers.</li>
+<li><strong>Israel and Lebanon:</strong> Gadi Eisenkot struck coalition deals and moves closer to forming a government (Japan Times; Anadolu); Israel wants private firms, not a UN force, to police south Lebanon (Haaretz); Rubio welcomed Lebanon&rsquo;s referral of a Hezbollah explosives case to court (Al Jazeera). Türkiye and Canada condemned settler attacks on churches in Taybeh and Aboud (Anadolu, Turkish state agency; @CanadaFP; @FCDOGovUK).</li>
+<li><strong>Kim–Xi:</strong> Kim says ties with China are his &ldquo;top foreign policy priority&rdquo; (Japan Times; Kyodo).</li>
+<li><strong>Russia–Pakistan:</strong> 16 agreements and MoUs exchanged (@GovtofPakistan).</li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

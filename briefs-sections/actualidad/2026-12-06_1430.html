@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Sunday, 6 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Sunday, 6 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> World / Actualidad</li>
+<li><strong>Window covered:</strong> from about 19:00 on Saturday 5 December to about 13:00 on Sunday 6 December, Europe/Madrid: everything new since the 20:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, @F_CEAFE&rsquo;s posts and reposts and its lists Estados Def-AE / OOII, EU and Actualidad, the U.S. Department of War, Reuters, Anadolu, Al Jazeera, Euronews, Kyiv Independent, Clash Report, the Saudi Foreign Ministry, South China Morning Post and Japan Times. No qualifying post by Donald Trump on Truth Social in this window.</li>
+</ul>
+<h2 id="s1">Kallas at Doha: &ldquo;If we do things together, then we are equal powers to China or the United States&rdquo;</h2>
+<p>EU High Representative Kaja Kallas said, in remarks carried on Sunday by Clash Report while the Doha Forum (5–6 December) was under way: &ldquo;If we are together, then we are actually a strong geopolitical power. If we do things together, then we are equal powers to China or the United States, for that matter.&rdquo; She added that &ldquo;the United States alone is not that strong&rdquo;, since in the past &ldquo;many NATO countries went with them&rdquo; on military missions. Adversaries, she said, want Europeans &ldquo;divided&rdquo; ahead of &ldquo;a lot of elections coming up&rdquo;, because &ldquo;then we are weaker.&rdquo; At the same forum German President Frank-Walter Steinmeier called the Middle East war &ldquo;as costly and dangerous as it is ill-advised and avoidable&rdquo; and said: &ldquo;You do not need trust to start a process. But the process can create trust.&rdquo; Greek Prime Minister Kyriakos Mitsotakis said spreading operations to the Mediterranean &ldquo;is not a smart idea&rdquo;. Norway&rsquo;s Foreign Minister Espen Barth Eide said the wars in Iran and Ukraine have &ldquo;demonstrated the limits of military power&rdquo; (Al Jazeera).</p>
+<p><strong>Why it matters for Europe:</strong> Kallas sums up CEAFE&rsquo;s core argument: only together do Europeans weigh as much as the US or China. Yet at Doha Europe again appeared in pieces: presidents and ministers of separate states, a Gulf–Nordic-Baltic ministerial meeting and an &ldquo;E4/R4&rdquo; format on Iran and the Houthis. The Union already has a High Representative; every parallel format weakens the single voice she calls for. Steinmeier&rsquo;s line, a process that creates trust, fits CEAFE&rsquo;s position: negotiation, not escalation.</p>
+<p><strong>What to watch:</strong> whether the EU institutions turn these words into a common position on the Gulf war and on Ukraine talks; next week&rsquo;s E4/R4 talks in Berlin.</p>
+<p><strong>Sources:</strong> Clash Report <a href="https://x.com/i/status/2129514825893953902">https://x.com/i/status/2129514825893953902</a> ; <a href="https://x.com/i/status/2129516819514011989">https://x.com/i/status/2129516819514011989</a> ; <a href="https://x.com/i/status/2129515597868192184">https://x.com/i/status/2129515597868192184</a> ; Steinmeier <a href="https://x.com/i/status/2129494712457282042">https://x.com/i/status/2129494712457282042</a> ; Mitsotakis <a href="https://x.com/i/status/2129501048582881449">https://x.com/i/status/2129501048582881449</a> ; Al Jazeera <a href="https://x.com/i/status/2129507628040544533">https://x.com/i/status/2129507628040544533</a> ; Doha Forum <a href="https://dohaforum.org/press-releases/countdown-to-doha-forum-2026">https://dohaforum.org/press-releases/countdown-to-doha-forum-2026</a></p>
+<h2 id="s2">Hegseth at the Reagan forum: &ldquo;We help those who help themselves&rdquo; — 5% for allies and &ldquo;NATO 3.0&rdquo;</h2>
+<p>In his keynote at the Reagan National Defense Forum (Simi Valley, California, 5 December), US Secretary of War Pete Hegseth said that &ldquo;for too long, the United States accepted disproportionate costs in upholding favorable regional power structures. Allies took advantage of us because stupid and weak U.S. leaders let them&rdquo;. That changed, he said, with &ldquo;a new global standard of spending 5% of GDP on defense, including 3.5% on core military requirements&rdquo;. &ldquo;We cannot — and we will not — care about allied security more than our allies. Simply put: We help those who help themselves.&rdquo; In Europe, Trump&rsquo;s engagement is &ldquo;ushering in a revitalized NATO. We call it NATO 3.0&rdquo;, in &ldquo;rejection of the NATO 2.0 that defined the Alliance&rsquo;s recent, demilitarized history&rdquo;. He urged Congress to pass the &ldquo;$1.5 trillion budget proposal&rdquo; and said the War Department is enforcing &ldquo;the Trump Corollary to the Monroe Doctrine … through the restoration of American military dominance&rdquo; in the Western Hemisphere. He also cited the &ldquo;U.S.-Denmark-Greenland Arctic Security Agreement&rdquo; (official transcript, war.gov).</p>
+<p><strong>Why it matters for Europe:</strong> the doctrine is explicit. The US will spend on its own priorities and expects allies to carry the cost, while its officials press Europe not to exclude US firms from its defence market. The 5% target risks becoming, in @F_CEAFE&rsquo;s words of June 2025, &ldquo;just a &lsquo;Buy more American weapons&rsquo;&rdquo;, the same weapons a US official now says can be turned remotely into &ldquo;a brick&rdquo; (see the Topic of the day in Defence Industry). If Europe must pay, the money should build sovereign European capabilities. And &ldquo;American dominance&rdquo; in the hemisphere reaches into Greenland, part of the Kingdom of Denmark, an EU member state.</p>
+<p><strong>What to watch:</strong> Congress on the $1.5 trillion request; reactions from European capitals and NATO to &ldquo;NATO 3.0&rdquo;.</p>
+<p><strong>Sources:</strong> War Department transcript <a href="https://www.war.gov/News/Speeches/Speech/Article/4669630/the-honorable-pete-hegseth-secretary-of-war-remarks-to-the-reagan-national-defe/">https://www.war.gov/News/Speeches/Speech/Article/4669630/the-honorable-pete-hegseth-secretary-of-war-remarks-to-the-reagan-national-defe/</a> ; @DeptofWar <a href="https://x.com/i/status/2129371601984463271">https://x.com/i/status/2129371601984463271</a> ; Reuters <a href="https://x.com/i/status/2129445767051923493">https://x.com/i/status/2129445767051923493</a> ; @F_CEAFE, 25 June 2025 <a href="https://x.com/F_CEAFE/status/1937792819277504893">https://x.com/F_CEAFE/status/1937792819277504893</a></p>
+<h2 id="s3">Update: Zelensky says Trump invited Putin, not him, to the Miami G20</h2>
+<p>In an interview with Newsmax, Ukrainian President Volodymyr Zelensky said he had not been invited to the G20 leaders&rsquo; summit in Miami (14–15 December): &ldquo;President Trump invited Putin and didn&rsquo;t invite me. Why? I think he wanted to get the answer from Putin&rdquo; (Anadolu). He said Ukrainians &ldquo;are very much afraid of the close relations between the United States and Russia&rdquo;, and that the US envoys &ldquo;Jared and Steve&rdquo; (Jared Kushner and Steve Witkoff) &ldquo;don&rsquo;t like some of my messages&rdquo; (Clash Report). Putin is not expected to attend; Russia will send Foreign Minister Sergei Lavrov (Kyiv Independent). On a visit to Islamabad, German Foreign Minister Johann Wadephul thanked Pakistan for using its influence on Russia and called for &ldquo;an immediate ceasefire … starting in the Black Sea&rdquo;.</p>
+<p><strong>Why it matters for Europe:</strong> the shape of the peace process is being set by Washington&rsquo;s invitations, while European governments ask third countries such as Pakistan to carry messages to Moscow. CEAFE argues for a pan-European Russia–EU–Ukraine negotiation in which the Union sits at the table as one actor and Russia&rsquo;s security demands are also recognised, rather than leaving the format to the US–Russia channel.</p>
+<p><strong>What to watch:</strong> the final guest list for Miami; whether the EU, a G20 member, uses its seat on Ukraine.</p>
+<p><strong>Sources:</strong> Anadolu <a href="https://aa.com.tr/en/world/zelenskyy-says-trump-has-not-invited-him-to-g20-summit-in-miami/4149309">https://aa.com.tr/en/world/zelenskyy-says-trump-has-not-invited-him-to-g20-summit-in-miami/4149309</a> ; <a href="https://x.com/i/status/2129493549116707129">https://x.com/i/status/2129493549116707129</a> ; Clash Report <a href="https://x.com/i/status/2129463442549481956">https://x.com/i/status/2129463442549481956</a> ; Kyiv Independent <a href="https://kyivindependent.com/ukraine-yet-to-receive-g20-invitation-as-putin-opts-to-send-lavrov-to-miami/">https://kyivindependent.com/ukraine-yet-to-receive-g20-invitation-as-putin-opts-to-send-lavrov-to-miami/</a> ; German Foreign Office <a href="https://x.com/i/status/2129490874077725057">https://x.com/i/status/2129490874077725057</a></p>
+<h2 id="s4">Update: Le Pen meets Meloni in Rome and pitches a &ldquo;blocking minority&rdquo; of four large EU states</h2>
+<p>Marine Le Pen, who leads the polls for France&rsquo;s 2027 presidential election, met Italian Prime Minister Giorgia Meloni in Rome on Sunday and was due to speak at the Brothers of Italy rally at the Circus Maximus (Euronews/AFP; Al Jazeera). Le Pen says that &ldquo;these four major European nations could potentially form a blocking minority&rdquo; in the EU Council; in a post reposted by @F_CEAFE she named them: &ldquo;Espagne, Italie, France, Pologne : c&rsquo;est une minorité de blocage&rdquo;. In interviews also reposted by @F_CEAFE she said she wants France to leave NATO&rsquo;s integrated command, &ldquo;not NATO&rdquo;, and that &ldquo;if the European Union refuses to speak to Vladimir Putin, others speak to him&rdquo;. The two leaders differ on Ukraine and sit in different European Parliament groups (Euronews).</p>
+<p><strong>Why it matters for Europe:</strong> a blocking minority of four large states would paralyse the Union just when, as Kallas said the same day, only joint action gives Europeans weight. Le Pen is right that the EU is absent from the talks with Moscow, but the remedy is a stronger common foreign policy, not a &ldquo;Europe of nations&rdquo; in which no member state alone is big enough to sit at the table.</p>
+<p><strong>What to watch:</strong> her Circus Maximus speech; whether Meloni signals any alignment.</p>
+<p><strong>Sources:</strong> Euronews <a href="https://www.euronews.com/2026/12/06/le-pen-meets-italian-pm-meloni-as-she-eyes-european-alliances">https://www.euronews.com/2026/12/06/le-pen-meets-italian-pm-meloni-as-she-eyes-european-alliances</a> ; Al Jazeera <a href="https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance">https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance</a> ; @F_CEAFE reposts <a href="https://x.com/i/status/2129357143367131439">https://x.com/i/status/2129357143367131439</a> ; <a href="https://x.com/i/status/2129336585971986731">https://x.com/i/status/2129336585971986731</a> ; France 24 <a href="https://x.com/i/status/2129470403424948350">https://x.com/i/status/2129470403424948350</a></p>
+<h2 id="s5">Doha: Türkiye and the Gulf talk of a regional security order without a hegemon; Iran awaits a US reply</h2>
+<p>Turkish Foreign Minister Hakan Fidan told the Doha Forum: &ldquo;You invite a hegemonic power into your region, and of course, there is a price to pay … the time has come for regional states to unite and address their own security issues&rdquo;. He added that &ldquo;we are all friends of the United States&rdquo; but should &ldquo;not leave it to the United States to do the strategic planning for our region&rdquo; (Clash Report), and warned that destabilising Syria would mean &ldquo;more mass migration&rdquo; for the EU. The foreign ministers of Saudi Arabia, Egypt, Pakistan and Türkiye backed the Pakistani and Qatari mediation (Saudi Foreign Ministry). Iran&rsquo;s deputy foreign minister Saeed Khatibzadeh said Tehran has had no reply to the peace proposal it sent via Qatar and Pakistan (Al Jazeera).</p>
+<p><strong>Why it matters for Europe:</strong> the region is designing its own security arrangements, with Türkiye, the Gulf states, Pakistan and Iran as the players. The energy and migration effects land in Europe, but this is a war in which Europeans have no influence, and Europe&rsquo;s presence is split between national ministers and ad hoc formats.</p>
+<p><strong>What to watch:</strong> any US answer to Iran&rsquo;s proposal; the Berlin E4/R4 meeting next week.</p>
+<p><strong>Sources:</strong> Clash Report <a href="https://x.com/i/status/2129518970784944566">https://x.com/i/status/2129518970784944566</a> ; <a href="https://x.com/i/status/2129519516086382814">https://x.com/i/status/2129519516086382814</a> ; Saudi Foreign Ministry <a href="https://x.com/i/status/2129415749618024736">https://x.com/i/status/2129415749618024736</a> ; Al Jazeera <a href="https://x.com/i/status/2129517686522560897">https://x.com/i/status/2129517686522560897</a></p>
+<h2 id="s6">China hands Fiji a military facility days after the Australia–Fiji treaty; new friction with Japan</h2>
+<p>China handed over a new military resource centre to Fiji on Thursday, days after the Australia–Fiji &ldquo;Veitacini Treaty&rdquo; entered into force; the treaty commits both countries to respond to an armed attack on either in the Pacific (South China Morning Post, a Hong Kong daily owned by Alibaba). The China Coast Guard said it expelled the Japanese fishing boat Tsurumaru from waters off the Diaoyu (Senkaku) islands on 5–6 December (Xinhua and Global Times, Chinese state media). The Philippine Coast Guard is monitoring three Chinese research and test vessels inside the Philippine exclusive economic zone off Ilocos Norte (Jay Tarriela). Hegseth said &ldquo;we expect Tokyo to pull its weight&rdquo;, and the Japan Times reports a widening rift over defence spending in Japan.</p>
+<p><strong>Why it matters for Europe:</strong> Indo-Pacific security is being organised in US-led and Chinese bilateral networks. Europe has interests there, from trade routes to its partnerships with Japan and the Philippines, but no comparable presence. CEAFE favours European engagement on its own terms rather than enlistment in exclusive blocs.</p>
+<p><strong>What to watch:</strong> Japan&rsquo;s year-end revision of its security documents.</p>
+<p><strong>Sources:</strong> SCMP <a href="https://www.scmp.com/news/china/diplomacy/article/3377012/china-hands-over-military-facility-fiji-after-australia-defence-pact-takes-effect">https://www.scmp.com/news/china/diplomacy/article/3377012/china-hands-over-military-facility-fiji-after-australia-defence-pact-takes-effect</a> ; Global Times <a href="https://x.com/i/status/2129476488667996160">https://x.com/i/status/2129476488667996160</a> ; Xinhua <a href="https://x.com/i/status/2129494697488052241">https://x.com/i/status/2129494697488052241</a> ; Jay Tarriela <a href="https://x.com/i/status/2129539434660213025">https://x.com/i/status/2129539434660213025</a> ; Japan Times <a href="https://x.com/i/status/2129536100213338535">https://x.com/i/status/2129536100213338535</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

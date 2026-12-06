@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Monday, 30 November 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Monday, 30 November 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> World / Actualidad</li>
+<li><strong>Window covered:</strong> from about 19:15 on Sunday 29 November to about 07:00 on Monday 30 November, Europe/Madrid: everything new since the 20:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Change of government in Spain — PP and Vox win an absolute majority; the right will govern</h2>
+<p><strong>Topic of the day.</strong> The 29 November general election ends Pedro Sánchez&rsquo;s eight years in power. With 100% of the vote counted in the Interior Ministry&rsquo;s provisional count, Alberto Núñez Feijóo&rsquo;s People&rsquo;s Party (PP) won 132 of the 350 seats (32.5%, 9,203,551 votes). That is five fewer than in 2023, but the PP is the largest party. Vox rose to 52 seats (16.1%, 4,555,225 votes), 19 more than in 2023, and UPN (the PP&rsquo;s partner in Navarre) took 2. Together the right holds <strong>186 seats, ten above the absolute majority of 176</strong>. The PSOE fell to 116 seats (28.9%), five fewer than in 2023. The left as a whole (PSOE, ERC, Frente Amplio, EH Bildu, Adelante Andalucía, Compromís, BNG) adds up to 154, so it cannot re-form an investiture bloc even with Junts (5) or Coalición Canaria (2) (RTVE). Turnout was <strong>79.52%</strong>, about nine points above 2023 (RTVE: 70.4% in 2023) and, according to RTVE, the highest since 1982. Sánchez conceded on election night: &ldquo;We acknowledge the victory of the People&rsquo;s Party… a few minutes ago, I called its leader to congratulate him and wish him success&rdquo; (Clash Report clip). According to Reuters, Feijóo is expected to form a coalition with Vox, which would bring the far right into central government for the first time since Franco.</p>
+<p><strong>Context:</strong> the 14:30 and 20:30 editions of 29 November covered the run-up and the record afternoon turnout. These figures come from the night-time <strong>provisional</strong> count. The official result comes from the general count by the provincial electoral boards, which starts on the fifth day and adds the votes of Spaniards abroad. Early agency figures differed slightly (Anadolu reported 184 seats for PP+Vox; Marine Le Pen wrote that Vox has 51); the final provisional count gives PP 132 + Vox 52.</p>
+<p><strong>Reactions:</strong> Ursula von der Leyen: &ldquo;Juntos, we will work to strengthen Europe&rsquo;s competitiveness and independence. Build a stronger European defence… Una España fuerte hace una Europa más fuerte.&rdquo; António Costa congratulated Feijóo on a day of &ldquo;participación histórica&rdquo;, and Roberta Metsola also sent her congratulations. Emmanuel Macron said France is ready to work &ldquo;pour une Europe plus forte et plus souveraine&rdquo; and thanked Sánchez for his European commitment. Giorgia Meloni congratulated both Feijóo and Santiago Abascal. Viktor Orbán addressed only Vox: &ldquo;The Spanish patriots now hold the key to a new right-wing government.&rdquo; Marine Le Pen congratulated Abascal. Israel&rsquo;s foreign minister Gideon Sa&rsquo;ar congratulated both the PP and Vox and said they can now work together to restore Israel-Spain relations; Haaretz reports that &ldquo;Israel welcomes&rdquo; the result, after the Sánchez government&rsquo;s recognition of Palestine in 2024. In Washington, President Trump said: &ldquo;He did a terrible job. He deserves to lose… That&rsquo;s great news&rdquo; (Clash Report / Rapid Response 47 clips). On Truth Social he added: &ldquo;Spain has a chance to be great again… Congratulations to Alberto Núñez Feijoo, a strong Conservative, on this very big and important win!&rdquo; China&rsquo;s state-run Global Times said the snap election &ldquo;brought forward the end&rdquo; of Sánchez&rsquo;s government.</p>
+<p><strong>Defence angle (possible consequence):</strong> Aviation Week (20 Nov, behind the AWIN paywall; cited from its post) writes that the election will shape how Spain replaces its ageing Hornets and Harriers, keeps carrier-based air power and avoids depending on a single fighter fleet. Until now Spain has been part of FCAS alongside France and Germany and, although that programme has foundered, it kept opting for European solutions such as the Eurofighter. A shift to a right-wing government <strong>could</strong> change that and lead to choosing the F-35, including F-35Bs to fly from the LHD <em>Juan Carlos I</em> in place of the Harriers, further weakening Europe&rsquo;s prospects for strategic autonomy. This would reflect the more Atlanticist or more Europeanist leanings of the outgoing and incoming blocs. No party statement on this choice was found in this window, so none is attributed here.</p>
+<p><strong>Why it matters for Europe:</strong> the EU&rsquo;s fourth-largest economy changes government while the Union argues over a &ldquo;Made in Europe&rdquo; rule for its 2028–34 defence budget and the Pentagon reviews its forces in Europe, including those in Spain (Polskie Radio / Onet, 29–30 Nov). Von der Leyen&rsquo;s message ties the new Madrid government to European defence and &ldquo;independence&rdquo;. Trump&rsquo;s and Orbán&rsquo;s welcome shows the pull in the other direction. For CEAFE, the test is concrete: whether Spain&rsquo;s next fighter, and its industrial share, is European or bought off the shelf from the US.</p>
+<p><strong>Key facts:</strong></p>
+<ul>
+<li>PP 132 (−5), PSOE 116 (−5), Vox 52 (+19), ERC 11, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, Compromís 3, BNG 3, PNV 3, CC 2, UPN 2 (Interior provisional count, via RTVE / Politicómetro, 100% counted).</li>
+<li>Right bloc (PP+Vox+UPN) 186; left bloc 154; majority 176.</li>
+<li>Turnout 79.52% (28,593,848 votes; 7,363,948 abstentions).</li>
+</ul>
+<p><strong>What to watch:</strong> the general count and the votes from abroad; the PP–Vox talks (investiture deal or coalition); the date of the investiture debate; the first statements of the new government on NATO spending, FCAS and the Harrier replacement.</p>
+<p><strong>Sources:</strong> RTVE results (Ministry of the Interior data) <a href="https://resultados-elecciones.rtve.es/generales/2026/congreso">https://resultados-elecciones.rtve.es/generales/2026/congreso</a> ; RTVE report <a href="https://www.rtve.es/noticias/20261129/resultados-elecciones-2026-cronica-ganador/17336304.shtml">https://www.rtve.es/noticias/20261129/resultados-elecciones-2026-cronica-ganador/17336304.shtml</a> ; Politicómetro (Interior provisional count) <a href="https://www.politicometro.org/es/elecciones/escrutinio">https://www.politicometro.org/es/elecciones/escrutinio</a> ; @F_CEAFE <a href="https://x.com/i/status/2127204045798728099">https://x.com/i/status/2127204045798728099</a> ; Reuters <a href="https://x.com/i/status/2127226119073984626">https://x.com/i/status/2127226119073984626</a> ; Anadolu (Turkish state agency) <a href="https://x.com/i/status/2127196433640001929">https://x.com/i/status/2127196433640001929</a> , <a href="https://x.com/i/status/2127248755128688906">https://x.com/i/status/2127248755128688906</a> , <a href="https://www.aa.com.tr/en/europe/european-leaders-welcome-results-of-spain-s-snap-parliamentary-elections/4142407">https://www.aa.com.tr/en/europe/european-leaders-welcome-results-of-spain-s-snap-parliamentary-elections/4142407</a> ; Sánchez concession (Clash Report) <a href="https://x.com/i/status/2127170445833347436">https://x.com/i/status/2127170445833347436</a> ; von der Leyen <a href="https://x.com/i/status/2127164630724436384">https://x.com/i/status/2127164630724436384</a> ; Costa <a href="https://x.com/i/status/2127163429882311120">https://x.com/i/status/2127163429882311120</a> ; Metsola <a href="https://x.com/i/status/2127167644679966832">https://x.com/i/status/2127167644679966832</a> ; Macron <a href="https://x.com/i/status/2127165576350990479">https://x.com/i/status/2127165576350990479</a> ; Meloni (Clash Report) <a href="https://x.com/i/status/2127153478694846778">https://x.com/i/status/2127153478694846778</a> ; Orbán <a href="https://x.com/i/status/2127153524127465693">https://x.com/i/status/2127153524127465693</a> ; Le Pen <a href="https://x.com/i/status/2127186172761743526">https://x.com/i/status/2127186172761743526</a> ; Sa&rsquo;ar (via Israel MFA) <a href="https://x.com/i/status/2127162410649964966">https://x.com/i/status/2127162410649964966</a> ; Haaretz <a href="https://x.com/i/status/2127179587377414151">https://x.com/i/status/2127179587377414151</a> ; Trump (Clash Report) <a href="https://x.com/i/status/2127155309688881539">https://x.com/i/status/2127155309688881539</a> ; Trump on Truth Social <a href="https://truthsocial.com/@realDonaldTrump/117703231401820060">https://truthsocial.com/@realDonaldTrump/117703231401820060</a> ; Global Times (Chinese state media) <a href="https://x.com/i/status/2127278401501397374">https://x.com/i/status/2127278401501397374</a> ; Aviation Week <a href="https://x.com/AviationWeek/status/2123853640175595699">https://x.com/AviationWeek/status/2123853640175595699</a></p>
+<h2 id="s2">Gaza: Israel lets a first &ldquo;pilot&rdquo; of the International Stabilization Force in, with one mission — disarming Hamas</h2>
+<p>Israel&rsquo;s caretaker cabinet decided on 29 November to &ldquo;allow an initial pilot of the International Stabilization Force (ISF) to enter Gaza with one defined mission: disarming Hamas&rdquo;, the Foreign Ministry said. It thanked President Trump and the Board of Peace and said Hamas &ldquo;is the only obstacle to progress in Gaza&rdquo;. Reuters notes that the mandate is narrower than the one set out in the UN Security Council resolution that authorised the force a year ago. Jared Kushner called it &ldquo;a positive step in the right direction&rdquo;, adding that &ldquo;the focus now must be squarely on implementation&rdquo;, which requires both Israel and Hamas to keep their commitments under the Trump plan. Haaretz reports that Trump will meet Board of Peace leaders to discuss implementation. @F_CEAFE reposted the Israeli MFA statement.</p>
+<p><strong>Why it matters for Europe:</strong> Gaza&rsquo;s stabilisation is being designed by Washington&rsquo;s Board of Peace and Israel, with a mandate Israel narrows itself, even though the EU is the largest donor to the Palestinians. Europe pays but does not shape the outcome.</p>
+<p><strong>What to watch:</strong> which countries send the first contingent; whether the UN mandate or Israel&rsquo;s narrower one prevails; Hamas&rsquo;s response.</p>
+<p><strong>Sources:</strong> Israel MFA <a href="https://x.com/i/status/2127132031926620558">https://x.com/i/status/2127132031926620558</a> ; @F_CEAFE <a href="https://x.com/i/status/2127185854909321274">https://x.com/i/status/2127185854909321274</a>; Reuters <a href="https://x.com/i/status/2127229901828771961">https://x.com/i/status/2127229901828771961</a> ; Kushner <a href="https://x.com/i/status/2127166438356009084">https://x.com/i/status/2127166438356009084</a> ; Haaretz <a href="https://x.com/i/status/2127111643603538261">https://x.com/i/status/2127111643603538261</a></p>
+<h2 id="s3">Update: Estonia closes its border with Russia today for at least six months; Moscow speaks of a &ldquo;new Iron Curtain&rdquo;</h2>
+<p>Estonia let the last travellers cross on Monday. Road and pedestrian crossings, including at Narva, close at 17:00 GMT (18:00 Madrid) for at least six months, leaving only a freight rail link. Tallinn blames Moscow for a foiled arson attempt at a drone factory near the capital earlier in November. Prime Minister Kristen Michal: &ldquo;Russia steps up its attacks in Estonia and across Europe… Our duty is to make these attacks harder to carry out.&rdquo; <strong>Russia&rsquo;s response:</strong> Moscow denies the sabotage charge, calls the closure a &ldquo;new Iron Curtain&rdquo; and warns of a growing risk of &ldquo;open war with Russia&rdquo; (Russian MFA, as reported by France 24/AFP). Crossings had already fallen from more than four million a year before 2022 to about 760,000 in 2026 (ERR). Narva&rsquo;s authorities oppose the closure, and a petition against it is close to the 4,000 signatures needed to reach parliament.</p>
+<p><strong>Background (CEAFE archive):</strong> @F_CEAFE has tracked the Estonia–Russia border since November 2023, when Norway and Estonia weighed closing crossings (https://x.com/i/status/1727643175668387930); in May 2024 Russia removed the buoys marking the border on the Narva river (https://x.com/i/status/1793708062655779082), and in June 2024 Poland, Lithuania, Latvia and Estonia announced a defence line along their borders with Russia and Belarus.</p>
+<p><strong>Why it matters for Europe:</strong> after Finland (December 2023), Estonia closes one of the last land links between the EU and Russia. Each frontline state is deciding alone on its border, without a common EU line on hybrid threats.</p>
+<p><strong>What to watch:</strong> whether Latvia follows; Russian counter-measures; the next findings in the arson case.</p>
+<p><strong>Sources:</strong> France 24 <a href="https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot">https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot</a> ; <a href="https://x.com/i/status/2127247654883139900">https://x.com/i/status/2127247654883139900</a></p>
+<h2 id="s4">Ukraine war diplomacy: Lavrov invites Europeans to Moscow; Trump sees &ldquo;progress&rdquo; in Zelensky&rsquo;s ceasefire offer; Libya recalls its envoy to Kyiv</h2>
+<p>In an article for <em>Vedomosti</em>, &ldquo;Europe and the Ukrainian Settlement&rdquo;, Sergei Lavrov writes that Moscow is &ldquo;ready to receive their [the Europeans&rsquo;] representatives in Moscow for consultations&rdquo;. He says that &ldquo;we do not renounce dialogue&rdquo;, but it must aim at &ldquo;the elimination of the root causes of the crisis&rdquo;. He accuses the EU of insisting that Russia be excluded from a regional security system, and says Putin accepted US proposals &ldquo;that contained certain compromises&rdquo; in Anchorage in August 2025 (Russian MFA, official Russian source). Asked whether Zelensky&rsquo;s readiness for a ceasefire on the current line of contact is progress, Trump said: &ldquo;Yeah, I believe so.&rdquo; He added: &ldquo;Europeans have problems with Russia, and Russia has problems with them. It&rsquo;s all going to work out&rdquo; (Clash Report clips). In Tripoli, the Government of National Unity recalled its ambassador to Ukraine after the Ukrainian naval drone attacks at Benghazi on 22 November. Kyiv said the attacks sank the Russian corvette <em>Merkury</em> and hit the cargo ship <em>Angara</em>. Tripoli calls them &ldquo;a violation of Libyan sovereignty and contrary to international law&rdquo; (Anadolu).</p>
+<p><strong>Context:</strong> Zelensky&rsquo;s offer (no legal recognition of occupied land, ceasefire on the line) was covered in the 14:30 edition of 29 November. In the same interview he warned that &ldquo;a change in policy in one country or another… will bring new challenges to our unity in Europe&rdquo; (Clash Report).</p>
+<p><strong>Why it matters for Europe:</strong> Moscow is offering Europeans a seat only as visitors in Moscow, and Washington treats the Russia–Europe dispute as something that will &ldquo;work out&rdquo;. In both cases Europe is a subject of others&rsquo; diplomacy, not a party with its own weight.</p>
+<p><strong>What to watch:</strong> whether any EU capital or the High Representative answers Lavrov; further US contacts on the contact-line ceasefire.</p>
+<p><strong>Sources:</strong> Russian MFA (official Russian source) <a href="https://x.com/i/status/2127159103596491056">https://x.com/i/status/2127159103596491056</a> , <a href="https://t.me/s/MFARussia/33718">https://t.me/s/MFARussia/33718</a> ; Trump (Clash Report) <a href="https://x.com/i/status/2127155840956150198">https://x.com/i/status/2127155840956150198</a> , <a href="https://x.com/i/status/2127156430545334293">https://x.com/i/status/2127156430545334293</a> ; @F_CEAFE repost <a href="https://x.com/i/status/2127169726845710397">https://x.com/i/status/2127169726845710397</a> ; Anadolu <a href="https://www.aa.com.tr/en/middle-east/libya-s-tripoli-based-government-recalls-ambassador-to-ukraine-for-consultations-over-benghazi-port-attack/4142268">https://www.aa.com.tr/en/middle-east/libya-s-tripoli-based-government-recalls-ambassador-to-ukraine-for-consultations-over-benghazi-port-attack/4142268</a> ; Zelensky (Clash Report) <a href="https://x.com/i/status/2127124909289623674">https://x.com/i/status/2127124909289623674</a></p>
+<h2 id="s5">Poland&rsquo;s Nawrocki and Trump: Article 5 assurance, US troops and a Patriot PAC-3 maintenance centre</h2>
+<p>Presidents Karol Nawrocki and Donald Trump spoke by phone on 29 November about security cooperation, the US military presence in Poland, cooperation between the two countries&rsquo; defence industries, Central and Eastern Europe and the G20 in Miami, according to Nawrocki&rsquo;s aide Marcin Przydacz. Trump &ldquo;confirmed the commitments under Article 5 of NATO, assuring that Poland is and will be safe&rdquo;. Nawrocki thanked him for the White House decision, announced in late October, to set up in Poland Europe&rsquo;s first maintenance centre for Patriot PAC-3 missiles (Polskie Radio). The US is completing a six-month review of its forces in Europe by the end of the year. Polish media expect decisions to affect Germany, Italy and Spain, and possibly a permanent US Army base in Poland, with Trump&rsquo;s final decision expected in early December (Onet/PAP). @F_CEAFE reposted Przydacz&rsquo;s post.</p>
+<p><strong>Why it matters for Europe:</strong> Poland&rsquo;s security is again negotiated bilaterally with Washington, and its industrial reward is maintenance of a US missile, not a share in a European system. CEAFE sees this as the &ldquo;special relationship&rdquo; pattern that leaves a member state a client. The same US review touches Spain on the day its government changes.</p>
+<p><strong>What to watch:</strong> the Pentagon&rsquo;s posture decision in early December; whether Poland joins European air-defence projects or deepens its reliance on US systems.</p>
+<p><strong>Sources:</strong> Przydacz <a href="https://x.com/i/status/2127167071188381709">https://x.com/i/status/2127167071188381709</a> ; Polskie Radio <a href="https://www.polskieradio.pl/395/7785/artykul/3758284,trump-assures-nawrocki-poland-is-safe-reaffirms-nato-commitment-aide">https://www.polskieradio.pl/395/7785/artykul/3758284,trump-assures-nawrocki-poland-is-safe-reaffirms-nato-commitment-aide</a> ; Onet/PAP <a href="https://wiadomosci.onet.pl/kraj/karol-nawrocki-rozmawial-z-donaldem-trumpem-cztery-glowne-tematy/3fwtlj8">https://wiadomosci.onet.pl/kraj/karol-nawrocki-rozmawial-z-donaldem-trumpem-cztery-glowne-tematy/3fwtlj8</a></p>
+<h2 id="s6">Kim Jong-un to make his first state visit to China, possibly leaving today</h2>
+<p>Beijing and Pyongyang announced on Monday that Kim Jong-un will &ldquo;soon&rdquo; make a state visit to China at Xi Jinping&rsquo;s invitation. South Korea&rsquo;s intelligence service told lawmakers he could leave by train later today, pass through Dandong early on Tuesday and return on Thursday. It would be his first state visit to Beijing and his second trip to China in just over a month (Dandong, 24 Oct). Observers expect him to set out his conditions for resuming dialogue with the US. A Kim–Trump meeting had been expected at the Shenzhen APEC summit but did not take place. Xi is due to attend the G20 in Miami next month (Yonhap). Seoul&rsquo;s unification ministry said it supports the dialogue.</p>
+<p><strong>Why it matters for Europe:</strong> after years of military cooperation with Moscow during the Ukraine war, Pyongyang is rebalancing towards Beijing. The Korean question is being negotiated between Washington, Beijing and Pyongyang, with no European role.</p>
+<p><strong>Sources:</strong> Yonhap <a href="https://en.yna.co.kr/view/AEN20261130003755315">https://en.yna.co.kr/view/AEN20261130003755315</a> ; <a href="https://x.com/i/status/2127277418327277667">https://x.com/i/status/2127277418327277667</a> ; Global Times / Xinhua (Chinese state media) via Kyodo, Reuters and France 24 posts in the list.</p>
+<h2 id="s7">In brief</h2>
+<ul>
+<li><strong>Taiwan:</strong> the China Coast Guard says its task group, led by the <em>Zhujiajian</em>, patrolled the waters east of Taiwan on Monday (Global Times, Chinese state media). Taiwan&rsquo;s defence ministry counted 3 PLA aircraft sorties, 7 PLAN vessels and 3 official ships around the island by 06:00 local time. <a href="https://x.com/i/status/2127277703292461465">https://x.com/i/status/2127277703292461465</a> ; <a href="https://x.com/i/status/2127205973274075301">https://x.com/i/status/2127205973274075301</a></li>
+<li><strong>Chips and China:</strong> asked whether China should get Nvidia&rsquo;s Blackwell, Trump said: &ldquo;No — not to Blackwell&rdquo; (Rapid Response 47). Taiwan&rsquo;s Gigabyte traced AI servers with banned Nvidia chips found in Shanghai to a Malaysian customer (Reuters). US lawmakers are to question Jensen Huang over alleged chip smuggling (Anadolu). <a href="https://x.com/i/status/2127183919380656256">https://x.com/i/status/2127183919380656256</a> ; <a href="https://x.com/i/status/2127243795615863157">https://x.com/i/status/2127243795615863157</a> — see Economy.</li>
+<li><strong>China vs a European firm:</strong> China&rsquo;s Supreme People&rsquo;s Court ordered Sweden&rsquo;s Tetra Pak to pay a record 492 million yuan (US$74 million) to two Chinese rivals for abusing market dominance (Global Times, Chinese state media). <a href="https://x.com/i/status/2127227661663822287">https://x.com/i/status/2127227661663822287</a> — see Economy.</li>
+<li><strong>Space diplomacy:</strong> Pakistan&rsquo;s first astronaut, Muhammad Zeeshan Ali, landed with China&rsquo;s Shenzhou-23 crew; PM Shehbaz Sharif: &ldquo;History has been made!&rdquo; (Reuters; Government of Pakistan). <a href="https://x.com/i/status/2127252558607446016">https://x.com/i/status/2127252558607446016</a> — see Defence Industry.</li>
+<li><strong>Saudi Arabia–Yemen war:</strong> the Houthis say they struck Jeddah port and Saudi gas and military targets; the coalition says it destroyed dozens of Houthi targets and intercepted cruise missiles (SCMP, Anadolu). See Conflicts.</li>
+<li><strong>Japan–GCAP:</strong> Japan is weighing a cut in its share of GCAP funding (Clash Report, citing Sankei). <a href="https://x.com/i/status/2127204372694077883">https://x.com/i/status/2127204372694077883</a> — see Defence Industry.</li>
+<li><strong>France:</strong> a Paris appeals court rules today on Nicolas Sarkozy&rsquo;s conviction over Libyan campaign funds (Reuters). <a href="https://x.com/i/status/2127280227566936380">https://x.com/i/status/2127280227566936380</a></li>
+<li><strong>Eurostat:</strong> annual inflation up to 4.0% in both the EU and the euro area. <a href="https://x.com/i/status/2127205181783691635">https://x.com/i/status/2127205181783691635</a> — see Economy.</li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

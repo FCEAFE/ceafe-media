@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — sábado, 5 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">sábado, 5 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Sección:</strong> Economía / Economy</li>
+<li><strong>Periodo cubierto:</strong> desde las 12:50 aprox. hasta las 18:45 aprox. del sábado 5 de diciembre, hora de Madrid: todo lo nuevo desde la edición de las 14:30.</li>
+<li><strong>Elaborado a partir de:</strong> los informes de sección de CEAFE, la lista «R&amp;D» de @F_CEAFE, el Ministerio chino de Exteriores, Politico Europe, Euronews, Anthropic, OpenAI, la AIE, Bloomberg (vía Energy Connects) y DCOOP. Sin nuevas compras de empresas estratégicas europeas por compradores de fuera de la UE en este periodo. Sin nuevas publicaciones ni reposts de @F_CEAFE.</li>
+</ul>
+<h2 id="s1">Actualización: Pekín responde a Huang y celebra un voto en la ONU contra el «abuso de los controles de exportación» y un «telón de acero» tecnológico</h2>
+<p>En la rueda de prensa del 4 de diciembre del Ministerio chino de Exteriores, se preguntó al portavoz Guo Jiakun por las palabras del consejero delegado de Nvidia, Jensen Huang, que dijo a legisladores estadounidenses que el Partido Comunista Chino amenaza la seguridad nacional de EE. UU., mientras defendía seguir vendiendo chips más antiguos a China. Respondió: «Nos oponemos a trazar líneas según diferencias ideológicas y a convertir las cuestiones económicas, comerciales y tecnológicas en cuestiones políticas y de seguridad». China celebró además que la Asamblea General de la ONU aprobara, por cuarta vez, su resolución sobre usos pacíficos en el contexto de la seguridad internacional. Guo dijo que el voto demuestra que «abusar de los controles de exportación, aumentar las restricciones contra otros países y levantar un &ldquo;telón de acero&rdquo; tecnológico no recibe apoyo». El Ministerio chino de Comercio no ha emitido ningún comunicado nuevo desde el 27 de noviembre.</p>
+<p><strong>Antecedentes:</strong> la edición de las 14:30 recogió la carta neerlandesa contra la Ley MATCH estadounidense y la investigación sobre Nvidia.</p>
+<p><strong>Por qué importa para Europa:</strong> Pekín califica de politizados los controles estadounidenses sobre chips y busca mayorías en la ONU contra ellos, mientras Washington presiona a Europa, con la Ley MATCH, para que alinee sus propios controles. Europa sigue las restricciones estadounidenses sobre ASML y otras empresas aunque le perjudiquen y pierda mercados. Y en muchos casos Washington se concede después exenciones para que sus propias empresas sigan comerciando, como hizo con Chevron en la Venezuela de Maduro.</p>
+<p><strong>Qué vigilar:</strong> el informe 10-Q de Nvidia antes del 9 de diciembre; el secretario de Comercio, Lutnick, ante el Comité de Banca del Senado el 17 de diciembre; una eventual declaración de la UE sobre el voto en la ONU.</p>
+<p><strong>Fuentes:</strong> Ministerio chino de Exteriores <a href="https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261204_12073630.html">https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261204_12073630.html</a> ; Ministerio chino de Comercio <a href="https://english.mofcom.gov.cn/News/index.html">https://english.mofcom.gov.cn/News/index.html</a></p>
+<h2 id="s2">La Comisión estudia obligar a todo vendedor de petróleo y gas en la UE, importadores incluidos, a pagar el almacenamiento de carbono</h2>
+<p>La Comisión Europea estudia obligar a las compañías de petróleo y gas a invertir en captura y almacenamiento de carbono si quieren seguir vendiendo combustibles fósiles en Europa. La propuesta se aplicaría a todas las empresas que venden petróleo y gas en la UE, según dos personas conocedoras del asunto (Politico Europe). Entre las opciones figura un depósito en efectivo en el punto de venta, equivalente a una parte del CO₂ contenido en el combustible y creciente a lo largo de varias décadas, a cambio de títulos canjeables por espacio de almacenamiento. El cambio llegaría con la revisión de las normas de licencias de hidrocarburos. Hoy solo 44 productores de la UE tienen obligaciones de este tipo con la Ley de Industria de Cero Emisiones Netas: juntos deben aportar 50 millones de toneladas anuales de capacidad de inyección de CO₂ en 2030. Tres filiales de ExxonMobil impugnan esa norma en un arbitraje al amparo del Tratado de la Carta de la Energía (Euronews, 13 de noviembre).</p>
+<p><strong>Por qué importa para Europa:</strong> sería un caso poco frecuente en que la UE pone condiciones a proveedores extranjeros para acceder a su mercado, el tipo de palanca que EE. UU. usa constantemente. Politico señala que enfadaría aún más a las petroleras, que ya se quejan del «alcance extraterritorial» de la UE. Cabe esperar resistencia de los exportadores estadounidenses y de Washington. EE. UU. ya suministra cerca del 58 % del GNL de la UE, y en octubre el gas en Europa fue 9,5 veces más caro que en EE. UU. (EIA: TTF 28,51 dólares frente a 2,99 del Henry Hub por MMBtu, precios spot), y hasta 11 veces según la publicación de Doug Burgum del 22 de octubre. Con esos precios, producir en la UE no es competitivo, y eso significa cierres de fábricas y paro.</p>
+<p><strong>Qué vigilar:</strong> la propuesta de la Comisión sobre licencias de hidrocarburos; la reacción de EE. UU.; el arbitraje de ExxonMobil.</p>
+<p><strong>Fuentes:</strong> Politico Europe <a href="https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/">https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/</a> ; <a href="https://x.com/i/status/2129269300959621472">https://x.com/i/status/2129269300959621472</a> ; Euronews <a href="https://www.euronews.com/2026/11/13/exxonmobil-sues-eu-over-rules-forcing-oil-giants-to-invest-in-carbon-storage">https://www.euronews.com/2026/11/13/exxonmobil-sues-eu-over-rules-forcing-oil-giants-to-invest-in-carbon-storage</a> ; Doug Burgum <a href="https://x.com/i/status/2113289472779444497">https://x.com/i/status/2113289472779444497</a></p>
+<h2 id="s3">Actualización: OpenAI y Anthropic dicen que sus modelos de IA hallaron debilidades en la criptografía de internet</h2>
+<p>En un comunicado conjunto del 5 de diciembre, Anthropic y OpenAI dijeron que investigadores de ambas empresas, al probar modelos aún no publicados, hallaron por separado debilidades «en las matemáticas subyacentes» de parte de la criptografía que protege internet. Aseguran que los estándares poscuánticos del NIST no se ven afectados y que los fallos no suponen una amenaza inmediata para el público. Las empresas comunicaron los hallazgos al Gobierno de EE. UU. y le consultaron «qué divulgar y cuándo»; dicen que el Gobierno se refirió a ellos en su llamamiento del 2 de diciembre a acelerar el paso a la criptografía poscuántica. Ambas migrarán sus propios sistemas a criptografía poscuántica en el primer semestre de 2027, años antes de lo previsto. No publican métodos ni plazos, y advierten de que «los laboratorios estadounidenses no son los únicos laboratorios de investigación».</p>
+<p><strong>Antecedentes:</strong> las ediciones del 3 y 4 de diciembre recogieron el llamamiento de EE. UU. a acelerar la migración poscuántica.</p>
+<p><strong>Por qué importa para Europa:</strong> un hallazgo que afecta a la seguridad de todas las redes, bancos y gobiernos europeos se compartió primero con Washington, que decidió qué divulgar. La migración poscuántica de Europa depende de estándares y directrices estadounidenses, sin una evaluación europea propia. Es un argumento concreto a favor de una capacidad criptográfica a escala de la UE y de una IA europea de frontera.</p>
+<p><strong>Qué vigilar:</strong> las reacciones de ENISA, la BSI alemana y la ANSSI francesa.</p>
+<p><strong>Fuentes:</strong> Anthropic <a href="https://www.anthropic.com/news/joint-statement-cryptography">https://www.anthropic.com/news/joint-statement-cryptography</a> ; OpenAI <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">https://openai.com/index/joint-statement-recent-advances-cryptography/</a> ; <a href="https://x.com/i/status/2129264898932899987">https://x.com/i/status/2129264898932899987</a> ; <a href="https://x.com/i/status/2129265016436334731">https://x.com/i/status/2129265016436334731</a></p>
+<h2 id="s4">AIE: la factura de importación de combustibles del norte de África sube un 66 %; la crisis de Ormuz impulsa las renovables</h2>
+<p>La AIE indica que la factura mensual conjunta de importación de petróleo y gas de Egipto, Marruecos, Túnez y Líbano subió aproximadamente un 66 % entre enero y junio de 2026, hasta unos 4.800 millones de dólares en junio. Los productos petrolíferos explican la mayor parte del aumento, y el coste del gas se duplicó, sobre todo por las importaciones de GNL de Egipto. En publicaciones sobre su informe Renewables 2026, la AIE dice que la preocupación por la seguridad energética ante la crisis de Ormuz se ha convertido en el principal motor del crecimiento de las renovables, con casi un 60 % más de capacidad nueva en el mundo en los próximos cinco años que en la primera mitad de la década de 2020. China sigue dominando un mercado de módulos solares muy concentrado, con la India como principal alternativa emergente.</p>
+<p><strong>Por qué importa para Europa:</strong> la tensión energética del norte de África es un problema de la vecindad sur de Europa. Y el impulso renovable europeo, motivado por la seguridad, sigue dependiendo de módulos solares chinos: la AIE señala a la India, no a Europa, como alternativa.</p>
+<p><strong>Qué vigilar:</strong> el informe mensual del mercado del petróleo de la AIE, a mediados de diciembre.</p>
+<p><strong>Fuentes:</strong> AIE <a href="https://www.iea.org/commentaries/how-the-energy-crisis-is-redefining-energy-security-in-the-middle-east-and-north-africa">https://www.iea.org/commentaries/how-the-energy-crisis-is-redefining-energy-security-in-the-middle-east-and-north-africa</a> ; <a href="https://www.iea.org/reports/renewables-2026">https://www.iea.org/reports/renewables-2026</a> ; <a href="https://x.com/i/status/2129210464991064158">https://x.com/i/status/2129210464991064158</a> ; <a href="https://x.com/i/status/2129195400678543569">https://x.com/i/status/2129195400678543569</a> ; <a href="https://x.com/i/status/2129240650855944279">https://x.com/i/status/2129240650855944279</a></p>
+<h2 id="s5">Canadá negocia garantías de préstamo para el gasoducto del proyecto de GNL Ksi Lisims, respaldado por Blackstone</h2>
+<p>Canadá negocia con Western LNG y con grupos indígenas un paquete financiero para el gasoducto Prince Rupert Gas Transmission, que alimentaría la planta de exportación de GNL Ksi Lisims, en el noroeste de la Columbia Británica. Las conversaciones se centran en garantías federales de préstamo para que los grupos indígenas inviertan en el gasoducto, de unos 800 km, cuyo coste la prensa sitúa en 10.000 millones de dólares canadienses o más (Bloomberg). Ksi Lisims pertenece a la Nación Nisga&rsquo;a, al consorcio de productores Rockies LNG y a Western LNG, con sede en Houston y respaldada por Blackstone. No hay decisión final.</p>
+<p><strong>Por qué importa para Europa:</strong> este nuevo GNL canadiense saldrá hacia Asia desde la costa del Pacífico, no hacia Europa. Confirma la advertencia de la AIE, recogida el 4 de diciembre, de que el nuevo GNL norteamericano servirá sobre todo a Asia. Ottawa usa garantías públicas para atraer el proyecto, una herramienta de política industrial que Europa usa mucho menos.</p>
+<p><strong>Qué vigilar:</strong> la decisión final de inversión sobre Ksi Lisims.</p>
+<p><strong>Fuentes:</strong> Bloomberg vía Energy Connects <a href="https://www.energyconnects.com/news/gas-lng/2026/december/blackstone-backed-lng-firm-in-talks-with-canada-on-credit-backstop/">https://www.energyconnects.com/news/gas-lng/2026/december/blackstone-backed-lng-firm-in-talks-with-canada-on-credit-backstop/</a> ; <a href="https://x.com/i/status/2129226824689328303">https://x.com/i/status/2129226824689328303</a></p>
+<h2 id="s6">Las españolas Acesur y DCOOP acuerdan comprar Deoleo</h2>
+<p>La española Acesur y la cooperativa DCOOP han acordado comprar Deoleo Holding al 50 %, a la espera de la autorización regulatoria (DCOOP, 5 de diciembre).</p>
+<p><strong>Por qué importa para Europa:</strong> CEAFE lo considera positivo, porque la empresa sigue siendo europea.</p>
+<p><strong>Qué vigilar:</strong> la autorización de los reguladores.</p>
+<p><strong>Fuentes:</strong> DCOOP <a href="https://www.dcoopsostenible.com/es/noticias/acesur-y-dcoop-adquieren-deoleo-e-impulsan-una-nueva-etapa-de-crecimiento-para-el-aceite-de-oliva-en-el-mundo">https://www.dcoopsostenible.com/es/noticias/acesur-y-dcoop-adquieren-deoleo-e-impulsan-una-nueva-etapa-de-crecimiento-para-el-aceite-de-oliva-en-el-mundo</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Economía. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

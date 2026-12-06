@@ -1,0 +1,32 @@
+# Conflictos / Conflicts — 30 de noviembre de 2026, edición de las 14:30
+
+- **Sección:** Conflictos / Conflicts
+- **Periodo cubierto:** desde las 07:00 aprox. hasta las 13:00 aprox. del lunes 30 de noviembre, hora de Madrid: todo lo nuevo desde la edición de las 08:30.
+- **Elaborado a partir de:** los informes de sección de CEAFE, las publicaciones y reposts de @F_CEAFE y el archivo de CEAFE en X.
+
+## Actualización: Ormuz y el golfo de Omán: ataques de «doble golpe», un petrolero alcanzado y el bloqueo de EE. UU. se amplía
+
+- Al Jazeera, citando a EOS Risk Group, afirma que al menos seis buques han sido atacados varias veces por Irán en los dos últimos meses en ataques de «doble golpe» (https://x.com/i/status/2127367043712463158). Aviso tardío del UKMTO sobre el petrolero alcanzado el 28 de noviembre (arriba). En Jordania se celebró el funeral del marino Mohammed al-Otaibi, muerto según las informaciones en un ataque contra un carguero en el estrecho (Reuters, https://x.com/i/status/2127330545126232289).
+- Irán habría añadido 26 remolcadores y buques de apoyo offshore a su «lista de incumplimiento del estrecho de Ormuz» por ayudar a barcos que usan el corredor sur sin permiso iraní (citado por @MenchOsint, sin verificar; imagen https://pbs.twimg.com/media/HYXkvEMWMAAOvyj.jpg, https://x.com/i/status/2127357923047133686).
+- Bloqueo de EE. UU.: según Army Recognition, el 26 de noviembre un avión estadounidense inutilizó en el golfo de Omán el granelero *Pacific Archer*, con bandera de Palaos (52.407 tpm, no sancionado; tripulación ilesa), el sexto buque comercial inutilizado desde que se reanudó el bloqueo; el CENTCOM contabiliza 158 buques desviados desde el 14 de julio. Los datos AIS muestran una salida de Fujairah el 23 de noviembre y no confirman la supuesta escala en Bandar Abbas (https://www.armyrecognition.com/news/navy-news/2026/us-strikes-bulk-carrier-m-v-pacific-archer-in-gulf-of-oman-as-iran-naval-blockade-intensifies). Llega tras la ampliación de las restricciones, el 18 de noviembre, a buques de terceros países con carga de origen iraní.
+- La línea de Teherán: el secretario del Consejo Supremo de Seguridad Nacional, Mohsen Rezaei, dijo a la CNN que Irán está dispuesto a provocar a EE. UU. «la mayor crisis económica del siglo» y que «la nueva guerra será prolongada» (https://x.com/i/status/2127292541665952208); añadió que el vicepresidente Vance firmó el memorando de Islamabad y Trump «lo rompió» (https://x.com/i/status/2127305005824921833). El portavoz de Exteriores, Esmaeil Baghaei, calificó el equipo Starlink suministrado por EE. UU. de «botín legítimo» (@ClashReport https://x.com/i/status/2127343852247773376).
+
+**Antecedentes (archivo CEAFE):** Ormuz aparece en 283 publicaciones de @F_CEAFE: en febrero de 2020 Alemania buscaba una misión de la UE en el estrecho (https://x.com/i/status/1229154750580613125) y en marzo de 2026 el petróleo superó los 100 dólares tras ataques a petroleros en el Golfo y el estrecho (https://x.com/i/status/2032062752684933496); 270 de esas publicaciones son de 2026.
+
+## Italia: mueren dos técnicos de Rheinmetall en un ataque contra una base en Kuwait; Teherán pregunta qué hacían allí
+
+- Según ANSA (vía @FaytuksNetwork), dos técnicos italianos de Rheinmetall murieron en el ataque en Kuwait (https://x.com/i/status/2127328966847643918). Baghaei afirmó que Italia debe responder a las preguntas «sobre qué hacían dos italianos» en una base militar de Kuwait, en un ataque atribuido a Irán (Al Jazeera, imagen https://pbs.twimg.com/media/HYXKW17W4AAnMWv.jpg, https://x.com/i/status/2127330259062198428).
+- Ángulo europeo: el personal de la industria europea de defensa que trabaja para clientes del Golfo queda directamente expuesto a la guerra.
+
+## Ucrania: aviso de un ataque ruso masivo, ataques en profundidad de ambos lados y estreno del avión AEW sueco
+
+- Zelenski habría advertido de un ataque ruso masivo en 24–48 horas, con hasta 240 drones y misiles en posiciones de lanzamiento y otros 38 misiles en alerta; más de diez bombas planeadoras atacaron durante la noche los puentes de Zaporiyia sobre el Dniéper (republicación de un agregador, sin contrastar con el original, https://x.com/i/status/2127354403497627992). Un recuento registra 89 episodios de ataques rusos en Ucrania el 29–30 de noviembre (51 de drones Geran, 34 de bombas planeadoras) (https://x.com/i/status/2127306924504817780).
+- El Ministerio de Defensa ruso afirma haber atacado la planta de armas ligeras «NPO Fort» en Vinnytsia, un emplazamiento de drones e instalaciones energéticas (afirmación, https://x.com/i/status/2127283181543952839). La inteligencia militar ucraniana afirma haber alcanzado la planta química KuibyshevAzot en Togliatti, región de Samara (vía @Sent_Intel https://x.com/i/status/2127357052334809279). La región de Leningrado volvió a sufrir un ataque con drones; una cuenta prorrusa asegura que entraron por el espacio aéreo de Estonia o Finlandia (afirmación, https://x.com/i/status/2127305132912103794).
+- La Fuerza Aérea ucraniana publicó las primeras imágenes oficiales del Saab 340 / ASC 890 AEW&C donado por Suecia, en servicio al parecer desde marzo (ArmyInform https://x.com/i/status/2127364174049079341; @defpostmedia, imagen https://pbs.twimg.com/media/HYWek6GXoAEUg9x.jpg, https://x.com/i/status/2127281562924532046).
+- Zelenski dijo a Al Jazeera que el dron ruso que llegó a Leipzig en agosto iba dirigido deliberadamente contra Alemania: «Fue una señal» (citado vía republicación https://x.com/i/status/2127331000992538918; sin contrastar con la entrevista).
+
+## Otros escenarios
+
+- Se preguntó al Ministerio de Exteriores chino por un estudio de una empresa india de vigilancia espacial según el cual satélites chinos hicieron varios ajustes orbitales inusuales el 22 de abril de 2025, día del atentado en la Cachemira administrada por la India (citado vía https://x.com/i/status/2127359029156675637; la respuesta aparece truncada y no se ha contrastado aún con la transcripción del ministerio). Posible indicador de contraespacio/ISR.
+- Ningún otro incidente nuevo de contraespacio en la ventana.
+- **Sudán: drones del Ejército alcanzan defensa aérea y lanzacohetes de las RSF:** @ClashReport asegura que drones Akıncı del Ejército sudanés destruyeron un sistema de defensa aérea de corto alcance FB-10A de fabricación china de las RSF cerca de Deirng (Nilo Azul) y un lanzacohetes LAR-160 de fabricación israelí (afirmaciones; https://x.com/i/status/2127371468363203046, https://x.com/i/status/2127357851186196909).
