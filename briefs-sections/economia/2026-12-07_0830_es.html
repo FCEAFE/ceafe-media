@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — lunes, 7 de diciembre de 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">lunes, 7 de diciembre de 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">XRG, de Abu Dabi, y la estadounidense MidOcean negocian una compra conjunta de la australiana Santos</h2>
+<p>XRG, el brazo inversor internacional de la petrolera estatal de Abu Dabi (ADNOC), y MidOcean Energy, la empresa de GNL del fondo estadounidense EIG Global Energy Partners, mantienen conversaciones preliminares sobre una posible compra conjunta de Santos, el segundo productor de GNL de Australia, según informó Bloomberg el lunes. MidOcean compró la semana pasada el 8,06 % de Santos y un interés económico del 4,99 % mediante derivados; Santos vale unos 30.500 millones de dólares australianos (20.100 millones de dólares) y sus acciones llegaron a subir un 8,2 % tras la noticia. Si esta es la diversificación de GNL que Europa necesita tras la crisis de Ormuz, ¿por qué no aparece ninguna energética europea entre los candidatos? XRG abandonó en septiembre de 2025 una oferta anterior de unos 18.700 a 19.000 millones de dólares, MidOcean declinó hacer comentarios y XRG no comenta especulaciones. Sin embargo, TotalEnergies ya es socia de Santos en Papua LNG, cuya decisión de inversión se espera incluso este mismo mes, y aun así no está en la carrera por Santos. La carrera por el GNL fuera del Golfo la corren el capital estatal del Golfo y el capital riesgo estadounidense, no los compradores europeos.</p>
+<p><a href="https://x.com/i/status/2129786768043982904">https://x.com/i/status/2129786768043982904</a> · <a href="https://www.energyconnects.com/news/oil/2026/december/adnoc-s-xrg-midocean-hold-talks-on-approach-for-santos/">https://www.energyconnects.com/news/oil/2026/december/adnoc-s-xrg-midocean-hold-talks-on-approach-for-santos/</a></p>
+<h2 id="s2">Actualización: los ataques cerca de Fujairah amenazan el trasbordo de petróleo del Golfo</h2>
+<p>Los ataques contra petroleros cerca de Fujairah, un centro vital de trasbordo, amenazan las exportaciones de crudo del golfo Pérsico y han inquietado a un eslabón de la cadena de suministro dominado por navieros reacios al riesgo, según Bloomberg, en una novedad tras los ataques a petroleros recogidos en ediciones anteriores. ¿Qué alternativa le queda a Europa si una de las pocas rutas que evitan el estrecho de Ormuz se convierte en objetivo? La AIE ha advertido de las bajas reservas de gas de Europa este invierno, y la diferencia de precios ya es enorme: en octubre el gas costaba en Europa 9,5 veces más que en EE. UU. (EIA: TTF a 28,51 dólares frente a Henry Hub a 2,99), y hasta 11 veces más según el secretario de Interior de EE. UU., Doug Burgum, el 22 de octubre. Sin embargo, el petróleo cayó el lunes por tercera sesión consecutiva en las primeras horas de negociación en Asia, por el aumento de la oferta y las dudas sobre la economía estadounidense, con el Brent a 91,60 dólares por barril. Con la energía a esos precios, producir en la UE no es competitivo, y el resultado son cierres de fábricas y paro por una guerra en la que los europeos no tenemos influencia.</p>
+<p><a href="https://x.com/i/status/2129805641694716176">https://x.com/i/status/2129805641694716176</a> · <a href="https://x.com/i/status/2129795623343833589">https://x.com/i/status/2129795623343833589</a> · <a href="https://x.com/i/status/2129739951877316661">https://x.com/i/status/2129739951877316661</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade">https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade</a></p>
+<h2 id="s3">Actualización: el FBI investiga a Alice Huang por la ley de agentes extranjeros; el fiscal general no ve pruebas contra Nvidia</h2>
+<p>El Departamento de Justicia de EE. UU. investiga si Alice Huang, ex consejera delegada de la singapurense Megaspeed y empresaria vinculada al consejero delegado de Nvidia, Jensen Huang, violó la Ley de Registro de Agentes Extranjeros (FARA), según informó la CBS el domingo, en una actualización de la investigación sobre el hardware de Nvidia seguida en ediciones anteriores. La causa del FBI es independiente de la investigación de Comercio y Justicia sobre controles a la exportación a Megaspeed, que según sus registros internos firmó contratos por 13.300 millones de dólares en hardware de IA de Nvidia sujeto a esos controles; el fiscal general, Todd Blanche, afirmó que el departamento no ha encontrado pruebas de que Nvidia o Jensen Huang cometieran delitos. ¿Acabarán los compradores y centros de datos europeos sometidos a controles más estrictos de EE. UU. sobre los chips? Los departamentos de Comercio y Justicia anunciaron la investigación sobre Megaspeed el 17 de noviembre, Nvidia debe presentar su informe trimestral el 9 de diciembre y el secretario de Comercio, Howard Lutnick, que escribió el domingo que «los chips deben FABRICARSE EN ESTADOS UNIDOS», comparecerá ante el Congreso el 17 de diciembre. Sin embargo, cuando sus propias normas perjudican a sus empresas, Washington se concede exenciones, como la licencia de la OFAC que permitió a Chevron seguir extrayendo petróleo en la Venezuela de Maduro. Europa aplica los controles a la exportación de EE. UU. aunque le cuesten mercados, mientras quien dicta la norma se escribe las excepciones.</p>
+<p><a href="https://x.com/i/status/2129786984902406414">https://x.com/i/status/2129786984902406414</a> · <a href="https://x.com/i/status/2122574837348745537">https://x.com/i/status/2122574837348745537</a> · <a href="https://x.com/i/status/2129790444078866622">https://x.com/i/status/2129790444078866622</a> · <a href="https://economictimes.indiatimes.com/news/international/world-news/fbi-investigates-alice-huang-as-nvidia-scrutiny-widens-beyond-export-controls/articleshow/136512284.cms">https://economictimes.indiatimes.com/news/international/world-news/fbi-investigates-alice-huang-as-nvidia-scrutiny-widens-beyond-export-controls/articleshow/136512284.cms</a></p>
+<h2 id="s4">La red de pagos rusa sancionada A7 negoció en Ghana un acuerdo de oro por petróleo</h2>
+<p>El grupo ruso de pagos A7 mantuvo conversaciones de alto nivel con altos cargos ghaneses sobre un acuerdo de oro por petróleo, en plena búsqueda rusa de alternativas a los sistemas financieros occidentales, según el Financial Times. La OFAC designó a la red A7 como organización criminal transnacional relevante el 1 de octubre de 2026 e incluyó en su lista negra su token A7A5 respaldado en rublos, y el Tesoro de EE. UU. afirma que sus subagentes movieron más de 17.000 millones de dólares entre enero de 2025 y junio de 2026. ¿Qué valen las sanciones de la UE y de EE. UU. si una red así aún puede negociar un canal de oro por petróleo en África? China y Hong Kong concentraron el 55 % de sus transacciones en 2026, y el presidente ucraniano, Volodímir Zelenski, pidió el domingo a Washington que «cambie de táctica» con Putin: «Ya basta de pasos blandos hacia Putin». Sin embargo, la propia Ghana suspendió en marzo de 2025 su anterior programa de oro por petróleo. Las sanciones pierden fuerza cuando los canales de pago a los que apuntan pueden trasladar el comercio a otra parte.</p>
+<p><a href="https://x.com/i/status/2129809766654320910">https://x.com/i/status/2129809766654320910</a> · <a href="https://x.com/i/status/2129793939297423572">https://x.com/i/status/2129793939297423572</a> · <a href="https://ft.trib.al/IgWf7DS">https://ft.trib.al/IgWf7DS</a> · <a href="https://3news.com/business/finance/russia-a7-payment-network-plans-africa-expansion">https://3news.com/business/finance/russia-a7-payment-network-plans-africa-expansion</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Economía. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

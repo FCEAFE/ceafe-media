@@ -1,0 +1,37 @@
+# Defence Industry / Industria de Defensa — 12 December 2026, 14:30 edition
+
+## Update: US fund Apollo and Europe's CVC weigh bids for parts of Britain's Melrose, owner of GKN Aerospace
+
+Private equity firms Apollo Global Management, from the United States, and Europe-based CVC Capital Partners are separately considering bids for parts of Melrose Industries, the British owner of GKN Aerospace, according to the Financial Times, as reported by Reuters; both have shown interest in the aerostructures division and could team up with industrial buyers to bid for the whole company, alongside the offer from US funds Advent International and Bain Capital, which values Melrose at about £8.79bn and which Melrose would probably recommend if it is made firm before 6 January. Who would control the structures GKN builds for Airbus and for the F-35 if the company ends up split among US funds? Two of the three possible buyers answer to US investors, which would bring European plants within reach of Washington's export controls, the same country that keeps CFIUS, the FOCI regime and ITAR to prevent the reverse on its own soil. However, Britain's National Security and Investment Act allows London to review the deal, as Italy is doing with Avio under its Golden Power. To keep such companies under a European flag, CEAFE proposes an EU fund that takes stakes when they face difficulties, as France, Germany and Spain do in Airbus through a shareholder pact holding 25.7%. The contest for GKN is no longer about one buyer but about how many pieces it will be sold in.
+
+[Reuters via AOL](https://www.aol.com/articles/apollo-cvc-eye-bids-melrose-205059000.html)
+
+## Update: Leonardo sees "sense" in Finnish ICEYE's plan for Avio but will not invest in ICEYE
+
+Leonardo CEO Lorenzo Mariani said on 11 December at the Atreju event in Rome that "ICEYE's project makes sense" and that Leonardo is happy to remain an Avio shareholder, according to Il Messaggero; Leonardo holds 18.04% of Avio and its board has authorised a rise to 29.9%, while the Italian government reviews under its Golden Power the roughly €2bn offer from Finland's ICEYE. Can Italy keep a say over the Vega launchers if a Finnish radar-satellite company takes control? Mariani ruled out investing in ICEYE, an "unlisted company with a very fragmented shareholder base and a very high valuation", and his stance points to a compromise in which Avio passes to ICEYE with an Italian anchor shareholder, in line with Giorgia Meloni, who backs European champions but not "selling off strategic Italian companies". A European rather than non-EU buyer is good news for the continent's industrial sovereignty. However, Leonardo still has to buy those shares, and the government can block the offer or impose conditions. Rome must now decide whether it prefers a national champion or a European one.
+
+[Il Messaggero](https://www.ilmessaggero.it/economia/news/avio_da_leonardo_apertura_iceye_progetto_ha_senso-9945711.html) · [Defense News](https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/) · [SpaceNews](https://spacenews.com/leonardo-to-increase-stake-in-avio-as-italian-government-weighs-iceye-offer/)
+
+## Anduril, Palantir and SpaceX, all American, win the DIU challenge for one operator to command unmanned fleets
+
+The Pentagon's Defense Innovation Unit (DIU) named Anduril, Palantir and SpaceX winners of the Autonomous Vehicle Orchestrator Challenge, a programme to develop software that lets a single operator command a mixed fleet of unmanned vehicles. Will such a competition ever be open to European firms, while Washington asks Europe not to exclude American ones from its markets? It follows the pattern of the Air Force's Massed Modular Aircraft programme, whose seven awardees on 5 December were all American, while Secretary of State Marco Rubio argued on 2 December that "policies that exclude U.S. companies undermine our collective security". However, Ukraine has already used in combat its Klyn swarm, in which one operator controls a group of drones, developed by a military unit with the National Academy of Sciences rather than by a tech giant. Washington buys from its own; European defence spending should likewise go, above all, to European systems.
+
+[DIU](https://x.com/i/status/2131523732791230840) · [@F_CEAFE](https://x.com/i/status/2129352242088001933)
+
+## The Ukrainian maker of the Bars missile drone now produces it in Germany with a German partner
+
+A representative of the Ukrainian company that makes the Bars missile drone, which asked not to be named, told Euronews that it already produces the drone in Germany with a German company under the "Build with Ukraine" framework, after its main factory in Ukraine burned down after a missile strike last year, and that the Bundeswehr will test it for its own arsenals. Can a low-cost Ukrainian drone fill part of Germany's long-range strike gap sooner than any national programme? The German plant suffered a phishing cyberattack in its first week and later surveillance by an individual whom police detained. German engineering and Ukrainian combat experience on one line keep money and know-how on the continent. However, the company itself admits no single system will close that gap. Germany is starting to learn from the war as well as pay for it.
+
+[Euronews](https://www.euronews.com/2026/12/12/exclusive-interview-low-profile-ukrainian-drone-company-produces-weapons-in-germany) · [Euronews](https://x.com/i/status/2131710995064344810)
+
+## France agrees to integrate Indian missiles on the Rafale to unlock a 114-jet deal
+
+France has agreed to integrate India's Astra and Rudram missiles on the Rafale, removing an obstacle to a government-to-government deal for 114 fighters for the Indian Air Force, estimated at 3.25 lakh crore rupees, according to the Times of India, citing defence sources; a delegation from the DGA, Dassault Aviation, Safran and MBDA is in India, and 94 of the 114 aircraft would be built there. Such a contract would fill Dassault's order book for years, but how much work stays in France if most aircraft are assembled in India and carry Indian weapons? However, the deal is not signed and the figures come from anonymous sources. New Delhi is buying a fighter and, with it, part of the industry that builds it.
+
+[Times of India](https://timesofindia.indiatimes.com/defence/news/france-agrees-to-integrate-made-in-india-weapons-on-rafales-move-to-pave-way-for-deal-on-114-jets/articleshow/136630954.cms)
+
+## Saudi ammunition purchases shrink the shells available to Ukraine
+
+Saudi Arabia is buying artillery ammunition in case of clashes with the Houthis, adding pressure on shell supplies for Ukraine, the Times of India reported, citing The War Zone; a Ukrainian manufacturer said Saudi buyers are "taking everything from every market". Who wins the bidding for each shell when Gulf money competes with European budgets? The Houthis this week declared Jeddah port a "legitimate target" and fired missiles at Riyadh, which explains the Saudi haste. However, the shortage is not new: the Prva Iskra blast in Serbia is a reminder that every explosives line that stops removes supply from an already saturated market. Europe's slowness in scaling up production is ultimately paid for by Ukraine at the front.
+
+[Times of India](https://timesofindia.indiatimes.com/defence/international/how-saudi-arabias-houthi-threat-is-creating-an-ammo-crisis-for-ukraine/articleshow/136671668.cms)

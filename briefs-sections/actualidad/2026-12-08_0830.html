@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Tuesday, 8 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Tuesday, 8 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Trump ties US troops in Europe and aid to Ukraine to a budget deadline; Hegseth&rsquo;s order is already drafted</h2>
+<p>Donald Trump wrote on Truth Social on Monday that &ldquo;if the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World&rdquo;, adding that Washington would not be able &ldquo;to give any further Foreign Aid, including to Ukraine&rdquo;; according to The Wall Street Journal and Reuters, Defence Secretary Pete Hegseth has already drafted an unsigned memo that would halt all support to Ukraine, including intelligence sharing, logistics and munitions, and withdraw thousands of troops from Europe if Congress fails to agree funding before it runs out at the end of this week. What is a security guarantee worth when it can be traded in a domestic budget fight in which Europeans have no vote? A Pentagon official, as relayed by ClashReport, put the troops affected by a pull-out from NATO countries at about 80,000, and a Pentagon official told the Journal the memo would be signed immediately. In London, Volodymyr Zelensky said Ukraine has not received &ldquo;any anti-ballistic missiles from the United States of America&rdquo; since September, and Trump said he had &ldquo;never even thought&rdquo; of inviting him to the G20 summit in Miami. In February 2025 CEAFE already summed up the role Hegseth assigned to Europeans at the Ukraine Defense Contact Group in Brussels: they would pay for all Ukraine aid. However, European money keeps flowing through Washington: the €350 million the Netherlands announced on Monday goes to PURL, the NATO mechanism that buys US weapons, so the US demands that Europe pay while the orders still go to American factories, and European defence spending should instead go to European sovereign systems. It is a war in which the EU has no influence, and its protection now expires with a continuing resolution.</p>
+<p class="sources"><a href="https://truthsocial.com/@realDonaldTrump/117746419851110130">Truth Social, Trump</a> · <a href="https://x.com/Reuters/status/2130128984901927384">Reuters</a> · <a href="https://v.aa.com.tr/4151252">Anadolu</a> · <a href="https://x.com/clashreport/status/2130046343494221826">ClashReport</a> · <a href="https://x.com/clashreport/status/2130045730236563619">ClashReport, Zelensky</a> · <a href="https://kyivindependent.com/trump-says-he-never-even-thought-of-inviting-zelensky-to-g20-as-tensions-mount/">Kyiv Independent</a> · <a href="https://x.com/F_CEAFE/status/1899588444969742628">@F_CEAFE, 2025</a></p>
+<h2 id="s2">Update: Araghchi cuts direct contact with Washington as Eisenkot tells Trump the chemical threat is not imminent</h2>
+<p>Iran&rsquo;s Foreign Minister Abbas Araghchi told Tucker Carlson that Tehran has suspended direct communication with Washington and contact with envoy Steve Witkoff, with everything now passing through mediators, although he sees &ldquo;every possibility&rdquo; of continuing diplomacy with Vice President JD Vance; he denied any Iranian role in the downing of the US F-16 near Hormuz and warned that &ldquo;war can erupt at any moment for any reason&rdquo;, while Trump said late on Monday that Iran is &ldquo;very much at the end of the road&rdquo;. Who will decide whether the war resumes: Trump, Benjamin Netanyahu&rsquo;s caretaker government or the one Gadi Eisenkot is forming? According to Israel&rsquo;s Channel 13, cited by Anadolu, Eisenkot told Trump last week that the alleged Iranian chemical-weapons threat was not imminent, while naming Iran&rsquo;s enriched uranium as the more pressing danger; according to Channel 12, Trump refused to take Netanyahu&rsquo;s call, and a senior adviser said &ldquo;it sounds as though Netanyahu is trying to cook up a war&rdquo;. This is an update on the previous edition, when Netanyahu said Tehran was only waiting for an Eisenkot government; in March Araghchi had already said his last contact with Witkoff came before the US decision to attack. However, the EU&rsquo;s ambassador Stavros Lambrinidis could only ask, according to Al Jazeera, for the IAEA to be told where Iran&rsquo;s uranium stockpile is, estimated at 440 kg in June 2025, and China condemned the US and Israel&rsquo;s &ldquo;brazen use of force&rdquo;. On war or peace with Iran, it is a matter the Union does not decide; the next move will be made in Washington and Jerusalem.</p>
+<p class="sources"><a href="https://v.aa.com.tr/4151248">Anadolu, Araghchi</a> · <a href="https://v.aa.com.tr/4151250">Anadolu, Eisenkot</a> · <a href="https://x.com/clashreport/status/2130101461073973312">ClashReport, Trump</a> · <a href="https://x.com/clashreport/status/2130038746238398610">ClashReport, Channel 12</a> · <a href="https://aje.news/g23r80">Al Jazeera, IAEA</a> · <a href="https://x.com/AJEnglish/status/2130118917175624143">@AJEnglish</a> · <a href="https://x.com/araghchi/status/2033681964876665088">@araghchi, March 2026</a></p>
+<h2 id="s3">Update: Draghi in Hamburg, Le Pen and Meloni in Rome: two ideas of Europe</h2>
+<p>Italia Viva&rsquo;s Davide Faraone wrote that two ideas of Europe clashed 1,500 kilometres apart: in Rome, Marine Le Pen, Giorgia Meloni&rsquo;s guest, &ldquo;explained how to dismantle it&rdquo;, while in Hamburg Mario Draghi &ldquo;explained why it is indispensable to complete its construction&rdquo;. Can an &ldquo;alliance of three Latin nations&rdquo;, as the Rassemblement National calls its plan with Italy and Spain, give the Union the direction that 27 have not found, or does it only add one more club? Meloni set out her own list: &ldquo;No to the Green Deal delusions, no to the use of Italian bases for the war in Iran, no to Italy in China&rsquo;s Silk Road, no to an EU budget that wants Italy to pay more&rdquo;, and the &ldquo;no&rdquo; to the bases sits uneasily with the figure attributed to NATO&rsquo;s Mark Rutte by The Wall Street Journal: 500 US military aircraft took off from bases in Italy during the strikes on Iran. This follows the previous editions&rsquo; coverage of Le Pen in Rome; on the federalist side, MEP Raphaël Glucksmann called for &ldquo;a new European defence architecture&rdquo; because &ldquo;the federal leap is more necessary than ever&rdquo;. However, the chairman of the EU Military Committee, General Sean Clancy, said on Euronews that defence of the Euro-Atlantic area &ldquo;is NATO&rsquo;s responsibility&rdquo;, and the European Defence Agency reports that only 24% of defence equipment was bought collaboratively in 2025. If Europe wants to sit as an equal, it has to pool what is today fragmented.</p>
+<p class="sources"><a href="https://x.com/davidefaraone/status/2129916220027682886">@davidefaraone</a> · <a href="https://x.com/F_CEAFE/status/2130083534568378812">@F_CEAFE</a> · <a href="https://x.com/clashreport/status/2130032421445796053">ClashReport, Meloni</a> · <a href="https://x.com/RNational_off/status/2129942757053546699">Rassemblement National</a> · <a href="https://x.com/F_CEAFE/status/2130081918850875742">@F_CEAFE</a> · <a href="https://x.com/rglucks1/status/2129618221963882685">@rglucks1</a> · <a href="https://x.com/euronews/status/2124784922707574890">Euronews</a> · <a href="https://x.com/EUDefenceAgency/status/2126586900601610693">EDA</a></p>
+<h2 id="s4">Update: Wang Yi to Wadephul: &ldquo;German quality plus Chinese innovation&rdquo;, and the one-China policy &ldquo;without reservation&rdquo;</h2>
+<p>China&rsquo;s Foreign Minister Wang Yi and Germany&rsquo;s Foreign Minister Johann Wadephul held the ninth China–Germany Strategic Dialogue on Diplomacy and Security in Beijing on Monday; Wang said that &ldquo;interdependence under a market economy does not bring risks, but rather complementary strengths&rdquo; and proposed moving from &ldquo;German technology plus Chinese market&rdquo; to &ldquo;German quality plus Chinese innovation&rdquo;. Is Berlin negotiating for Germany or for the Union, when Donald Tusk and Wadephul travelled to Beijing separately, as reported in Monday&rsquo;s edition, and France&rsquo;s Jean-Noël Barrot is now heading there? The Global Times, Chinese state media, wrote that Taiwan was given &ldquo;greater prominence&rdquo; than on Wadephul&rsquo;s visit last year and that Beijing expects Germany to adhere to the one-China policy &ldquo;without reservation&rdquo;. However, the same night Russia&rsquo;s Security Council secretary Sergei Shoigu arrived in Beijing, as China&rsquo;s Foreign Ministry announced, which also warned of &ldquo;a new label to draw Europeans into U.S. policy on containing China&rdquo;. No member state, on its own, has the scale of the powers it hopes to sit beside at the same table; with three capitals calling separately, Beijing chooses the conversation.</p>
+<p class="sources"><a href="https://x.com/Europe_MFA_CHN/status/2130113930441916654">MFA China, Europe</a> · <a href="https://x.com/Europe_MFA_CHN/status/2130114747366527133">MFA China, Europe (cooperation)</a> · <a href="https://www.globaltimes.cn/page/202612/1375829.shtml">Global Times (Chinese state media)</a> · <a href="https://x.com/MFA_China/status/2129955988367351940">MFA China</a> · <a href="https://x.com/F_CEAFE/status/2130012203948339581">@F_CEAFE</a></p>
+<h2 id="s5">Update: 133 states sign the Amman declaration on the rules of war; Israel and Myanmar stay out</h2>
+<p>Ministers and officials from 133 states adopted on Monday, at the Dead Sea in Jordan, the Declaration on Preserving Humanity in War, acknowledging that &ldquo;the human cost and widespread destruction caused by contemporary armed conflicts have become intolerable&rdquo;; the initiative was launched in September 2024 by Brazil, China, France, Jordan, Kazakhstan, South Africa and the International Committee of the Red Cross, and Israel and Myanmar refused to back it, according to Al Jazeera. What is a declaration worth if the states whose conduct prompted it stay outside? UN Secretary-General António Guterres told the meeting that &ldquo;we must never allow the law of force to replace the force of law&rdquo;, following his defence of humanitarian law reported in the previous edition, and Poland projected the ICRC&rsquo;s &ldquo;Humanity&rsquo;s Red Line&rdquo; onto Warsaw&rsquo;s Palace of Culture. However, a declaration is a political commitment, not a treaty: it creates no court and no penalty for those who ignore it, as the International Criminal Court, itself facing US sanctions, knows well. Law without anyone willing to enforce it becomes a ceremony.</p>
+<p class="sources"><a href="https://aje.news/pv4bto">Al Jazeera</a> · <a href="https://news.un.org/en/story/2026/12/1168944">UN News</a> · <a href="https://x.com/Reuters/status/2130160483483230544">Reuters</a> · <a href="https://x.com/PolandMFA/status/2130003485747798125">Poland MFA</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

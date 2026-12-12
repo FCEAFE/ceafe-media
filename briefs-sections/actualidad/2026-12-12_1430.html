@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Saturday, 12 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Saturday, 12 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Blasts at the Prva Iskra explosives plant near Belgrade leave more than 1,000 injured and at least one dead</h2>
+<p>A powerful explosion followed by a chain of detonations tore through the Prva Iskra defence plant in Barič, south-west of Belgrade, at 03:14 on 12 December, according to the Serbian government, which ordered the evacuation of the town&rsquo;s roughly 6,600 residents because another block of the factory also stores explosives. Serbia&rsquo;s Health Ministry puts the injured at more than 1,000, 122 of them in hospital, according to Anadolu (Turkish state agency), and the head of the emergency services, Luka Čaušić, confirmed deaths, including a firefighter; the cause is unknown. How safe are Europe&rsquo;s explosives lines when governments ask them to produce more, and faster? Prva Iskra makes high explosives, rocket propellant and ammunition, the same bottleneck that on 11 December led Czech group CSG and Estonia to agree the Baltics&rsquo; first RDX plant. Ursula von der Leyen said that &ldquo;Europe stands in full solidarity with the people of Serbia&rdquo;, Roberta Metsola said the news &ldquo;saddens us all&rdquo;, and Athens offered &ldquo;all possible assistance&rdquo;. However, the toll kept changing all morning: a Serbian official first told Reuters of about 700 injured before the Health Ministry gave the figure of more than 1,000. A candidate country suffers the tragedy, and the rest of the continent feels it as its own.</p>
+<p class="sources"><a href="https://www.srbija.gov.rs/vest/en/291720/powerful-explosion-at-defence-manufacturing-plant-prva-iskra-in-baric.php">Serbian Government</a> · <a href="https://x.com/i/status/2131710790696632517">Anadolu</a> · <a href="https://www.bbc.com/news/live/cv5y1kekj08jt">BBC</a> · <a href="https://x.com/i/status/2131686787554611336">Reuters</a> · <a href="https://x.com/i/status/2131619885625332078">Kyiv Independent</a> · <a href="https://x.com/i/status/2131677096816648555">Ursula von der Leyen</a> · <a href="https://x.com/i/status/2131694593905213602">Roberta Metsola</a> · <a href="https://x.com/i/status/2131683766829510680">Greek MFA</a></p>
+<h2 id="s2">Update: Costa invites Zelensky to Brussels and Zelensky invites Trump to Ukraine as the holiday truce takes shape</h2>
+<p>European Council President António Costa on Saturday invited Volodymyr Zelensky to Brussels next Thursday for a working meeting with Ursula von der Leyen and called the possible Christmas and New Year truce &ldquo;an opportunity to give diplomacy a chance&rdquo;; Zelensky, for his part, again invited Donald Trump to Ukraine &ldquo;so that he can see and hear for himself what Ukrainians really think&rdquo;. Moscow has agreed to ceasefires from 31 December to 2 January and from 6 to 8 January, while a third pause from 24 to 26 December is still under discussion, according to Al Jazeera. Will the Union turn a truce agreed between Washington and Moscow into a seat at the table where the terms of peace are set? Axios reported, citing anonymous sources, that Trump raised his voice during Friday&rsquo;s call and relayed Elon Musk&rsquo;s view that Zelensky does not want to end the war, and that Zelensky replied &ldquo;come to Ukraine and see for yourself&rdquo;; Zelensky also asked for the last two accession negotiating clusters to be opened before the end of the year. The US Department of Homeland Security released Channel One journalist Mikhail Akinchenko pending deportation, the gesture Vladimir Putin had announced, according to TASS (Russian state media). However, this week Wes Streeting opened in London the operational headquarters of the Multinational Force Ukraine, a European effort organised outside the Union&rsquo;s own structures. The truce dates are set between Washington and Moscow, and for now Brussels plays host.</p>
+<p class="sources"><a href="https://x.com/i/status/2131701171366539590">António Costa</a> · <a href="https://x.com/i/status/2131515627957281152">Volodymyr Zelensky</a> · <a href="https://x.com/i/status/2131713703363936648">Zelensky</a> · <a href="https://x.com/i/status/2131609853458030884">Al Jazeera</a> · <a href="https://x.com/i/status/2131627949522608231">Clash Report/Axios</a> · <a href="https://x.com/i/status/2131717290223943680">TASS (Russian state media)</a> · <a href="https://x.com/i/status/2131712937207464375">Wes Streeting</a></p>
+<h2 id="s3">Dendias: &ldquo;We must stop defining ourselves as customers of foreign systems&rdquo;</h2>
+<p>Greek Defence Minister Nikos Dendias said Greece had been a mere buyer going &ldquo;to a foreign counter&rdquo;, handing over its money and leaving the country &ldquo;at the mercy of the supplier&rdquo;, and that the main threat to Greece and Cyprus &ldquo;comes from a member of the same alliance&rdquo;, Türkiye, which he said spends seven times more on defence and against which &ldquo;NATO membership offers Greece no protection&rdquo;. If NATO cannot protect one ally from another, where does a state of 10 million people look for security, if not to the Union and its own industry? Dendias held up Israel, which &ldquo;fought in 1967 with French weapons&rdquo; and now exports technology, while US Congressman Brad Schneider warned that Libya&rsquo;s ratification of the 2019 Turkey-Libya maritime agreement threatens &ldquo;the security of our allies&rdquo; in the Eastern Mediterranean. Greece alone cannot match a neighbour with a defence budget seven times larger; the Twenty-Seven together, with European systems built in Europe, can. However, Dendias chose Israel, not a joint European programme, as his example of how to stop being a customer. Article 42.7 of the EU Treaty exists precisely for the gap Athens describes.</p>
+<p class="sources"><a href="https://x.com/i/status/2131648554699563108">Clash Report</a> · <a href="https://x.com/i/status/2131648935181869092">Clash Report</a> · <a href="https://x.com/i/status/2131518595175793033">Brad Schneider</a></p>
+<h2 id="s4">The Atlantic: US military action plans to change Cuba&rsquo;s leadership await Trump&rsquo;s green light</h2>
+<p>A small group led by Secretary of State Marco Rubio has drawn up military action plans to change Cuba&rsquo;s leadership, and three of six people familiar with the plans told The Atlantic that Donald Trump&rsquo;s green light could come this month, before the new Democratic-majority Congress convenes in January. What is left of the rule that governments are not changed by force when the country demanding it of Russia plans exactly that 150 kilometres from its coast? According to the report, the model is the capture of Nicolás Maduro in Caracas on 3 January, and Havana &ldquo;firmly rejected&rdquo; offers of safe exit for its leaders, while Amnesty International USA said the latest air strikes on boats bring the death toll of Washington&rsquo;s maritime campaign to 253. However, the same sources acknowledge that Trump may still choose to keep negotiating. For Europeans who invoke international law over Ukraine, Cuba will be a test of consistency.</p>
+<p class="sources"><a href="https://clashreport.com/world/articles/cuba-military-action-plans-trump-rubio-atlantic-acqmw6914vj">Clash Report – The Atlantic</a> · <a href="https://x.com/i/status/2131649940510183579">Clash Report</a> · <a href="https://x.com/i/status/2131486393515855970">Amnesty International USA</a></p>
+<h2 id="s5">Belgian Prime Minister De Wever resigns after budget talks collapse</h2>
+<p>Bart De Wever will hand his government&rsquo;s resignation to King Philippe on Saturday afternoon after his five-party coalition failed to agree a budget in talks that ran into the early hours, POLITICO reported, citing Belga. His New Flemish Alliance sought about €10bn in cuts and extra revenue, while the Flemish socialists of Vooruit demanded higher taxes on the rich. What weight will a caretaker government carry in Europe&rsquo;s rearmament, in the country that hosts the EU institutions and NATO headquarters? Belgium&rsquo;s deficit reached 5.2% of GDP in 2025, above the EU&rsquo;s 3% limit, and De Wever had already tried to resign on 2 November before the king sent him back to the table. However, forming this coalition took almost eight months, and snap elections would not guarantee a faster outcome. Brussels, Europe&rsquo;s capital, may once again be run by a caretaker government.</p>
+<p class="sources"><a href="https://vist.ly/5y62n">POLITICO Europe</a> · <a href="https://x.com/i/status/2131717949429874737">POLITICO Europe</a> · <a href="https://x.com/i/status/2131717150125465811">Clash Report</a></p>
+<h2 id="s6">Spain&rsquo;s transition delays the EU budget talks and stalls the lifting of sanctions on Delcy Rodríguez</h2>
+<p>Spain&rsquo;s outgoing Socialist government forced the postponement to January of EU budget negotiations planned for next week, according to POLITICO, and asked the Union to delay the decision to delist Venezuela&rsquo;s acting president, Delcy Rodríguez, which foreign ministers were due to approve on Monday, according to Spanish officials and EU diplomats quoted by RTÉ and Bloomberg Law. Can a change of government in one member state set the calendar for all Twenty-Seven? Economy Minister Carlos Cuerpo called the budget delay &ldquo;the responsible option&rdquo;, and a Spanish official said the caretaker government will not take decisions binding the next administration; the Venezuela request followed objections from the People&rsquo;s Party, which is negotiating with Vox to form a government and whose leader, Alberto Núñez Feijóo, plans to review the EU-UK agreements on Gibraltar, according to Bloomberg. Venezuela&rsquo;s foreign minister, Oliver Blanco, replied that his country&rsquo;s transition &ldquo;will continue without external conditions&rdquo;. However, Washington already lifted its own sanctions on Rodríguez in April, and what is being postponed is Europe&rsquo;s calendar, not the Council&rsquo;s direction. For a few weeks, Spanish domestic politics weighs on the whole Union&rsquo;s agenda.</p>
+<p class="sources"><a href="https://vist.ly/5y6kf">POLITICO Europe</a> · <a href="https://x.com/i/status/2131672920501997574">Bloomberg</a> · <a href="https://www.rte.ie/news/2026/1212/1602665-spain-venezuela/">RTÉ</a> · <a href="https://news.bloomberglaw.com/international-trade/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuelas-rodriguez">Bloomberg Law</a> · <a href="https://x.com/i/status/2131487953356521784">Bloomberg</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

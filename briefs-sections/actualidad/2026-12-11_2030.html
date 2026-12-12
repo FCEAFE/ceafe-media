@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Friday, 11 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Friday, 11 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Trump says Putin has agreed to two holiday truces in Ukraine and a swap of 3,404 prisoners</h2>
+<p>&ldquo;I had a very productive conversation with President Vladimir Putin of Russia, in which he agreed to a holiday ceasefire from December 31 to January 2, and again from January 6 to January 8,&rdquo; Donald Trump wrote on Truth Social on Friday afternoon. He added that Washington has also asked for 24, 25 and 26 December, &ldquo;which both sides are considering&rdquo;, and that the prisoner exchange agreed in Abu Dhabi has been completed: 3,404 people, 1,702 for each country. Are five days without fire the start of a deal or a pause for both armies to regroup before spring, and who will verify the silence along a front of more than 1,000 kilometres? The Kremlin&rsquo;s version, given to TASS (Russian state media) by adviser Yuri Ushakov, shifts the emphasis: the 45-minute call was made &ldquo;at Russia&rsquo;s initiative&rdquo;, it was Putin who proposed the Orthodox Christmas truce, and Sergei Lavrov will bring &ldquo;all necessary powers&rdquo; to the Miami G20. The call follows two days of technical talks in Brussels between the US, Ukraine, the E5 (France, Germany, Italy, Poland and the UK), the EU and NATO on the future size of Ukraine&rsquo;s armed forces, which Jared Kushner said should leave &ldquo;Europe taking a leadership role and a fair share of the responsibility and the cost&rdquo;; a format in which four member states and London speak beside the Union rather than through it. CEAFE notes that only a negotiation in which Europeans sit down with Moscow and Kyiv, with a carrot-and-stick approach and attention to the security of both sides, can turn holiday pauses into a lasting peace. However, the Easter truce of April 2025 lasted only hours before each side accused the other of breaking it. Washington and Moscow have set the truce calendar; Europe is being asked to pay for whatever comes next.</p>
+<p class="sources"><a href="https://truthsocial.com/@realDonaldTrump/117768762071386597">Truth Social – Donald Trump</a> · <a href="https://t.me/tassagency_en/101198">TASS (Russian state media)</a> · <a href="https://t.me/news_kremlin_eng/8593">Kremlin</a> · <a href="https://x.com/jaredkushner/status/2131390681738276881">Jared Kushner</a> · <a href="https://x.com/atrupar/status/2131435657151070657">Aaron Rupar</a></p>
+<h2 id="s2">Germany&rsquo;s top armaments official opposes strict &ldquo;buy European&rdquo; rules</h2>
+<p>Vice Admiral Carsten Stawitzki, Germany&rsquo;s national armaments director, said Europe must strengthen its own defence industry &ldquo;without closing the door to US suppliers&rdquo;, coming out against strict &ldquo;buy European&rdquo; rules just as the Union seeks to reduce its dependence on American weapons. If Europe&rsquo;s biggest buyer rejects European preference, who will give the continent&rsquo;s industry the scale and guaranteed orders it needs to compete with the big US contractors? Berlin has already chosen the F-35 to replace part of its Tornado fleet, and every system bought abroad leaves export licences, software updates and spare parts under another government&rsquo;s control, along with the jobs and R&amp;D that come with them. The debate is not new: in October 2019, when the Netherlands bought nine more F-35s, CEAFE described it as &ldquo;the opposite position&rdquo;, European money going to non-European systems, and in February 2026, when POLITICO reported that Washington was lobbying the EU against a buy-European push for weapons, CEAFE noted that it was never only about spending more, but about preventing Europe from becoming a united and autonomous player. For as long as Europeans keep measuring our weight country by country, the comparison with the United States or China is lost in advance. However, Washington applies its ITAR rules and export licences to allied buyers without hesitation, and nobody in Berlin calls that closing doors. An openness that only flows one way across the Atlantic is not a partnership but a dependence.</p>
+<p class="sources"><a href="https://x.com/lundayfunday/status/2131361676981047340">@lundayfunday on X</a> · <a href="https://www.politico.eu/article/washington-lobbies-eu-against-buy-european-push-for-weapons-donald-trump/">POLITICO Europe (Feb 2026)</a></p>
+<h2 id="s3">Twenty-seven US lawmakers ask Costa to drop the EU digital tax from the next budget</h2>
+<p>Twenty-seven members of both parties in the US House of Representatives, led by Republican Ron Estes and Democrat Suzan DelBene, wrote on 9 December to European Council President António Costa asking him to remove the proposed EU digital services tax from the 2028-2034 budget because it &ldquo;disproportionately affects American companies&rdquo;, Euronews reported; Ursula von der Leyen was copied. Can the Union fund its own priorities if every new own resource first needs Washington&rsquo;s tolerance? The levy would cover online advertising, digital intermediation and data monetisation by companies with more than €750 million in global turnover and €50 million in EU digital revenue, modelled on the national taxes already applied by Austria, France, Italy and Spain; the letter points to reservations among some member states, with Ireland, European home of many US tech giants, the loudest critic. Budget negotiations have been postponed to the second half of January. In June 2025, in the middle of the tariff war, CEAFE was already reporting that Brussels was considering a digital tax on US tech giants as a rebalancing measure, while Macron called for &ldquo;all tools&rdquo; to be used. However, the US taxes, screens and regulates foreign companies on its soil as it sees fit, through CFIUS and its export-control lists, without asking Brussels for permission. A budget written on someone else&rsquo;s letterhead would belong to a protectorate, not a power.</p>
+<p class="sources"><a href="https://l.euronews.com/agfe">Euronews</a> · <a href="https://x.com/euronews/status/2131425844640030928">Euronews on X</a></p>
+<h2 id="s4">Update: Netanyahu vows to topple Eisenkot&rsquo;s &ldquo;disaster government&rdquo; on its first day as Israel&rsquo;s ambassador in Washington resigns</h2>
+<p>&ldquo;A disaster government. We will bring it down soon,&rdquo; Benjamin Netanyahu wrote on the first day of Gadi Eisenkot&rsquo;s government, while Israel&rsquo;s ambassador to the US, his ally Yechiel Leiter, announced his resignation, according to Haaretz. Will a government that Netanyahu describes as dependent on &ldquo;parties that support terrorism&rdquo; last long enough to deliver the promised reset with Europe? Eisenkot warned Israel&rsquo;s enemies &ldquo;not to think there will be mercy during the transition&rdquo; and, according to the Times of India, said that &ldquo;the era of words is over&rdquo; regarding Iran; Syria asked the new government to stop its incursions in the south and respect its sovereignty, and hospital sources told Al Jazeera that Israeli strikes killed eight people in Gaza on Friday. CEAFE has followed Eisenkot&rsquo;s rise closely in recent weeks, from October, when he called Netanyahu &ldquo;delusional&rdquo; because, he said, he knew Iran had no nuclear weapons, to his November call for an &ldquo;emergency government&rdquo;. However, Eisenkot appointed a new cabinet secretary within hours, according to Haaretz, a sign that he wants to rebuild the prime minister&rsquo;s office quickly. A new face in Jerusalem is not yet a new policy in Gaza.</p>
+<p class="sources"><a href="https://x.com/netanyahu/status/2131386964574396826">Benjamin Netanyahu</a> · <a href="https://x.com/haaretzcom/status/2131437629396722065">Haaretz</a> · <a href="https://x.com/timesofindia/status/2131426285599551617">Times of India</a> · <a href="https://x.com/AJEnglish/status/2131426693026046034">Al Jazeera</a> · <a href="https://x.com/haaretzcom/status/2131445181501034735">Haaretz</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

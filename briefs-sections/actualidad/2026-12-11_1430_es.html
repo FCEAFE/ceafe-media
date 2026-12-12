@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — viernes, 11 de diciembre de 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">viernes, 11 de diciembre de 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Trump afirma que retirar las tropas de EE. UU. de Europa y otras regiones «podría hacernos más seguros»</h2>
+<p>«Tenemos tropas en todo el mundo y, en muchos casos, esos países no nos ayudarían en una guerra», dijo Donald Trump el jueves a los periodistas en la Casa Blanca, cuando le preguntaron si retirar las fuerzas estadounidenses desplegadas en el exterior, también en Europa, amenazaría la seguridad de EE. UU.; esa retirada, añadió, «en muchos sentidos, en realidad nos haría más seguros». Antes había escrito que, si los demócratas provocaban un cierre del Gobierno federal, no tendría más remedio que trasladar tropas de Asia, Europa y África y suspender la ayuda exterior, incluida la destinada a Ucrania, según SBS; la Cámara de Representantes ha aprobado una ley puente que financia al Gobierno hasta el 19 de marzo, mientras el Senado sigue bloqueado. Si la presencia de EE. UU. en Europa puede convertirse en moneda de cambio de una pelea presupuestaria en Washington, ¿sobre qué garantías descansa todavía la planificación de la defensa europea? The Japan Times escribió el viernes en un editorial que la política exterior de Trump debilita el liderazgo de EE. UU. y empuja a aliados y socios comerciales a crear acuerdos que reduzcan su dependencia de Washington, y una encuesta citada por Bloomberg concluye que sus aranceles y recortes de ayuda dañan la imagen de EE. UU. en el mundo en desarrollo. Sin embargo, Trump también dijo que espera evitar el cierre y que la ley de la Cámara «es muy sencilla… quizá tengamos que usarla», de modo que la amenaza puede no cumplirse nunca. Una protección que depende del calendario del Senado es un préstamo, no una alianza.</p>
+<figure class="brief-figure">
+<img src="charts/bases_eeuu_es.png" alt="La presencia militar global de EE. UU." />
+<figcaption>La presencia militar global de EE. UU.</figcaption>
+</figure>
+
+<p class="sources"><a href="https://x.com/euronews/status/2131342127632457728">Euronews</a> · <a href="https://news.sbs.co.kr/english/article.do?news_id=N1008887888">SBS</a> · <a href="https://x.com/japantimes/status/2131354178152812577">The Japan Times</a> · <a href="https://x.com/business/status/2131341989056573522">Bloomberg</a></p>
+<h2 id="s2">Zelenski pregunta por qué Washington duda de tener bases en Ucrania «porque está relacionado con la OTAN» si las tiene en Oriente Próximo</h2>
+<p>«Los estadounidenses nos dijeron: &ldquo;No estamos seguros de que pueda haber bases allí, porque está relacionado con la OTAN&rdquo;. Yo les digo: &ldquo;¿Y Oriente Próximo? Tampoco están en la OTAN y, sin embargo, tienen bases allí&rdquo;», afirmó Volodímir Zelenski en una entrevista, y añadió que no entiende «por qué los estadounidenses preguntan a los rusos: &ldquo;¿Qué pasa con las bases? ¿Qué pasa con los soldados?&rdquo;». También describió un déficit «muy, muy grande» de misiles y sistemas antibalísticos. Si Washington consulta a Moscú sus propios despliegues en Ucrania, ¿qué garantía de seguridad contendrá de verdad un alto el fuego, y quién aportará los interceptores que le faltan a Kiev? El Consejo de la UE aprobó el décimo pago, de algo menos de 3.000 millones de euros, del Mecanismo para Ucrania por las reformas cumplidas. El diputado de AfD Maximilian Krah, por su parte, preguntó por qué los países bálticos son «tan agresivos» con Rusia. CEAFE señala que un acuerdo duradero exige una mesa europea con Rusia y Ucrania, donde la zanahoria acompañe al palo y la seguridad de ambas partes esté en el orden del día. Sin embargo, los 3.000 millones de la UE pagan reformas ucranianas, no un asiento en las conversaciones que Washington mantiene con Moscú. Europa paga las facturas de una guerra cuyas condiciones no fija la UE.</p>
+<p class="sources"><a href="https://x.com/clashreport/status/2131327732072006011">Clash Report</a> · <a href="https://x.com/F_CEAFE/status/2131332877530906657">@F_CEAFE</a> · <a href="https://x.com/F_CEAFE/status/2131333046250975445">@F_CEAFE</a> · <a href="https://x.com/tassagency_en/status/2131349263992930446">TASS (medio estatal ruso)</a> · <a href="https://x.com/KyivIndependent/status/2131343084667523203">Kyiv Independent</a> · <a href="https://x.com/EUCouncilPress/status/2131339678372557201">Consejo de la UE</a> · <a href="https://x.com/clashreport/status/2131331611513831890">Clash Report</a></p>
+<h2 id="s3">Un exalmirante de EE. UU. pide a Grecia y España que entreguen sus PAC-2 a Ucrania, pese a sus disputas con Turquía y Marruecos</h2>
+<p>El contraalmirante retirado de EE. UU. Mark Montgomery dijo que es «completamente imperdonable que Grecia y España no hayan enviado sus misiles PAC-2» a Ucrania, porque están cerca del final de su vida útil «y apenas tienen valor para ellos», en un vídeo difundido por el economista ucraniano Tymofiy Mylovanov. CEAFE le respondió en X: «Defiende exactamente lo contrario de lo que hace su país. A diferencia de EE. UU., Grecia y España deben estar siempre en guardia por sus disputas territoriales con Turquía y Marruecos», con mención a Ceuta. ¿Deben los dos Estados de la UE que guardan las fronteras sureste y sur de la Unión desguarnecer su defensa antiaérea por consejo de un país que conserva sus propias reservas? El congresista estadounidense Brad Schneider, escribió que Turquía «desafía repetidamente la soberanía de Grecia» con sobrevuelos y «mantiene su ocupación ilegal de Chipre desde hace 52 años», y recordó que la compra del S-400 ruso le costó la expulsión del programa F-35 y las sanciones CAATSA. En Atenas, el ex primer ministro Alexis Tsipras afirmó que Grecia ha gastado «varias decenas de miles de millones» con Mitsotakis «sin poner un solo tornillo en lo que llamamos industria de defensa griega», mientras Turquía construía la suya: «A menudo siento que compramos protección, como las tiendas pagan protección por la noche». No es la primera vez que se mira a los PAC-2 europeos: en mayo de 2025 Alemania estudiaba enviar a Ucrania sus misiles PAC-2 más antiguos, según el Washington Post. Sin embargo, ni Grecia ni España pueden levantar solas una industria completa de defensa antiaérea, y por eso su seguridad en el flanco sur depende de programas europeos comunes y no de comprar material de catálogo. El flanco sur lo guardan mejor quienes fabrican juntos sus propios misiles.</p>
+<p class="sources"><a href="https://x.com/F_CEAFE/status/2131327447853576569">@F_CEAFE</a> · <a href="https://x.com/Mylovanov/status/2131117134499791235">Tymofiy Mylovanov</a> · <a href="https://citizenportal.ai/articles/12723575/federal/legislative/congressional-hearings-compilation/standing-committees-house-senate/foreign-affairs-house-committee/house-committee-on-foreign-affairs-democrats/montgomery-urges-pa">Citizen Portal</a> · <a href="https://x.com/RepSchneider/status/2131094098807595353">Rep. Brad Schneider</a> · <a href="https://x.com/clashreport/status/2131339372557423063">Clash Report</a> · <a href="https://x.com/clashreport/status/2131339040121057474">Clash Report</a> · <a href="https://x.com/i/status/1927223889307766976">@F_CEAFE, mayo 2025</a></p>
+<h2 id="s4">Francia abre a Rutte y a los embajadores de la OTAN su base de submarinos nucleares de Île Longue</h2>
+<p>La ministra francesa de las Fuerzas Armadas, Catherine Vautrin, invitó al secretario general de la OTAN, Mark Rutte, y a los embajadores de los países aliados a visitar Île Longue, la base operativa de la Fuerza Oceánica Estratégica francesa (FOST), según un comunicado del ministerio del viernes. ¿Empieza París a enseñar a sus aliados la disuasión que siempre ha mantenido estrictamente nacional, y qué significaría en la práctica una dimensión europea de esa disuasión? Île Longue, en Bretaña, es el puerto base de los submarinos lanzamisiles balísticos de Francia, el núcleo naval de la única fuerza nuclear de la UE, y la visita llega cuando Trump vincula el número de tropas de EE. UU. en el exterior a una pelea presupuestaria en Washington. Fue en Île Longue donde Emmanuel Macron presentó en marzo lo que llamó una «evolución mayor» de la postura de disuasión francesa. Sin embargo, la doctrina nuclear francesa sigue siendo una decisión exclusiva del presidente de la República, y ningún aliado tiene voz en su empleo. Enseñar los submarinos a los aliados es un gesto; compartir la decisión sería una política.</p>
+<p class="sources"><a href="https://x.com/Armees_Gouv/status/2131354323275665631">Ministère des Armées</a> · <a href="https://x.com/i/status/2028554524055486756">@F_CEAFE, marzo 2026</a></p>
+<h2 id="s5">Washington ofrece a los dirigentes cubanos el exilio en Turquía o una operación como la de Venezuela, según The New York Times</h2>
+<p>La Administración Trump presiona a los principales dirigentes de Cuba para que acepten el exilio en Turquía o se arriesguen a una operación militar como la que capturó a Nicolás Maduro en Venezuela este año, según The New York Times, que cita a personas conocedoras de las conversaciones; al menos tres y quizá seis altos cargos han recibido ofertas, entre ellos el presidente Miguel Díaz-Canel y el expresidente Raúl Castro, procesado en EE. UU., según el resumen de Türkiye Today. ¿Qué queda del principio de no intervención si un cambio de régimen se negocia con un ultimátum y la hospitalidad de un tercer país? Turquía fue elegida, dice el diario, después de que se le hiciera una oferta parecida a Maduro, y los dirigentes cubanos dudan de que Washington pueda abrir un nuevo frente mientras sus fuerzas están comprometidas contra Irán. Sin embargo, empresas europeas con activos en Cuba, entre ellas cadenas hoteleras españolas, han sido demandadas en tribunales de EE. UU. al amparo de la Ley Helms-Burton pese al estatuto de bloqueo de la UE. En el Caribe, como en el Golfo, los europeos miran desde la grada mientras se juegan sus propias inversiones.</p>
+<p class="sources"><a href="https://x.com/clashreport/status/2131334783024177409">Clash Report</a> · <a href="https://www.turkiyetoday.com/world/trump-reportedly-offers-cuban-leaders-exile-in-turkiye-amid-us-invasion-threat-3234309">Türkiye Today</a></p>
+<h2 id="s6">Xi asistirá al G20 de Miami mientras responsables de defensa de EE. UU. y China se reúnen en Pekín</h2>
+<p>El presidente chino, Xi Jinping, viajará a Estados Unidos del 13 al 16 de diciembre para asistir a la 21.ª cumbre del G20 en Miami por invitación de Donald Trump, anunció el Ministerio de Exteriores de China; las 20.ª Conversaciones de Coordinación de Política de Defensa China-EE. UU. se celebraron en Pekín los días 10 y 11 de diciembre. Si las dos potencias estabilizan a la vez su canal militar y su tregua comercial, ¿dónde queda una Unión que sigue discutiendo con Pekín sobre comercio? Trump también llamó a Xi para darle el pésame por la muerte de un inmigrante chino en Nueva York, según el WSJ, y The Japan Times recoge que EE. UU. prorrogará su tregua comercial con China; mientras, una investigación de Reuters revela que un instituto chino al que el Reino Unido vincula con el espionaje ha financiado a investigadores en EE. UU. y Europa. Sin embargo, la Unión se sentará en Miami como miembro del G20 mientras Francia, Alemania e Italia ocupan sus propias sillas, cuatro voces europeas sobre el mismo expediente chino; Pekín acaba de instar a Europa a negociar sobre comercio mientras Francia advierte de un déficit «insostenible», según el South China Morning Post, propiedad de Alibaba. Si Europa quiere sentarse de igual a igual, tiene que sumar lo que hoy está fragmentado. El G2 se reúne en Miami, y los Veintisiete tendrán que conformarse con una silla en la mesa.</p>
+<p class="sources"><a href="https://x.com/MFA_China/status/2131287282783236425">MFA China</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting">SCMP</a> · <a href="https://x.com/ChinaMilBugle/status/2131305662739276217">China Military Bugle</a> · <a href="https://x.com/WSJ/status/2131326052718805317">WSJ</a> · <a href="https://x.com/japantimes/status/2131270519580250538">The Japan Times</a> · <a href="https://x.com/Reuters/status/2131355829328609754">Reuters</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3377694/china-urges-europe-negotiate-over-trade-france-warns-unsustainable-deficit">SCMP</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

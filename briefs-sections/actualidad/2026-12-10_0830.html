@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Thursday, 10 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Thursday, 10 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">The EU agrees a &ldquo;military Schengen&rdquo;: troop movement permits in five days and a reserve system for emergencies</h2>
+<p>The Council of the EU and the European Parliament reached a provisional agreement late on Wednesday on the military mobility package, the first EU-wide harmonised set of rules for moving troops and equipment across the Union: certain military transport permissions will have to be granted within five calendar days, customs formalities are streamlined, and the same rules will apply whether the transport is run by the armed forces or by civilian contractors working for them. Defence and Space Commissioner Andrius Kubilius called it &ldquo;a historic decision&rdquo; and &ldquo;a Military Schengen&rdquo;, &ldquo;as NATO defence plans require&rdquo;. If moving a column of tanks from the Atlantic to the eastern border still needs up to five days of paperwork, how ready is a Union that wants to deter alone? The text creates the European Military Mobility Enhanced Response System (EMMERS), with priority access to transport networks and derogations from transport and customs rules in exceptional circumstances, a Solidarity Pool for sharing transport and logistics capacity, an obligation to identify and protect strategic dual-use infrastructure such as railways, bridges and ports, and a Military Mobility Digital Information System that must be running by the end of 2029 at the latest. Irish minister Helen McEntee, speaking for the Council presidency, stressed that &ldquo;the constitutional position of all member states is fully respected&rdquo;, and member states keep the final word on any operation crossing their territory. CEAFE has followed military mobility since March 2020, when the European Defence Agency listed it among the achievements of European defence in 2019; it has taken six years to go from project to common rules. However, the same framework can be extended to NATO allies outside the EU and, under conditions, to Ukraine and Moldova, so the first beneficiaries of European roads and rails could again be forces that answer to Washington. Europe is building the motorway; it still has to decide whose army drives on it.</p>
+<p class="sources"><a href="https://link.europa.eu/rKp6V3">Council of the EU</a> · <a href="https://x.com/EUCouncilPress/status/2130865841986310356">Council of the EU on X</a> · <a href="https://x.com/EP_Defence/status/2130860469326172282">European Parliament Defence</a> · <a href="https://x.com/KubiliusA/status/2130872879835131951">Andrius Kubilius</a> · <a href="https://www.aa.com.tr/en/americas/eu-reaches-deal-to-fast-track-military-movements-across-europe/4153812">Anadolu (Turkish state agency)</a> · <a href="https://x.com/Reuters/status/2130892775428079680">Reuters</a></p>
+<h2 id="s2">Brussels agrees the digital euro to cut card payments loose from non-European networks</h2>
+<p>Negotiators for the Council and the European Parliament agreed late on Wednesday on the single currency package, which creates the digital euro and obliges shops across the EU to accept cash, with few exceptions. The Council itself explains the reason: in the euro area &ldquo;many countries rely heavily on international card schemes&rdquo;, so that payments &ldquo;are often processed through non-EU infrastructure with data stored in non-EU countries&rdquo; and fees are &ldquo;set according to commercial conditions defined outside the EU&rdquo;. How sovereign is a currency when paying a baker in Madrid or Vilnius depends on networks whose rules are written in the United States? The digital euro will be backed by the European Central Bank, free of charge for consumers&rsquo; basic services, usable offline, with merchant fees capped and holding limits set by the ECB under a ceiling fixed by the Council; businesses will have 18 months to accept it once it is issued, and a pilot is expected in 2027. French Socialist MEP Aurore Lalucq wrote that it will be &ldquo;moins coûteux que les solutions de paiement américaines&rdquo; and a way to restore competition against &ldquo;le duopole américain&rdquo;; Irish finance minister Simon Harris spoke of &ldquo;a more resilient, competitive and autonomous European payments system&rdquo;. The ECB decided in July 2021 to launch the project to prepare a possible digital euro, as CEAFE shared at the time: five years later the political deal has arrived. However, the texts still have to be formally endorsed by both institutions, and the ECB will decide when the first digital euro is issued, so for now the &ldquo;American duopoly&rdquo; Lalucq describes keeps its grip on European card payments. A currency shared by some 350 million people has taken a long time to get a payment network of its own.</p>
+<p class="sources"><a href="https://link.europa.eu/xpd6HJ">Council of the EU</a> · <a href="https://x.com/EUCouncilPress/status/2130838325464568105">Council of the EU on X</a> · <a href="https://x.com/AuroreLalucq/status/2130837411118915590">Aurore Lalucq</a> · <a href="https://x.com/AuroreLalucq/status/2130837443054293222">Aurore Lalucq</a> · <a href="https://www.aa.com.tr/en/economy/eu-reaches-agreement-on-digital-euro-stronger-safeguards-for-cash-payments/4153798">Anadolu (Turkish state agency)</a></p>
+<h2 id="s3">Update: The US, Ukraine, the E5, NATO and the EU agree positions for the next round as Rubio says the war is &ldquo;not on the verge of a resolution&rdquo;</h2>
+<p>Representatives of the United States, Ukraine, the E5 (United Kingdom, France, Germany, Italy and Poland), NATO and the European Union held what the US peace envoys called their &ldquo;weekly coordination meeting&rdquo; on Wednesday, a &ldquo;standing format&rdquo; that &ldquo;has become an integral part of the broader negotiation process&rdquo;; Kyiv&rsquo;s chief negotiator Rustem Umerov wrote on Telegram that &ldquo;we have agreed positions on the future of the talks process&rdquo;, and the sides also reviewed security guarantees and a &ldquo;Ukraine Prosperity Plan&rdquo; for reconstruction. Jared Kushner said Europe would take a leading role with responsibilities &ldquo;shared fairly among partners&rdquo;, but warned that &ldquo;significant challenges remain&rdquo;. What is the EU&rsquo;s place when it sits as one of five chairs at a table whose agenda is set in Washington, and while the E5 format already speaks for the largest capitals? Secretary of State Marco Rubio said the same day that &ldquo;we should all operate under the assumption that a war that&rsquo;s gone on for almost five years is not on the verge of a resolution&rdquo;, and that &ldquo;it&rsquo;s not like we have a bunch of interceptors lying around somewhere that we can transfer to Ukraine&rdquo;, because &ldquo;every country in the Middle East is asking for more interceptors&rdquo;. In Paris, the Élysée announced and then postponed &ldquo;by mutual agreement&rdquo; a meeting between Emmanuel Macron and Volodymyr Zelensky on air defences, which was to prepare a meeting of the anti-ballistic missile coalition with European partners on 16 December. However, Moscow answered from the other side of the table: Foreign Ministry spokeswoman Maria Zakharova said Russia has &ldquo;neither reason nor intention to attack NATO countries&rdquo; and is ready to put that in &ldquo;a legally binding document&rdquo;, while accusing the alliance of preparing &ldquo;for a direct military confrontation&rdquo;. CEAFE notes that a lasting peace on the continent will have to be negotiated between Russia, the EU and Ukraine, with the carrot as well as the stick, rather than in a weekly video call convened from Washington. The interceptors Europe lacks are the clearest measure of what it has failed to build for itself.</p>
+<p class="sources"><a href="https://x.com/SEPeaceMissions/status/2130749406651539962">US Special Envoys for Peace Missions</a> · <a href="https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia">Al Jazeera</a> · <a href="https://x.com/anadoluagency/status/2130757617652035885">Anadolu (Turkish state agency)</a> · <a href="https://x.com/clashreport/status/2130756342285480297">Clash Report</a> · <a href="https://x.com/business/status/2130805954690142469">Bloomberg</a></p>
+<h2 id="s4">Update: Trump says the US &ldquo;can&rsquo;t&rdquo; leave the Iran war as Democrats try to cut off the money</h2>
+<p>Donald Trump wrote on Truth Social on Wednesday evening, Washington time, that &ldquo;we&rsquo;re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can&rsquo;t do that because Iran can never have a Nuclear Weapon, and they won&rsquo;t!&rdquo; If the president who launched the war now says he cannot end it, how long will Europeans keep paying for disrupted energy routes and higher fuel prices? Democratic lawmakers have introduced an amendment to the defence bill to block funding for military operations against Iran without congressional approval, Anadolu reports, while Representative Ro Khanna complained that the House had voted &ldquo;in an overwhelmingly bipartisan way to keep the war going until March. 100 days&rdquo;, referring to the stopgap funding bill. In Tehran the Revolutionary Guards say the US naval blockade &ldquo;will soon face failure&rdquo; and that the economic costs of the war are mounting, according to Al Jazeera, while the government has declared a public holiday to save energy as officials warn of major shortages. However, Egypt has just raised fuel prices by 9 to 10%, its second increase this year, because the war is disrupting regional energy exports: the cost is already being paid far from the front. It is a war whose bill Europeans pay at the pump without having a say in how it ends.</p>
+<p class="sources"><a href="https://truthsocial.com/@realDonaldTrump/117759062229698118">Truth Social (Donald Trump)</a> · <a href="https://www.trumpstruth.org/statuses/43920">Trump&rsquo;s Truth archive</a> · <a href="https://x.com/AJEnglish/status/2130839918070870092">Al Jazeera</a> · <a href="https://x.com/anadoluagency/status/2130890265338495177">Anadolu (Turkish state agency)</a> · <a href="https://x.com/atrupar/status/2130857653282742562">Aaron Rupar</a> · <a href="https://x.com/AJEnglish/status/2130872820305477996">Al Jazeera</a> · <a href="https://x.com/AJEnglish/status/2130869954010354175">Al Jazeera</a> · <a href="https://x.com/AJEnglish/status/2130842434875879798">Al Jazeera</a> · <a href="https://www.aa.com.tr/en/middle-east/egypt-raises-fuel-prices-by-nearly-10-amid-rising-global-energy-costs/4153804">Anadolu (Turkish state agency)</a></p>
+<h2 id="s5">Rubio hopes for a &ldquo;recalibration&rdquo; of US relations with Spain, while Sikorski boasts that Poland pays $15,000 a year per American soldier</h2>
+<p>US Secretary of State Marco Rubio said at his end-of-year press conference that &ldquo;we welcome, for example, what I hope will be a recalibration of U.S. relations with Spain after their recent elections. That&rsquo;s a positive&rdquo;, in a clip published by the State Department; the Partido Popular of Alberto Núñez Feijóo won Spain&rsquo;s general election at the end of November. What does Washington expect from that recalibration, and will Madrid negotiate it alone or within the EU&rsquo;s common foreign and trade policy? Poland shows where the bilateral route leads: Foreign Minister Radosław Sikorski said on Wednesday that &ldquo;we subsidize American soldiers to the tune of $15,000 per soldier annually&rdquo;, which he considers &ldquo;good for us because it sends a strategic signal: stay away from our territory, because we have a powerful ally&rdquo;, and described Russia as &ldquo;an aggressive empire as our neighbor&rdquo;. However, no EU member state has the size to obtain from Washington by itself what the Union could negotiate as a bloc, and paying for another country&rsquo;s troops on one&rsquo;s own soil is the opposite of building European capabilities. A special relationship that is paid by the soldier looks more like a client account than an alliance.</p>
+<p class="sources"><a href="https://x.com/StateDept/status/2130750980446962065">State Department</a> · <a href="https://x.com/clashreport/status/2130745674908000655">Clash Report</a> · <a href="https://x.com/clashreport/status/2130746079654129702">Clash Report</a> · <a href="https://x.com/F_CEAFE/status/2130816996678008964">@F_CEAFE</a></p>
+<h2 id="s6">Japan prepares an exception to its non-nuclear principles after new North Korean missile launches</h2>
+<p>The Japanese government plans to state in its revised National Security Strategy, due this month, that it would allow nuclear-armed ships to make port calls or pass through its territorial waters in emergencies, as an exception to its three non-nuclear principles (no possession, production or introduction of nuclear weapons), Kyodo News reported, citing sources close to the matter; the stated aim is &ldquo;to secure the effectiveness of nuclear deterrence provided by the United States&rdquo;. If the only country to have suffered atomic bombings opens its ports to nuclear weapons, what is left of Asia&rsquo;s taboo, and of Tokyo&rsquo;s credibility on disarmament, which Kyodo itself says could be questioned? The draft comes a day after North Korea fired several short-range ballistic missiles, which led Japan, the United States and South Korea to hold a trilateral call of senior foreign-ministry officials on Thursday, and after the seventh meeting of the US–South Korea Nuclear Consultative Group in Washington on 7–8 December, where the US reaffirmed extended deterrence &ldquo;using the full range of US capabilities, including nuclear&rdquo;, according to Seoul&rsquo;s defence ministry. However, some in the ruling Liberal Democratic Party fear the shift will give China more room to criticise Japan&rsquo;s defence build-up or fuel a regional arms race, Kyodo adds. Asia&rsquo;s allies are tying themselves ever more tightly to Washington&rsquo;s nuclear umbrella, the same umbrella on which Europe still relies for its own security.</p>
+<p class="sources"><a href="https://english.kyodonews.net/articles/-/94043">Kyodo News</a> · <a href="https://x.com/MofaJapan_en/status/2130880090997453151">MOFA Japan</a> · <a href="https://x.com/ROK_MND/status/2130896246856683799">ROK Ministry of National Defense</a> · <a href="https://x.com/CanadaFP/status/2130769602728878196">Foreign Policy Canada</a></p>
+<h2 id="s7">Greenland asks for a NATO mission while Washington gives no timeline for its new bases</h2>
+<p>Greenland is seeking a NATO mission on the island while the United States has yet to give a timeline for its planned new bases, Reuters reported in an exclusive, and Greenland&rsquo;s leader told Bloomberg that rebuilding trust with Washington &ldquo;will take time&rdquo; as talks start on expanding the American military presence, &ldquo;almost a year after a diplomatic crisis took NATO to the brink&rdquo;. Why does a territory of an EU member state look to the alliance, rather than to the Union, for protection from the ambitions of its largest ally? Denmark, which is responsible for Greenland&rsquo;s defence and foreign policy, is an EU member state, so the island&rsquo;s security is also a European question. In September the European Commission signed a joint declaration with Greenland and Denmark to strengthen ties, and days later Giorgia Meloni welcomed an agreement between the United States, Denmark and Greenland. However, a NATO mission would place the island under a command structure that the United States leads, which is exactly the power whose intentions Nuuk distrusts. Greenland&rsquo;s question is also Europe&rsquo;s: who defends Europeans when the threat comes from inside the alliance?</p>
+<p class="sources"><a href="https://x.com/Reuters/status/2130780817173397869">Reuters</a> · <a href="https://x.com/business/status/2130727961993064710">Bloomberg</a> · <a href="https://x.com/japantimes/status/2130876378782277838">The Japan Times</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — lunes, 7 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">lunes, 7 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">La UE abandona su línea roja sobre la arquitectura de seguridad para atraer a Rusia a la negociación</h2>
+<p>La portavoz jefa de la Comisión Europea, Paula Pinho, afirmó el lunes que la UE está «dispuesta a abordar todas las cuestiones pertinentes» en unas conversaciones de paz con Rusia y pidió a Moscú que «acuerde una fecha y se implique de verdad en las negociaciones», según Euronews. Hasta ahora los europeos sostenían que los acuerdos de seguridad más amplios solo podían discutirse después de un alto el fuego en Ucrania; la reunión del viernes de los asesores de seguridad nacional del equipo europeo (Francia, Alemania, Reino Unido, Italia, Polonia y las instituciones de la UE), Ucrania, Estados Unidos y la OTAN cerró con una declaración conjunta, que Washington no suscribió, que apuntaba ya al cambio, y podría plantearse también una hoja de ruta para levantar sanciones después de la guerra. ¿Es el primer paso hacia la negociación paneuropea entre Rusia, la UE y Ucrania que reconozca la indivisibilidad de la seguridad, o solo un gesto táctico mientras EE. UU. se reserva el canal principal? En Londres, donde casi 80 delegaciones asistieron a la Quinta Cumbre Parlamentaria de la Plataforma de Crimea, Volodímir Zelenski dijo que «necesitamos sin duda una Europa fuerte en la mesa de negociación», advirtió de que Rusia prepara más ataques híbridos contra la City y otros centros financieros europeos, y la cumbre reiteró que no habrá «reconocimiento jurídico ni político de la ocupación de Crimea». Sin embargo, ese mismo día el primer ministro Andy Burnham anunció más misiles Storm Shadow para Ucrania a partir de enero, y CEAFE señala que cada nueva arma de largo alcance empuja en sentido contrario a la negociación que Bruselas dice ahora querer. Abrir la agenda es acertado; la prueba será si Europa sabe ofrecer la zanahoria además del palo.</p>
+<p><a href="https://l.euronews.com/DtOO">https://l.euronews.com/DtOO</a> · <a href="https://x.com/ZelenskyyUa/status/2129985345034887591">https://x.com/ZelenskyyUa/status/2129985345034887591</a> · <a href="https://x.com/ZelenskyyUa/status/2129947133092499558">https://x.com/ZelenskyyUa/status/2129947133092499558</a> · <a href="https://x.com/AJEnglish/status/2129992535909015591">https://x.com/AJEnglish/status/2129992535909015591</a> · <a href="https://x.com/KyivIndependent/status/2129955774000423048">https://x.com/KyivIndependent/status/2129955774000423048</a> · <a href="https://x.com/euronews/status/2129942457831846301">https://x.com/euronews/status/2129942457831846301</a></p>
+<h2 id="s2">Los embajadores de Washington advierten a Bruselas contra el «proteccionismo» en las compras de defensa</h2>
+<p>Los embajadores de EE. UU. ante la UE y ante la OTAN, en una tribuna conjunta con un alto cargo estadounidense, escribieron que «Estados Unidos y Europa deben disparar juntos la producción de defensa», que «el proteccionismo solo ayuda a nuestros adversarios» y que, «mientras la UE debate el Fondo Europeo de Competitividad y estudia revisar la Directiva de contratación de defensa, tiene la oportunidad de elegir la cooperación con sus aliados»; «EE. UU. no pide un trato especial. Si una empresa europea fabrica un producto mejor a mejor precio, debe ganar». ¿Vale ese principio en las dos direcciones? CEAFE recordó que no se aplicó en el concurso de aviones cisterna de la Fuerza Aérea estadounidense: Washington prefirió desarrollar desde cero el Boeing KC-46, «un producto inferior al Airbus MRTT ya disponible». La presión llega justo cuando la UE redacta las normas que decidirán si el dinero europeo de defensa construye capacidad europea; el comisario Andrius Kubilius debatió con el PPE un borrador de resolución sobre la cláusula de defensa mutua, el artículo 42.7, como «hoja de ruta». Sin embargo, según Bloomberg, EE. UU. ha rechazado las peticiones de Japón de fabricar en su territorio más interceptores Patriot, porque Washington guarda sus escasas reservas de PAC-3 MSE después de que la guerra de Irán vaciara sus arsenales. A Europa se le exige un mercado abierto; las líneas de producción se quedan en casa.</p>
+<p><a href="https://x.com/USAmbEU/status/2129933972989681930">https://x.com/USAmbEU/status/2129933972989681930</a> · <a href="https://x.com/USAmbNATO/status/2129975786069200955">https://x.com/USAmbNATO/status/2129975786069200955</a> · <a href="https://x.com/F_CEAFE/status/2129950790823325780">https://x.com/F_CEAFE/status/2129950790823325780</a> · <a href="https://x.com/KubiliusA/status/2129994605420564955">https://x.com/KubiliusA/status/2129994605420564955</a> · <a href="https://x.com/clashreport/status/2129912257119424854">https://x.com/clashreport/status/2129912257119424854</a></p>
+<h2 id="s3">Steinmeier y Guterres defienden el derecho humanitario mientras la ONU renueva el mandato de la UNRWA</h2>
+<p>El presidente federal alemán, Frank-Walter Steinmeier, en la conferencia «Humanity in War» de Jordania, donde más de cien líderes mundiales proclamaron el derecho internacional humanitario «línea roja de la humanidad», afirmó que «las grandes potencias tienden a pensar que no necesitan reglas, que son más fuertes sin ellas» y advirtió de que sin esas reglas «la humanidad cae en la barbarie». ¿Quién hace cumplir esas reglas cuando las potencias que las escribieron dejan de respetarlas? El secretario general de la ONU, António Guterres, denunció un «asalto en toda regla» contra el derecho internacional humanitario, y la Asamblea General aprobó la resolución A/C.4/81/L.12, que prorroga hasta 2029 el mandato de la agencia de la ONU para los refugiados palestinos, la UNRWA, y condena la muerte de cerca de 400 de sus trabajadores en ataques israelíes en Gaza desde octubre de 2023, por 148 votos a favor, 11 en contra y 20 abstenciones. Sin embargo, ese mismo día el Ministerio de Exteriores de Israel acusó a la relatora especial de la ONU Francesca Albanese de convertir su mandato en «una plataforma de odio antisemita», cuando Amnistía Internacional se dispone a premiarla. Firmar declaraciones es fácil; lo difícil es aplicarlas a los amigos igual que a los rivales.</p>
+<p><a href="https://x.com/GermanyDiplo/status/2129985594201911509">https://x.com/GermanyDiplo/status/2129985594201911509</a> · <a href="https://x.com/clashreport/status/2129982973118190066">https://x.com/clashreport/status/2129982973118190066</a> · <a href="https://news.un.org/feed/view/en/story/2026/12/1168944">https://news.un.org/feed/view/en/story/2026/12/1168944</a> · <a href="https://x.com/UN_News_Centre/status/2129977127722197241">https://x.com/UN_News_Centre/status/2129977127722197241</a> · <a href="https://x.com/IsraelMFA/status/2129984783925326091">https://x.com/IsraelMFA/status/2129984783925326091</a></p>
+<h2 id="s4">Actualización: Netanyahu promete resistir mientras Eisenkot prepara su Gobierno</h2>
+<p>Benjamín Netanyahu, en el encendido de una vela de Janucá con el personal del Consejo de Seguridad Nacional, dijo que «no se abandona el puesto, no se dimite», advirtió de que el país «será destruido desde dentro» y aseguró que Teherán «solo está esperando» a que se forme el nuevo Gobierno; según Al Jazeera, impulsa un Gobierno de unidad nacional con jefatura rotatoria. ¿Cambiará algo para la región un relevo en el Gobierno israelí, o solo cambiarán las caras? Gadi Eisenkot ha declarado que tiene formado un Gobierno, aunque no ha dado a conocer a sus ministros; planea, según la prensa, relevar a los jefes del Mosad y del Shin Bet, el jefe de la UNRWA dijo a Al Jazeera que espera que la relación con el Gobierno israelí mejore con él, y un corresponsal de Al Jazeera informó de que Donald Trump reconoce abiertamente que habla con Eisenkot. Sin embargo, el partido de Eisenkot, Yashar, ha dicho que está abierto a una nueva ofensiva conjunta de EE. UU. e Israel contra Irán, de modo que en el frente principal la línea puede no moverse. Un nuevo Gobierno en Jerusalén no supondría por sí solo una nueva política.</p>
+<p><a href="https://x.com/AJEnglish/status/2129949365347430494">https://x.com/AJEnglish/status/2129949365347430494</a> · <a href="https://x.com/AJEnglish/status/2129965144155345112">https://x.com/AJEnglish/status/2129965144155345112</a> · <a href="https://x.com/clashreport/status/2129995401432592779">https://x.com/clashreport/status/2129995401432592779</a> · <a href="https://x.com/clashreport/status/2129980536902898112">https://x.com/clashreport/status/2129980536902898112</a> · <a href="https://x.com/AJEnglish/status/2129984631663714760">https://x.com/AJEnglish/status/2129984631663714760</a> · <a href="https://x.com/AJEnglish/status/2129951766565273876">https://x.com/AJEnglish/status/2129951766565273876</a> · <a href="https://x.com/AJEnglish/status/2129950155474669707">https://x.com/AJEnglish/status/2129950155474669707</a></p>
+<h2 id="s5">Shoigu en Pekín y el acercamiento de Londres a China, mientras la UE prepara frenos a los proveedores de «alto riesgo»</h2>
+<p>El secretario del Consejo de Seguridad ruso, Serguéi Shoigú, llegó a Pekín el 7 de diciembre para la 21.ª ronda de consultas estratégicas de seguridad entre China y Rusia con Wang Yi, seguida de una reunión trilateral con el secretario del Consejo de Seguridad Nacional de Mongolia, según el Ministerio de Exteriores chino. ¿Qué tiene Europa que ofrecer en una Eurasia donde Moscú y Pekín coordinan su seguridad al más alto nivel cada año? Ese mismo día, el ministro británico de Comercio, Jonathan Reynolds, insinuó que Londres se prepara para abrir negociaciones con China sobre un acuerdo de servicios, según Bloomberg, y Global Times, medio estatal chino, en un editorial que CEAFE ha compartido, acusó a Washington de exagerar la «amenaza china» en el espacio para justificar más gasto militar. Sin embargo, la UE va en otra dirección: según Bloomberg, propondrá una combinación de aranceles, cuotas, precios mínimos y restricciones a la exportación para reducir su dependencia de proveedores extranjeros de «alto riesgo» de bienes y servicios críticos, en especial chinos. El Reino Unido negocia en solitario con Pekín; la Unión, por una vez, se prepara para actuar como bloque.</p>
+<p><a href="https://x.com/MFA_China/status/2129955988367351940">https://x.com/MFA_China/status/2129955988367351940</a> · <a href="https://x.com/MFA_China/status/2129956034525696307">https://x.com/MFA_China/status/2129956034525696307</a> · <a href="https://x.com/business/status/2129998163297603974">https://x.com/business/status/2129998163297603974</a> · <a href="https://x.com/F_CEAFE/status/2129980518288797716">https://x.com/F_CEAFE/status/2129980518288797716</a> · <a href="https://x.com/F_CEAFE/status/2129918975618482671">https://x.com/F_CEAFE/status/2129918975618482671</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Actualidad. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

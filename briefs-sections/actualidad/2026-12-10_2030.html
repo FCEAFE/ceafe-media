@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Thursday, 10 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Thursday, 10 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Costa calls off the December summit&rsquo;s budget talks because caretaker Spanish PM Sánchez says he cannot sign, and the money for Ukraine waits until January</h2>
+<p>European Council President António Costa cancelled the budget negotiation planned for next week&rsquo;s summit after Pedro Sánchez, Spain&rsquo;s caretaker prime minister since he lost last month&rsquo;s election, wrote to him that Spanish law bars him from taking extraordinary decisions such as the budget during the transfer of power; Alberto Núñez Feijóo is not expected to take office until next month. &ldquo;I am sorry for the inconvenience that this delay might cause,&rdquo; Sánchez wrote, and Costa&rsquo;s spokesperson said talks on the 2028-2034 budget will resume at a summit in the second half of January, because a deal &ldquo;remains as urgent as ever&rdquo; for EU funds to flow without interruption from 1 January 2028. Can a Union of 27 claim to act on time if a change of government in one member is enough to freeze its seven-year budget? The delay also holds up the €45 billion support loan for Ukraine, according to Euronews, and EU diplomats told the Kyiv Independent that several Ukraine decisions are tied to the budget; TASS (Russian state media) reported that another €70 billion for Kyiv was taken off the agenda. Giorgia Meloni had already called permanent Ukraine funding in the EU budget a &ldquo;mistake&rdquo;, and Friedrich Merz called the postponement &ldquo;regrettable&rdquo; but &ldquo;responsible&rdquo;. However, the summit will not be empty: it shrinks to a dinner with Narendra Modi, who comes to Brussels to sign the EU-India free trade agreement on 16 December, so the Union closes a deal with others before it shares out its own money. The budget meant to pay for common defence and space now hangs on the calendar of an investiture in Madrid.</p>
+<p class="sources"><a href="https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay">Euronews</a> · <a href="https://x.com/i/status/2131008434615070961">dpa</a> · <a href="https://x.com/KyivIndependent/status/2131027044947349573">Kyiv Independent</a> · <a href="https://x.com/i/status/2131056409521385708">Bloomberg</a> · <a href="https://www.aa.com.tr/en/europe/meloni-calls-permanent-ukraine-funding-in-eu-budget-mistake-/4154685">Anadolu (Turkish state agency)</a> · <a href="https://x.com/i/status/2131072436317897039">TASS (Russian state media)</a></p>
+<h2 id="s2">The US ambassador to the EU attacks digital taxes and the DMA as Trump offers sanctions waivers to whoever takes Turkey&rsquo;s S-400s</h2>
+<p>The US ambassador to the EU, Andrew Puzder, said on Thursday, after meeting Amazon&rsquo;s head of global and legal affairs, David Zapolsky, that &ldquo;the United States strongly opposes further EU burdens that target U.S. companies, from digital service taxes (DSTs) to designations under the Digital Markets Act (DMA)&rdquo;, and told a Bloomberg event that &ldquo;if Brussels keeps putting impediments to growth in place, Europe will never catch up&rdquo;. Who writes the rules of Europe&rsquo;s digital market, if every EU law that touches a US platform becomes a trade grievance in Washington? Puzder added that European and American companies &ldquo;love&rdquo; the EU-US trade deal &ldquo;for the stability it brings&rdquo;, and @F_CEAFE reposted a comment on &ldquo;America&rsquo;s double standards on globalisation&rdquo;, which recalls that Washington preached free trade while its companies dominated the markets. However, Washington keeps the exceptions for itself: that same Thursday Donald Trump said he would grant sanctions waivers to any country that takes Turkey&rsquo;s S-400 air-defence systems, the same Russian systems that cost Ankara US sanctions in 2020, Anadolu reported. The rules apply in Brussels; the waivers are signed in the White House.</p>
+<p class="sources"><a href="https://x.com/i/status/2131086635370426489">US Ambassador to the EU</a> · <a href="https://x.com/i/status/2131078969617219628">US Ambassador to the EU</a> · <a href="https://x.com/i/status/2131076750083826036">US Ambassador to the EU</a> · <a href="https://x.com/F_CEAFE/status/2130994661468856497">@F_CEAFE</a> · <a href="https://x.com/i/status/2131035930903425237">Anadolu (Turkish state agency)</a></p>
+<h2 id="s3">US European Command plans post-war security for Ukraine with the E5, the EU and NATO, with Europe &ldquo;in a leading role&rdquo; on costs</h2>
+<p>US European Command (EUCOM) said its representatives met this week in Brussels with personnel from Ukraine, the E5 (the United Kingdom, France, Germany, Italy and Poland), the EU and NATO to plan post-war security arrangements and support for Ukraine, following General Alexus Grynkewich&rsquo;s visit to Kyiv, within a process meant to bring the diplomatic, military and economic tracks into &ldquo;a single, comprehensive framework&rdquo;. &ldquo;A central focus is ensuring that the responsibilities and costs of post-war security are shared fairly, with Europe playing a leading role,&rdquo; EUCOM wrote in a thread reposted by @F_CEAFE. If Europe is to pay the bill, why does it sit at the table as five capitals plus the EU, in a process run by Washington? The E5 includes a non-member state, the United Kingdom, and takes planning out of the Union&rsquo;s institutions. Asked that day whether pulling troops out of Europe put US security at risk, Donald Trump replied: &ldquo;Well, in many ways it might be making us safer.&rdquo; Emmanuel Macron told Volodymyr Zelensky that France is preparing &ldquo;important decisions&rdquo; in support of Ukraine, and several non-EU countries have shown interest in two European instruments of cheap financing for Kyiv, according to the Kyiv Independent. However, a lasting peace will not come from designing the post-war military architecture while the negotiation itself is stuck: CEAFE backs a pan-European Russia-EU-Ukraine negotiation that also takes Russia&rsquo;s security demands into account, a militarily neutral Ukraine and, besides the stick, the carrot of restored trade. Europeans are being asked to pay for a deal whose terms they will not sign.</p>
+<p class="sources"><a href="https://x.com/i/status/2131058664647872619">US EUCOM</a> · <a href="https://x.com/i/status/2131058740866540016">US EUCOM</a> · <a href="https://x.com/F_CEAFE/status/2131071491324228078">@F_CEAFE</a> · <a href="https://x.com/i/status/2131032795141087523">Aaron Rupar</a> · <a href="https://x.com/i/status/2131082668917866882">Volodymyr Zelensky</a> · <a href="https://x.com/KyivIndependent/status/2131073837349437559">Kyiv Independent</a></p>
+<h2 id="s4">Update: Zelensky says Russia will form a new army of over 40,000 troops in Kaliningrad, hours after Putin ordered the enclave reinforced</h2>
+<p>Volodymyr Zelensky said on Thursday, after a report from military intelligence chief Oleh Ivashchenko, that internal Russian documents show Moscow preparing a new combined-arms army of over 40,000 troops in Kaliningrad, where there are about 3,000 Russian servicemen today, with more infantry, aviation and drones and a &ldquo;enhanced counterterrorism regime&rdquo;; &ldquo;the Russians are preparing further destabilization operations in Europe,&rdquo; he said. Is this the defensive reaction Moscow describes, or pressure building up against Poland and Lithuania, if, by Zelensky&rsquo;s own account, those documents admit there is no real military threat to Russia in the region? The claim updates the year-end press conference in which Vladimir Putin announced he would strengthen the enclave&rsquo;s defences, and that same afternoon NATO surveillance aircraft flew an unusually intense pattern over Poland and around Kaliningrad, while a flight-tracking account reported a rise in Russian Il-76 transport flights to the enclave. As early as October, Russian diplomats warned that an attack on Kaliningrad would trigger a wider conflict, and The Japan Times now says Moscow is using the fake phone call between Andy Burnham and Emmanuel Macron to sow division in Europe. However, Putin said that same day that Russia has no plans to attack Europe and offered security guarantees in a deal, a claim only a negotiation can put to the test. In the Baltic, talks are worth more than another army on either side of the border.</p>
+<p class="sources"><a href="https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/">Kyiv Independent</a> · <a href="https://x.com/i/status/2131037904130453842">Volodymyr Zelensky</a> · <a href="https://x.com/i/status/2131011176926446002">Bloomberg</a> · <a href="https://x.com/i/status/2131086461227200963">The Japan Times</a> · <a href="https://x.com/Amb_Ulyanov/status/2110159114156605453">@Amb_Ulyanov (CEAFE archive, Oct 2026)</a></p>
+<h2 id="s5">Update: North Korea fires short-range ballistic missiles for a second day running ahead of the Miami G20</h2>
+<p>North Korea fired a barrage of short-range ballistic missiles from the Pyongyang area at around 4 p.m. local time on Thursday, flying more than 900 kilometres before falling into the East Sea, South Korea&rsquo;s Joint Chiefs of Staff said, according to Yonhap, in its second test in two days; a military source pointed to a variant of the KN-23, the North&rsquo;s version of Russia&rsquo;s Iskander, possibly fitted with a hypersonic glide vehicle. What message is Kim Jong-un sending days before Donald Trump hosts Xi Jinping and South Korea&rsquo;s Lee Jae-myung in Miami, while he keeps brushing off Washington&rsquo;s offers of talks? Seoul&rsquo;s National Security Office convened an emergency meeting and called the launches a grave act in violation of UN Security Council resolutions; @F_CEAFE shared the Yonhap report, and the day before Japan was already preparing an exception to its non-nuclear principles after the previous launches. However, the Miami summit will gather the leaders who can weigh on Pyongyang, and the EU, which sits at the G20, has no lever of its own on the Korean peninsula. Asia&rsquo;s security will be discussed in Florida, with Europeans as listeners.</p>
+<p class="sources"><a href="https://en.yna.co.kr/view/AEN20261210009953315">Yonhap</a> · <a href="https://x.com/F_CEAFE/status/2131071274889752581">@F_CEAFE</a></p>
+<h2 id="s6">Canada creates its first foreign intelligence agency to depend less on the United States</h2>
+<p>Canadian Prime Minister Mark Carney presented Canada&rsquo;s Intelligence Strategy on Thursday, &ldquo;to detect and deter threats before they reach our shores&rdquo; and &ldquo;to protect our economic security&rdquo;, and announced that the country will create its first foreign intelligence agency, CIA-style, according to The New York Times, with new powers for its domestic service to spy on foreign targets abroad and reduce dependence on the United States, according to Bloomberg. If a G7 member and Five Eyes partner that shares a continent with the US is now building its own eyes abroad, what stops the EU from pooling the intelligence its member states still gather separately? The decision follows the &ldquo;North Star&rdquo; foreign policy presented on Wednesday, which accused great powers of weaponising trade, and in 2025 a White House official even pushed to drop Canada from the Five Eyes; @F_CEAFE reposted a Global Times (Chinese state media) opinion asking whether Canada &ldquo;could be a model for other middle powers seeking greater strategic autonomy&rdquo;. However, Ottawa still faces Washington&rsquo;s demand to spend more on the defence of North America, as a WSJ opinion piece recalls. No member state, on its own, has the scale of the powers it hopes to sit beside at the same table, and autonomy starts with looking at the world through your own eyes.</p>
+<p class="sources"><a href="https://x.com/i/status/2131077310103052369">Mark Carney</a> · <a href="https://x.com/i/status/2131065232382431532">The New York Times</a> · <a href="https://x.com/i/status/2131067687279247643">Bloomberg</a> · <a href="https://x.com/i/status/2130980961391370379">Global Times (Chinese state media)</a> · <a href="https://x.com/F_CEAFE/status/2131069669205586118">@F_CEAFE</a> · <a href="https://x.com/i/status/2131064953759015012">WSJ Opinion</a> · <a href="https://x.com/Billbrowder/status/1894450182814593328">@Billbrowder (CEAFE archive, Feb 2025)</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

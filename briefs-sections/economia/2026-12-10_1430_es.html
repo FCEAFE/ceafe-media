@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — jueves, 10 de diciembre de 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">jueves, 10 de diciembre de 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Sinopec prevé la mayor caída de la historia en la demanda china de petróleo, en torno a un 8 % este año</h2>
+<p>El consumo de petróleo de China caerá alrededor de un 8 % en 2026, hasta 716 millones de toneladas, su mayor descenso anual registrado, según dijo en una rueda de prensa en Pekín Fairy Wang, vicepresidenta del Instituto de Investigación Económica y de Desarrollo de Sinopec, citada por Bloomberg. Wang afirmó que la demanda china tocó techo en 2025, antes del objetivo oficial de 2030; el consumo de gasolina bajará un 9,5 % y el de gasóleo un 12 % este año, con una ligera recuperación hasta unos 720 millones de toneladas en 2027. «Si nuestra demanda hubiera llegado al mercado mundial de golpe, el petróleo quizá no estaría en los 90 dólares de hoy… Podría haber subido a 150 o incluso 200 dólares por barril», dijo.</p>
+<p>¿Qué significa para Europa que el mayor importador de crudo del mundo electrifique su transporte más deprisa de lo previsto? Cada barril que China deja de quemar alivia los precios para refinerías y consumidores europeos durante la guerra con Irán, pero también muestra dónde está hoy la industria a gran escala del coche eléctrico y las baterías: en China.</p>
+<p>Wang atribuyó a Pekín haber estabilizado el mercado recortando exportaciones de combustible, diversificando proveedores de crudo, recurriendo a reservas comerciales y ampliando el transporte eléctrico durante la guerra. Las importaciones volvieron en noviembre a niveles de antes de la guerra mientras las refinerías reponían existencias, y China prevé seguir ampliando reservas, lo que podría absorber parte del excedente mundial esperado el año próximo. Bloomberg informa por separado de que cada vez más petroleros que debían cargar justo fuera del estrecho de Ormuz se mantienen alejados de la zona.</p>
+<p>Sin embargo, se trata de previsiones de una petrolera estatal, no de estadísticas oficiales, y China sigue rellenando sus reservas estratégicas.</p>
+<p>La demanda de petróleo ha tocado techo en China antes de que Europa haya decidido quién fabricará sus propios coches eléctricos.</p>
+<p class="sources"><a href="https://www.investing.com/news/stock-market-news/china-faces-record-oil-demand-drop-as-iran-war-accelerates-energy-shift-bloomberg-93CH-5078180">Investing.com (Bloomberg)</a> · <a href="https://x.com/i/status/2130907877678137400">@business</a> · <a href="https://x.com/i/status/2130974566759440780">@business</a></p>
+<h2 id="s2">Actualización: Pekín tacha de proteccionista el veto de EE. UU. a los coches chinos mientras sus exportaciones de automóviles superan los 10 millones</h2>
+<p>La portavoz del Ministerio de Exteriores chino, Mao Ning, afirmó el jueves que la ley de la Cámara de Representantes que prohíbe los vehículos chinos «perjudica los intereses de los consumidores estadounidenses» y que «convertir los asuntos comerciales en cuestiones políticas y de seguridad no favorece el desarrollo de la industria estadounidense; solo perturbará la estabilidad de las cadenas industriales y de suministro mundiales». La Cámara aprobó el miércoles la Connected Vehicle Security Act, de carácter bipartidista; el comité de la Cámara sobre China escribió que «el Congreso» la había aprobado, pero sus promotores en el Senado, Bernie Moreno y Elissa Slotkin, aún necesitan el consentimiento unánime, y el senador Rand Paul dijo el 8 de diciembre que tumbaría cualquier intento de tramitación rápida.</p>
+<p>¿Adónde irán los coches que no puedan entrar en Estados Unidos? Las exportaciones chinas de automóviles alcanzaron 10 millones de unidades entre enero y noviembre, un 62,4 % más que un año antes, y 5,174 millones de ellas fueron vehículos de nuevas energías, según datos de la Asociación China de Fabricantes de Automóviles difundidos por Global Times (medio estatal chino). Con el mercado estadounidense cerrado al menos hasta 2042, Europa es el mayor mercado rico que sigue abierto.</p>
+<p>La versión revisada de la ley estadounidense ya suavizó las normas para empresas con inversores chinos pasivos, de modo que Mercedes-Benz, con alrededor de un 20 % de sus acciones en manos de entidades chinas, pueda seguir en EE. UU. Bruselas presentó el miércoles su propio paquete DiversifyEU, con restricciones de emergencia a las importaciones más rápidas en caso de guerra comercial con China.</p>
+<p>Sin embargo, el veto estadounidense se presenta como una medida de seguridad de datos y no como un arancel, lo que lo hace difícil de impugnar ante la OMC y fácil de copiar por los aliados.</p>
+<p>Cada puerta que cierra Washington empuja un poco más la sobrecapacidad china hacia los concesionarios europeos.</p>
+<p class="sources"><a href="https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/202612/t20261210_12077035.html">MAE de China</a> · <a href="https://newsbacked.com/article/senator-paul-says-he-will-still-oppose-vehicle-security-bill/">News Backed</a> · <a href="https://x.com/i/status/2130785280458412442">@ChinaSelect</a> · <a href="https://x.com/i/status/2130937244668276867">@globaltimesnews</a> · <a href="https://x.com/i/status/2130909694051168326">@globaltimesnews</a> · <a href="https://x.com/i/status/2130965888509554983">@France24_en</a> · <a href="https://x.com/i/status/2130946751498428554">@F_CEAFE</a></p>
+<h2 id="s3">Los ingresos de TSMC en noviembre se disparan un 63,5 % y la demanda de IA mantiene a Taiwán en el centro del comercio de chips</h2>
+<p>TSMC declaró unos ingresos de 561.910 millones de dólares taiwaneses en noviembre, un 63,5 % más que un año antes y un 4,3 % menos que en octubre, con lo que sus ventas de enero a noviembre suman 5,05 billones de dólares taiwaneses, un 45,3 % más que en el mismo periodo de 2025.</p>
+<p>¿Hasta qué punto depende el resto del mundo de una sola empresa en una sola isla? Las cifras llegan un día después de que Nvidia avisara de posibles multas «significativas» por controles a la exportación ligadas a chips entregados a un cliente en Taiwán, y mientras las bolsas asiáticas encadenan un tercer mes de salidas de capital extranjero por las dudas de los inversores sobre la IA, según Reuters.</p>
+<p>El crecimiento de TSMC procede de los chips avanzados para centros de datos de IA; la parte europea de esa producción se limita a la planta que TSMC construye en Dresde con Bosch, Infineon y NXP.</p>
+<p>Sin embargo, las acciones de TSMC siguen cayendo pese al ritmo récord de ventas.</p>
+<p>Las buenas cifras de Hsinchu también miden cuánta economía de la IA no produce Europa.</p>
+<p class="sources"><a href="https://pr.tsmc.com/english/news/3361">TSMC</a> · <a href="https://x.com/i/status/2130928030646141250">@business</a> · <a href="https://x.com/i/status/2130983392028107150">@ReutersTech</a> · <a href="https://x.com/i/status/2130974246935433291">@japantimes</a></p>
+<h2 id="s4">China celebra 25 años en la OMC con su arancel medio rebajado al 7,3 %</h2>
+<p>La Oficina de Información del Consejo de Estado de China afirmó el jueves, en una rueda de prensa por los 25 años de pertenencia a la OMC, que el nivel arancelario general del país ha bajado del 15,3 % al 7,3 %, por debajo de su compromiso de adhesión del 9,8 %, que su PIB y su comercio de bienes se han multiplicado por más de once y sus importaciones por más de nueve, y que lleva 17 años como segundo mayor mercado importador del mundo, según Xinhua (medio estatal chino). Global Times sostuvo en un artículo de opinión que el crecimiento de las importaciones en noviembre, el más rápido desde mayo de 2021, desmiente la idea de que «China solo vende y nunca compra».</p>
+<p>Si China compra tanto, ¿por qué su superávit comercial sigue batiendo récords? Las cifras publicadas el 8 de diciembre lo situaron en unos 1,16 billones de dólares, una brecha que Bruselas invoca para justificar sus nuevas herramientas de defensa comercial.</p>
+<p>Pekín entró en la OMC en diciembre de 2001 prometiendo apertura de mercado; Washington y Bruselas sostienen hoy que las condiciones de adhesión nunca resolvieron las subvenciones industriales ni la sobrecapacidad.</p>
+<p>Sin embargo, el arancel medio chino es más bajo que el de muchas economías emergentes, y Pekín se presenta como defensor de las reglas multilaterales que Estados Unidos está dejando de lado.</p>
+<p>Veinticinco años después, ambas partes leen la misma adhesión como prueba de historias opuestas.</p>
+<p class="sources"><a href="https://english.news.cn/20261210/11339eba2c074fb4978ec6ae6f1bdf6f/c.html">Xinhua</a> · <a href="https://x.com/i/status/2130935896602202476">@XHNews</a> · <a href="https://x.com/i/status/2130927509290287141">@globaltimesnews</a> · <a href="https://x.com/i/status/2130684969949548622">@globaltimesnews</a></p>
+<h2 id="s5">Actualización: Un exdirector comercial de Supermicro denuncia que lo despidieron por alertar de hardware de Nvidia enviado a una universidad china</h2>
+<p>Joshua Brown, exdirector comercial de Supermicro, sostiene en una demanda presentada el 7 de octubre ante un tribunal federal de Charlotte (Carolina del Norte) que fue despedido en agosto de 2023 después de advertir sobre un memorando interno de julio de 2023 que presumía de hardware de Nvidia entregado a la Universidad de Ciencia y Tecnología de China, informó CNBC el jueves. Los demandados aseguran que esa operación nunca se produjo, según NBC.</p>
+<p>¿Cuántos chips controlados llegan a China a través de fabricantes de servidores y no directamente? La denuncia se suma al escrito de acusación ampliado del Departamento de Justicia del 8 de diciembre por intentos de adquirir más de 1.000 servidores con procesadores Nvidia B200 y H200, y al aviso de la propia Nvidia sobre posibles multas por envíos a través de Taiwán.</p>
+<p>Supermicro es uno de los mayores ensambladores estadounidenses de servidores de IA basados en procesadores de Nvidia.</p>
+<p>Sin embargo, son acusaciones en una demanda civil, y Supermicro niega la operación.</p>
+<p>La red de vigilancia se extiende de los fabricantes de chips a las empresas que montan sus servidores.</p>
+<p class="sources"><a href="https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html">CNBC</a> · <a href="https://x.com/i/status/2130920397667279337">@CNBC</a></p>
+<h2 id="s6">El Reino Unido consigue 550 millones de libras de inversión india durante el diálogo financiero bilateral</h2>
+<p>El ministro de Hacienda británico cerró más de 550 millones de libras en acuerdos de comercio e inversión durante una visita a Nueva Delhi, que crearán más de 2.600 empleos en el Reino Unido, según informó el Tesoro el jueves, mientras copresidía el 14.º Diálogo Económico y Financiero Reino Unido–India con la ministra india de Finanzas, Nirmala Sitharaman. Entre los acuerdos figuran 25 millones de Blu Ocean (500 empleos), 15 millones de NeoNexus Healthcare en salud e IA (500 empleos) y 35 millones en movilidad de talento basada en IA (200 empleos), en sectores como la IA, las fintech, la energía limpia y los semiconductores.</p>
+<p>¿Se adelanta Londres a Bruselas en la India? El tratado de libre comercio UE–India debe firmarse el 16 de diciembre durante la visita de Narendra Modi a Bruselas, mientras que el Reino Unido firmó su propio acuerdo comercial con la India en 2025.</p>
+<p>El capital indio está cada vez más presente en la industria británica, desde Jaguar Land Rover y las acerías de Tata hasta nuevas empresas tecnológicas.</p>
+<p>Sin embargo, las cantidades anunciadas son modestas: la mayoría de las inversiones individuales no llega a 40 millones de libras.</p>
+<p>El dinero indio ya fluye en ambas direcciones, y Europa compite por él.</p>
+<p class="sources"><a href="https://www.gov.uk/government/news/chancellor-india-deal-to-bring-uk-thousands-of-jobs-and-millions-in-investment--2">GOV.UK</a> · <a href="https://live.euronext.com/en/financial-news/uk-secures-ps550-million-indian-investment">Euronext (Reuters)</a> · <a href="https://x.com/i/status/2130957545263026355">@EconomicTimes</a></p>
+<h2 id="s7">Breves</h2>
+<ul>
+<li>Australia eligió a M Resources, dirigida por Matt Latimore, como candidata preferente para la acería de Whyalla frente a la india Jindal Steel, tras unas 70 expresiones de interés; BlueScope conserva un derecho de última oferta. <a href="https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214">ABC</a> · <a href="https://x.com/i/status/2130921716872274320">@business</a></li>
+<li>El Consejo Europeo de Investigación concede 673 millones de euros en Consolidator Grants a 309 investigadores de mitad de carrera en 26 Estados miembros. <a href="https://erc.europa.eu/news-events/news">ERC</a> · <a href="https://x.com/i/status/2130980882592969160">@ERC_Research</a></li>
+<li>La empresa cuántica estadounidense Atom Computing captó 355 millones de dólares en una ronda Serie D con una valoración de 5.900 millones; D-Wave acordó comprar Davidson Technologies. <a href="https://x.com/i/status/2130972138853269663">@QuantumDaily</a> · <a href="https://x.com/i/status/2130971542490087445">@QuantumDaily</a></li>
+<li>El subsecretario de Estado de EE. UU. para Asuntos Económicos afirmó que la Declaración Pax Silica ha pasado de 7 a 26 firmantes en un año. <a href="https://x.com/i/status/2130848863070396462">@UnderSecE</a></li>
+<li>El Banco Nacional Suizo mantuvo los tipos sin cambios y acentuó su vigilancia de la inflación; las bolsas europeas cayeron tras la subida de la Fed. <a href="https://x.com/i/status/2130978342325129628">@business</a> · <a href="https://x.com/i/status/2130980865215721970">@Reuters</a></li>
+<li>La india JSW elevó su participación en JSW MG Motor India del 35 % al 47,5 %. <a href="https://x.com/i/status/2130971393483514046">@EconomicTimes</a></li>
+<li>Eurostat: los minerales metálicos tuvieron en 2025 la mayor tasa de circularidad de la UE, un 23,1 %. <a href="https://x.com/i/status/2130977838677299613">@EU_Eurostat</a></li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

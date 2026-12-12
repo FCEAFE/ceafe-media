@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — miércoles, 9 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">miércoles, 9 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Actualización: ASML advierte de «consecuencias no deseadas» mientras la ley MATCH llega a votación dentro del presupuesto de defensa de EE. UU.</h2>
+<p>ASML, el fabricante neerlandés de máquinas para hacer chips y la empresa más valiosa de Europa, dijo este miércoles que le «preocupan las posibles consecuencias no deseadas» de la ley MATCH (Multilateral Alignment of Technology Controls on Hardware), cuyas disposiciones se han incorporado a la ley anual de autorización de defensa de EE. UU. publicada el martes. «Si se aprueba esta legislación, las posibles repercusiones para nuestro negocio y para el conjunto del ecosistema de semiconductores dependerán en gran medida de la coordinación con los gobiernos correspondientes, así como del alcance final, las fechas de entrada en vigor y las directrices de aplicación», señaló la compañía. Ante el Parlamento neerlandés, su responsable de geopolítica, Sebastian Reyn, advirtió de que China quiere ser autosuficiente e invierte en litografía, y de que las restricciones podrían acabar «ayudando a un competidor». ¿Quién decide qué puede vender una empresa europea, y a quién? La ley MATCH daría a aliados como Países Bajos y Japón 150 días para alinear sus controles con los de Washington o exponer a sus empresas a restricciones unilaterales de EE. UU. Alcanza a las máquinas de inmersión DUV, más antiguas, que ASML todavía puede exportar legalmente a China, y al mantenimiento, las reparaciones y las actualizaciones de software de las máquinas ya instaladas en fábricas chinas. China supone alrededor del 20 % de las ventas de ASML; en el tercer trimestre de 2026 la empresa facturó allí unos 2.690 millones de euros en sistemas, el 23 % del total. Sus acciones cayeron alrededor de un 2 % el miércoles. La Haya se alineó con las rondas anteriores de restricciones impulsadas por EE. UU., pero rechaza esta por considerarla una injerencia en su soberanía. El ministro de Comercio Exterior, Sjoerd Sjoerdsma, está esta semana en Washington para presionar en contra, y el primer ministro Rob Jetten, que calificó los planes de «extremadamente imprudentes», quiere plantear el asunto al presidente Donald Trump en la cumbre del G20 de Miami la próxima semana. Según Techzine, Francia respalda la posición neerlandesa, Alemania y la Comisión Europea están implicadas y La Haya estudia contramedidas a escala de la UE si la ley sale adelante. Sin embargo, el texto avanza deprisa: la Cámara de Representantes prevé votar la ley de defensa en cuestión de días, y Países Bajos acabó aceptando las rondas anteriores una vez estuvieron sobre la mesa. La única herramienta en la que Europa tiene un monopolio mundial se regula desde Washington, y Bruselas presentó su propio arsenal contra la coerción esta misma mañana.</p>
+<p class="sources"><a href="https://www.investing.com/news/stock-market-news/asml-warns-on-us-bill-that-could-curb-its-china-sales-5076495">Investing.com (Reuters)</a> · <a href="https://news.bloomberglaw.com/artificial-intelligence/asml-warns-chip-industry-to-face-knock-on-effect-from-us-curbs">Bloomberg Law</a> · <a href="https://www.techzine.eu/news/privacy-compliance/146454/asml-again-warns-of-unintended-consequences-of-the-match-act/">Techzine</a> · <a href="https://www.tipranks.com/news/asml-stock-falls-as-firm-warns-of-potential-unintended-consequences-of-u-s-chip-curbs">TipRanks</a> · <a href="https://x.com/ReutersTech/status/2130711612369600815">@ReutersTech</a></p>
+<h2 id="s2">Washington dice a Bélgica cómo adjudicar el contrato de GNL de Zeebrugge mientras un metanero excluido de las sanciones descarga allí gas ruso</h2>
+<p>El embajador de EE. UU. en Bélgica, Bill White, pidió al Gobierno belga y a Fluxys, operador de la terminal de GNL de Zeebrugge, que saquen a concurso público el 1 de enero de 2027 el contrato de servicios de la terminal, vinculado a un contrato a largo plazo con Yamal LNG, cuyo accionista mayoritario es la rusa Novatek. «Entiendo que Novatek (Rusia) está eludiendo la legislación de sanciones de la UE, jurídicamente vinculante, al intentar ceder rápida y discretamente el contrato de la terminal de Fluxys en Zeebrugge a uno de sus socios actuales, PetroChina (China) o TotalEnergies (Francia), con la esperanza de recuperarlo si se revierten las sanciones o termina la guerra», afirmó, y calificó la terminal de «una de las joyas de la corona de Bélgica». Fluxys respondió, según Belga, que «siempre ha actuado de plena conformidad» con la normativa belga, europea e internacional, y que la capacidad que quede libre el 1 de enero está sujeta a un sistema regulado de acceso de terceros y debe ofrecerse al mercado de forma no discriminatoria con arreglo a la Ley del Gas. ¿Quién abastecerá a los hogares belgas y europeos hasta 2039? La embajada afirma que el contrato vale cerca de 1.000 millones de dólares y dura hasta 2039, y que en octubre casi todos los cargamentos de GNL que llegaron a Zeebrugge procedían ya de Estados Unidos. Sustituir la dependencia de Rusia por la de un único proveedor nuevo no es diversificar, y la petición llega en nombre del Gobierno cuyo gas llenaría la capacidad liberada. Los flujos rusos siguen ahí. Euronews informa de que el metanero Melicertes, antes North Moon, atracó en Zeebrugge el 8 de diciembre con 74.263 toneladas de GNL después de que la UE lo retirara de su lista de sanciones en julio de 2025 por el compromiso de su entonces armador, la japonesa MOL, de dejar de transportar GNL ruso. En septiembre lo compró Norvex, controlada por Novatek; cambió de nombre y de bandera, de Singapur a Panamá, y el Reino Unido lo sancionó el 12 de noviembre. Según Urgewald, con datos de Kpler, los puertos de la UE recibieron hasta finales de noviembre 195 cargamentos de Yamal LNG por unos 10.300 millones de euros, en torno al 80 % de las exportaciones del proyecto, y las entregas a la UE crecieron un 6,3 % interanual; Francia se llevó el 43 %. El canciller alemán, Friedrich Merz, dijo este miércoles en el Bundestag: «A partir de finales de 2027 no permitiremos ninguna entrega de petróleo ni de gas de Rusia a la Unión Europea». En octubre, el gas en Europa ya costaba 9,5 veces más que en Estados Unidos (EIA: TTF a 28,51 dólares frente a Henry Hub a 2,99 dólares por MMBtu). CEAFE señala que, aunque Europa vuelva algún día a comprar energía rusa, probablemente llegará con recargo estadounidense, desde las pujas por Nord Stream hasta las infraestructuras energéticas cedidas a Washington en su acuerdo de minerales con Ucrania. Sin embargo, la prohibición europea del GNL ruso con contratos a largo plazo solo entra en vigor el 1 de enero de 2027, y el gas por gasoducto con contratos a largo plazo puede seguir llegando hasta el 30 de septiembre de 2027 según el Reglamento (UE) 2026/261, de modo que la fecha que cita Merz es la ley vigente, no una decisión nueva. El problema de Bruselas para hacer cumplir sus sanciones lo aprovechan ahora dos frentes: los armadores de Moscú y el aliado que quiere el mercado que dejan.</p>
+<p class="sources"><a href="https://be.usembassy.gov/press-release-ambassador-white-urges-belgium-to-open-public-tender-for-zeebrugge-fluxys-lng-terminal-services-contract/">Embajada de EE. UU. en Bélgica</a> · <a href="https://focus-wtv.be/nieuws/amerikaanse-ambassadeur-vreest-dat-russen-sancties-zullen-omzeilen-in-zeebrugge">Focus en WTV (Belga)</a> · <a href="https://www.euronews.com/2026/12/09/eu-sanctions-under-scrutiny-as-delisted-tanker-delivers-russian-gas-to-belgium">Euronews</a> · <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R0261">EUR-Lex</a> · <a href="https://x.com/F_CEAFE/status/2130656221866967453">@F_CEAFE</a> · <a href="https://x.com/clashreport/status/2130674003740405926">@clashreport</a> · <a href="https://x.com/euronews/status/2130709736433586351">@euronews</a></p>
+<h2 id="s3">La estatal china COFCO compra el 10 % de Rumo, el mayor operador ferroviario privado de Brasil, por 3.420 millones de reales</h2>
+<p>La brasileña Cosan acordó vender el 10 % del operador logístico ferroviario Rumo a COFCO International, brazo comercializador del grupo alimentario estatal chino, por unos 3.420 millones de reales (unos 599 millones de dólares). La venta se hará en dos fases: un 4,99 % por 1.670 millones de reales a 18 reales por acción y después un 5,01 % por unos 1.750 millones a 18,79 reales por acción. Cosan mantiene el control, destinará lo obtenido a reducir deuda neta y promete acceso igualitario y en condiciones de mercado a todos los clientes de Rumo. ¿Qué quiere un exportador de grano con un ferrocarril? COFCO es uno de los mayores exportadores de grano brasileño, y Rumo transporta buena parte de la soja y el maíz que salen del interior de Brasil hacia sus puertos; una participación minoritaria sitúa al comprador chino cerca de la logística de la cosecha que compra. Entre los anteriores interesados, según fuentes de Reuters, figuraban Grupo México, Bunge y Grupo Ultra. Para Europa, que importa soja brasileña para su ganadería y aún ratifica el acuerdo UE-Mercosur, la operación muestra quién invierte en la infraestructura que sostiene ese comercio, no solo en el comercio. Sin embargo, la participación es minoritaria, Cosan conserva el control y los compromisos de acceso figuran en el acuerdo. La estrategia de Pekín en América Latina combina comprar la cosecha con comprar una parte del camino por el que viaja.</p>
+<p class="sources"><a href="https://valorinternational.globo.com/business/news/2026/12/09/cosan-sells-10percent-stake-in-rumo-to-chinas-cofco-for-r34bn.ghtml">Valor International</a> · <a href="https://www.prnewswire.com/br/comunicados-para-a-imprensa/cosan-fecha-acordo-para-vender-10-de-sua-participacao-na-rumo-a-cofco-e-mantem-controle-da-companhia-302962061.html">PR Newswire (Cosan)</a> · <a href="https://longbridge.com/en/news/308201366.md">Longbridge (Reuters)</a> · <a href="https://x.com/business/status/2130670057046905005">@business</a></p>
+<h2 id="s4">La gestora estadounidense Ares entra en la danesa CIP, inversora en renovables, y Vitol negocia una refinería coreana</h2>
+<p>La gestora estadounidense de activos alternativos Ares Management compra el 2,5 % de Copenhagen Infrastructure Partners (CIP), gestora danesa de fondos de infraestructura energética, al fabricante de aerogeneradores Vestas, en lo que ambas firmas presentan como una alianza estratégica a largo plazo de innovación de productos, inversiones conjuntas y soluciones de capital. En Seúl, SK Innovation negocia vender el 50 % de su filial de refino y petroquímica SK Incheon Petrochem a Vitol, el mayor comercializador independiente de energía del mundo, por unos 757 millones de dólares, según KED Global, que cita a personas conocedoras de la operación. ¿Quién será dueño del capital que financia la transición energética europea? CIP gestiona 16 fondos, ha captado unos 45.000 millones de euros y tiene proyectos en más de 30 países, de la eólica marina a las redes de transporte; Ares, con unos 691.000 millones de dólares bajo gestión, se asegura un pie en su accionariado y en sus inversiones conjuntas, y podrá comprar otra participación minoritaria. No se han revelado las condiciones económicas. La operación de SK sigue la tendencia que Bloomberg describe en Asia: comercializadores de materias primas que compran activos de refino. Vestas compró el 25 % de CIP en 2020 y vende ahora una décima parte de esa participación. La venta de SK no es definitiva. Sin embargo, los socios fundadores de CIP siguen siendo accionistas mayoritarios y no prevén reducir su participación, y Vestas sigue siendo un accionista relevante. Las participaciones pequeñas rara vez abren portadas, pero así empieza la influencia sobre el capital energético europeo.</p>
+<p class="sources"><a href="https://news.cision.com/copenhagen-infrastructure-partners-p-s/r/ares-and-copenhagen-infrastructure-partners-form-long-term-strategic-partnership-facilitated-by-vest,c4434552">Cision (CIP)</a> · <a href="https://news.bloomberglaw.com/securities-law/ares-buys-small-stake-in-copenhagen-infrastructure-partners">Bloomberg Law</a> · <a href="https://www.kedglobal.com/energy/newsView/ked202612090014">KED Global</a> · <a href="https://x.com/business/status/2130642379002577339">@business</a> · <a href="https://x.com/business/status/2130675095978860776">@business</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

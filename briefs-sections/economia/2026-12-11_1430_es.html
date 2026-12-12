@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — viernes, 11 de diciembre de 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">viernes, 11 de diciembre de 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Actualización: La Haya promete impedir que la Ley MATCH se aplique en Europa mientras Pekín resta importancia a las salvaguardas de Nvidia</h2>
+<p>El ministro neerlandés de Comercio Exterior afirmó el viernes que el Gobierno se opone a la Ley MATCH estadounidense y que, «si la ley sale adelante, debemos impedir, junto con nuestros aliados de la UE, que se aplique», tras volver a exponer en Washington las objeciones de los Países Bajos y advertir de sus consecuencias negativas. En Pekín, la portavoz de Exteriores Mao Ning respondió a una pregunta sobre el compromiso de Jensen Huang de que Nvidia conserve la propiedad de sus sistemas de IA, los inspeccione y exija la identificación del usuario final: «La posición de China sobre la exportación de chips de EE. UU. a China es coherente. El desarrollo tecnológico de China es fruto de la innovación independiente y la cooperación abierta». Preguntada por la prórroga de la tregua comercial, dijo que ambas partes «deben cumplir los importantes entendimientos comunes entre los dos presidentes». ¿Puede un Gobierno europeo bloquear una ley extranjera dirigida contra su propio campeón? El proyecto daría a los Países Bajos y a Japón 150 días para alinear sus controles sobre equipos de fabricación de chips con los de Washington, o vería aplicadas directamente las normas estadounidenses a los equipos de ASML; el único instrumento de la UE para neutralizar ese alcance es su reglamento anticoerción, nunca usado contra Washington. Las dos respuestas breves de Pekín muestran que separa la disputa de los chips de la negociación de la tregua antes de que Xi se reúna con Trump en el G20 de Miami los días 14 y 15 de diciembre. Los analistas citados por Zaobao recuerdan que la tregua, que suspendió las restricciones chinas a la exportación de tierras raras, depende aún de cuántos imanes y metales envíe realmente Pekín, mientras el Congreso impulsa varias leyes para frenar la venta de chips y equipos avanzados a China. La Cámara de Representantes rechazó el jueves la votación de procedimiento de la ley de defensa que incluye la Ley MATCH, y los líderes republicanos quieren repetirla la semana que viene. Los equipos de fabricación de chips son el único eslabón de la cadena de la IA en el que la UE tiene superávit comercial. No es la primera advertencia: ya en mayo el Gobierno neerlandés se opuso a las nuevas restricciones de EE. UU. a las exportaciones de ASML a China. Sin una base industrial, tecnológica y de defensa común, Europa seguirá dependiendo de decisiones tomadas en Washington o en Pekín. Sin embargo, la postura de La Haya es política: el Gobierno no ha dicho qué herramienta jurídica usaría, y el primer ministro Rob Jetten advirtió el jueves contra una «carrera armamentística» de sanciones con Washington. La influencia europea sobre la ley se medirá la semana que viene en Washington, no en Bruselas.</p>
+<p class="sources"><a href="https://x.com/ministerBHOS/status/2131305581285720273">@ministerBHOS</a> · <a href="https://x.com/F_CEAFE/status/2131327956085600673">@F_CEAFE</a> · <a href="https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261211_12078063.html">MAE de China</a> · <a href="https://x.com/globaltimesnews/status/2131295726680621531">@globaltimesnews (medio estatal chino)</a> · <a href="https://x.com/globaltimesnews/status/2131294333529944370">@globaltimesnews (medio estatal chino)</a> · <a href="https://www.zaobao.com.sg/en/news/world/trump-plans-extend-us-china-trade-truce-rare-earth-and-chip-disputes-remain-unresolved">Lianhe Zaobao</a> · <a href="https://x.com/business/status/2131308026153841001">@business</a> · <a href="https://x.com/i/status/2058658083702734962">@F_CEAFE, mayo 2026</a></p>
+<h2 id="s2">Actualización: la finlandesa Iceye ofrece a Leonardo un sitio en el gobierno de Avio si prospera su oferta de 2.000 millones</h2>
+<p>El consejero delegado de Iceye, Rafal Modrzewski, dijo el viernes a la Repubblica que el operador finlandés de satélites aceptaría que la italiana Leonardo siguiera en el accionariado y en el gobierno de Avio: «Somos plenamente conscientes de que Avio es un activo estratégico para Italia y nos parece absolutamente bien (que Leonardo siga como accionista y en el gobierno corporativo) porque queremos mantenerla en Italia y hacerla crecer». Añadió que las condiciones no se han discutido, no quiso decir si se había reunido con representantes del Gobierno italiano y reiteró que Iceye invertirá 1.000 millones de euros en Avio para aumentar la cadencia de lanzamientos y desarrollar el cohete Vega C. ¿Basta un puesto minoritario para que Roma autorice la venta de su fabricante de cohetes y de propulsión de misiles? Leonardo anunció el jueves que podría subir su participación del 18 % hasta el 29,9 %, lo que la devolvería por encima del umbral del 25 % que mantiene a Avio bajo el control parlamentario de las participaciones del Estado. Casi un 30 % daría a Leonardo una voz fuerte en la estrategia y las inversiones sin el control, y Avio cotizaba el viernes por la mañana a 41 euros, el precio de la oferta de Iceye. Iceye quiere unir su fabricación de satélites con el control de los lanzadores para ofrecer a los Gobiernos un acceso soberano al espacio. Leonardo, socia de MBDA con Airbus y BAE Systems, redujo su participación en Avio hace solo un año, cuando su entonces consejero delegado dijo que no tenía sentido respaldar a dos empresas del mismo negocio. El examen de poderes especiales (golden power) que Giorgia Meloni confirmó el jueves en la Cámara sigue en marcha. Sin embargo, el comprador es europeo y la empresa sigue en la UE, de modo que en Roma se discute el control nacional, no la dependencia de un dueño no europeo. El precio de Avio ya se paga tanto en cuotas de poder como en euros.</p>
+<p class="sources"><a href="https://live.euronext.com/en/financial-news/finlands-iceye-says-leonardo-could-retain-stake-and-role-avio-if-its-takeover">Reuters vía Euronext</a> · <a href="https://uk.finance.yahoo.com/news/iceye-open-leonardo-stake-role-064727497.html">Reuters vía Yahoo Finance</a> · <a href="https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/">European Spaceflight</a> · <a href="https://x.com/ReutersTech/status/2131345777100239273">@ReutersTech</a> · <a href="https://x.com/business/status/2131353325417156774">@business</a> · <a href="https://x.com/F_CEAFE/status/2131329713406947362">@F_CEAFE</a></p>
+<h2 id="s3">Novatek corteja a compradores chinos antes del veto de la UE al GNL ruso mientras Washington la acusa de querer conservar Zeebrugge</h2>
+<p>Novatek, el mayor productor ruso de GNL, negocia con empresas chinas contratos de suministro a diez años y a un año con descuentos sobre el precio spot para sustituir a los compradores europeos antes de que el veto de la UE al GNL ruso entre en vigor el 1 de enero, según informó Bloomberg el viernes. Su consejero delegado adjunto, Eduard Gudkov, ya había dicho que el plan para desviar cargamentos estaba «casi totalmente preparado», con China como destino principal y Turquía e India como otros objetivos. El embajador de EE. UU. en Bélgica, Bill White, afirmó que Novatek intenta «ceder de forma rápida y discreta el contrato de la terminal de Fluxys en Zeebrugge a uno de sus socios actuales, PetroChina (China) o TotalEnergies (Francia), con la esperanza de recuperarlo si se levantan las sanciones o termina la guerra». ¿Quién ocupará la plaza del gas ruso en Europa cuando empiece el veto? La UE aún se quedó con cerca del 80 % de la producción de Yamal LNG, la planta de Novatek en Siberia occidental, y pagó 10.300 millones de euros entre enero y noviembre, según OilPrice. Rusia exportó 31,87 millones de toneladas de GNL en ese periodo, y en noviembre sus envíos a la UE cayeron un 9,7 %. White valora en casi 1.000 millones de dólares el contrato de servicios de Zeebrugge, vigente hasta 2039, y dice que casi todos los cargamentos de GNL que llegaron allí en octubre procedían de Estados Unidos. El embajador quiere que Bélgica saque el contrato a concurso público el 1 de enero. Fluxys respondió que siempre ha cumplido la normativa belga, europea e internacional y que la Ley del Gas la obliga a ofrecer la capacidad liberada al mercado de forma no discriminatoria. Moscú ya busca otros clientes en el continente: en noviembre se informó de que Turquía, que no pertenece a la UE, firmaba un acuerdo de GNL con Novatek. Sin embargo, enviar los cargamentos de Yamal a China resulta caro durante la mayor parte del año, cuando el hielo cierra la Ruta Marítima del Norte y los metaneros deben rodear África. La terminal que reexpedía gas ruso a Europa se ha convertido en un pulso entre los proveedores de Washington y los socios de Moscú.</p>
+<p class="sources"><a href="https://oilprice.com/Latest-Energy-News/World-News/Russias-Largest-LNG-Producer-Turns-to-China-Ahead-of-EU-Import-Ban.html">OilPrice</a> · <a href="https://x.com/business/status/2131295431850139692">@business</a> · <a href="https://be.usembassy.gov/press-release-ambassador-white-urges-belgium-to-open-public-tender-for-zeebrugge-fluxys-lng-terminal-services-contract/">Embajada de EE. UU. en Bélgica</a> · <a href="https://focus-wtv.be/nieuws/amerikaanse-ambassadeur-vreest-dat-russen-sancties-zullen-omzeilen-in-zeebrugge">Focus en WTV (Belga)</a> · <a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/11/usa-al-belgio-rispettate-le-sanzioni-ora-gara-per-il-gnl-al-porto-di-zeebrugge_c33c6453-073d-40d2-a5bf-b5641c8595ab.html">ANSA</a> · <a href="https://x.com/USAmbToBelgium/status/2131306623654117452">@USAmbToBelgium</a> · <a href="https://x.com/F_CEAFE/status/2131325298004430967">@F_CEAFE</a> · <a href="https://x.com/i/status/2123695400133722410">@F_CEAFE, nov 2026</a></p>
+<h2 id="s4">La AIE recorta su previsión de oferta de petróleo para 2027 y el Brent cae a mínimos de cuatro meses</h2>
+<p>La Agencia Internacional de la Energía recortó el viernes en 1,3 millones de barriles diarios, hasta 106,9 millones, su previsión de oferta mundial de petróleo para 2027 en su informe mensual de diciembre, por los ataques a petroleros en el estrecho de Ormuz, los drones ucranianos que han hundido el refino ruso a mínimos postsoviéticos y la ausencia de objetivos de producción de la OPEP+. La oferta mundial cayó en noviembre 2,3 millones de barriles diarios, hasta 103,1 millones, y borró casi todo lo ganado en octubre; Oriente Medio explica más de la mitad del descenso. «Podríamos ver dos mercados, dos trayectorias distintas», dijo Toril Bosoni, responsable de mercados petroleros de la agencia. ¿Por qué bajan los precios si la oferta se reduce? La demanda caerá 2,7 millones de barriles diarios este año y se recuperará en 2,2 millones en 2027, hasta 104,4 millones, todavía por debajo de 2025, de modo que el mercado entra en el nuevo año con lo que la AIE llama un excedente frágil, que la reposición de reservas podría absorber. El Brent de febrero cedía un 4,7 %, hasta 85,88 dólares, y el WTI un 5 %, hasta 77,81, después de que la Cámara de Representantes aprobara una resolución para limitar la guerra con Irán y Gadi Eisenkot jurara como primer ministro de Israel; el FT sitúa el crudo en mínimos de cuatro meses. Para Europa, que importa casi todo su crudo, un petróleo más barato alivia la inflación que empuja al BCE hacia una subida de tipos la semana que viene. Martijn Rats, de Morgan Stanley, dijo que el petróleo «se ha convertido, sobre todo, en un activo geopolítico». Sin embargo, el segundo escenario de la AIE, con más ataques y sin acuerdo de paz, llevaría el mercado al déficit durante todo 2027. Un barril que cotiza al ritmo de los titulares de Washington y Jerusalén puede volver a subir igual de rápido.</p>
+<p class="sources"><a href="https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html">CNBC</a> · <a href="https://x.com/IEA/status/2131322480052650474">@IEA</a> · <a href="https://x.com/CNBC/status/2131314596493300026">@CNBC</a> · <a href="https://x.com/FT/status/2131351287358783520">@FT</a> · <a href="https://x.com/CNBC/status/2131328183454642299">@CNBC</a></p>
+<h2 id="s5">Londres prepara aranceles más altos a los coches eléctricos chinos para sumarse al escudo «Made in Europe» de Bruselas</h2>
+<p>El Gobierno británico está a punto de cerrar una subida de aranceles a los vehículos eléctricos chinos y una rebaja de los objetivos de ventas eléctricas de los fabricantes, que podría presentar la semana que viene, según informó el Financial Times el viernes. El Reino Unido cobra un 10 % a los eléctricos chinos, frente a hasta un 45 % en la UE, y Bruselas considera esa subida una condición para que el Reino Unido se sume a la iniciativa europea «Made in Europe», que busca proteger a los fabricantes europeos de la competencia china. ¿Puede el Reino Unido cerrar una puerta que la UE ya ha entornado sin pagar un precio? Una diferencia de 35 puntos ha convertido al Reino Unido en uno de los mercados europeos más abiertos a las marcas chinas; cerrarla frenaría los coches desviados desde la UE, pero expondría a represalias exportaciones británicas como las ventas de Jaguar Land Rover en China. El Gobierno estudia además rebajar su objetivo de que el 80 % de los coches nuevos vendidos en 2030 sean eléctricos; antes se habló de alrededor del 60 %. China Daily escribió el viernes que la UE debería mejorar su competitividad «en lugar de recurrir a primitivas medidas proteccionistas». Pekín ha respondido a los aranceles europeos con investigaciones sobre el porcino, los lácteos y el brandy europeos. Sin embargo, todavía no se ha anunciado nada, y el MOFCOM no había reaccionado a primera hora de la tarde del viernes. Un muro arancelario común sería la primera señal desde el Brexit de una política industrial compartida con Londres.</p>
+<p class="sources"><a href="https://efn.se/storbritannien-forbereder-hogre-tullar-pa-kinesiska-elbilar">EFN (información del FT)</a> · <a href="https://x.com/FT/status/2131320148355150292">@FT</a> · <a href="https://x.com/ChinaDaily/status/2131328143118238153">@ChinaDaily (medio estatal chino)</a></p>
+<h2 id="s6">El embajador sudafricano ofrece a Washington preferencia sobre sus metales y 31.000 millones en GNL para volver al G20</h2>
+<p>El embajador de Sudáfrica en Estados Unidos, Roelf Meyer, propuso en una carta que ambos países firmen unos «Acuerdos de Doral» en la cumbre del G20 de Miami, que darían a EE. UU. un derecho de primera oferta sobre las exportaciones sudafricanas de cromo, manganeso, vanadio y metales del grupo del platino, y la compra de hasta 3 millones de toneladas anuales de GNL estadounidense durante 20 años, por valor de hasta 31.000 millones de dólares, según informó el Financial Times el viernes. La carta pide también a Washington que retrase seis meses la suspensión de Sudáfrica del régimen de acceso libre de aranceles AGOA, prevista para el 1 de enero. ¿Qué quedaría para los compradores europeos si Pretoria cediera a Washington la primera opción? Sudáfrica es uno de los grandes productores de metales del grupo del platino, cromo y manganeso, que Europa necesita para catalizadores, acero inoxidable y baterías, y una primera oferta para EE. UU. dejaría a la industria europea al final de la cola. Sudáfrica exportó unos 1.700 millones de dólares en bienes al amparo de la AGOA en 2025, y Trump dijo en noviembre de 2025 que no sería invitada a la cumbre de 2026. Tres personas dijeron al FT que la carta parecía enviada sin la aprobación del presidente Cyril Ramaphosa ni del ministro de Exteriores Ronald Lamola, y funcionarios y directivos mineros en Pretoria calificaron las condiciones de jurídicamente imposibles y políticamente tóxicas. Sin embargo, la oferta muestra hasta qué punto la presión arancelaria y de ayudas de Washington empuja a los exportadores de minerales a cambiar acceso a sus recursos por acceso a su mercado. Para la estrategia europea de materias primas, la advertencia es que la puja ha empezado sin ella.</p>
+<p class="sources"><a href="https://www.cnbcafrica.com/2026/south-africa-offers-us-minerals-deal-lng-buys-to-reset-ties-ft-reports">CNBC Africa (Reuters)</a> · <a href="https://x.com/Reuters/status/2131308035590984038">@Reuters</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

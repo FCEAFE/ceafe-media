@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Wednesday, 9 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Wednesday, 9 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: Brussels unveils DiversifyEU and a &ldquo;kill switch&rdquo; against coercion; Beijing says it will &ldquo;firmly safeguard&rdquo; its interests</h2>
+<p>The European Commission presents on Wednesday its DiversifyEU package, with Trade Commissioner Maroš Šefčovič and Executive Vice-President Stéphane Séjourné in Brussels. According to the Commission&rsquo;s own summary, it rests on four pillars: faster diversification, a more resilient single market, stronger trade defence and readyEU, a rapid-response and deterrence instrument that could be triggered by foreign economic interference or an extraordinary threat to health, public order or critical infrastructure. The diversification tool would allow targeted trade measures or market-based support, including regulatory or financing measures, without new reporting obligations for companies. The package also covers a reform of the foreign subsidies regulation, vehicle type-approval rules against remotely controlled &ldquo;kill switches&rdquo; in connected and self-driving cars, and administrative action by national authorities when trade secrets are at stake.</p>
+<p>Chinese foreign ministry spokesperson Mao Ning replied on the same day that Beijing would closely follow the new instruments and &ldquo;firmly safeguard its legitimate rights and interests&rdquo;, adding: &ldquo;We hope the EU side will honour its commitments to market openness and the principles of fair competition.&rdquo;</p>
+<p>Can Brussels act faster than it has so far? That is the real novelty: Euronews reports that DiversifyEU could be switched on through an implementing act rather than a months-long investigation, and Reuters says readyEU measures would apply unless a qualified majority of 15 member states representing 65% of the EU population votes against them, the reverse of the usual hurdle. The existing Anti-Coercion Instrument, by contrast, needs a qualified majority in favour. That instrument came from a political agreement reached in June 2023, after a proposal that Global Times portrayed as early as December 2021 as at risk of being &ldquo;hijacked by Lithuania&rdquo;.</p>
+<p>The Commission has identified 204 products in strategic sectors, from semiconductors and clean tech to raw materials, chemicals and machinery, for which the EU depends heavily on a single supplier country; in more than half of the cases that country is China, which runs a trade surplus with the EU of over €1 billion a day. On the same morning the International Energy Agency warned that a disruption in magnet rare earths alone, a market worth less than $10 billion, could have an economic impact of $6.5 trillion.</p>
+<p>However, businesses fear the cost of diversifying, capitals want more say once the file reaches the Council, and the tools name no country: Euronews notes that Washington will be watching nervously too, since they could be turned on any trading partner.</p>
+<p>For the first time in years, Europe is writing rules that it could actually apply before the damage is done.</p>
+<p class="sources"><a href="https://denmark.representation.ec.europa.eu/news/diversifyeu-2026-12-09_da">European Commission (Representation in Denmark)</a> · <a href="https://www.investing.com/news/economic-indicators/eu-to-propose-diversification-trade-strikeback-tools-to-protect-critical-supplies-5075433">Investing.com (Reuters)</a> · <a href="https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package">Euronews</a> · <a href="https://www.euronews.com/2026/12/09/brussels-makes-its-move-to-rebalance-trade-with-china">Euronews</a> · <a href="https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china">Al Jazeera (AFP)</a> · <a href="https://english.news.cn/20261209/32c6c1599a3f466d8faa9bd649ae46c6/c.html">Xinhua</a> · <a href="https://x.com/i/status/2130627283765354822">X</a> · <a href="https://x.com/i/status/2130582971895971981">X</a> · <a href="https://x.com/i/status/2130622313045311665">X</a> · <a href="https://x.com/i/status/1666049220237750272">X</a></p>
+<h2 id="s2">Update: Final NDAA text keeps the chip curbs and writes a ban on Chinese vehicles into law; Beijing &ldquo;firmly opposes&rdquo; it</h2>
+<p>The negotiated text of the US defence budget law for fiscal 2027, the NDAA, was released late on Tuesday, US time, and goes to the House Rules Committee on Wednesday, with a House vote possible this week, the South China Morning Post reports. The bill seeks to block top-tier Nvidia AI processors from China and to press allies to cut maintenance of chipmaking tools in Chinese foundries; Reuters adds that it tightens China&rsquo;s access to AI chips and writes into law a ban on Chinese vehicles.</p>
+<p>Chinese foreign ministry spokesperson Mao Ning said on Wednesday that China &ldquo;firmly opposes&rdquo; the US Congress using the NDAA to attach negative content about China, &ldquo;politicising, instrumentalising and weaponising&rdquo; trade and technology issues and disrupting normal scientific cooperation. She called on Washington to implement the &ldquo;important consensus&rdquo; of the two heads of state and said China would firmly safeguard its sovereignty, security and development interests.</p>
+<p>Who pays for the maintenance clause? Above all the toolmakers of allied countries, the Netherlands and Japan in the first place, whose service contracts in China would be the target of US pressure. A provision that began as a stand-alone bill now rides on legislation that Congress passes every year without fail.</p>
+<p>The text arrives as Washington and Beijing try to keep alive the truce agreed by their leaders, which is precisely what Mao Ning invoked.</p>
+<p>However, the bill still has to clear both chambers and be signed, and the details of how hard the State Department must push allies will only be clear from the final wording.</p>
+<p>Once again the decision on what European companies may sell in China is being drafted in Washington.</p>
+<p class="sources"><a href="https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes">South China Morning Post</a> · <a href="https://www.chinanews.com/gn/2026/12-09/10745538.shtml">Chinanews</a> · <a href="https://www.cctvplus.com/news/20261209/8512047.shtml">CCTV+</a> · <a href="https://x.com/i/status/2130539203356238159">X</a> · <a href="https://x.com/i/status/2130572603849134545">X</a> · <a href="https://x.com/i/status/2130560754445099483">X</a></p>
+<h2 id="s3">Russia buys Chinese deep-sea robots from a UK-sanctioned maker with patents for underwater explosive devices</h2>
+<p>Russia has bought deep-sea robots from China&rsquo;s Shandong Future Robot Co. over the past six years, following a 2020 cooperation deal with St Petersburg-based Marine Navigation Systems (MNS), which says it supplies Russia&rsquo;s naval and security services, Bloomberg reports. The Chinese company has confirmed several Russian orders, including a four-tonne robot able to work at 3,000 metres delivered in 2024, cable-laying robots and a nine-tonne seabed granite-cutting machine; it holds a Chinese patent, granted in November 2025, for an &ldquo;intelligent bomb-throwing device and underwater operation robot&rdquo;, with reconnaissance and mine-laying listed among its uses. China&rsquo;s foreign ministry said the country &ldquo;has always strictly controlled exports of dual-use items&rdquo; and reaffirmed its opposition to sanctions outside the UN framework.</p>
+<p>Are sanctions closing the door or merely moving it? Pavel Luzin of the Center for European Policy Analysis calls the robots clearly dual-use and Russia&rsquo;s dependence on Chinese R&amp;D &ldquo;irreversible&rdquo;; former UK defence attaché John Foreman says such systems would complement the GUGI deep-sea unit that European governments suspect of threatening undersea cables.</p>
+<p>Shandong Future Robot was sanctioned by the UK in February; MNS is under US, UK and EU sanctions. NATO launched a naval mission last year to watch Russian activity around Baltic cables.</p>
+<p>However, there is no public list of what was sold and no evidence that the devices reached the Russian military, as Bloomberg itself stresses.</p>
+<p>Europe&rsquo;s cables lie on the seabed of a trade that its sanctions have not reached.</p>
+<p class="sources"><a href="https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/russia-chinese-deep-sea-robots/">The Japan Times (Bloomberg)</a> · <a href="https://x.com/i/status/2130502718267461965">X</a> · <a href="https://x.com/i/status/2130557736165191739">X</a></p>
+<h2 id="s4">Europe&rsquo;s aerospace and defence turnover rises 9.6% to €363.6 billion, but supply chains set the pace</h2>
+<p>The Aerospace, Security and Defence Industries Association of Europe (ASD) said on Wednesday that the sector&rsquo;s turnover rose 9.6% in 2025 to €363.6 billion and direct employment 6.3% to about 1.16 million, in its annual Facts &amp; Figures report based on S&amp;P Global Market Intelligence data. Defence turnover grew 9.8% to €200 billion and civil aeronautics 8.7% to €148.3 billion; counting indirect and induced effects, the sector supported almost 4.4 million jobs and €870 billion of turnover.</p>
+<p>Is rearmament turning into factories? The figures say yes, but more slowly than budgets: the report warns that supply-chain bottlenecks, shortages of skilled labour and difficult access to critical raw materials and components &ldquo;continued to limit the pace&rdquo; of expansion, and ASD urges the EU to keep up funding.</p>
+<p>Growth has slowed from the 10.1% of 2024, when turnover reached €325.7 billion. &ldquo;Industrial strength is a capability,&rdquo; said ASD president and Saab chief executive Micael Johansson, calling for more joint purchases, harmonised requirements and long-term contracts.</p>
+<p>However, part of the new money still flows across the Atlantic, so European turnover captures only the share of rearmament that Europeans buy from themselves.</p>
+<p>Joint orders, not national budgets, will decide whether the curve keeps rising.</p>
+<p class="sources"><a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/09/asd-fatturato-aerospazio-e-difesa-europei-a-3636-miliardi-96_4106527b-4fbf-4d30-9aed-dd7aa7e789bc.html">ANSA</a> · <a href="https://live.euronext.com/en/financial-news/eu-should-maintain-funding-sustain-growth-european-defence-sector-says-trade-body">Euronext (Reuters)</a> · <a href="https://www.asd-europe.org/news-media/facts-figures/">ASD Facts &amp; Figures</a></p>
+<h2 id="s5">Vietnam says it has completed reciprocal trade talks with the United States</h2>
+<p>Vietnamese Prime Minister Le Minh Hung told the Viet Nam Business Forum on Wednesday that negotiations with the United States on a reciprocal trade agreement have been completed and that the outcome will be announced soon, according to the government portal. He said Vietnam aims to attract US$200–300 billion of foreign direct investment in 2026–2030.</p>
+<p>What did Hanoi concede? The terms are not public yet; Bloomberg notes that the announcement comes days after Hanoi unveiled plans for a Trump Tower, a reminder of how personal Washington&rsquo;s trade diplomacy has become.</p>
+<p>Vietnam is one of the main destinations for factories leaving China and one of the countries with the largest surpluses with the United States.</p>
+<p>However, until the text is published it is impossible to know whether the deal lowers tariffs or merely caps them.</p>
+<p>Another bilateral deal, another rule written outside the WTO.</p>
+<p class="sources"><a href="https://en.baochinhphu.vn/viet-nam-us-complete-talks-on-reciprocal-trade-deal-111261209144330163.htm">Viet Nam Government Portal</a> · <a href="https://www.straitstimes.com/asia/se-asia/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower">The Straits Times</a> · <a href="https://x.com/i/status/2130561855496110356">X</a></p>
+<h2 id="s6">ECB&rsquo;s Vujčić: negative rates were &ldquo;an exception rather than a rule&rdquo;</h2>
+<p>ECB Vice-President Boris Vujčić told Euronews that the years of negative interest rates were &ldquo;an exception rather than a rule&rdquo; and that the future means positive rates and inflation at 2%. With euro area inflation at 3.7%, he said rate rises will continue at a &ldquo;measured pace&rdquo;, meeting by meeting, helped by lower energy prices next year: &ldquo;We&rsquo;re not where we want to be, but we&rsquo;re going to get it.&rdquo;</p>
+<p>What does that mean for households and governments? Mortgages and public borrowing will stay more expensive for longer; asked about France, where borrowing costs have shot up and a recession is on the cards, Vujčić said &ldquo;France can manage the situation&rdquo; provided the government &ldquo;gets the fiscal policy right&rdquo;.</p>
+<p>The comments come as the energy shock keeps euro area inflation well above target.</p>
+<p>However, an election in Paris makes that fiscal condition easier to state than to meet.</p>
+<p>The cheap money era is over, and the bill will arrive with the next refinancing.</p>
+<p><a href="https://www.euronews.com/2026/12/09/brussels-makes-its-move-to-rebalance-trade-with-china">Euronews</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

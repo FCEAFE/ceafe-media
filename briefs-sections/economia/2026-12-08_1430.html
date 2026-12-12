@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Tuesday, 8 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Tuesday, 8 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Japan will add six dual-use technologies, including EV-battery and chipmaking know-how, to its export-control list</h2>
+<p>Japan plans to add six dual-use technologies, including those needed to produce electric-vehicle batteries and semiconductor manufacturing equipment, to the list under which companies must report planned overseas transfers in advance, Kyodo News reported on Tuesday, citing sources close to the matter; the tightening takes effect on 30 January under the foreign exchange law and will apply to every country and region except the United States, South Korea and 25 other nations whose export controls Tokyo considers adequate. Is Tokyo answering Beijing with the same weapon? Kyodo links the decision to China&rsquo;s continued restrictions on rare-earth exports to Japan and to fears that technologies could be diverted to Russia&rsquo;s military through third countries; under the framework launched in December 2024, the Ministry of Economy, Trade and Industry reviews each listed transfer before it happens, and 24 technologies, including carbon fibre and permanent magnets, are already covered. Battery and chip-tool know-how is precisely what China has used to build its own export dominance, and CEAFE reposted the news this morning. However, the measure is a prior-notification and review regime, not an outright ban, and Kyodo does not say which countries make up the 25 considered adequate. Technology controls are no longer a Washington monopoly: allies now write their own lists.</p>
+<p class="sources"><a href="https://english.kyodonews.net/articles/-/93847">Kyodo News</a> · <a href="https://x.com/i/status/2130213808782368874">@kyodo_english</a> · <a href="https://x.com/i/status/2130216855667409331">@F_CEAFE</a></p>
+<h2 id="s2">Brussels designates Amazon&rsquo;s AWS and Microsoft&rsquo;s Azure as the first cloud gatekeepers under the Digital Markets Act</h2>
+<p>The European Commission on Tuesday designated Amazon, for Amazon Web Services, and Microsoft, for Azure, as the first gatekeepers for cloud computing services under the Digital Markets Act, giving the two companies six months to bring their cloud services into full compliance; the decisions close two investigations opened on 18 November 2025. How free are European companies to leave the American cloud? The Commission itself finds that AWS and Azure have held a durable leading position in the EU for nearly two decades and that their size and proprietary technical features &ldquo;create a strong dependence on the two ecosystems&rdquo;, reinforced by large-scale investment in artificial intelligence; Bloomberg reported that both were pulled into the regime against their will. The decision comes after Reuters reported on 30 November that Secretary of State Marco Rubio had ordered US diplomats to defend the CLOUD Act abroad, singling out France&rsquo;s SecNumCloud certification and the EU&rsquo;s planned Cloud and AI Development Act; the CLOUD Act allows US authorities to obtain data held by American companies wherever it is stored. However, the DMA regulates behaviour; it does not create a European provider of the same scale, and the obligations will only bite from mid-2027. Rules can open the door, but someone still has to build the house.</p>
+<p class="sources"><a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704">European Commission</a> · <a href="https://x.com/POLITICOEurope/status/2130262429246386457">POLITICO Europe</a> · <a href="https://x.com/F_CEAFE/status/2130216971711152267">Bloomberg via @F_CEAFE</a> · <a href="https://www.investing.com/news/world-news/exclusiverubio-tells-diplomats-to-defend-us-data-access-law-as-concern-over-american-reach-grows-5055356">Reuters via Investing.com</a></p>
+<h2 id="s3">Russia earned at least €500 million from fuel made with its crude that reached the EU after the ban, a study finds</h2>
+<p>Researchers at the Center for the Study of Democracy estimate that fuel refined from Russian crude kept reaching the European Union after the ban that took effect on 21 January 2026, earning Moscow at least €500 million up to August, mainly through refineries in India and Türkiye, Euronews reported on Tuesday in an exclusive. &ldquo;The sanctions do work, but they don&rsquo;t work entirely,&rdquo; said Martin Vladimirov, who leads CSD&rsquo;s energy research. Can customs prove where a litre of diesel came from? Not once the crude is refined and blended, the researchers say, and a Commission source told Euronews it is &ldquo;impossible&rdquo; to verify the origin of refined oil once it arrives; EU imports of oil products from India&rsquo;s Jamnagar refinery hit a record €1.22 billion in November, up 72% from October. The study puts EU spending on Russian oil and gas at about €181 billion between April 2022 and August 2026, worth €63.3–90.5 billion to Russia&rsquo;s budget, or 10–15% of its military spending since the invasion. However, the Commission tightened its guidance in June and has sanctioned some refineries, and the researchers stress that their cargo figures are estimates. The back door is still ajar, and Europe is paying for it.</p>
+<p class="sources"><a href="https://www.euronews.com/2026/12/08/exclusive-russian-oil-reached-eu-after-ban-earning-500mn-study-says">Euronews</a> · <a href="https://x.com/i/status/2130210367468876210">@euronews</a></p>
+<h2 id="s4">German industrial output falls 2.8% in October as car production slumps 12.3%</h2>
+<p>Germany&rsquo;s Federal Statistical Office (Destatis) said on Tuesday that real industrial production fell 2.8% in October from September, after seasonal and calendar adjustment, and was 2.4% lower than a year earlier; the drop was driven by the automotive industry, the country&rsquo;s largest industrial branch, where output fell 12.3% after a 16.6% rise in September, and Bloomberg called it the biggest decline in more than two years. Is Europe&rsquo;s largest economy still losing its industrial base? The less volatile three-month comparison shows production 0.1% lower from August to October than in the previous three months, which points to stagnation rather than collapse, but the swings in the car sector show how exposed it is to US tariffs and Chinese competition; the figure came on the day the AfD took power in Saxony-Anhalt, and CEAFE reposted Bloomberg&rsquo;s report. However, September was revised up to +1.2%, and the car figure partly reverses an exceptional month. The engine of the euro area is idling, not yet stalled.</p>
+<p class="sources"><a href="https://www.destatis.de/EN/Press/2026/12/PE26_426_421.html">Destatis</a> · <a href="https://think.ing.com/snaps/german-industrial-production-oct26/">ING Think</a> · <a href="https://x.com/i/status/2130219741658939604">@F_CEAFE</a></p>
+<h2 id="s5">Airlines will pay a record $438 billion for fuel in 2027 as the Iran war squeezes profits, IATA says</h2>
+<p>The International Air Transport Association said in Geneva on Tuesday that airlines&rsquo; combined net profit will fall to $13.9 billion in 2027 from $21.6 billion in 2026, a net margin of just 1.1%, as the industry&rsquo;s fuel bill climbs 18% to a record $438 billion; IATA assumes Brent crude at $102 a barrel and jet fuel at $162. &ldquo;The full impact of the energy and interest rate shocks is yet to be felt,&rdquo; said its chief economist, Marie Owens Thomsen. Who pays when jet fuel costs 70% more? Passengers first: IATA expects costs to rise 9.4% against revenue growth of 8.4%, and warns that even a full resolution of the war in the Middle East is unlikely to bring back pre-war fuel prices during 2027. European airlines were better hedged than North American and Latin American carriers, so the shock will reach their accounts later, as hedges expire; Brent traded at about $90 a barrel at midday on Tuesday. However, demand is holding: IATA expects 5.1 billion passengers next year and load factors near a record 83.5%. The war in the Gulf will be paid for at the boarding gate.</p>
+<p class="sources"><a href="https://www.iata.org/en/pressroom/2026-releases/08-12-airline-margins-will-be-squeezed-in-2027/">IATA</a> · <a href="https://www.iata.org/en/iata-repository/publications/economic-reports/global-outlook-for-air-transport-december-2026/">IATA Global Outlook</a> · <a href="https://www.euronews.com/2026/12/08/airline-profits-set-to-plunge-despite-passenger-traffic-rebound">Euronews</a></p>
+<h2 id="s6">Update: China&rsquo;s surplus with the EU sets another monthly record as Beijing says trade is becoming more balanced</h2>
+<p>China&rsquo;s exports to the EU accelerated again in November, pushing its surplus with the bloc to a fresh monthly record, Bloomberg reported on Tuesday, after this morning&rsquo;s edition reported the record $1.16 trillion surplus for eleven months; Global Times, a Chinese state media outlet, answered that imports grew faster than exports for the second month in a row and that trade is moving toward a &ldquo;more balanced and sustainable pattern&rdquo;. Who is right? Both can be true at once: Chinese imports rose 41.8% year on year in November, yet the surplus with Europe still widened, so faster imports have not reached the European balance. German Foreign Minister Johann Wadephul had said in Beijing on Monday that a deficit of about $1.1 billion a day was &ldquo;not sustainable&rdquo;, and Chinese foreign ministry spokesperson Mao Ning on Tuesday described Germany as &ldquo;an anchor of China-EU relations&rdquo;. What these figures reveal is an asymmetry of power, not a difference in talent or political will. However, Beijing made no commitment on the imbalance that Berlin raised. The figures keep growing, and so does Europe&rsquo;s patience problem.</p>
+<p class="sources"><a href="https://www.euronews.com/2026/12/08/chinas-exports-surge-nearly-a-third-as-trade-surplus-nears-another-record">Euronews</a> · <a href="https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261208_12075309.html">Chinese MFA</a> · <a href="https://x.com/i/status/2130233452062507270">@business</a> · <a href="https://x.com/i/status/2130235909648044053">@globaltimesnews</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Thursday, 10 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Thursday, 10 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">China&rsquo;s Tencent puts another €448 million into Ubisoft and raises its stake in the studio behind Assassin&rsquo;s Creed</h2>
+<p>Ubisoft, the French video-game publisher, signed a binding agreement on Wednesday for a further €448 million investment from China&rsquo;s Tencent in three tranches: a €175 million capital increase of its subsidiary Vantage Studios, €175 million of Vantage bonds convertible into shares and €98 million of Ubisoft bonds convertible or exchangeable into shares, with a 10-year maturity and a 3.6% coupon. Ubisoft says the money strengthens its liquidity and covers upcoming debt maturities, with a return to positive free cash flow targeted for fiscal 2027-28. Who will own Assassin&rsquo;s Creed, Far Cry and Rainbow Six? The first tranche is subscribed at a pre-money valuation of €3.8 billion for Vantage Studios, and after completion Tencent will hold about 29% of it, on top of the €1.16 billion it invested in 2025. Tencent president Martin Lau spoke of &ldquo;deeper cooperation between Ubisoft and Tencent in China&rdquo;. Tencent is a privately controlled Hong Kong-listed group. Europe keeps losing its industrial and creative jewels one funding round at a time; CEAFE proposes a European fund that steps in when a company like Ubisoft needs capital, so it stays under a European flag. However, video games are not a security sector, and Ubisoft says it will complete the second part of its refinancing &ldquo;in good understanding with Tencent&rdquo;, so control is not changing hands today. When the only investor willing to rescue a European champion is Chinese, the question is why no European one was ready.</p>
+<p class="sources"><a href="https://cdn.uc.assets.prezly.com/4b99732c-ebf2-46db-9fe5-cdb5770c3542/-/inline/no/PR%2009%2012%202026%20EN.pdf">Ubisoft</a> · <a href="https://variety.com/2026/gaming/news/tencent-investment-ubisoft-ownership-vantage-studios-1236970150/">Variety</a> · <a href="https://www.investing.com/news/stock-market-news/tencent-invests-448m-in-ubisoft-to-boost-financial-position-5076994">Investing.com</a> · <a href="https://x.com/i/status/2130771995335725244">@ReutersTech</a></p>
+<h2 id="s2">Update: Nvidia warns of possibly &ldquo;material&rdquo; fines over controlled chips shipped through Taiwan and cuts Jensen Huang&rsquo;s salary to $1</h2>
+<p>Nvidia told the US Securities and Exchange Commission in its delayed quarterly report, filed on Wednesday, that fines for potential breaches of US export controls tied to deliveries of controlled chips to one customer in Taiwan are &ldquo;reasonably possible and could be material&rdquo;, that it cannot yet estimate the loss, that it will self-report and that it may have to revise past financial statements. The same filing says reinstated chief executive Jensen Huang has agreed &ldquo;to reduce his annual base salary to $1&rdquo;, will take no cash incentives or new equity awards until 2028, and forfeited share awards worth about $189 million when he resigned last month. If the world&rsquo;s most valuable chipmaker cannot trace where its own processors end up, how will European buyers prove to Washington that theirs never reached China? Secretary of State Marco Rubio said the controls &ldquo;need to be enforced and adhered to&hellip; It&rsquo;s a national interest issue&rdquo;, and that it would not be in the US interest to &ldquo;in any way turn over technology to a state that&rsquo;s trying to surpass us&rdquo;. The US Justice Department&rsquo;s superseding indictment of 8 December alleges that Shuwei &ldquo;Sam&rdquo; Shao tried to procure more than 1,000 servers with B200 and H200 processors; Singapore&rsquo;s Megaspeed says he was never its employee. The case comes as Congress writes the chip curbs into the annual defence bill: CNBC reports that the export-control provisions in the House and Senate versions are identical, with a federal funding deadline on 11 December. However, Nvidia&rsquo;s own disclosures say the problem lies with a customer in Taiwan, a partner of Washington, not in China. Compliance with US law is becoming a balance-sheet risk for every company that touches an American chip, European ones included.</p>
+<p class="sources"><a href="https://www.bbc.com/news/articles/cw62pd2vdv0go">BBC</a> · <a href="https://www.marketwatch.com/story/nvidia-warns-of-possible-material-export-control-fines-948f5154">MarketWatch</a> · <a href="https://www.afp.com/en/rubio-says-us-chip-export-controls-must-be-enforced">AFP</a> · <a href="https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664">NBC News</a> · <a href="https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html">CNBC</a> · <a href="https://x.com/i/status/2130852302030275023">@ReutersTech</a> · <a href="https://x.com/i/status/2130732521063071799">@F_CEAFE</a></p>
+<h2 id="s3">Update: US House passes a ban on Chinese cars until at least 2042, with an ownership threshold that touches Mercedes-Benz</h2>
+<p>The US House of Representatives on Wednesday approved the bipartisan Connected Vehicle Security Act of 2026, which bars vehicles and connected-vehicle technology from China, Russia, Iran and North Korea from being imported, sold or made in the United States until at least 2042, with leeway for the Commerce Department to grant exemptions and extend the ban. Lawmakers want it in force on 1 January; it still needs unanimous Senate support, and Senator Rand Paul opposes it. If it stalls, its language also sits in the 2027 defence authorisation bill already passed by the House. What happens to a German carmaker with Chinese shareholders? The law covers manufacturers with more than 20% Chinese ownership until 2029 and more than 15% from 2030. Mercedes-Benz has just under 20% Chinese ownership, with stakes of nearly 10% each held by the state-owned BAIC Group and by Li Shufu, chairman of Geely, so any future increase could shut it out of the US market. Mercedes-Benz and the United Auto Workers union back the bill, according to Reuters. China&rsquo;s vehicle exports have grown from about 960,000 in 2020 to an estimated 11.7 million this year, according to Dunne Insights, and US carmakers say Chinese overcapacity is undercutting prices worldwide. However, Senator Paul told Politico that he objects to the waivers the bill offers to companies with passive investors from adversary countries. Washington writes ownership thresholds that decide which European companies may sell in America; Brussels has no equivalent rule for American shareholders.</p>
+<p class="sources"><a href="https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html">CNBC</a> · <a href="https://chinaselectcommittee.house.gov/">House Select Committee on the CCP</a> · <a href="https://x.com/i/status/2130872645138661386">@EconomicTimes</a> · <a href="https://x.com/i/status/2130867214274490761">@XHNews (Chinese state media)</a></p>
+<h2 id="s4">The Fed raises rates to 4–4.25% and signals more in 2027; Trump says it is trying to &ldquo;kill&rdquo; the economy</h2>
+<p>The US Federal Reserve raised its target range by a quarter point to 4–4.25% on Wednesday by a 12-0 vote, its second increase this year. &ldquo;Economic activity is expanding at a strong pace,&rdquo; the statement says, while &ldquo;inflation remains elevated&rdquo; and uncertainty is high &ldquo;owing, in part, to geopolitical developments&rdquo;. Officials pencilled in about another half point of increases in 2027, and Chair Kevin Warsh said inflation was among &ldquo;the most regressive and unfair burdens&rdquo; for Americans. President Donald Trump wrote on Truth Social that the Fed &ldquo;is doing everything possible to kill the potentially Greatest Economy in the History of America&rdquo;. How much more expensive will the dollar make Europe&rsquo;s energy and its arms purchases? Short-dated Treasury yields rose and the dollar strengthened after the decision, and much of the oil, LNG and weaponry Europe imports is priced in dollars. In Asia, Japan&rsquo;s corporate goods inflation accelerated to a three-month high ahead of next week&rsquo;s Bank of Japan meeting. The decision also tests the Fed&rsquo;s independence: a close aide of the president emailed the Board of Governors to push for a cut, and Warsh said he had not received the message but had heard of it. However, a stronger dollar also makes European exports cheaper in the US market, provided tariffs leave room for them. Tighter money in Washington is felt in Frankfurt, Madrid and every European energy bill.</p>
+<p class="sources"><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Reserve</a> · <a href="https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804">NBC News</a> · <a href="https://www.politico.com/news/2026/12/09/trump-accuses-fed-of-doing-everything-possible-to-kill-the-economy-01202963">Politico</a> · <a href="https://x.com/i/status/2130838660010406000">@Reuters</a> · <a href="https://x.com/i/status/2130818549434253316">@business</a> · <a href="https://x.com/i/status/2130891522031620438">@business</a> · <a href="https://x.com/i/status/2130855137401049191">@XHNews (Chinese state media)</a> · <a href="https://x.com/i/status/2130789505778979030">@F_CEAFE</a></p>
+<h2 id="s5">Update: China&rsquo;s business chamber in Brussels says it is &ldquo;disappointed&rdquo; by the EU&rsquo;s DiversifyEU package and its &ldquo;kill switch&rdquo;</h2>
+<p>The China Chamber of Commerce to the EU said on Wednesday that it was disappointed with the European Commission&rsquo;s DiversifyEU package, opposed &ldquo;discriminatory or restrictive measures&rdquo; based on companies&rsquo; nationality or the origin of products and investment, and warned that Chinese firms in the EU could face new barriers, higher compliance costs and greater regulatory uncertainty. It urged evidence-based, proportionate and non-discriminatory measures and dialogue rather than &ldquo;escalating deterrence&rdquo;. Will Beijing answer with words or with measures? The package&rsquo;s ReadyEU mechanism would let Brussels restrict trade, public procurement and foreign investment quickly in response to retaliation, without the prior qualified-majority vote that the Anti-Coercion Instrument requires, and the first diversification plans target permanent magnets and inverters, both important to Europe&rsquo;s green transition. Global Times, Chinese state media, quoted experts warning that Brussels risks &ldquo;turning mutually beneficial economic ties into a source of geopolitical leverage at Europe&rsquo;s own expense&rdquo;. On Tuesday the Chinese foreign ministry had already said that protectionism &ldquo;will only harm the interests of businesses and consumers&rdquo;. However, Poland signed battery, robotics and pharmaceutical deals in Shanghai the same week, a sign that EU capitals are not all moving at Brussels&rsquo; pace. The real test of the new tool will be the first time it is used, not the day it is announced.</p>
+<p class="sources"><a href="https://www.mlex.com/mlex/articles/2565221/chinese-chamber-warns-of-new-trade-barriers-under-eu-s-diversifyeu-package">MLex</a> · <a href="https://www.globaltimes.cn/page/202612/1375978.shtml">Global Times (Chinese state media)</a> · <a href="https://x.com/i/status/2130882555876663582">@globaltimesnews (Chinese state media)</a></p>
+<h2 id="s6">Update: Reuters maps Iran&rsquo;s &ldquo;trustee&rdquo; network that sells oil and buys hardware, with links in Britain and the UAE</h2>
+<p>A Reuters investigation describes how Iran relies on hundreds of expatriate &ldquo;trustees&rdquo; to sell oil abroad and use the proceeds to buy goods, including hardware for its ballistic-missile and drone programmes. It names Mehdi Shams, a British citizen once sentenced to death in Iran for embezzlement, who says he was pardoned and released from Evin prison in May 2024 and who, according to Reuters, later reappeared at the head of companies tied to the system. Corporate records, shipping data and invoices show how a father-and-son business network in Britain and the UAE became linked to Iranian transactions. How many of these payments pass through European banks and ports? The investigation places part of the network in London, inside the jurisdiction of a European sanctions regime, while the US Navy blockades Iranian ports. Rubio said Iranian oil is the only oil not moving through Hormuz and that economic pressure will remain the main strategy; Iran&rsquo;s acting oil minister Hamid Bovard called that claim &ldquo;fantasies&rdquo;. However, Reuters notes that the system&rsquo;s opacity has also fuelled a public debate about corruption inside Iran, with authorities saying billions went missing. Sanctions are drafted in Washington, but part of their enforcement depends on what happens in London and Dubai.</p>
+<p class="sources"><a href="https://nypost.com/2026/12/09/world-news/irans-sanctions-busting-oil-trader-is-off-death-row-and-back-in-business-in-london/">New York Post (Reuters)</a> · <a href="https://x.com/i/status/2130852764494320093">@Reuters</a> · <a href="https://x.com/i/status/2130822564171702561">@Reuters</a> · <a href="https://x.com/i/status/2130883214776373395">@Reuters</a> · <a href="https://x.com/i/status/2130829832585925049">@AJEnglish</a> · <a href="https://x.com/i/status/2130828593601364332">@AJEnglish</a> · <a href="https://x.com/i/status/2130842434875879798">@AJEnglish</a></p>
+<h2 id="s7">In brief</h2>
+<ul>
+<li>Secretary of State Marco Rubio warned María Corina Machado&rsquo;s opposition that cancelling US oil deals in Venezuela would mean &ldquo;a problem with us&rdquo;, after her adviser said a new government would review contracts. Venezuela separately warned Guyana against resuming exploration in a disputed offshore block. <a href="https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html">CNBC</a> · <a href="https://x.com/i/status/2130887744901521878">@Reuters</a></li>
+<li>Global electric-vehicle sales hit a 2026 high in November as Europe offset weakness in China, Reuters reports. <a href="https://x.com/i/status/2130832405996994883">@ReutersTech</a></li>
+<li>Saudi Arabia welcomed the US Senate vote that lets its civil nuclear cooperation agreement with the United States go ahead, citing &ldquo;new opportunities for American businesses&rdquo;. <a href="https://x.com/i/status/2130816500109910371">@F_CEAFE</a></li>
+<li>Equatys, the Viasat–Space42 joint venture, is buying its first 160 direct-to-device satellites from Viasat for $2.6 billion. <a href="https://spacenews.com/equatys-buys-160-direct-to-device-satellites-from-viasat-for-2-6-billion/">SpaceNews</a></li>
+<li>The Wall Street Journal reports that OpenAI and Anthropic are losing market share as Chinese open-weight AI models become the industry&rsquo;s workhorses. <a href="https://x.com/i/status/2130834241265050020">@F_CEAFE</a></li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

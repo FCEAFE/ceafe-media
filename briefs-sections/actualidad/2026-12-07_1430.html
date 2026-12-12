@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Monday, 7 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Monday, 7 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Moscow and Minsk denounce the &ldquo;militarisation of Europe&rdquo; as Lavrov rules Ukraine out of NATO</h2>
+<p>Russia and Belarus issued a joint statement &ldquo;on the dangerous trend towards the militarisation of Europe&rdquo;, stating that &ldquo;equal &amp; indivisible security is an inviolable principle&rdquo; and that &ldquo;no state, group of states or organisation should strengthen its security at the expense of others&rdquo;. At the Doha Forum, Foreign Minister Sergei Lavrov said &ldquo;we can never allow Ukraine join NATO&rdquo; and that Moscow recognises Ukraine&rsquo;s independence on the basis of its declaration of sovereignty and its &ldquo;pledge of permanent neutrality, non-alignment &amp; non-nuclear status&rdquo;. Is Europe ready to discuss the principle of indivisible security that Moscow keeps putting on the table, or will it leave that conversation to Washington? In Brussels, Kaja Kallas told Politico it was &ldquo;painful&rdquo; to watch Donald Trump call Vladimir Putin his &ldquo;friend&rdquo;, after saying that envoy Jared Kushner &ldquo;takes in&rdquo; Russia&rsquo;s narratives; Russian envoy Kirill Dmitriev replied that &ldquo;warmongers&rdquo; are stepping up media attacks on Witkoff and Kushner. Russian newspapers, as summarised by TASS, report that Washington and Brussels failed to agree on a joint statement on the peace talks, and that disagreement over a €45 billion loan to Ukraine threatens the EU&rsquo;s long-term budget negotiations. However, neutrality and indivisible security were part of the Helsinki and OSCE vocabulary that Europeans themselves helped to write. A settlement that does not address Russia&rsquo;s security demands, Ukraine&rsquo;s and the EU&rsquo;s alike will be signed by others.</p>
+<p><a href="https://x.com/F_CEAFE/status/2129886080724066448">https://x.com/F_CEAFE/status/2129886080724066448</a> · <a href="https://t.me/MFARussia/33834">https://t.me/MFARussia/33834</a> (Russian MFA) · <a href="https://x.com/mfa_russia/status/2129848388078178667">https://x.com/mfa_russia/status/2129848388078178667</a> · <a href="https://x.com/POLITICOEurope/status/2129861003907117317">https://x.com/POLITICOEurope/status/2129861003907117317</a> · <a href="https://x.com/tassagency_en/status/2129866856752439708">https://x.com/tassagency_en/status/2129866856752439708</a> · <a href="https://x.com/tassagency_en/status/2129894526508576908">https://x.com/tassagency_en/status/2129894526508576908</a> (TASS, Russian state media)</p>
+<h2 id="s2">Doha: the Gulf asks Washington for an exit strategy from the Iran war</h2>
+<p>Leaders at the Doha Forum warned that the United States has not laid out a clear exit strategy from its war on Iran, now in its ninth month, and Qatar&rsquo;s Prime Minister and Foreign Minister Sheikh Mohammed bin Abdulrahman Al Thani said diplomacy is the only way to stop the &ldquo;new normal&rdquo; of daily attacks on vessels in the Strait of Hormuz, while rejecting Iran&rsquo;s justification for its strikes on Gulf states (Al Jazeera). Who ends a war when its initiator has no plan to leave it and its neighbours pay the price every day? Since the June memorandum of understanding collapsed, the US naval blockade of Iranian ports continues: oil rose by about a dollar on the tanker attacks (Al Jazeera, Reuters). Turkish Foreign Minister Hakan Fidan told Euronews that the region must take greater responsibility for its own security because it &ldquo;can no longer rely on the US&rdquo;; Iran summoned Azerbaijan&rsquo;s ambassador over remarks by Ilham Aliyev during a meeting with Trump. However, the EU&rsquo;s special representative for the Gulf, Luigi Di Maio, spoke of &ldquo;a new era&rdquo; in EU–Gulf relations that complements, rather than replaces, ties with the US. For Europeans it remains a conflict whose bills arrive in Europe while its decisions are taken elsewhere.</p>
+<p><a href="https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war">https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war</a> · <a href="https://x.com/AJEnglish/status/2129818222413431280">https://x.com/AJEnglish/status/2129818222413431280</a> · <a href="https://x.com/AJEnglish/status/2129859709259645198">https://x.com/AJEnglish/status/2129859709259645198</a> · <a href="https://x.com/Reuters/status/2129857231063589244">https://x.com/Reuters/status/2129857231063589244</a> · <a href="https://x.com/euronews/status/2129889013284704370">https://x.com/euronews/status/2129889013284704370</a> · <a href="https://x.com/AJEnglish/status/2129883997421646326">https://x.com/AJEnglish/status/2129883997421646326</a> · <a href="https://x.com/AJEnglish/status/2129894942222799009">https://x.com/AJEnglish/status/2129894942222799009</a> · <a href="https://x.com/euronews/status/2129874067163341121">https://x.com/euronews/status/2129874067163341121</a></p>
+<h2 id="s3">Poland offers to pay for a US base; Toulouse&rsquo;s mayor refuses to receive the US ambassador</h2>
+<p>A Polish deputy defence minister said Poland can finance a permanent US military base on its soil, Bloomberg reported on Monday. In 2018 Warsaw had already offered about $2 billion for a permanent US presence, the so-called &ldquo;Fort Trump&rdquo;, and in February 2025 CEAFE was already asking whether the Polish EU presidency&rsquo;s motto, &ldquo;Security, Europe&rdquo;, really meant &ldquo;Fort Trump&rdquo;. What does a member state gain by paying for a foreign garrison with money that could build European capabilities, and what does that do to the common defence the EU is trying to fund? On the same day, Toulouse Mayor Jean-Luc Moudenc announced he would not receive US Ambassador to France Charles Kushner, saying &ldquo;it is a political system that I refuse to endorse&rdquo;, calling Washington&rsquo;s foreign policy &ldquo;brutal&rdquo; and linking the Iran escalation to rising prices for his residents (Anadolu). In Brussels, governments warn of &ldquo;a real risk&rdquo; that the December summit ends without a deal on the 2028–2034 budget, where the Commission proposes cutting the defence line. However, the EU Institute for Security Studies estimates that Europe will need an additional €204 billion a year in defence spending by 2035, money that would create European jobs and R&amp;D only if it is spent in Europe. One capital pays to host foreign troops while the common budget for its own industry is up for cuts.</p>
+<figure class="brief-figure">
+<img src="charts/polonia_en.png" alt="Poland at the G20: its real weight against the US, China and the EU" />
+<figcaption>Poland at the G20: its real weight against the US, China and the EU</figcaption>
+</figure>
+
+<p><a href="https://www.bloomberg.com/news/articles/2026-12-07/poland-says-it-can-cover-costs-of-a-permanent-us-military-base">https://www.bloomberg.com/news/articles/2026-12-07/poland-says-it-can-cover-costs-of-a-permanent-us-military-base</a> · <a href="https://x.com/business/status/2129898757730812220">https://x.com/business/status/2129898757730812220</a> · <a href="https://www.aa.com.tr/en/europe/frances-toulouse-mayor-refuses-to-meet-us-ambassador-over-trump-policies/4150275">https://www.aa.com.tr/en/europe/frances-toulouse-mayor-refuses-to-meet-us-ambassador-over-trump-policies/4150275</a> · <a href="https://x.com/POLITICOEurope/status/2129844625267388614">https://x.com/POLITICOEurope/status/2129844625267388614</a> · <a href="https://x.com/EU_ISS/status/2129861360729420228">https://x.com/EU_ISS/status/2129861360729420228</a> · <a href="https://x.com/i/status/1892019252208582746">https://x.com/i/status/1892019252208582746</a></p>
+<h2 id="s4">Update: after Tusk and Wadephul, Barrot heads to Beijing</h2>
+<p>China&rsquo;s Foreign Ministry announced that French Foreign Minister Jean-Noël Barrot will visit China on 10–11 December at Wang Yi&rsquo;s invitation, days after Polish Prime Minister Donald Tusk and German Foreign Minister Johann Wadephul travelled there separately. Wadephul told Commerce Minister Wang Wentao that &ldquo;overcapacity is harming our EU industry&rdquo; and asked for &ldquo;fair market access and reliable supply chains – especially for critical raw materials&rdquo; (German Foreign Office). Three capitals, three visits in one week: who negotiates for the Union&rsquo;s market, which is a single one? German factory orders fell 3.1% in October against an expected rise of 1%. However, the same German industry that now complains of overcapacity is losing about 15,000 jobs a month, and manufacturing shed some 163,000 jobs in the year to August, according to federal labour data cited by Clash Report. Beijing receives the Europeans one at a time, and the ministers keep buying their own tickets.</p>
+<p><a href="https://x.com/MFA_China/status/2129888653547806984">https://x.com/MFA_China/status/2129888653547806984</a> · <a href="https://x.com/GermanyDiplo/status/2129859508725846232">https://x.com/GermanyDiplo/status/2129859508725846232</a> · <a href="https://x.com/F_CEAFE/status/2129893743356510327">https://x.com/F_CEAFE/status/2129893743356510327</a> · <a href="https://x.com/F_CEAFE/status/2129876107281469757">https://x.com/F_CEAFE/status/2129876107281469757</a></p>
+<h2 id="s5">Guterres in Amman: an &ldquo;assault&rdquo; on humanitarian law as the UN asks for $37 billion</h2>
+<p>UN Secretary-General António Guterres, speaking at the Humanity in War High-Level Conference in Jordan on Monday, deplored &ldquo;the full-scale assault on international humanitarian law&rdquo; the world is facing (UN News). On the same day the UN launched its Global Humanitarian Overview 2027, an appeal for $37 billion to help 148 million people in 41 countries through 29 response plans, 13 million more people than in 2026 and $4 billion more. Who will pay, when the largest donors are cutting aid and increasing defence budgets? Georgia&rsquo;s Prime Minister Irakli Kobakhidze told the same conference that &ldquo;the ongoing humanitarian consequences of occupation&rdquo; affect his country, and in Gaza heavy rain flooded the tents of displaced families in Deir al-Balah while an Israeli strike on Gaza City killed at least two people (Anadolu, Al Jazeera). However, Human Rights Watch reports that the UAE trained Colombian contractors and RSF fighters at Emirati bases for the war in Sudan, one of the crises the appeal is meant to cover. The law of war is being argued in conference halls while it is broken on the ground.</p>
+<p><a href="https://x.com/UN_News_Centre/status/2129900249174995320">https://x.com/UN_News_Centre/status/2129900249174995320</a> · <a href="https://news.un.org/en/story/2026/12/1168943">https://news.un.org/en/story/2026/12/1168943</a> · <a href="https://x.com/PM_Kobakhidze/status/2129896705684373841">https://x.com/PM_Kobakhidze/status/2129896705684373841</a> · <a href="https://x.com/anadoluagency/status/2129906266336043068">https://x.com/anadoluagency/status/2129906266336043068</a> · <a href="https://x.com/AJEnglish/status/2129908799540764855">https://x.com/AJEnglish/status/2129908799540764855</a> · <a href="https://x.com/Reuters/status/2129866049164021785">https://x.com/Reuters/status/2129866049164021785</a></p>
+<h2 id="s6">China and Japan trade accusations after a fatal attack on a Tokyo platform</h2>
+<p>China&rsquo;s Foreign Ministry spokesperson Mao Ning said &ldquo;there is no such thing as &lsquo;hate-Japan education&rsquo; in China&rdquo;, rejecting Tokyo Governor Yuriko Koike&rsquo;s remark linking a fatal attack, in which a Chinese man pushed a woman onto the tracks at a Japanese station, to anti-Japanese films in China (SCMP). Beijing also urged the United States to &ldquo;severely&rdquo; punish those responsible for the death of Chinese national Liang Jiecai, assaulted on a New York subway train, and the China Coast Guard reported a &ldquo;rights-protection patrol&rdquo; around the Diaoyu (Senkaku) islands. How long can a quarrel over words stay apart from a dispute over islands, missiles and patrols? Japan&rsquo;s chief cabinet secretary said Tokyo will strengthen intelligence gathering after reports that a Russian spy suspected of procuring missile parts in Japan had returned to Tokyo, and South Korea said US restrictions on intelligence sharing had been &ldquo;largely lifted&rdquo;. However, in Taipei a KMT lawmaker sparked a row with plans to cut Taiwan&rsquo;s defence funding, a reminder that the region&rsquo;s arms race also has its doubters. In East Asia, every incident now travels on a diplomatic channel.</p>
+<p><a href="https://x.com/MFA_China/status/2129908534783668562">https://x.com/MFA_China/status/2129908534783668562</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3377160/china-rejects-tokyo-governors-anti-japan-education-claim-after-fatal-train-push">https://www.scmp.com/news/china/diplomacy/article/3377160/china-rejects-tokyo-governors-anti-japan-education-claim-after-fatal-train-push</a> · <a href="https://x.com/XHNews/status/2129907246163476956">https://x.com/XHNews/status/2129907246163476956</a> (Xinhua, Chinese state media) · <a href="https://x.com/ChinaMilBugle/status/2129894534356324601">https://x.com/ChinaMilBugle/status/2129894534356324601</a> · <a href="https://x.com/japantimes/status/2129906789994864894">https://x.com/japantimes/status/2129906789994864894</a> · <a href="https://x.com/F_CEAFE/status/2129894688521912583">https://x.com/F_CEAFE/status/2129894688521912583</a> · <a href="https://www.scmp.com/news/china/military/article/3377113/kmt-lawmaker-sparks-row-plans-cut-taiwans-defence-funding">https://www.scmp.com/news/china/military/article/3377113/kmt-lawmaker-sparks-row-plans-cut-taiwans-defence-funding</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

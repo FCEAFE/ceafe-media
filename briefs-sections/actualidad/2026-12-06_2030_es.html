@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — domingo, 6 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">domingo, 6 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<!-- ceafe-meta
+sección: Actualidad / World
+periodo cubierto: desde las 13:00 hasta las 18:55 aprox. del domingo 6 de diciembre, hora de Madrid: todo lo nuevo desde la edición de las 14:30.
+elaborado a partir de: los informes de sección de CEAFE, las publicaciones de @F_CEAFE y sus listas «Estados Def-AE / OOII», «EU» y «Actualidad», Truth Social de Donald Trump, Euronews, Anadolu, Al Jazeera, Haaretz, SCMP, Bloomberg, CNN, Reuters y cuentas oficiales. El ataque hutí contra Riad y los ataques a petroleros en el Golfo se recogen en Conflictos.
+-->
+<h2 id="s1">Doha: Catar pide a Europa trabajar con el Golfo «como un solo bloque»; Fidan advierte de que invitar a «una potencia hegemónica» tiene un precio</h2>
+<p>Responsables cataríes y representantes europeos dijeron a Euronews en el Foro de Doha que Europa y el Golfo deben reforzar su cooperación estratégica «como un solo bloque» en defensa, energía y comercio, a partir de una cooperación «acelerada por la guerra de Irán». El ministro de Exteriores turco, Hakan Fidan, dijo: «Si invitas a una potencia hegemónica a tu región, por supuesto, hay un precio que pagar. Puede que no siempre puedas pagarlo… Por eso ha llegado el momento de que los Estados de la región se unan y se ocupen de su propia seguridad». También dijo que Ankara ha apoyado los sistemas de defensa aérea de Riad «dentro de la Alianza de La Meca» (Al Jazeera). El primer ministro griego, Kyriakos Mitsotakis, dijo que «el presidente Trump tenía razón» al presionar a los europeos para que asuman más responsabilidad en su seguridad (Al Jazeera). El ministro de Exteriores estonio, Margus Tsahkna, dijo tras la primera reunión conjunta de ministros nórdico-bálticos y del Golfo: «La Unión Europea puede hacer más. Debemos ampliarnos».</p>
+<p>El Golfo pide tratar con Europa como un solo bloque, y un aliado de la OTAN dice a su región que deje de depender de un hegemón. Europa respondió en Doha con voces nacionales y subformatos. La lección de Fidan vale también para Europa: quien confía su seguridad a una potencia exterior lo paga. Si Europa quiere sentarse de igual a igual, tiene que sumar lo que hoy está fragmentado.</p>
+<p>Si el alto representante y el representante especial de la UE para el Golfo, Luigi Di Maio, recogen la oferta de actuar «como un solo bloque».</p>
+<p>Euronews <a href="https://l.euronews.com/6ByD">https://l.euronews.com/6ByD</a>, <a href="https://x.com/i/status/2129571252872642570">https://x.com/i/status/2129571252872642570</a>; Fidan (Clash Report) <a href="https://x.com/i/status/2129518970784944566">https://x.com/i/status/2129518970784944566</a>, reposteado por @F_CEAFE <a href="https://x.com/i/status/2129566569118282021">https://x.com/i/status/2129566569118282021</a>; Anadolu <a href="https://x.com/i/status/2129629445288014231">https://x.com/i/status/2129629445288014231</a>; Al Jazeera <a href="https://x.com/i/status/2129587042179035259">https://x.com/i/status/2129587042179035259</a>, <a href="https://x.com/i/status/2129563997296882066">https://x.com/i/status/2129563997296882066</a>; Ministerio de Exteriores griego <a href="https://x.com/i/status/2129587349868748982">https://x.com/i/status/2129587349868748982</a></p>
+<h2 id="s2">Actualización: el E4 y el R4 se reunirán en Berlín el 18 de diciembre sobre la guerra entre EE. UU. e Irán</h2>
+<p>El ministro de Exteriores alemán, Johann Wadephul, dijo en Islamabad que el R4 (Pakistán, Egipto, Arabia Saudí y Turquía) y el E4 (Francia, Alemania, Italia y el Reino Unido) se reunirán en Berlín el 18 de diciembre. El objetivo será poner fin a los conflictos regionales, «en particular la guerra entre EE. UU. e Irán» (Anadolu). Dijo que Europa «en su conjunto» sufre el bloqueo del estrecho de Ormuz y elogió a Pakistán como «canal de comunicación» entre Washington y Teherán. El ministro de Exteriores paquistaní, Ishaq Dar, pidió el apoyo de la UE contra el terrorismo tras el ataque del sábado contra el proyecto minero de Reko Diq, que mató a nueve personas.</p>
+<p>El E4 son tres Estados miembros de la UE y un país de fuera de la UE, no la Unión. Una vez más, el alto representante de la UE no es la cara de Europa. Es una guerra en la que los europeos no tenemos influencia, y dividir la voz de Europa en formatos improvisados lo empeora.</p>
+<p>Si las instituciones de la UE son invitadas a Berlín.</p>
+<p>Anadolu <a href="https://v.aa.com.tr/4149517">https://v.aa.com.tr/4149517</a>, <a href="https://x.com/i/status/2129591708631368124">https://x.com/i/status/2129591708631368124</a>; Ministerio de Exteriores de Pakistán <a href="https://x.com/i/status/2129548855880356066">https://x.com/i/status/2129548855880356066</a></p>
+<h2 id="s3">Zelenski, en el Reino Unido en el Día de las Fuerzas Armadas de Ucrania: «decisiones muy importantes» con Londres</h2>
+<p>El presidente ucraniano, Volodímir Zelenski, hizo el domingo, Día de las Fuerzas Armadas de Ucrania, una visita sorpresa al Reino Unido. «Estamos trabajando para reforzar nuestra cooperación y preparando decisiones muy importantes», dijo. El ministro de Defensa británico, Wes Streeting, lo recibió en la base aérea de Brize Norton, donde visitó a pilotos ucranianos que se forman con la RAF. Bloomberg informó de que Ucrania y el FMI han acordado un nuevo tramo de préstamo.</p>
+<p>Londres, fuera de la UE, mantiene su propio canal con Kiev mientras la Unión no tiene asiento en las conversaciones para acabar con la guerra. CEAFE defiende poner fin a la guerra mediante la negociación, no la escalada: una negociación paneuropea entre Rusia, la UE y Ucrania que reconozca también las demandas de seguridad de Rusia, con una Ucrania militarmente neutral. CEAFE no respalda el envío de armas.</p>
+<p>El contenido de las «decisiones muy importantes»; la reacción de Rusia.</p>
+<p>Zelenski <a href="https://x.com/i/status/2129589346932019618">https://x.com/i/status/2129589346932019618</a>, <a href="https://x.com/i/status/2129620476037128224">https://x.com/i/status/2129620476037128224</a>; Wes Streeting <a href="https://x.com/i/status/2129602507085074828">https://x.com/i/status/2129602507085074828</a>; Ministerio de Defensa británico <a href="https://x.com/i/status/2129618875369033954">https://x.com/i/status/2129618875369033954</a>; SCMP <a href="https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation">https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation</a>; Bloomberg <a href="https://x.com/i/status/2129589221446807906">https://x.com/i/status/2129589221446807906</a></p>
+<h2 id="s4">Actualización: Le Pen ataca en Roma a la «Europa tecnocrática»; Salvini pide una «Santa Alianza»</h2>
+<p>En Atreju, la fiesta de Hermanos de Italia, el partido de Giorgia Meloni, la candidata presidencial francesa Marine Le Pen dijo que «la Europa tecnocrática se está encogiendo» por «el desarme energético, industrial, agrícola y ganadero que Bruselas ha decidido por nosotros» (Euronews). Afirmó que la «nueva geografía del poder» incluye «los fondos marinos, las constelaciones de satélites, las infraestructuras digitales, los centros de cálculo, las redes energéticas y las cadenas industriales mundiales». El líder de la Liga, Matteo Salvini, pidió una «Santa Alianza» que incluya también a los Gobiernos de Polonia y de España, cuando se forme el nuevo Gobierno español.</p>
+<p>Le Pen señala los campos de batalla correctos, pero ningún Estado miembro puede ganarlos solo: los satélites, el cálculo y las redes energéticas necesitan una escala que solo tiene la Unión. Actuar juntos no es un adorno político: es la única forma de alcanzar una escala que ya tienen otros.</p>
+<p>La respuesta de Meloni.</p>
+<p>Euronews <a href="https://l.euronews.com/9cIy">https://l.euronews.com/9cIy</a>, <a href="https://x.com/i/status/2129633573414039871">https://x.com/i/status/2129633573414039871</a>; SCMP <a href="https://x.com/i/status/2129634537210597423">https://x.com/i/status/2129634537210597423</a>; Al Jazeera <a href="https://x.com/i/status/2129621295713116429">https://x.com/i/status/2129621295713116429</a></p>
+<h2 id="s5">Israel: Eisenkot comunicará a Herzog que tiene Gobierno; Hamás confirma la muerte de su jefe militar</h2>
+<p>Gadi Eisenkot prevé comunicar al presidente Isaac Herzog antes de medianoche que ha formado Gobierno, según fuentes de su partido citadas por Haaretz; todos los diputados de Naftali Bennett se le han unido. El Likud dijo que hará «todo» para derribar un Gobierno que, según afirma, depende de partidos árabes. Hamás confirmó que su jefe militar, Nafez Sbeih, y otros tres comandantes murieron en el ataque israelí del domingo contra un edificio residencial de la ciudad de Gaza, que mató a seis personas (Anadolu, Al Jazeera). El ministro de Exteriores belga, Maxime Prévot, dijo que el alto el fuego entre Israel y Hezbolá es «más teórico que real».</p>
+<p>Un nuevo Gobierno israelí cambiaría los expedientes de Gaza y del Líbano, donde Estados europeos tienen tropas y ayuda en juego pero la UE tiene poca influencia.</p>
+<p>La decisión de Herzog y una votación de confianza en la Knéset.</p>
+<p>Haaretz <a href="https://x.com/i/status/2129604886874529887">https://x.com/i/status/2129604886874529887</a>, <a href="https://x.com/i/status/2129625713829454195">https://x.com/i/status/2129625713829454195</a>; Netanyahu <a href="https://x.com/i/status/2129621820936536270">https://x.com/i/status/2129621820936536270</a>; Anadolu <a href="https://x.com/i/status/2129584184305856876">https://x.com/i/status/2129584184305856876</a>, <a href="https://x.com/i/status/2129599246567620670">https://x.com/i/status/2129599246567620670</a>; comunicado del primer ministro israelí, reposteado por @F_CEAFE <a href="https://x.com/i/status/2129566189701435749">https://x.com/i/status/2129566189701435749</a>; Al Jazeera <a href="https://x.com/i/status/2129600253175157052">https://x.com/i/status/2129600253175157052</a></p>
+<h2 id="s6">Báltico: Polonia intercepta un Il-20 ruso por cuarta vez esta semana</h2>
+<p>Cazas polacos interceptaron un avión de reconocimiento ruso Il-20 sobre el Báltico, a unos 20 km al noroeste de Ustka. El ministro de Defensa, Władysław Kosiniak-Kamysz, dijo: «los rusos no violaron nuestro espacio aéreo, pero supusieron una amenaza para otras aeronaves» (Euronews). Hubo interceptaciones similares el martes, el miércoles y el viernes. No se ha encontrado ningún comentario ruso al cierre.</p>
+<p>Los incidentes repetidos aumentan el riesgo de accidente. CEAFE apoya la desescalada y un orden de seguridad europeo negociado que incluya a Rusia.</p>
+<p>Euronews <a href="https://l.euronews.com/TGzN">https://l.euronews.com/TGzN</a>, <a href="https://x.com/i/status/2129598987711787074">https://x.com/i/status/2129598987711787074</a></p>
+<h2 id="s7">En breve</h2>
+<ul>
+<li><strong>Investigación en la UE:</strong> Ursula von der Leyen anunció 700 millones de euros más para el Consejo Europeo de Investigación dentro de «Choose Europe for Science», lo que eleva la financiación de la UE para el plan a 1.850 millones. <a href="https://x.com/i/status/2129591702838989002">https://x.com/i/status/2129591702838989002</a></li>
+<li><strong>Coches en la UE:</strong> los Estados miembros están cerca de un acuerdo para rebajar los objetivos de emisiones con criterios de producción más estrictos, para competir con los fabricantes chinos (Japan Times). <a href="https://x.com/i/status/2129608123362984265">https://x.com/i/status/2129608123362984265</a></li>
+<li><strong>Suecia:</strong> Ebba Busch ha sido nombrada ministra de Exteriores (Al Jazeera). <a href="https://x.com/i/status/2129629945492308024">https://x.com/i/status/2129629945492308024</a></li>
+<li><strong>Santa Sede:</strong> el papa León XIV renovó su llamamiento a poner fin a la guerra de Ucrania (Anadolu). <a href="https://x.com/i/status/2129614360725135785">https://x.com/i/status/2129614360725135785</a></li>
+<li><strong>Malí:</strong> el ministro de Exteriores, Abdoulaye Diop, dijo que Malí volvió de Washington «con las manos vacías» en materia de armas. <a href="https://x.com/i/status/2129584059688919088">https://x.com/i/status/2129584059688919088</a></li>
+<li><strong>Trump en Truth Social:</strong> «¡LOS TIPOS DE INTERÉS EN EE. UU. SON DEMASIADO ALTOS! ¡LA CULPA ES DE LA RESERVA FEDERAL! PAGAMOS TIPOS MÁS ALTOS QUE PAÍSES QUE, SIN NUESTRO APOYO COMERCIAL, ESTARÍAN EN QUIEBRA…» <a href="https://truthsocial.com/@realDonaldTrump/117740018274005457">https://truthsocial.com/@realDonaldTrump/117740018274005457</a></li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Actualidad. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

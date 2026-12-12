@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — jueves, 10 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">jueves, 10 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Pekín promete represalias mientras el Congreso intenta meter la Ley MATCH y otras restricciones a los chips en la ley de defensa de EE. UU.</h2>
+<p>El Ministerio de Comercio de China (MOFCOM) expresó el jueves su «fuerte descontento» y su «firme oposición» a la inclusión de la Ley MATCH, la AI Overwatch Act, la Ley de Seguridad del Acceso Remoto y la Chip Security Act en el texto negociado de la Ley de Autorización de Defensa Nacional (NDAA) de EE. UU. para 2027, que endurecerían los controles a la exportación de chips y capacidad de cálculo a China y «coaccionarían a terceros» para que apliquen las restricciones estadounidenses; «Estados Unidos intenta reescribir el consenso multilateral mediante la coacción unilateral», dijo, y advirtió de que China «adoptará contramedidas resueltas» si Washington sigue adelante. ¿Quiénes son esos «terceros», sino sobre todo los Países Bajos y Japón, cuyos fabricantes de equipos para chips, con ASML a la cabeza, tendrían normas de exportación escritas en el Congreso y no en La Haya ni en Bruselas? El ministro neerlandés de Comercio Exterior, Sjoerd Sjoerdsma, en un post reposteado por @F_CEAFE, recordó que los Países Bajos ya aplican «estrictos controles a la exportación», y en Washington situó por encima del 90 % las probabilidades de que la ley se apruebe; ya en mayo La Haya se resistía a estas restricciones y a finales de noviembre buscaba el apoyo de la UE contra ellas. Un recordatorio de que el mercado y la política de un solo Estado europeo no equivalen a los de una potencia global. Sin embargo, el vehículo es frágil: el miércoles fracasó en el Senado la votación para iniciar una macroley que reunía la NDAA, la ley agrícola y una prórroga presupuestaria, la financiación del Gobierno se agota el viernes a las 23:59 de Washington y Pekín solo actuará si la ley se aprueba, a pocos días de que Trump y Xi se vean en Miami. La política europea sobre equipos para chips se negocia en una ley de defensa en la que no vota ningún europeo.</p>
+<p class="sources"><a href="https://www.mofcom.gov.cn:8443/xwfb/xwfyrth/art/2026/art_e4767e6410fc44da95233ef8c9a28790.html">MOFCOM</a> · <a href="https://news.cgtn.com/news/2026-12-10/China-opposes-US-bills-targeting-chip-AI-and-computing-sectors-1SLDdH6GTNm/p.html">CGTN (medio estatal chino)</a> · <a href="https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html">CNBC</a> · <a href="https://nltimes.nl/2026/12/10/dutch-min-expects-attempts-us-stop-asml-restrictions-will-futile">NL Times</a> · <a href="https://x.com/F_CEAFE/status/2131011522239279338">@F_CEAFE</a> · <a href="https://x.com/business/status/2127470995305017783">@business (archivo CEAFE, nov. 2026)</a></p>
+<h2 id="s2">China dice que el paquete DiversifyEU perturbará el comercio; el embajador de Washington asegura que no se usará contra EE. UU.</h2>
+<p>Un portavoz del Ministerio de Comercio de China afirmó el jueves que DiversifyEU, el paquete de defensa comercial y diversificación de suministros presentado el miércoles por la Comisión Europea, perturbará el comercio y la inversión normales, socavará la competencia leal y desestabilizará las cadenas de suministro, y que la «reducción de riesgos» nunca debe servir de pretexto para el proteccionismo, según China Daily (medio estatal chino); ese mismo día, el embajador de EE. UU. ante la UE, Andrew Puzder, dijo a Bloomberg Television que no espera que el nuevo instrumento se vuelva contra Estados Unidos. ¿Apunta solo a uno de ellos un instrumento defensivo que Pekín y Washington comentan antes de que se use, cuando la industria europea ha sufrido tanto las restricciones chinas a las tierras raras como los aranceles estadounidenses? El comisario Maroš Šefčovič lo presentó el miércoles como un marco de diversificación basado en el riesgo, y la cámara de comercio china en Bruselas ya se había declarado «decepcionada» con su «interruptor de emergencia», mientras los líderes de la UE sopesan reunirse con Xi Jinping antes del G20. Sin embargo, el instrumento aún debe pasar por los Estados miembros y el Parlamento Europeo, y su primer uso, contra quién y con qué rapidez, dirá más que cualquier declaración. Una herramienta que Washington da por seguro que nunca le tocará es solo media herramienta.</p>
+<p class="sources"><a href="https://www.chinadaily.com.cn/a/202612/10/WS6b1ac4b8e4b03ebf851a17f4.html">China Daily (medio estatal chino)</a> · <a href="https://www.bloomberg.com/news/videos/2026-12-10/puzder-eu-trade-tool-won-t-be-weaponized-against-us-video">Bloomberg</a> · <a href="https://x.com/globaltimesnews/status/2131026860947738713">@globaltimesnews</a> · <a href="https://x.com/MarosSefcovic/status/2130670014114210002">@MarosSefcovic</a></p>
+<h2 id="s3">Trump dice que prorrogará la tregua comercial con China antes de reunirse con Xi en el G20 de Miami</h2>
+<p>El presidente de EE. UU., Donald Trump, dijo el jueves en la Casa Blanca que la tregua comercial con China, que expira el 10 de enero, se prorrogará y mantendrá los acuerdos sobre minerales críticos y chips de inteligencia artificial: «La prorrogaremos, sí, y lo haremos mejor. Van a comprar muchísima más soja y otras cosas», dijo, sin precisar por cuánto tiempo, antes de verse por cuarta vez este año con Xi Jinping en la cumbre del G20 que acoge en Miami los días 14 y 15 de diciembre. ¿Qué gana Europa con una tregua que no ha negociado, si las compras chinas de soja son una ganancia estadounidense y cualquier prórroga puede desviar la sobrecapacidad china hacia otros mercados, entre ellos el europeo? Con el acuerdo, Pekín suspendió sus restricciones a la exportación de tierras raras, lo que mantuvo el suministro de imanes también a las fábricas europeas; Trump resumió la carrera en una frase, «llevamos a China diez años de ventaja en chips; mantengámoslo así», y el ministro chino de Exteriores, Wang Yi, dijo que China está dispuesta a compartir su mercado con Europa y a resolver las diferencias comerciales «mediante el diálogo», mientras el ministro francés de Exteriores, Jean-Noël Barrot, visitaba China los días 10 y 11. Sin embargo, la tregua ya se ha visto puesta a prueba por el desvío de chips de Nvidia y por las restricciones de la ley de defensa estadounidense, a las que Pekín acaba de amenazar con responder. Los dos gigantes fijan las condiciones; los europeos las leen en el comunicado.</p>
+<p class="sources"><a href="https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc">AP</a> · <a href="https://www.afp.com/en/trump-says-will-extend-china-trade-truce">AFP</a> · <a href="https://www.politico.com/news/2026/12/10/trump-china-trade-truce-01204330">POLITICO</a> · <a href="https://x.com/business/status/2131073977531462006">@business</a> · <a href="https://x.com/i/status/2131047902852284853">Clash Report</a> · <a href="https://x.com/XHNews/status/2131053399101808984">@XHNews (medio estatal chino)</a></p>
+<h2 id="s4">Los servidores más nuevos de Nvidia se pagan a 2,7 millones de dólares en el mercado negro chino mientras las exportaciones chinas de chips se duplican</h2>
+<p>Los servidores B300 de Nvidia se anuncian en grupos chinos de WeChat a 2,7 millones de dólares cada uno, con un pedido mínimo de 32 unidades, alrededor de un 30 % por encima del récord de 2,1 millones de mayo, informó Bloomberg el jueves; los precios se han disparado desde la norma estadounidense de licencias del mes pasado, y el informe trimestral de Nvidia advirtió el miércoles de que terceros pueden desviar sus productos. ¿Frenan los controles a la exportación los chips o solo encarecen su precio, si una prima del 30 % sugiere que los servidores siguen llegando a quien puede pagarlos? Las exportaciones chinas de circuitos integrados crecieron un 112,1 % en valor entre enero y noviembre, según Global Times (medio estatal chino), y Caixin las sitúa en torno al 9 % de las exportaciones de bienes de China, mientras el Congreso debate la Chip Security Act, que exigiría verificar la ubicación de los chips avanzados, y Nvidia se enfrenta a posibles multas por chips controlados enviados a través de Taiwán. Sin embargo, el precio de 2,7 millones procede de anuncios en grupos de chat, no de ventas verificadas. La escasez ha creado un mercado, y el mercado ha puesto precio.</p>
+<p class="sources"><a href="https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-jump-30-091224983.html">Yahoo Finance (Bloomberg)</a> · <a href="https://www.caixin.com/2026-12-09/102513385.html">Caixin</a> · <a href="https://x.com/business/status/2130994699758457112">@business</a> · <a href="https://x.com/globaltimesnews/status/2131038595700138100">@globaltimesnews</a></p>
+<h2 id="s5">Los embajadores de la UE respaldan sanciones contra hackers iraníes por los ciberataques a las neveras de supermercados franceses</h2>
+<p>Los embajadores de la UE aprobaron sanciones contra grupos de hackers iraníes vinculados a la Guardia Revolucionaria por ataques a los sistemas de refrigeración de supermercados franceses, informó POLITICO Europe; la propuesta partió de Francia, se espera su adopción formal en el Consejo de Asuntos Exteriores del lunes 14 de diciembre y los nombres no se han publicado, mientras un informe del CERT francés atribuyó ataques contra unos 700 supermercados a unidades como Shahid Kaveh y CyberAveng3rs. ¿Por qué iba un Estado a piratear las neveras de un supermercado? Los controladores de la cadena de frío son baratos, están conectados y rara vez se protegen, y estropear alimentos a gran escala cuesta dinero a los comercios y erosiona la confianza sin disparar un tiro, lo que demuestra que las infraestructuras críticas europeas incluyen ya equipos comerciales corrientes. El régimen de sanciones cibernéticas de la UE, creado en 2019, permite congelar activos y prohibir la entrada a los responsables de ataques contra los Estados miembros. Sin embargo, las prohibiciones de viaje y las congelaciones de activos rara vez alcanzan a oficiales de la Guardia Revolucionaria, que ni viajan a Europa ni tienen allí sus cuentas. Las listas son más una señal que un elemento disuasorio, pero es la primera vez que el pasillo de un supermercado francés acaba en sanciones de la UE.</p>
+<p class="sources"><a href="https://www.politico.eu/article/eu-sanctions-iran-over-supermarket-fridge-attacks/">POLITICO Europe</a> · <a href="https://x.com/politicoeurope/status/2131002331781112273">@politicoeurope</a></p>
+<h2 id="s6">La AIE califica la guerra de Oriente Medio como el segundo gran choque energético en cinco años mientras las reservas de gas de Europa tocan mínimos</h2>
+<p>La Agencia Internacional de la Energía afirmó el jueves, en su World Energy Outlook 2026, que el conflicto de Oriente Medio es el segundo gran choque energético en cinco años y que el suministro de petróleo perdido por la perturbación del estrecho de Ormuz alcanzó 2.800 millones de barriles a finales de octubre, el mayor de la historia, y que hogares, empresas y Gobiernos recurren a tecnologías eléctricas, con la solar, las baterías y el coche eléctrico acelerándose respecto a 2025. ¿Qué significa para Europa, que importa la mayor parte de su petróleo y su gas, si el invierno empieza con las reservas de gas en su nivel más bajo y reponerlas será caro, según el analista de BNP Paribas Aldo Spanjer? El consejero delegado de Vestas quiere que Dinamarca mantenga más tiempo la producción de petróleo y gas del mar del Norte, y la electrificación que propone la AIE frente a la dependencia de las importaciones descansa en paneles, baterías y coches eléctricos fabricados sobre todo en China. Sin embargo, el petróleo bajó ligeramente el jueves ante la previsión de exceso de oferta el año próximo, con la demanda china en retroceso. Cada choque empuja a Europa hacia la electricidad; la cuestión es en qué fábricas se construirán los equipos.</p>
+<p class="sources"><a href="https://www.iea.org/reports/world-energy-outlook-2026/overview-and-key-findings">AIE WEO 2026</a> · <a href="https://x.com/IEA/status/2131030010341237040">@IEA</a> · <a href="https://x.com/IEA/status/2131074768681984343">@IEA</a> · <a href="https://x.com/Reuters/status/2131022370886598726">@Reuters</a> · <a href="https://x.com/business/status/2131037496179872002">@business</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

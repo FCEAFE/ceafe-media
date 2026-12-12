@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Tuesday, 8 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Tuesday, 8 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">US chipmaker AMD buys Poland&rsquo;s Robotec.ai, a robotics and autonomous-vehicle simulation developer</h2>
+<p>The US chipmaker AMD announced on Monday that it has acquired Robotec.ai, a Warsaw-based company whose software links open-source and commercial tools into one simulation stack of digital twins, physics-based simulation and hardware-in-the-loop testing for robots and autonomous vehicles; &ldquo;By bringing Robotec.ai into AMD, we can help customers explore those trade-offs in simulation and evaluate how their software would run on different AMD hardware before they commit to a design,&rdquo; said Salil Raje, who runs AMD&rsquo;s Adaptive and Embedded Computing Group, and neither the seller nor the amount was disclosed. Who will own the testing ground where European robots and autonomous systems are validated? AMD is a Nasdaq-listed US company that reports to the SEC as a domestic issuer, and its most advanced AI chips are subject to US export controls, with Commerce reviewing licences for its MI325X accelerator to China case by case, so a Polish simulation platform for dual-use autonomy now sits inside a group whose products Washington controls. It follows the French Harmattan AI case reported in the previous edition, a defence start-up controlled from Delaware. Europe keeps losing its technological jewels one by one, and with each of them goes part of its economic future and its weight in the world; CEAFE proposes an EU fund able to take stakes in strategic companies so that they stay under the European flag, as France already does through Bpifrance&rsquo;s French Tech Souveraineté fund and the State&rsquo;s preference share in Bull. However, Robotec.ai is a small specialist firm, and AMD&rsquo;s stated aim is to tie its simulation to AMD hardware, not to move the team out of Warsaw. The start-ups change hands quietly, and the dependence builds up deal by deal.</p>
+<p class="sources"><a href="https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/">AMD Newsroom</a> · <a href="https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/">The Robot Report</a> · <a href="https://www.bis.gov/news-updates">BIS</a> · <a href="https://x.com/AMD/status/2130047225015283891">@AMD</a> · <a href="https://x.com/F_CEAFE/status/2130059682966311424">@F_CEAFE</a></p>
+<h2 id="s2">The ICC&rsquo;s 125 member states set up a contact group to try to lift or delay US sanctions on the court</h2>
+<p>The International Criminal Court&rsquo;s 125 member states unanimously approved a resolution in The Hague on Monday that creates a contact group of up to 11 states, including host country the Netherlands, to engage non-members &ldquo;with immediate priority given to engagement on lifting measures which are threatening the functioning of the court&rdquo;, Reuters reported; the Assembly of States Parties, presided over by Finnish diplomat Päivi Kaukoranta, did not accept US demands to limit the court&rsquo;s power to investigate political or military leaders. Can a court based in an EU capital keep working when Washington sanctions it as a whole? The US measures announced in October take effect on 7 April and, according to Reuters, could cripple the tribunal&rsquo;s work, and the court&rsquo;s European banks and suppliers could find themselves caught between US law and their host state. The pressure has been building: in December 2025 Denmark deplored US sanctions on two more ICC judges, and in February the French judge Nicolas Guillou was reported to be under US sanctions after issuing the arrest warrant for Benjamin Netanyahu. However, the member states chose talks with Washington rather than confrontation, and the resolution names no countermeasure. Diplomacy has four months before the sanctions bite.</p>
+<p class="sources"><a href="https://www.al-monitor.com/originals/2026/12/icc-states-adopt-resolution-trying-mitigate-or-delay-us-sanctions">Al-Monitor (Reuters)</a> · <a href="https://apnews.com/article/icc-hague-court-trump-sanctions-israel-d24601f0c3c7ebc7f81ad091b4a50b9f">AP</a> · <a href="https://courthousenews.com/icc-members-open-a-diplomatic-track-to-counter-us-sanctions/">Courthouse News</a> · <a href="https://x.com/Reuters/status/2130082476328448498">@Reuters</a> · <a href="https://x.com/DanishMFA/status/2002139539805188336">@DanishMFA, 2025</a> · <a href="https://x.com/MSolletty/status/2023484763408069045">@MSolletty, Feb 2026</a></p>
+<h2 id="s3">Chinese buyers reroute Nvidia AI chips through the UK, France, Germany and Denmark, the FT reports</h2>
+<p>Chinese buyers have shifted purchases of banned Nvidia AI chips to the UK, France, Germany and Denmark after US and Southeast Asian regulators tightened scrutiny, the Financial Times reported on Tuesday; the chips are shipped to Hong Kong, stored in warehouses and paid for before crossing into the mainland, while on Monday Vice President JD Vance said Jensen Huang&rsquo;s testimony last week showed that Congress should strengthen export controls. Will Europe now be treated as the leak in the US chip regime? If European distributors are the new route, the pressure in Washington to impose US rules on allies, such as the MATCH Act aimed at ASML covered in the previous edition, gains a new argument, and European customs would be asked to police a US law; Nvidia also told the House committees that it had blocked several prospective deals involving server maker Supermicro after checking who would buy the servers. In February Reuters reported, citing an official, that China&rsquo;s DeepSeek trained its AI model on Nvidia&rsquo;s best chip despite the US ban. However, the FT describes the European route as smaller and more piecemeal than the industrial-scale smuggling once seen in Southeast Asia. A scandal that began with Nvidia&rsquo;s chief executive is becoming a question for European export officials.</p>
+<p class="sources"><a href="https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852">Financial Times</a> · <a href="https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html">CNBC</a> · <a href="https://x.com/FT/status/2130169768032260279">@FT</a> · <a href="https://x.com/CNBC/status/2130150414628556814">@CNBC</a> · <a href="https://x.com/business/status/2130132804251918558">@business</a> · <a href="https://x.com/HouseForeignGOP/status/2026373191103373554">@HouseForeignGOP, Feb 2026</a></p>
+<h2 id="s4">China&rsquo;s trade surplus reaches a record $1.16 trillion in eleven months as November exports rise 30.2%</h2>
+<p>China&rsquo;s exports rose 30.2% year on year in November to $429.7 billion and imports jumped 41.8%, customs data showed on Tuesday, leaving a monthly surplus of $117.5 billion and a record $1.16 trillion for the first eleven months, Reuters reported; the surplus with the EU alone was $34.8 billion in November, according to the customs figures reported by Asian media. How long can Europe absorb a surplus of that size without losing more factories? Each month the EU buys about $35 billion more from China than it sells there, while US tariffs divert Chinese goods towards the European market, and The Wall Street Journal wrote on Monday that, despite US tariffs, Beijing has doubled down on steel, batteries and other goods, squeezing factories around the world. A week ago the Global Times, Chinese state media, put the surplus for January–October at $1.04 trillion. However, imports grew faster than exports, partly because Chinese refiners resumed stockpiling crude, with more than 50 million tonnes in November, Bloomberg reported. The figures arrive just as Brussels prepares DiversifyEU and the Polish prime minister is on an official visit to Beijing.</p>
+<p class="sources"><a href="https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368">Investing.com (Reuters)</a> · <a href="https://apnews.com/article/china-trade-data-surplus-november-a857088a5a5533e859197b230ee71812">AP</a> · <a href="https://www.scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record">SCMP</a> · <a href="https://x.com/business/status/2130155452528734547">@business</a> · <a href="https://x.com/WSJ/status/2130111092168785959">@WSJ</a> · <a href="https://x.com/globaltimesnews/status/2127392722030051657">Global Times (Chinese state media)</a></p>
+<h2 id="s5">Bessent says Iran will lose all its oil income by the end of the month, as Treasury drops eight old Iran-linked tankers from its list</h2>
+<p>US Treasury Secretary Scott Bessent wrote on X that &ldquo;for the first time in 47 years, Iran will lose ALL oil income by the end of the month&rdquo;, and on Monday Treasury removed eight Iran-linked tankers from the sanctions list, apparently to clear the way for the old vessels to be scrapped, Reuters reported; shipping records show that some, such as Diana and Global Star, had already reached the Alang breakers in India. Who will supply the barrels Iran stops selling, and at what price for Europe? Iran&rsquo;s crude has gone mostly to China, which is already buying Venezuelan crude again, and losing it would keep the Gulf risk premium in prices; Trump said on Monday that the US no longer needs to deal with Iran because it has &ldquo;no oil&rdquo;. In July 2025 China&rsquo;s Foreign Ministry was already answering Bessent&rsquo;s claims that trade talks with Beijing could cover its purchases of Iranian and Russian oil. However, the delisting is housekeeping, not an easing: OFAC has been clearing ships that no longer operate, and it added a new Iran-related designation the same day. It is a war whose rules are written in Washington, not in Brussels, and the market adjusts around them.</p>
+<p class="sources"><a href="https://www.investing.com/news/economy-news/us-removes-8-iranlinked-tankers-from-sanctions-list-appearing-to-clear-the-way-for-scrapping-5072135">Investing.com (Reuters)</a> · <a href="https://gcaptain.com/u-s-removes-eight-tankers-from-sanctions-list-in-latest-ofac-review/">gCaptain</a> · <a href="https://ofac.treasury.gov/recent-actions/20261207">OFAC</a> · <a href="https://x.com/SecScottBessent/status/2130052333887254857">@SecScottBessent</a> · <a href="https://x.com/Reuters/status/2130140371413836212">@Reuters</a> · <a href="https://www.globaltimes.cn/page/202507/1338962.shtml">Global Times, 2025</a></p>
+<h2 id="s6">Australia sues China-linked investors who refused to sell their stake in rare-earths developer Northern Minerals</h2>
+<p>Australian Treasurer Jim Chalmers said on Tuesday that the government is suing four China-linked investors in the Federal Court (Hong Kong Ying Tak, Real International Resources, Qogir Trading &amp; Service and Chuanyou Cong) for failing to sell their Northern Minerals shares by the 2 July 2026 deadline set under foreign investment law: &ldquo;This is all about protecting the national interest and upholding the integrity of our foreign investment framework,&rdquo; he said, seeking penalties, declarations that the investors broke the law, and costs. Why can Canberra force a divestment in a rare-earths company while Europe mostly watches? Rare earths are essential for the permanent magnets of electric vehicles, wind turbines and weapons, and China dominates their processing; Australia now enforces its screening orders in court, after reports a week ago that it was forcing Chinese investors out of a remote outback mine vital for missiles, jets and EVs. However, the stake is small and the case will take time: a court ruling, not the order, will show whether the tool works. Investment screening has teeth only when a government is ready to go to court.</p>
+<p class="sources"><a href="https://aapnews.aap.com.au/news/government-to-sue-investors-in-heavy-metals-developer">AAP</a> · <a href="https://www.mining.com/web/australia-sues-china-linked-rare-earth-firm-investors/">MINING.COM</a> · <a href="https://x.com/business/status/2130127784534040964">@business</a> · <a href="https://x.com/Unveiled_ChinaX/status/2127839522163482786">@Unveiled_ChinaX</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

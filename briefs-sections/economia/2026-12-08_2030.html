@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Tuesday, 8 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Tuesday, 8 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: US prosecutors charge a Chinese executive with diverting Nvidia servers to China for Singapore&rsquo;s Megaspeed</h2>
+<p>The US Justice Department unsealed on Tuesday a superseding indictment in New York charging Shuwei &ldquo;Sam&rdquo; Shao, a 52-year-old Chinese citizen, with conspiring with Yih-Shyan &ldquo;Wally&rdquo; Liaw, co-founder of a listed US server maker, and Ruei-Tsang &ldquo;Steven&rdquo; Chang, a former manager at its Taiwan office, to divert high-performance servers built with Nvidia GPUs to China in breach of US export controls; prosecutors say Shao financed servers for Megaspeed International, a Singapore-based cloud company, and for customers in China, including a technology conglomerate with ties to the Chinese military, using his own companies, one of which develops components for Chinese missile and radar systems, as a front. The Financial Times identifies the manufacturer as Super Micro. How many American chips have already slipped through? Liaw and Chang were first charged in March over a scheme to divert about $2.5 billion worth of servers in which, according to the indictment, &ldquo;dummy&rdquo; replicas were staged for inspections while the real machines had already been shipped, and the FBI now speaks of a &ldquo;multibillion-dollar conspiracy&rdquo;. Commerce opened its Megaspeed investigation in 2024, Nvidia put the company on its &ldquo;no sell&rdquo; list in June 2025, and on 17 November the Commerce and Justice departments issued the joint statement on the case that CEAFE shared that day; this morning&rsquo;s edition reported, citing the FT, that Chinese buyers were routing Nvidia chips through the United Kingdom, France, Germany and Denmark. The indictment also comes three weeks after the Commerce rule on remote access to US advanced chips, which reaches data centres in third countries, including in the EU. However, Shao and Chang remain fugitives, only Liaw is awaiting trial, and Megaspeed itself has not been charged. Every server that crosses a border is now a matter of US criminal law, wherever it ends up installed.</p>
+<p class="sources"><a href="https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china">US Department of Justice</a> · <a href="https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation">DOJ–Commerce, 17 Nov</a> · <a href="https://www.bbc.com/news/articles/cm3wg2131z7yo">BBC</a> · <a href="https://x.com/i/status/2130333697303875714">AP</a> · <a href="https://x.com/i/status/2130353021049557148">Financial Times</a> · <a href="https://x.com/i/status/2122574837348745537">@F_CEAFE, 17 Nov</a></p>
+<h2 id="s2">Update: Brussels will unveil an anti-coercion &ldquo;kill switch&rdquo; and a fast diversification tool aimed at China on Wednesday</h2>
+<p>The European Commission will present on Wednesday a trade package to reduce the EU&rsquo;s dependence on China, Euronews reported on Tuesday: at its heart is DiversifyEU, an instrument that would let the Commission impose targeted tariffs, quotas and export restrictions on high-risk suppliers through an implementing act, without months of investigation, alongside readyEU, nicknamed the &ldquo;kill switch&rdquo;, a trade-defence tool based on a Franco-German paper of October that could shut foreign actors out of the EU market in cases of serious economic coercion and that the Commission could activate unless a qualified majority of member states objects. Will capitals hand Brussels that power? The Anti-Coercion Instrument, politically agreed in June 2023, is slow to activate and needs a qualified majority of member states that have split over Beijing before, while the EU runs a trade deficit with China of about €1 billion a day; the trigger for the new package was China&rsquo;s rare-earth export cuts of 2025, which hit Europe&rsquo;s car, green-tech and defence industries. The package would also block remote access to connected cars from jurisdictions that cannot be verified, cut two months from anti-dumping investigations and let member states inspect premises and impose fines when foreign investors take over start-ups to obtain key technologies. In Beijing, Polish Prime Minister Donald Tusk said after meeting Xi Jinping that nobody wants a new tariff war between the EU and China. However, the solidarity mechanism for countries targeted as Lithuania was over Taiwan will only be a paper sent to member states, not a legal instrument. A deterrent works only if the other side believes it will be used.</p>
+<p class="sources"><a href="https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package">Euronews</a> · <a href="https://live.euronext.com/en/financial-news/eu-plans-curb-reliance-china-critical-supplies">Reuters via Euronext</a> · <a href="https://www.politico.eu/article/eu-readies-new-trade-shield-in-case-china-talks-fail/">Politico Europe</a> · <a href="https://www.wnp.pl/rynki/premier-tusk-nikt-nie-chce-nowej-wojny-celnej-miedzy-ue-a-chinami,1127848.html">wnp.pl</a> · <a href="https://x.com/i/status/1666049220237750272">EU Trade, June 2023</a></p>
+<h2 id="s3">Washington sanctions an Iranian oil network run from Russia and Dubai, with British, Moldovan and Greek links</h2>
+<p>The US Treasury&rsquo;s Office of Foreign Assets Control sanctioned on Tuesday a network of shipping facilitators linked to Viktor Baranskyi, a former Ukrainian MP who became a Russian national, which it says moved hundreds of millions of dollars&rsquo; worth of Iranian oil and served vessels tied to the Revolutionary Guards, and identified two tankers as blocked property; Treasury Secretary Scott Bessent called Operation Economic Outcast &ldquo;the single greatest economic isolation campaign in modern history&rdquo;, said its next 100 days would be &ldquo;a reckoning&rdquo; and warned that any Iranian attack on US forces or allies &ldquo;will be met with a devastating response&rdquo;. Who else is caught in the net? The designations reach shell companies registered as limited partnerships in the United Kingdom and firms in Moldova, set up by Baranskyi&rsquo;s relatives to manage and crew vessels, as well as four members of the chartering team of the Greek company Allied Chartering, so US secondary sanctions fall directly on European companies and citizens under US law. Bloomberg reported the same day that Iran is mounting almost daily missile and drone attacks on shipping near the Strait of Hormuz, a conflict in which Europeans only suffer the consequences, starting at the pump. However, at the same press conference Bessent drew a line around Iran&rsquo;s main oil customer: &ldquo;China has been a very good partner. Why do we need to sanction China?&rdquo; Washington&rsquo;s sanctions reach a Greek chartering desk but stop at the door of the largest buyer.</p>
+<p class="sources"><a href="https://home.treasury.gov/news/press-releases/sb0706/">US Treasury</a> · <a href="https://home.treasury.gov/news/press-releases/sb0707/">Bessent remarks</a> · <a href="https://ofac.treasury.gov/recent-actions/20261208">OFAC</a> · <a href="https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network">Euronews</a> · <a href="https://x.com/i/status/2130344169377767774">Bloomberg</a> · <a href="https://x.com/i/status/2130316431355154752">@ClashReport</a></p>
+<h2 id="s4">Thales chief Patrice Caine says consolidating Europe&rsquo;s defence industry is &ldquo;almost impossible&rdquo;</h2>
+<p>Patrice Caine, chief executive of the French group Thales, said in Paris on Tuesday that &ldquo;in the defence industry, consolidation at the European level is almost impossible&rdquo;, because European countries turn inward when strategic assets are at stake: &ldquo;The emphasis on national control is extremely strong,&rdquo; he told the annual meeting of the CDSE, an association of corporate security executives. If a European champion cannot be built by merger, how will it be built? The Commission&rsquo;s 2025 White Paper for European Defence made the case for an EU-wide defence market and named mergers and acquisitions as one route, yet capitals keep guarding their national firms, and the scale gap shows in the Defense News Top 100 for 2026: 47 companies are American, while France has 5, Germany 4 and Italy and Spain 2 each, and the 27 EU members together reach 22. The conclusion is the same once again: either Europe acts as one, or each country is left in a supporting role.</p>
+<figure class="brief-figure">
+<img src="charts/thales_dn100_en.png" alt="Defence companies: the US against Europe's largest producers" />
+<figcaption>Defence companies: the US against Europe's largest producers</figcaption>
+</figure>
+
+<p>Caine said joint ventures had proved easier in space, where Thales owns Thales Alenia Space with Italy&rsquo;s Leonardo, and Thales, Leonardo and Airbus are working to merge their space businesses into a champion able to compete with SpaceX, a project Ursula von der Leyen has backed. However, that space merger is still waiting for clearance from the EU&rsquo;s own competition authority. No member state is large enough on its own, yet each still guards its own crown jewels.</p>
+<p class="sources"><a href="https://live.euronext.com/en/financial-news/thales-ceo-says-european-defence-sector-consolidation-almost-impossible">Reuters via Euronext</a> · <a href="https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/thales-difficile-de-concevoir-une-consolidation-entre-groupes-de-defense-en-europe-dg-2266740">Les Echos Investir</a> · <a href="https://people.defensenews.com/top-100/">Defense News Top 100</a></p>
+<h2 id="s5">Macron announces eight more EPR2 reactors after a Commission &ldquo;comfort letter&rdquo; on state aid to EDF</h2>
+<p>French President Emmanuel Macron announced on Tuesday, after a nuclear policy council at the Élysée, that France will build eight more EPR2 reactors, in pairs at Chinon, Nogent-sur-Seine, Le Blayais and Creys-Mépieu: &ldquo;We are going to build eight new reactors.&rdquo; They come on top of the six already announced at Penly, Gravelines and Bugey, where first concrete at Penly is planned for March 2029; work on the new units would run from 2038 to 2043. Can European industry afford to wait until the late 2030s for cheaper power? Macron said Paris had secured in recent days &ldquo;a very important decision&rdquo; from the Commission validating the French model; Le Monde reports that a &ldquo;comfort letter&rdquo; from Brussels resolved the in-depth state-aid investigation opened in March into support for EDF, clearing the way for EDF&rsquo;s final investment decision at a board meeting on Thursday, and Macron asked EDF to study further pairs at Belleville, Tricastin and Golfech by 2030. However, the first new reactor will not produce electricity for years, while European industry pays energy prices far above those of its US competitors today. Nuclear power is a bet on the 2040s, while the bill for the 2020s is still on the table.</p>
+<p class="sources"><a href="https://www.lemonde.fr/politique/article/2026/12/08/nucleaire-emmanuel-macron-annonce-huit-reacteurs-epr2-supplementaires-et-devoile-les-sites-retenus_6819474_823448.html">Le Monde</a> · <a href="https://www.franceinfo.fr/politique/emmanuel-macron/chinon-nogent-sur-seine-emmanuel-macron-devoile-les-sites-retenus-pour-accueillir-huit-nouveaux-reacteurs-nucleaires_8319966.html">franceinfo</a> · <a href="https://www.publicsenat.fr/actualites/politique/cest-le-choix-de-la-souverainete-emmanuel-macron-annonce-huit-epr2-supplementaires-bru">Public Sénat</a> · <a href="https://x.com/i/status/2130279070495539219">Emmanuel Macron</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

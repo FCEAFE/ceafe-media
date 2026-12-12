@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Wednesday, 9 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Wednesday, 9 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: Rubio calls Zelensky &ldquo;ungrateful&rdquo; and asks Kyiv only for &ldquo;appreciation and gratitude&rdquo;</h2>
+<p>US Secretary of State Marco Rubio said at his end-of-year press conference on Wednesday that Volodymyr Zelensky&rsquo;s claim that the Trump administration does not want Ukraine to win was &ldquo;an ungrateful statement&rdquo;, and that &ldquo;the only expressions towards the United States that I recommend President Zelenskyy make are ones of appreciation and of gratitude&rdquo;; he added that Ukraine &ldquo;as a sovereign nation-state would not exist were it not for&rdquo; US support, and that Russia–Ukraine &ldquo;should not be the dominant issue in every international forum&rdquo;, because the G20 that Washington hosts in Miami &ldquo;is focused on economics&rdquo;. If the war is no longer the main item even for the power that mediates it, who will keep the negotiation alive? Rubio also defended the threat to stop paying for other countries&rsquo; militaries if Congress shuts the government down: &ldquo;why should we be funding somebody else&rsquo;s military?&rdquo; Former president Bill Clinton, in a post reposted by @F_CEAFE, answered that US &ldquo;national security must never be held hostage to a budget fight&rdquo;. However, the money Europeans do put on the table keeps flowing to US factories: Greece has told NATO it will make no new contribution for now to PURL, the fund through which allies buy US weapons for Ukraine, after paying $23.5 million last year and signing about €4 billion of US arms purchases for itself in October, while Germany and Norway pledged €300 million each in the latest round, Kathimerini reports. CEAFE notes that the way out is a pan-European negotiation between Russia, the EU and Ukraine, with the carrot as well as the stick, not more European money for American arsenals. Gratitude has become the entry fee to a table that others set.</p>
+<p class="sources"><a href="https://www.streetinsider.com/Reuters/Top+US+diplomat%C2%A0Rubio+raps+Ukraines+Zelenskiy+for+%22ungrateful%22+comment%2C+urges+gratitude/27456226.html">Reuters via StreetInsider</a> · <a href="https://x.com/StateDept/status/2130721059926086136">State Department</a> · <a href="https://x.com/StateDept/status/2130720296545980659">State Department</a> · <a href="https://x.com/clashreport/status/2130722030337359950">Clash Report</a> · <a href="https://x.com/BillClinton/status/2130674605735948543">Bill Clinton</a> · <a href="https://www.ekathimerini.com/politics/foreign-policy/1323909/athens-holds-back-purl-funds-for-ukraine/">Kathimerini</a> · <a href="https://kyivindependent.com/greece-to-halt-contribution-to-nato-initiative-buying-arms-for-ukraine/">Kyiv Independent</a> · <a href="https://x.com/F_CEAFE/status/2130710220657549662">@F_CEAFE</a></p>
+<h2 id="s2">The FBI director flies to Moscow unannounced, while Moscow asks why Paris should sit at the Ukraine table</h2>
+<p>FBI Director Kash Patel travelled to Moscow on Sunday on a US government plane and left on Tuesday after meeting Russian officials, including, according to two of Axios&rsquo;s four sources, FSB director Alexander Bortnikov; it is the first visit by an FBI director since Robert Mueller in 2013, and one source said Washington asked Ukraine not to strike Moscow during the trip. What does the agency that calls the Russian government &ldquo;a significant counterintelligence threat&rdquo; have to discuss with the FSB while the Ukraine talks are stalled? The Justice Department and the White House declined to comment, and CIA director John Ratcliffe had made a similar unannounced trip in August to meet Bortnikov and foreign-intelligence chief Sergey Naryshkin about ending the war. On the same day, Russian Foreign Ministry spokeswoman Maria Zakharova asked &ldquo;how can Paris be involved in the Ukraine talks&rdquo; when its approach &ldquo;turns cause &amp; effect on their head&rdquo;, blaming NATO&rsquo;s eastward expansion for the crisis of Europe&rsquo;s security architecture, in a post @F_CEAFE reposted; Deputy Foreign Minister Sergei Ryabkov told TASS, a Russian state agency, that Moscow does not want to hear about Europe inserting itself. However, Europe keeps sending what it has: France delivered another batch of retired Mirage 2000-5F fighters to Ukraine and, according to OSINTtechnical, is speeding up deliveries of Aster missiles and AASM guided bombs. The channels that matter run between Washington and Moscow, and Europeans are asked to sign the cheque at the end.</p>
+<p class="sources"><a href="https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow">Axios</a> · <a href="https://www.interfax.ru/russia/1134519">Interfax</a> · <a href="https://x.com/mfa_russia/status/2130698989968445737">Russian MFA</a> · <a href="https://x.com/tassagency_en/status/2130694541254500523">TASS (Russian state agency)</a> · <a href="https://x.com/Osinttechnical/status/2130714393851601245">@Osinttechnical</a> · <a href="https://x.com/F_CEAFE/status/2130712721104510986">@F_CEAFE</a></p>
+<h2 id="s3">Update: Brussels clears the India deal and puts magnets and inverters first in its plan to depend less on China</h2>
+<p>The Council of the EU authorised on Wednesday the signature and provisional application of the free trade agreement with India, the largest ever concluded by either side, covering about €180 billion of trade a year and close to a quarter of global GDP: India will liberalise 96.6% of the value of EU imports, cut duties on European cars from up to 110% to 10% within a 250,000-vehicle annual quota, and EU exporters should save about €4 billion a year; the signature is set for 16 December in Brussels. The same afternoon the Commission adopted DiversifyEU, whose diversification instrument starts with permanent magnets and inverters, followed by lithium batteries, artificial diamonds, chip design software, port cranes, chemicals, mainstream semiconductors, enriched uranium and nickel, plus faster trade defence and a new ReadyEU tool against &ldquo;foreign economic interference&rdquo;. Will one trade deal and a list of ten products be enough against a trade deficit with China that Bloomberg puts at more than €1 billion a day? Executive Vice-President Stéphane Séjourné, in a post @F_CEAFE reposted, wrote that &ldquo;too often, a decision taken outside Europe can stop our factories overnight&rdquo;, and Commissioner Maroš Šefčovič said some 17% of imported products rely heavily on a handful of suppliers. Beijing had already warned that &ldquo;protectionism will not help enhance Europe&rsquo;s competitiveness&rdquo;, and von der Leyen and Costa aim to meet Xi Jinping at the G20 in Miami, according to the South China Morning Post, a Hong Kong daily owned by Alibaba. However, the instrument will not be usable before the legislation is approved, around mid-2027 according to Šefčovič, while Séjourné himself recalled that a few export licences blocked in Beijing were enough to threaten entire European car production chains. Diversifying is how a market of 450 million people starts choosing its own dependencies.</p>
+<p class="sources"><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/">Council of the EU</a> · <a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720">European Commission</a> · <a href="https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2784">Séjourné and Šefčovič remarks</a> · <a href="https://www.investing.com/news/economic-indicators/eu-to-propose-diversification-trade-strikeback-tools-to-protect-critical-supplies-5075433">Reuters via Investing.com</a> · <a href="https://x.com/business/status/2130668818087166095">Bloomberg</a> · <a href="https://www.scmp.com/news/china/article/3377483/eu-leaders-aim-meet-chinas-xi-jinping-g20-miami">SCMP</a> · <a href="https://x.com/steph_sejourne/status/2130675151251386586">Stéphane Séjourné</a> · <a href="https://x.com/F_CEAFE/status/2130709316894175389">@F_CEAFE</a></p>
+<h2 id="s4">Update: Kubilius says capitals want to cut €40 billion from EU defence and space while Putin raises his budget by 30%</h2>
+<p>Defence and Space Commissioner Andrius Kubilius told the ASD Brussels Conference on Wednesday that member states plan to remove 30%, about €40 billion, from the €130 billion the Commission proposed for defence and space in the 2028–2034 budget: &ldquo;Next year Putin will increase Russia&rsquo;s military budget by 30 per cent. At the same time in the EU, Member States are planning to cut 30 per cent from what the Commission proposed. Wrong political message!&rdquo; If national budgets climb towards 3.5% of GDP while the common one shrinks, who will pay for the projects that, in Kubilius&rsquo;s words, &ldquo;no single country can develop alone&rdquo;, such as a European air defence dome or a European fighter? He blamed fragmentation, which &ldquo;is killing our possibilities to scale up&rdquo;, announced a revision of the defence procurement directive for February, and EDA chief executive André Denk said at the same conference that EU-level financial incentives can be &ldquo;a powerful catalyst&rdquo; for cooperation; @F_CEAFE reposted both. Costa&rsquo;s negotiating box stands at 0.97% of gross national income, the November summit ended without agreement and leaders meet again on 17–18 December. However, Kubilius also gave the price of not having common programmes: around 70% of European satellites are launched by SpaceX, which, he warned, could substantially abandon launch services for third countries once it builds its own constellation after 2030. Trimming the only budget that buys together is the costliest saving Europe could make.</p>
+<figure class="brief-figure">
+<img src="charts/lanzamientos_en.png" alt="Orbital launches: Europe against the US and China" />
+<figcaption>Orbital launches: Europe against the US and China</figcaption>
+</figure>
+
+<p class="sources"><a href="https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2787">European Commission</a> · <a href="https://www.aa.com.tr/en/europe/eu-must-be-really-frugal-in-defense-spending-commissioner-says/4153181">Anadolu (Turkish state agency)</a> · <a href="https://www.politico.eu/article/5-reasons-why-cutting-the-eu-defense-budget-matters-and-one-why-it-does-not/">POLITICO Europe</a> · <a href="https://x.com/KubiliusA/status/2130651335196385636">Andrius Kubilius</a> · <a href="https://x.com/EUDefenceAgency/status/2130710415986331921">EDA</a> · <a href="https://x.com/F_CEAFE/status/2130713582157410750">@F_CEAFE</a></p>
+<h2 id="s5">Canada unveils its first foreign policy in two decades, accuses great powers of weaponising trade and asks to join the EU as an associate member</h2>
+<p>Canadian Foreign Minister Anita Anand presented on Wednesday &ldquo;North Star&rdquo;, the country&rsquo;s first foreign-policy framework in more than twenty years, warning that &ldquo;global economic integration, which created prosperity for our people, is being weaponized by great powers&rdquo; and that supply chains, critical technologies and market access have become &ldquo;tools of coercion&rdquo;. What does it say about the alliance with Washington that the G7 country sharing the longest border with the United States now aims to double its non-US exports within a decade? Ottawa is seeking to become the EU&rsquo;s first associate member, already has free trade agreements covering 52 countries, plans a &ldquo;responsible recalibration&rdquo; of relations with China, is working with Germany and Norway on submarine procurement and joint crew training for its coasts, including the Arctic, and says it spends 2% of GDP on defence for the first time in decades. Former US president Barack Obama put it bluntly in a clip shared by Clash Report: &ldquo;How do you lose Canada?&rdquo; However, Anand still called the United States Canada&rsquo;s &ldquo;most important bilateral relationship&rdquo; and said she and Rubio will work on a new partnership based on &ldquo;mutual respect&rdquo;, alongside a separate trade deal. When a neighbour of the United States knocks on Brussels&rsquo;s door, the EU should know what it wants to offer.</p>
+<p class="sources"><a href="https://www.aa.com.tr/en/americas/canada-unveils-new-foreign-policy-accuses-great-powers-of-weaponizing-economic-integration/4153328">Anadolu (Turkish state agency)</a> · <a href="https://x.com/CanadaFP/status/2130660784221179947">Foreign Policy Canada</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3377479/canada-unveils-responsible-china-pivot-first-foreign-policy-plan-20-years">SCMP</a> · <a href="https://x.com/clashreport/status/2130703606320091618">Clash Report</a></p>
+<h2 id="s6">Update: Eisenkot seals a deal with United Torah Judaism and goes to Thursday&rsquo;s vote with up to 54 seats and an Arab party&rsquo;s backing</h2>
+<p>Israeli opposition leader Gadi Eisenkot signed a coalition agreement with the ultra-Orthodox United Torah Judaism party on Wednesday, bringing his coalition to as many as 54 lawmakers, according to The Washington Post, on a day when Ra&rsquo;am leader Mansour Abbas said his party will vote for the government, according to Ynet as cited by Anadolu; the Knesset confidence vote is set for Thursday at 17:30 local time (15:30 GMT). Can a minority government that rests on draft exemptions for yeshiva students, which Ynet says the deal includes, and on the votes of an Arab party change course on Gaza and Iran? The coalition agreements pledge to thwart a nuclear Iran, dismantle Hamas and set up a state inquiry into 7 October, and senior Iranian lawmaker Ebrahim Azizi warned Eisenkot against repeating what he called Netanyahu&rsquo;s and Trump&rsquo;s mistakes, Al Jazeera reports. However, on the same day outgoing National Security Minister Itamar Ben-Gvir led dozens of settlers into the Al-Aqsa Mosque compound under police protection, and the army announced it had killed two Hamas commanders in Gaza City. Thursday&rsquo;s count will decide the prime minister; Gaza and the West Bank will decide what the change is worth.</p>
+<p class="sources"><a href="https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/">The Washington Post</a> · <a href="https://www.ynetnews.com/article/b1jy06iexe">Ynet</a> · <a href="https://x.com/anadoluagency/status/2130715253264515373">Anadolu (Turkish state agency)</a> · <a href="https://x.com/TimesofIsrael/status/2130655420499009544">Times of Israel</a> · <a href="https://x.com/AJEnglish/status/2130721638744502380">Al Jazeera</a> · <a href="https://x.com/AJEnglish/status/2130707798342185053">Al Jazeera</a> · <a href="https://x.com/IDF/status/2130707698626793981">IDF</a> · <a href="https://x.com/F_CEAFE/status/2130712472684204416">@F_CEAFE</a></p>
+<h2 id="s7">Rubio says pressure on Iran will continue &ldquo;for the foreseeable future&rdquo; as Araghchi looks for support in Baghdad and Erbil</h2>
+<p>Marco Rubio said on Wednesday that the US economic pressure campaign against Iran will continue &ldquo;for the foreseeable future&rdquo;, and, asked about a war that has lasted nine months, replied that &ldquo;there&rsquo;s no major combat operations right now&rdquo;. If there is no combat but there is a naval blockade that forces Tehran to keep offices and schools closed until 21 December to save fuel, as Bloomberg reports, what kind of war is it? Iranian Foreign Minister Abbas Araghchi went to Baghdad and then Erbil as Washington steps up pressure on Iraq to curb its economic and strategic ties with Iran, Al Jazeera reports, while Baghdad&rsquo;s government spokesman put Iraq&rsquo;s losses from the Middle East war at more than $60 billion and set June 2027 as the deadline for bringing all weapons under state control. However, the WTO&rsquo;s Strait of Hormuz trade tracker shows that, although Gulf crude exports have mostly recovered, LNG and fertiliser flows are still well below normal. It is a war over Europe&rsquo;s energy routes in which Europe has no vote.</p>
+<p class="sources"><a href="https://x.com/anadoluagency/status/2130724237585305739">Anadolu (Turkish state agency)</a> · <a href="https://x.com/atrupar/status/2130723482283528272">Aaron Rupar</a> · <a href="https://x.com/business/status/2130717877724475841">Bloomberg</a> · <a href="https://x.com/AJEnglish/status/2130711572658147352">Al Jazeera</a> · <a href="https://x.com/anadoluagency/status/2130724194614759883">Anadolu (Turkish state agency)</a> · <a href="https://x.com/wto/status/2130700404853760185">WTO</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

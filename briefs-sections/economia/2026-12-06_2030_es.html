@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — domingo, 6 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">domingo, 6 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<!-- ceafe-meta
+sección: Economía / Economy
+periodo cubierto: desde las 13:00 hasta las 19:00 aprox. del domingo 6 de diciembre, hora de Madrid: todo lo nuevo desde la edición de las 14:30.
+elaborado a partir de: los informes de sección de CEAFE, la lista «R&D» y las publicaciones de @F_CEAFE, POLITICO Europe, ANSA, Axios (vía Clash Report), Global Times, The Economic Times, la AIE, la OFAC, la BIS y el MOFCOM. Una tarde de domingo tranquila: ninguna nueva compra de una empresa estratégica europea por un comprador de fuera de la UE, ninguna nueva medida de la OFAC desde el 2 de diciembre y ningún nuevo comunicado de la BIS desde el 16 de noviembre. Los ataques a petroleros en el Golfo se recogen en Conflictos.
+-->
+<h2 id="s1">El marco europeo para negociar la paz en Ucrania incluye una vía para levantar sanciones a Rusia, pero sin plan común con Washington</h2>
+<p>Los aliados europeos de Ucrania han acordado un marco para negociar con Rusia que incluye una posible vía para aliviar las sanciones si Moscú firma un acuerdo que ponga fin a la guerra (POLITICO Europe, que cita a cuatro responsables europeos). Los asesores de seguridad nacional cerraron la estructura en varias rondas con los enviados de EE. UU. Steve Witkoff y Jared Kushner. Una línea de trabajo negociaría protocolos para levantar las sanciones de forma gradual a cambio de cumplimiento, y Bruselas prepara un nuevo régimen capaz de restablecerlas de inmediato ante cualquier incumplimiento. En las conversaciones participarían Ucrania, Rusia, EE. UU., Francia, Alemania, el Reino Unido, Italia, Polonia, la OTAN y la UE. Según POLITICO, los europeos no tienen un plan de sanciones coordinado con Washington: Bruselas quiere mantenerlas hasta que acabe la guerra, mientras que «EE. UU. ya ha aliviado las sanciones sobre el suministro de energía rusa».</p>
+<p>Un marco de negociación con la UE en la mesa, y con zanahorias además de palos, es el camino que CEAFE defiende hacia una paz duradera. Pero la brecha en sanciones muestra la pauta de siempre: Europa obedece las sanciones aunque la perjudiquen y le hagan perder mercados, mientras Washington las alivia para sí cuando le conviene, como hizo con la licencia de Chevron en la Venezuela de Maduro.</p>
+<p>El borrador de la Comisión del régimen de restablecimiento automático de sanciones; posibles licencias generales de EE. UU. sobre la energía rusa.</p>
+<p>POLITICO Europe <a href="https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/">https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/</a>, <a href="https://x.com/i/status/2129566199352611171">https://x.com/i/status/2129566199352611171</a>; ANSA <a href="https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/06/media-in-piano-europeo-per-colloqui-su-ucraina-ipotesi-revoca-graduale-sanzioni_e67abe36-7912-4114-b8cf-d06b29c139a8.html">https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/06/media-in-piano-europeo-per-colloqui-su-ucraina-ipotesi-revoca-graduale-sanzioni_e67abe36-7912-4114-b8cf-d06b29c139a8.html</a></p>
+<h2 id="s2">Venezuela: la Casa Blanca advierte a Machado de que no toque los acuerdos petroleros negociados por EE. UU.</h2>
+<p>La Casa Blanca advirtió a la líder opositora venezolana María Corina Machado de que no interfiera en los acuerdos petroleros negociados por Estados Unidos: afirma que son permanentes y que cualquier intento de anularlos provocaría un conflicto serio. Un asesor de Machado dijo que su Gobierno respetará todos los contratos petroleros legales con empresas estadounidenses (Axios, vía Clash Report; sin verificación independiente).</p>
+<p>Washington asegura los recursos del hemisferio occidental para sus empresas, en línea con el «corolario Trump de la doctrina Monroe» descrito en el Foro Reagan, mientras pide a Europa mercados abiertos. Europa debería defender sus recursos y empresas estratégicas con la misma lógica.</p>
+<p>La respuesta de Machado; las condiciones de los contratos petroleros estadounidenses.</p>
+<p>Clash Report (cita a Axios) <a href="https://x.com/i/status/2129605330254418213">https://x.com/i/status/2129605330254418213</a></p>
+<h2 id="s3">Actualización: los medios estatales chinos llaman «prueba de lealtad política» a las comparecencias de Jensen Huang (Nvidia) en el Congreso</h2>
+<p>Global Times, medio estatal chino, publicó varios textos sobre las comparecencias en el Congreso de EE. UU. del consejero delegado de Nvidia, Jensen Huang. Un artículo de opinión afirma que dos comités de la Cámara de Representantes lo interrogaron durante casi 12 horas a puerta cerrada y el Comité de Banca del Senado durante unas tres horas, oficialmente por el cumplimiento de los controles de exportación y el supuesto desvío de chips a China. Lo describe como una forma de «tomar el control de las reglas de la inteligencia artificial» y dice que China fue «el acusado invisible». En los programas dominicales de EE. UU., el fiscal general, Todd Blanche, llamó a Nvidia «una buena empresa ciudadana».</p>
+<p>Los controles de chips de EE. UU. se aplican también a empresas y centros de datos europeos, como mostró la norma de acceso remoto del 16 de noviembre. Un Congreso que trata cada venta de chips a China como un asunto de seguridad anuncia normas más estrictas que se pedirá a Europa que cumpla.</p>
+<p>Nvidia debe presentar su informe trimestral, ya retrasado, antes del 9 de diciembre.</p>
+<p>Global Times <a href="https://www.globaltimes.cn/page/202612/1375724.shtml">https://www.globaltimes.cn/page/202612/1375724.shtml</a>, <a href="https://www.globaltimes.cn/page/202612/1375558.shtml">https://www.globaltimes.cn/page/202612/1375558.shtml</a>, <a href="https://x.com/i/status/2129570963323080803">https://x.com/i/status/2129570963323080803</a>; Todd Blanche (vídeo) <a href="https://x.com/i/status/2129605947320402261">https://x.com/i/status/2129605947320402261</a></p>
+<h2 id="s4">En breve</h2>
+<ul>
+<li><strong>Abu Dabi:</strong> tras décadas financiando operaciones en todo el mundo con su riqueza petrolera, el emirato quiere ahora que inversores extranjeros financien sus propios planes (Bloomberg, de pago). <a href="https://x.com/i/status/2129542665486159990">https://x.com/i/status/2129542665486159990</a></li>
+<li><strong>AIE:</strong> los promotores de centros de datos recurren a la generación con gas en sus propias instalaciones para evitar los retrasos de la red eléctrica. <a href="https://x.com/i/status/2129572842710655329">https://x.com/i/status/2129572842710655329</a></li>
+<li><strong>India:</strong> el Banco de la Reserva de la India retiró en parte su ventanilla especial de dólares para las petroleras públicas, al fortalecerse la rupia (The Economic Times). <a href="https://x.com/i/status/2129546526783361304">https://x.com/i/status/2129546526783361304</a></li>
+</ul>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Economía. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

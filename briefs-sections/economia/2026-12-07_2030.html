@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Monday, 7 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Monday, 7 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Harmattan AI, the French defence unicorn backed by Dassault and Bpifrance, is controlled by a Delaware holding company</h2>
+<p>Harmattan AI chief executive Mouad M&rsquo;Ghari set up a holding company in Delaware in 2024 that now controls the whole group, the French newsletter La Lettre revealed on Monday. The start-up, which develops AI for military drones, raised $200 million in a Series B led by Dassault Aviation in January 2026 and counts Bpifrance among its investors and the French procurement agency DGA among its customers.</p>
+<p>Can a company that works on sensitive French programmes stay sovereign when its parent sits under US corporate law? The analyst Jean Bollée, whose post CEAFE shared, argues that a US parent exposes the group to US law and extraterritorial rules such as ITAR, and questions the use of public Bpifrance money; he links the firm to work on the future Rafale F5 loyal-wingman drone, a claim the company has not confirmed in the sources read. Europe keeps letting its most promising defence-technology firms be structured abroad, and every such case weakens its industrial base and its weight in the world. CEAFE proposes an EU fund able to take stakes in strategic companies so they stay under the European flag, as France already does through Bpifrance&rsquo;s French Tech Souveraineté fund and the State&rsquo;s preference share in Bull.</p>
+<p>However, a Delaware holding is a common route to US venture capital and does not by itself mean US government control; what matters is who holds the shares and which law governs the technology.</p>
+<p>The question now is whether Paris will ask for the structure to be moved back to Europe before the next public contract.</p>
+<p><a href="https://www.lalettre.fr/fr/english-corner/2026/12/07/france-s-prized-defence-unicorn-harmattan-ai-is-american-at-heart,110945758-gra">https://www.lalettre.fr/fr/english-corner/2026/12/07/france-s-prized-defence-unicorn-harmattan-ai-is-american-at-heart,110945758-gra</a> · <a href="https://www.lalettre.fr/fr/entreprises_defense-et-aeronautique/2026/12/07/harmattan-ai--revelations-sur-la-maison-mere-cachee-dans-le-delaware-de-la-licorne-francaise,110945085-ge0">https://www.lalettre.fr/fr/entreprises_defense-et-aeronautique/2026/12/07/harmattan-ai--revelations-sur-la-maison-mere-cachee-dans-le-delaware-de-la-licorne-francaise,110945085-ge0</a> · <a href="https://www.dassault-aviation.com/wp-content/blogs.dir/2/files/2026/01/CP-Dassault-Aviation-Harmattan-AI.pdf">https://www.dassault-aviation.com/wp-content/blogs.dir/2/files/2026/01/CP-Dassault-Aviation-Harmattan-AI.pdf</a> · <a href="https://x.com/i/status/2129956114577916269">https://x.com/i/status/2129956114577916269</a></p>
+<h2 id="s2">Update: Dutch trade minister Sjoerdsma skips the Qatar state visit to lobby Washington against the MATCH Act that targets ASML</h2>
+<p>Dutch foreign trade minister Sjoerdsma is travelling to Washington instead of joining the Dutch state visit to Qatar, to lobby against the MATCH Act (Multilateral Alignment of Technology Controls on Hardware), Reuters reported on Monday. The bill would push allies including the Netherlands and Japan to adopt tougher controls on chip-making equipment sold to China, and US lawmakers are debating whether to attach it to the annual defence bill (NDAA). The Dutch ministry said the aim is to &ldquo;get a change of mind&rdquo;.</p>
+<p>Why should a law passed in Washington decide what a company in Veldhoven may sell? ASML is the only maker of EUV lithography machines, and China has been one of its largest markets; a US statute forcing Dutch controls would turn an allied export policy into an extraterritorial order. Since the first US-driven restrictions, the Netherlands and the EU have applied Washington&rsquo;s controls on China even when they cost European firms markets. D66 leader Jan Paternotte, in a post CEAFE shared, put it bluntly: &ldquo;Trump, hands off our companies&rdquo;, adding that ASML is for the Netherlands and Europe to decide. Meanwhile, according to the South China Morning Post, US suppliers such as New York-based Moog are taking bigger roles in China&rsquo;s C929 widebody jet.</p>
+<p>However, Politico reported on 6 December that a senator expects the chip-equipment bill could slip to next year, so the outcome may depend more on the congressional calendar than on The Hague&rsquo;s lobbying.</p>
+<p>A minister skipping a state visit to sit in congressional offices shows where Europe&rsquo;s technology decisions are now being argued.</p>
+<p><a href="https://www.investing.com/news/stock-market-news/dutch-trade-minister-travels-to-us-to-lobby-against-match-bill-targeting-asml-5070807">https://www.investing.com/news/stock-market-news/dutch-trade-minister-travels-to-us-to-lobby-against-match-bill-targeting-asml-5070807</a> · <a href="https://nos.nl/artikel/2642711-sjoerdsma-naar-vs-alles-op-alles-zetten-om-exportverbod-asml-van-tafel-te-krijgen">https://nos.nl/artikel/2642711-sjoerdsma-naar-vs-alles-op-alles-zetten-om-exportverbod-asml-van-tafel-te-krijgen</a> · <a href="https://www.politico.com/news/2026/12/06/bill-to-clamp-down-on-chipmaking-equipment-to-china-could-slip-to-next-year-01195097">https://www.politico.com/news/2026/12/06/bill-to-clamp-down-on-chipmaking-equipment-to-china-could-slip-to-next-year-01195097</a> · <a href="https://x.com/i/status/2129993139150606487">https://x.com/i/status/2129993139150606487</a> · <a href="https://x.com/i/status/2129946596355797111">https://x.com/i/status/2129946596355797111</a> · <a href="https://x.com/i/status/2129957454557413468">https://x.com/i/status/2129957454557413468</a></p>
+<h2 id="s3">Audi&rsquo;s board backs a $4 billion factory in the US state of Georgia to escape US tariffs</h2>
+<p>Audi&rsquo;s supervisory board unanimously backed plans for a $4 billion factory in Georgia, Bloomberg reported on Monday, clearing a key hurdle in the brand&rsquo;s push to reduce its exposure to US trade tariffs.</p>
+<p>How many German jobs and suppliers follow the investment across the Atlantic? Audi has no US plant today and ships its cars from Europe and Mexico; producing locally is the response US tariffs were designed to provoke. The decision comes as German industry reports job losses and as the Commission prepares DiversifyEU to defend Europe&rsquo;s own industrial base.</p>
+<p>However, Volkswagen group brands already build in the US (Chattanooga), so the plant extends an existing footprint rather than opening a new front.</p>
+<p>Each tariff that succeeds in pulling a European plant west makes the next one more likely.</p>
+<p><a href="https://x.com/i/status/2129991900849447309">https://x.com/i/status/2129991900849447309</a></p>
+<h2 id="s4">Tesla and SpaceX end merger talks after failing to agree on valuation</h2>
+<p>Tesla and SpaceX said on Monday they had terminated talks on combining Elon Musk&rsquo;s two main companies. &ldquo;The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation,&rdquo; Tesla said in a filing with the SEC; SpaceX said it will focus on its stand-alone strategy. Tesla shares fell more than 10% after the announcement and SpaceX dipped less than 1%, CNBC reported, citing sources who said a premium of 10% to 30% on Tesla&rsquo;s stock had been discussed.</p>
+<p>Would a combined Musk group, the largest merger ever according to the Wall Street Journal, have concentrated even more of the West&rsquo;s launch, satellite and electric-vehicle capacity in one private owner? Europe depends on SpaceX for many launches of its own satellites, while its own launchers are still ramping up.</p>
+<p>However, the Financial Times argued in an opinion piece that the tie-up is &ldquo;still more when than if&rdquo;, so the market may not have seen the end of it.</p>
+<p>For now, the two companies stay apart, and the price, not regulators, stopped the deal.</p>
+<p><a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm">https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm</a> · <a href="https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/default.aspx">https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/default.aspx</a> · <a href="https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html">https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html</a> · <a href="https://x.com/i/status/2129992985718784433">https://x.com/i/status/2129992985718784433</a> · <a href="https://x.com/i/status/2129959241603592199">https://x.com/i/status/2129959241603592199</a></p>
+<h2 id="s5">Germany&rsquo;s Hades Resources and Ukraine&rsquo;s state SkhidGZK sign a memorandum on uranium extraction</h2>
+<p>German firm Hades Resources signed a memorandum of understanding on Monday with Ukraine&rsquo;s state uranium producer SkhidGZK for joint uranium extraction, the first time a German company would drill for uranium in Ukraine, Reuters reported (via Mining Weekly). The aim is to reduce Western Europe&rsquo;s dependence on Russian uranium; Hades says its in-situ and laser drilling could more than halve costs. A formal partnership is targeted by the end of January and a contract in the second quarter of 2027; chief executive Max Werner said the value should stay in Ukraine.</p>
+<p>Can a mine in a country at war supply Europe&rsquo;s reactors reliably? Russia still supplies a significant share of enriched uranium to European utilities, and alternatives take years to build.</p>
+<p>However, the deal is a memorandum, not a contract, and the technology has yet to be proven at scale in Ukraine.</p>
+<p>Uranium is one more raw material where Europe is starting late to cut its links with Moscow.</p>
+<p><a href="https://www.miningweekly.com/article/germanys-hades-signs-mou-to-extract-uranium-in-ukraine-2026-12-07">https://www.miningweekly.com/article/germanys-hades-signs-mou-to-extract-uranium-in-ukraine-2026-12-07</a> · <a href="https://www.ukrinform.ua/rubric-economy/4192642-vidobutok-uranu-v-ukraini-shidgzk-i-nimecka-hades-resources-gmbh-domovilisa-pro-spivpracu.html">https://www.ukrinform.ua/rubric-economy/4192642-vidobutok-uranu-v-ukraini-shidgzk-i-nimecka-hades-resources-gmbh-domovilisa-pro-spivpracu.html</a> · <a href="https://x.com/i/status/2129955643117203689">https://x.com/i/status/2129955643117203689</a></p>
+<h2 id="s6">Russian fuel retailers ration gasoline nationwide after Ukrainian strikes on refineries</h2>
+<p>Tatneft limited gasoline sales to 50 litres per vehicle at its stations across Russia and banned filling canisters, Meduza reported on 6 December, and Bloomberg said on Monday that another large Russian chain had imposed nationwide curbs after Ukrainian attacks cut fuel output.</p>
+<p>Are the strikes on refineries doing more to Russia&rsquo;s economy than sanctions? Rationing at the pump in a major oil producer points to lost refining capacity rather than a lack of crude.</p>
+<p>However, Russia&rsquo;s crude exports, the main source of its revenue, are not affected by domestic fuel shortages, and a ban on gasoline exports can ease supply at home.</p>
+<p>The pressure is felt at the petrol station, not yet in the Kremlin&rsquo;s budget.</p>
+<p><a href="https://meduza.io/news/2026/12/06/tatneft-ogranichila-prodazhu-benzina-na-zapravkah-po-vsey-rossii-i-zapretila-nabirat-ego-v-kanistry">https://meduza.io/news/2026/12/06/tatneft-ogranichila-prodazhu-benzina-na-zapravkah-po-vsey-rossii-i-zapretila-nabirat-ego-v-kanistry</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-07/another-russian-fuel-retailer-imposes-nationwide-gasoline-curbs">https://www.bloomberg.com/news/articles/2026-12-07/another-russian-fuel-retailer-imposes-nationwide-gasoline-curbs</a> · <a href="https://www.interfax.ru/business/1133896">https://www.interfax.ru/business/1133896</a> · <a href="https://x.com/i/status/2129954143393488948">https://x.com/i/status/2129954143393488948</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>
