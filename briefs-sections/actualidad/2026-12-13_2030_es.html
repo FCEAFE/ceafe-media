@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — domingo, 13 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">domingo, 13 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Xi aterriza en Miami para su cuarto encuentro con Trump mientras la UE llega al G20 «a defender el multilateralismo»</h2>
+<p>Xi Jinping llegó el domingo a Miami para la cumbre del G20, invitado por Donald Trump, acompañado por el ministro de Exteriores Wang Yi, el viceprimer ministro He Lifeng y su jefe de gabinete, Cai Qi, en lo que el South China Morning Post describe como su cuarto encuentro cara a cara con Trump este año y «otra prueba de la frágil tregua comercial»; Trump lo recibió en Truth Social con un «¡Un honor tenerle aquí!». ¿Qué peso tendrá una Europa representada por António Costa y Ursula von der Leyen, que llegan para «defender un multilateralismo eficaz» y lograr «un mayor control de nuestro propio destino», en una cumbre en la que el vicepresidente anfitrión, JD Vance, dijo a empresarios en Miami que «la era del globalismo ha terminado»? Las agendas de Washington y Pekín ya llenan la sala: el representante comercial de EE. UU., Jamieson Greer, restó importancia a las amenazas de represalia china por el endurecimiento de los controles a la exportación de chips y anunció que Vietnam reducirá a cero sus aranceles sobre los bienes industriales estadounidenses. Sin embargo, los acuerdos se firman país por país: Vietnam, Uzbekistán y Azerbaiyán llegaron cada uno con su paquete, y Friedrich Merz y otros jefes de Gobierno europeos se sentarán como líderes nacionales junto a los dos presidentes de la UE. Frente a dos gigantes que negocian de tú a tú, solo una Europa que hable con una sola voz tiene sitio propio en la mesa.</p>
+<p class="sources"><a href="https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage">SCMP</a> · <a href="https://x.com/i/status/2132167505087209596">Xinhua (medio estatal chino)</a> · <a href="https://truthsocial.com/@realDonaldTrump/117780230026294345">Truth Social (Trump)</a> · <a href="https://x.com/i/status/2132158611535364229">António Costa</a> · <a href="https://x.com/i/status/2132133681586188761">Ursula von der Leyen</a> · <a href="https://x.com/i/status/2132147291964280991">Bloomberg (Vance)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says">Bloomberg (Greer)</a> · <a href="https://x.com/i/status/2132143676696453234">Reuters (Vietnam)</a></p>
+<h2 id="s2">Actualización: Eisenkot pide a Bruselas retirar las sanciones y Von der Leyen ofrece a Israel «reiniciar» la relación</h2>
+<p>En un paso más tras la vuelta del embajador israelí a Madrid, el primer ministro de Israel, Gadi Eisenkot, pidió el domingo a Ursula von der Leyen que las propuestas de sanciones contra Israel salgan de la agenda de la UE, y la presidenta de la Comisión respondió que Europa está «dispuesta a reiniciar las relaciones UE-Israel» y llevarlas «a un nuevo nivel de ambición», y que Israel «puede contar con el compromiso continuado de Europa con su seguridad». ¿Debe Bruselas archivar un expediente nacido de lo ocurrido en Gaza a cambio de un cambio de tono, antes de que el nuevo Gobierno haya hecho nada por lo que pueda ser juzgado? Es lo que pidió el ministro de Exteriores, Yair Lapid: «Júzguennos por lo que hagamos en los primeros 12 meses». En su primer discurso anunció que Israel quiere reabrir su embajada en Dublín, poniendo fin a «toda la política de boicots», dijo que el sufrimiento de un millón de gazatíes que viven en tiendas «no aporta nada a la seguridad de Israel» porque «el sufrimiento humano no es un arma», y recordó que «sin relaciones adecuadas con el mundo no hay F-35 ni submarinos de Alemania». Su predecesor, Gideon Sa&rsquo;ar, se despidió diciendo que cortó el contacto con Kaja Kallas por hablar de «apartheid», mientras Haaretz informa de que Kallas, boicoteada por el Gobierno anterior, visitará Israel esta semana. Sin embargo, ese mismo domingo ocho ministros de Exteriores, de Arabia Saudí y Turquía a Indonesia, Pakistán, Catar y Emiratos, condenaron «en los términos más enérgicos» un nuevo bombardeo israelí en Gaza con víctimas civiles, y Lapid descartó un Estado palestino «en los próximos años». Las sanciones son la única palanca de Europa en esta relación, y soltarla antes de ver hechos dejaría el reinicio sin condiciones.</p>
+<p class="sources"><a href="https://x.com/i/status/2132156894621954494">Primer ministro de Israel</a> · <a href="https://x.com/vonderleyen/status/2132119752239648796">Ursula von der Leyen</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-13/eisenkot-seeks-to-reset-eu-ties-wants-sanctions-motions-voided">Bloomberg</a> · <a href="https://x.com/i/status/2132136764995190890">Exteriores de Israel</a> · <a href="https://x.com/i/status/2132171844597801305">Clash Report (Lapid)</a> · <a href="https://www.haaretz.com/israel-news/israel-politics/2026-12-13/ty-article/.premium/eus-chief-diplomat-snubbed-by-netanyahu-government-to-visit-israel-this-week/000001a2-6fca-d7a0-a3ae-6febe4610000">Haaretz</a> · <a href="https://x.com/i/status/2132167630899249468">Clash Report (Sa&rsquo;ar)</a> · <a href="https://x.com/i/status/2132162338652660059">Exteriores saudí</a> · <a href="https://x.com/AJEnglish/status/2132124634417922138">Al Jazeera</a></p>
+<h2 id="s3">Le Pen niega a Macron legitimidad para cerrar el presupuesto plurianual de la UE</h2>
+<p>Marine Le Pen afirmó el domingo que Emmanuel Macron «ya no tiene legitimidad» para cerrar un acuerdo sobre el próximo presupuesto plurianual de la UE en una cumbre el año que viene, se quejó de que Francia paga 26.000 millones de euros al año a la Unión y de que Von der Leyen querría que pagara 36.000 millones, y dijo que Francia no debe cargar con «las malas decisiones y la deriva federalista» de la organización. ¿Puede la Unión cerrar un presupuesto de siete años cuando la favorita en las encuestas avisa de que la firma del presidente de uno de los grandes contribuyentes no la obliga? Euronews recuerda que Le Pen lidera los sondeos a cuatro meses de las presidenciales; en la izquierda, los Verdes respaldaron a Jean-Luc Mélenchon tras la retirada de Marine Tondelier, y un sondeo citado por Bloomberg da al alcalde conservador de Cannes, David Lisnard, una ligera ventaja sobre Le Pen en segunda vuelta. Sin embargo, el polaco Radosław Sikorski ofreció ese mismo día el contrapunto: el Reino Unido demostró que se puede salir de la UE «de forma soberana y democrática», aunque fuera «pegándose un tiro en el pie». A Francia le quedan cuatro meses para decidir si quiere ser el motor de Europa o su freno.</p>
+<p class="sources"><a href="https://x.com/i/status/2132135315087224961">POLITICO Europe</a> · <a href="https://x.com/i/status/2132161207964418424">Clash Report (Le Pen)</a> · <a href="https://x.com/i/status/2132144800514400708">Euronews</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-13/france-s-lisnard-could-beat-le-pen-in-second-round-poll-shows">Bloomberg</a> · <a href="https://x.com/i/status/2132135028280721448">Clash Report (Sikorski)</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

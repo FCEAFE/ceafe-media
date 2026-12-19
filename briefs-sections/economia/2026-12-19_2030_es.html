@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — sábado, 19 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">sábado, 19 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Washington y Ottawa se acercan a una escalada en enero ante la amenaza de Trump de imponer un 50 % a los vehículos canadienses mientras Carney declara acabado el viejo orden</h2>
+<p>Estados Unidos y Canadá se encaminan hacia una escalada arancelaria en enero ante el silencio de la Casa Blanca sobre si ejecutará la amenaza de Donald Trump de duplicar hasta el 50 % los aranceles sobre los coches y camiones ensamblados en Canadá —una medida a la que el embajador estadounidense en Ottawa, Pete Hoekstra, atribuyó una «alta probabilidad» desde principios de enero—, lo que llevó al primer ministro canadiense, Mark Carney, a declarar este sábado que «el viejo orden no va a volver» y que Ottawa busca construir «algo más grande, mejor, más fuerte y más justo». Si Washington está dispuesto a duplicar los aranceles automovilísticos contra su socio más cercano del T-MEC —golpeando plantas de Ontario como Toyota, Honda (401.000 vehículos en 2025), GM y Ford, que ya soportan un 25 % bajo la Proclamación 10908—, ¿qué credibilidad puede dar Europa a cualquier tregua comercial transatlántica cuando la Casa Blanca utiliza la coacción arancelaria como instrumento habitual contra sus aliados? Ante cualquier pulso similar sobre Bruselas, las cifras oficiales desmienten el relato estadounidense del gran desequilibrio: en 2025 la Unión Europea registró un superávit de 199.600 millones de euros en bienes (Eurostat), compensado por un déficit estimado de 183.000 millones en servicios (Eurostat, 18 de diciembre de 2026), lo que arroja un superávit global de apenas unos 20.000 millones —en torno al 1 % del comercio bilateral total según el Consejo de la UE—, sin recoger además parte de las compras europeas de armamento estadounidense. Tanto el secretario de Estado Marco Rubio como Carney descartaron un acuerdo interino inmediato, mientras en Asia el presidente surcoreano, Lee Jae-myung, recordaba tras su cita con Trump que China sigue siendo el mayor socio comercial de Seúl y prometía diversificar sus suministros energéticos. Sin embargo, Hoekstra dejó entreabierta una salida si Ottawa muestra «avances reales» y hasta el momento no se ha publicado ninguna orden ejecutiva que aclare si el 50 % gravaría el vehículo completo o solo sus componentes importados. Incluso sin decreto firmado, la incertidumbre de enero frena ya la inversión automovilística norteamericana y advierte a Europa de que solo una política comercial unida y recíproca disuadirá la próxima ofensiva arancelaria de Washington.</p>
+<p class="sources"><a href="https://x.com/i/status/2134336736155091421">Bloomberg</a> · <a href="https://x.com/i/status/2134325658629415299">Mark Carney</a> · <a href="https://theautowire.com/2026/12/12/canadian-car-tariff-50-percent-hoekstra-high-probability-january/">The Auto Wire</a> · <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260226-1">Eurostat (bienes 2025)</a> · <a href="https://www.consilium.europa.eu/en/infographics/eu-us-trade/">Consejo de la UE</a></p>
+<p>Documento: Trade in goods with the United States in 2025 News articles — <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260226-1">Trade in goods with the United States in 2025 News articles</a></p>
+<p>Documento: Consejo de la UE — <a href="https://www.consilium.europa.eu/en/infographics/eu-us-trade/">Consejo de la UE</a></p>
+<h2 id="s2">El regulador ambiental chileno paraliza diez días la mina de cobre Los Bronces de Anglo American tras un nuevo vertido ácido</h2>
+<p>La Superintendencia del Medio Ambiente (SMA) de Chile ordenó este sábado la paralización durante diez días corridos de todas las actividades de extracción y procesos metalúrgicos de cobre en la mina Los Bronces, propiedad de Anglo American, mediante la Resolución Exenta n.º 3473 firmada por el superintendente Emanuel Ibarra tras un nuevo vertido de efluentes ácidos con metales y arsénico hacia el estero San Francisco y la cuenca del río Mapocho. Detener la producción en una de las mayores explotaciones cupríferas de Chile expone hasta qué punto la electrificación europea, la expansión de redes eléctricas y el rearme industrial dependen de un puñado de yacimientos sudamericanos: ¿podrá la Unión Europea cumplir los objetivos de su Ley de Materias Primas Críticas si no desarrolla una capacidad propia mucho mayor de refino, almacenamiento estratégico y reciclaje? La SMA había solicitado inicialmente una suspensión de 30 días —dos días después de formular tres cargos por descargas al cauce— al constatar que los vertimientos persistían pese a las medidas adoptadas desde noviembre, aunque el Segundo Tribunal Ambiental redujo el parón a diez días. Sin embargo, la resolución judicial permite mantener las labores de contención ambiental y deja abierta una reanudación rápida si Anglo American acredita «nula descarga a cursos de agua». Incluso una parada breve en una mina de cobre de primer nivel recuerda la fragilidad de las cadenas minerales sobre las que descansa la transición industrial europea.</p>
+<p class="sources"><a href="https://x.com/i/status/2134295957927772535">Bloomberg</a> · <a href="https://www.adnradio.cl/2026/12/19/sma-ordena-paralizar-los-bronces-por-10-dias-y-exige-a-anglo-american-garantizar-la-nula-descarga-a-cursos-de-agua/">ADN Radio</a> · <a href="https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/paralizan-faena-de-anglo-american-por-10-dias-tras-derrames-de-material-peligroso-al-mapocho.shtml">BioBioChile</a></p>
+<h2 id="s3">Crecen las pruebas de que la IA recorta el empleo júnior de oficina mientras Wall Street revisa su apuesta tecnológica de 2026</h2>
+<p>Una investigación de Reuters en seis universidades de la India documentó caídas de entre el 10 % y el 20 % en la contratación universitaria de perfiles tecnológicos en Chennai, Pune y Jaipur —y de hasta el 50 % en Bhopal— a medida que la inteligencia artificial absorbe tareas administrativas y de programación iniciales, al tiempo que Bloomberg señaló que Wall Street recordará 2026 como el año en que se agrietó la euforia bursátil en torno a la IA. La combinación de un recorte en el primer empleo cualificado y una corrección de valoraciones tecnológicas plantea un dilema directo a Europa: si las plataformas de IA desarrolladas en Estados Unidos vacían el primer peldaño profesional de las economías europeas de servicios mientras los inversores dudan del retorno de las megainversiones en centros de datos, ¿no corre el continente el riesgo de pagar el coste social del ajuste laboral sin capturar el valor financiero ni tecnológico? Durante tres décadas, los puestos de entrada en informática y servicios ofrecieron una vía estable de ascenso profesional, pero los responsables universitarios describen ahora selecciones más restrictivas, salarios iniciales más bajos y contratos más rígidos, mientras los parqués afrontan 2027 divididos entre quienes ven una pausa saludable y quienes temen un pinchazo mayor. Sin embargo, la demanda de ingenieros experimentados capaces de auditar y desplegar sistemas de IA resiste con fuerza, y empresas como Cohere siguen ampliando herramientas internas de programación asistida para elevar la productividad. Europa no puede limitarse a consumir modelos extranjeros que comprimen el empleo juvenil sin construir cómputo soberano, modelos propios y planes masivos de recualificación.</p>
+<p class="sources"><a href="https://finance.yahoo.com/technology/ai/articles/young-people-fear-ai-taking-070500992.html">Yahoo Finance / Reuters</a> · <a href="https://x.com/i/status/2134292669702770849">Reuters (X)</a> · <a href="https://x.com/i/status/2134295186851430438">Bloomberg</a> · <a href="https://x.com/i/status/2134291425357406660">Cohere / Bloomberg</a></p>
+<h2 id="s4">La cúpula de la FAA impulsa en privado el uso de IA para controlar vuelos a gran altitud pese al rechazo interno</h2>
+<p>La dirección de la Administración Federal de Aviación estadounidense (FAA), encabezada por Bryan Bedford, impulsa en privado una mayor implantación de la inteligencia artificial en el control del tráfico aéreo, después de que el subdirector de tráfico aéreo, Chris Wilbanks, trasladara al personal el mes pasado el objetivo de superar la fase experimental y permitir que la IA dirija vuelos a gran altitud bajo supervisión humana «por excepción», según reveló The New York Times y recogieron The Hill y Anadolu. Pasar de herramientas de apoyo a la dirección activa del tráfico aéreo en el mayor mercado aeronáutico del mundo suscita dudas inmediatas de seguridad y gobernanza para los reguladores europeos —Eurocontrol y la EASA—: ¿se verá Europa presionada a certificar o interoperar con arquitecturas automatizadas diseñadas en Estados Unidos sin haber definido antes sus propios estándares? La iniciativa responde a la escasez crónica de controladores y habría provocado resistencias internas saldadas con el relevo de dos altos cargos, en paralelo a una propuesta legislativa de 12.500 millones de dólares en el Congreso estadounidense para modernizar el control aéreo (incluidos 8.000 millones para unificar el control en ruta y terminal). Sin embargo, la FAA negó categóricamente que pretenda sustituir controladores humanos por «superinteligencia», destacó la contratación récord de 2.235 aprendices en el ejercicio fiscal 2026 y afirmó que cualquier uso de IA sigue en fase embrionaria y sin calendario. Prospere o se frene el plan estadounidense, la aviación civil se suma ya a las infraestructuras críticas donde quien fija los estándares operativos de IA acaba dictando las reglas globales.</p>
+<p class="sources"><a href="https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/">The Hill</a> · <a href="https://x.com/i/status/2134288444582957135">Anadolu Agency</a></p>
+<h2 id="s5">El Puerto de Libre Comercio de Hainan cumple su primer año de aduana insular mientras las marcas chinas ganan terreno a las occidentales</h2>
+<p>Un año después de inaugurar sus operaciones aduaneras especiales en toda la isla el 18 de diciembre de 2025, el Puerto de Libre Comercio de Hainan acumuló 3,16 millones de desplazamientos transfronterizos —un 18,3 % más— y 790.000 entradas extranjeras sin visado, un repunte del 32,6 % que supone el 93,9 % de las llegadas foráneas bajo un régimen de exención de 30 días extendido a 81 países, según la agencia estatal china Xinhua. Sumado a informaciones del Wall Street Journal sobre el avance de firmas chinas de moda, calzado y perfumería entre consumidores locales y turistas extranjeros en Shanghái, el balance apunta a un cambio estructural que presiona a los grupos europeos de lujo y consumo: ¿podrán las marcas europeas seguir confiando en la demanda china para compensar la atonía doméstica cuando Pekín repatría el gasto libre de impuestos y los rivales chinos compiten de tú a tú en diseño y precio? Pekín utiliza Hainan como escaparate de apertura aduanera para retener en territorio nacional el consumo de gama alta que antes se desplazaba a Europa o Hong Kong. Sin embargo, el enclave sigue bajo estricto control político de Pekín, queda aún muy lejos de Hong Kong o Singapur como plaza financiera y logística internacional y las estadísticas oficiales no separan el impulso turístico inicial de una expansión comercial duradera. Para la industria europea del consumo y el lujo, el mercado chino ha dejado de ser un refugio automático basado en la inercia de marca.</p>
+<p class="sources"><a href="https://x.com/i/status/2134310427094036583">Xinhua (Hainan)</a> · <a href="https://x.com/i/status/2134291491040485819">Xinhua / WSJ (marcas chinas)</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

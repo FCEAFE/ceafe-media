@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — domingo, 13 de diciembre de 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">domingo, 13 de diciembre de 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Actualización: Putin intervendrá por vídeo en el G20 de Trump mientras Zelenski queda fuera y Merz pide a Europa en la mesa</h2>
+<p>El Kremlin confirmó el domingo que Vladímir Putin intervendrá por vídeo en la cumbre del G20 que se celebra en el complejo de Donald Trump en Doral, Miami, los días 14 y 15 de diciembre, un formato que, según Dmitri Peskov, propuso el propio Trump en su llamada del viernes, mientras el ministro de Exteriores, Serguéi Lavrov, encabezará en persona la delegación rusa junto al enviado Kiril Dmítriev. Trump justifica la asimetría con una frase, «Rusia es miembro del G20. Zelenski no», aunque la cumbre acogerá a líderes de al menos 14 países que no son miembros. ¿Puede fraguarse una paz en una mesa en la que el agresor habla por pantalla y el agredido no habla en absoluto? Volodímir Zelenski respondió que los socios «acogen de verdad a Rusia en la escena internacional mientras intenta provocar un apagón en Ucrania», tras una semana en la que, según sus cifras, Rusia lanzó unos 1.740 drones de ataque, casi 1.500 bombas planeadoras y más de 80 misiles. Trump repitió que le dijo a Zelenski «tienes que hacer un acuerdo… estás perdiendo tu país», que «Putin quiere un acuerdo más» y que «entre Rusia y Ucrania están perdiendo 25.000 personas al mes», mientras Bloomberg, citado por TASS, informó de que los responsables europeos intentaron sin éxito que Zelenski fuera invitado. Friedrich Merz partió hacia Miami afirmando que «la paz necesita a Ucrania y a Europa en la mesa», y también viajaban Xi Jinping, con Wang Yi y He Lifeng, Recep Tayyip Erdoğan y Sanae Takaichi. Sin embargo, la presencia europea en Miami es una suma de líderes nacionales e invitados de la UE, no una sola voz capaz de negociar con Moscú y Kiev con el palo y la zanahoria. El plano de asientos de Doral quizá diga más del peso de Europa que cualquier comunicado.</p>
+<p class="sources"><a href="https://x.com/anadoluagency/status/2132065456076853282">Anadolu (agencia estatal turca)</a> · <a href="https://t.me/tassagency_en/101326">TASS (medio estatal ruso)</a> · <a href="https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/">Kyiv Independent</a> · <a href="https://x.com/i/status/2132047004494643363">Zelenski</a> · <a href="https://x.com/i/status/2131940429222248895">Rapid Response 47 (Casa Blanca)</a> · <a href="https://x.com/atrupar/status/2131932812357906774">Aaron Rupar</a> · <a href="https://x.com/clashreport/status/2131997518250848426">Clash Report (Trump)</a> · <a href="https://t.me/tassagency_en/101328">TASS/Bloomberg</a> · <a href="https://x.com/i/status/2132055591006896607">Canciller Merz</a> · <a href="https://x.com/i/status/2132065651544170725">Xinhua (medio estatal chino)</a> · <a href="https://x.com/i/status/2132067066752676128">Kyodo</a></p>
+<h2 id="s2">Bruselas registra el mayor avance de Ucrania hacia la adhesión, pero las leyes anticorrupción se retrasan</h2>
+<p>El informe de progreso 2026 de la Comisión Europea sobre Ucrania registró «el mayor aumento de la historia en la preparación de Ucrania para la adhesión a la UE, incluido el clúster clave de Fundamentos», escribió en el Kyiv Independent Andrii Borovyk, director ejecutivo de Transparency International Ucrania, que añade que el informe «también revela una brecha»: las instituciones anticorrupción dan resultados, pero las leyes que deberían protegerlas no se han aprobado. ¿Es ya la adhesión una cuestión técnica o sigue siendo una cuestión política que una sola capital puede bloquear? El informe llega antes de que los ministros de Exteriores de la UE se reúnan en Bruselas el lunes 14 de diciembre, y después de que António Costa invitara a Zelenski a Bruselas el jueves, con Kiev pidiendo abrir en 2027 los seis clústeres de negociación; el Parlamento Europeo recuerda que el 71 % de los ciudadanos de la UE quiere que la Unión tenga más medios ante los desafíos globales. Sin embargo, la ampliación sigue exigiendo unanimidad, la misma regla que ha permitido a un solo gobierno frenar cada paso hasta ahora. Bruselas corrige los deberes de Ucrania; el examen lo ponen los Estados miembros.</p>
+<p class="sources"><a href="https://kyivindependent.com/ukraine-makes-record-eu-progress-but-anti-corruption-reforms-still-lag/">Kyiv Independent</a> · <a href="https://x.com/F_CEAFE/status/2132043154316554524">@F_CEAFE</a> · <a href="https://x.com/i/status/2132069488866566632">MAE de Grecia</a> · <a href="https://x.com/i/status/2132052914734600549">Parlamento Europeo</a></p>
+<h2 id="s3">Actualización: el Gobierno de Eisenkot devolverá su embajador a España mientras Netanyahu promete derribarlo</h2>
+<p>El nuevo ministro de Exteriores israelí, Yair Lapid, anunció planes para devolver el embajador a España, reabrir la embajada en Irlanda y reactivar el Foro del Néguev con socios árabes, mientras Benjamín Netanyahu, ahora jefe de la oposición, escribió el domingo que «hay que derribar este gobierno peligroso, y rápido», en un ataque al apoyo de partidos árabes al primer ministro, Gadi Eisenkot. ¿Reduce un Gobierno que recompone relaciones con Madrid y Dublín el riesgo de un nuevo ataque israelí que reabriría la guerra del Golfo que Europa ya está pagando? El Canal 14 informó de que Eisenkot se negó a autorizar grandes operaciones de combate contra Irán presentadas por las Fuerzas de Defensa de Israel, y el exministro de Defensa Israel Katz dijo que Eisenkot ya había impedido antes un ataque contra Irán; según Haaretz, Lapid conservará su puesto en el gabinete renunciando a su escaño en la Knéset. El presidente Isaac Herzog afirmó en una entrevista británica que «si algo le hubiera ocurrido a Gran Bretaña, su ejército habría actuado igual», y el embajador de EE. UU., Mike Huckabee, insistió en que «el progreso empieza con el desarme de Hamás» y calificó de «ridícula» la idea de que Israel arrastrara a Trump a la guerra con Irán. Sin embargo, la oficina del primer ministro no ha confirmado la información del Canal 14, y el plan para Gaza que Egipto pide a Israel aplicar se negoció en Washington, con los europeos como donantes y no como firmantes. Para España, la vuelta de un embajador es la primera señal de que la congelación diplomática puede empezar a deshacerse.</p>
+<p class="sources"><a href="https://x.com/FaytuksNetwork/status/2132072235976241347">Faytuks Network</a> · <a href="https://x.com/IranObserver0/status/2132053692845031489">Canal 14 vía @IranObserver0</a> · <a href="https://x.com/i/status/2132043156749259021">Netanyahu</a> · <a href="https://x.com/i/status/2132079355253686546">Haaretz</a> · <a href="https://x.com/clashreport/status/2131860049916313713">Clash Report (Katz)</a> · <a href="https://x.com/i/status/2132073648487838180">Clash Report (Herzog)</a> · <a href="https://x.com/i/status/2132029284738871459">Clash Report (Huckabee)</a> · <a href="https://x.com/clashreport/status/2132028924519481568">Clash Report (Huckabee, Irán)</a> · <a href="https://x.com/i/status/2132054252105187569">Oficina del primer ministro de Israel</a></p>
+<h2 id="s4">Pekín promete no permitir el resurgir del militarismo japonés en el aniversario de Nankín mientras Taiwán estrecha lazos con EE. UU.</h2>
+<p>El vice primer ministro chino Liu Guozhong afirmó en el acto del 89.º aniversario de la masacre de Nankín que China «nunca permitirá el resurgimiento del militarismo japonés», mientras la primera ministra Sanae Takaichi partía hacia el G20 y Corea del Norte advertía de que los despliegues de misiles de Japón se convertirán en objetivos de sus armas estratégicas. ¿Se desliza el noreste de Asia hacia la misma carrera armamentística en la que Europa ya ha entrado? Taiwán ha cuadruplicado su presupuesto para asesores estadounidenses con el fin de mantener integrada todo el año la experiencia del Pentágono, informó el South China Morning Post, diario de Hong Kong propiedad de Alibaba. Trump, por su parte, agradeció al «presidente Xi, el presidente de China», que permitiera viajar a EE. UU. a la familia del cocinero asesinado Jacky Liang, dos días antes de su cena en Miami. Sin embargo, Japón, que no tiene un vecino como la UE con quien compartir defensa, rearma por su cuenta y cada misil que despliega pasa a ser, según Pionyang, un blanco. En Asia, cada país se rearma solo; Europa todavía puede elegir hacerlo junta.</p>
+<p class="sources"><a href="https://x.com/i/status/2132075017617719321">The Japan Times</a> · <a href="https://x.com/i/status/2132075636693045468">SCMP</a> · <a href="https://x.com/Reuters/status/2131898170783219976">Reuters</a> · <a href="https://x.com/i/status/2132068398708424777">SCMP (Taiwán)</a> · <a href="https://truthsocial.com/@realDonaldTrump/117774762274554751">Truth Social</a></p>
+<h2 id="s5">El aspirante presidencial francés Lisnard afirma que la Comisión «se ha convertido en un obstáculo»</h2>
+<p>David Lisnard, el candidato liberal-conservador que sube en las encuestas para la presidencia francesa, afirmó que la Comisión Europea «se ha convertido en un obstáculo» y debe volver a ponerse al servicio de los Estados miembros, según POLITICO Europe, mientras se esperaban más de 12.000 personas en su mitin de Lyon el domingo. ¿Haría más fuerte a Francia frente a Washington y Pekín debilitar la única institución que negocia el comercio en nombre de los 27? Lisnard se inspira en Javier Milei, según Euronews, y su ascenso coincide con los últimos meses de Emmanuel Macron en el Elíseo. Sin embargo, Francia sola pesa en torno a una sexta parte de la economía de la UE, suficiente para hacerse oír en Bruselas pero no para imponer condiciones por sí misma a Estados Unidos o China. La soberanía reivindicada contra Bruselas suele acabar negociada, país por país, con alguien más grande.</p>
+<p class="sources"><a href="https://x.com/i/status/2132064271869641005">POLITICO Europe</a> · <a href="https://x.com/i/status/2132078646168858804">Euronews</a> · <a href="https://x.com/i/status/2132035147641843972">Euronews (perfil)</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Monday, 14 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Monday, 14 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">EU ministers endorse the 22nd package against Moscow and stretch sanctions renewals from six months to three years</h2>
+<p>EU foreign ministers meeting in Brussels on Monday gave their political endorsement to the 22nd sanctions package against Russia, which targets crypto-assets, energy and banks and brings visa bans for Russian athletes and former combatants, and, in High Representative Kaja Kallas&rsquo;s words, &ldquo;most importantly&rdquo; extends the sanctions period &ldquo;from six months to three years&rdquo;. Does a three-year horizon strengthen Europe&rsquo;s hand, or does it bind the Union to a policy that will be harder to adapt if talks open? The change removes the six-monthly renewal vote in which any single capital could threaten a veto, although the text will not be formally adopted at the meeting: it goes to a written procedure with a 17 December deadline, the day of the leaders&rsquo; summit with Volodymyr Zelensky, and Poland&rsquo;s deputy foreign minister Marcin Bosacki has already announced a 23rd package &ldquo;early next year&rdquo;. The Council also listed 8 individuals and 3 entities for information manipulation, set up a new sanctions regime against organised crime from outside the Union, and the 27 condemned Russia&rsquo;s &ldquo;intensified hybrid activity&rdquo;, from the attempted drone attack at Leipzig airport to sabotage against defence firms in Estonia and an industrial site in Romania. However, Danish foreign minister Lars Løkke Rasmussen said he was &ldquo;a bit disappointed&rdquo; that the curbs on Russian tourist visas were watered down after France, Italy and Spain resisted a full ban, a reminder that the Twenty-Seven still disagree on how far the pressure should go. German foreign minister Johann Wadephul said that &ldquo;appeasement of an aggressor has never paid off&rdquo;; CEAFE notes that a negotiation also needs the carrot, not only the stick. The package raises the bar; what Europe will offer to end the war is still unwritten.</p>
+<p class="sources"><a href="https://x.com/kajakallas/status/2132389319088198031">Kaja Kallas</a> · <a href="https://x.com/EUCouncilPress/status/2132432356271128729">EU Council</a> · <a href="https://x.com/EUCouncil/status/2132437951908807016">EU Council (FIMI)</a> · <a href="https://x.com/EUCouncilPress/status/2132422217325531488">EU Council (new regime)</a> · <a href="https://x.com/PolandMFA/status/2132445191906668851">Poland MFA</a> · <a href="https://x.com/ExtSpoxEU/status/2132434118319177765">EU Spokesperson</a> · <a href="https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/">Kyiv Independent</a> · <a href="https://x.com/euronews/status/2132423775807537477">Euronews</a> · <a href="https://x.com/clashreport/status/2132437415746830438">Clash Report (Wadephul)</a> · <a href="https://x.com/F_CEAFE/status/2132412163247460370">@F_CEAFE</a></p>
+<h2 id="s2">Rubio tells Brussels the Ukraine war will end at the negotiating table as the Kremlin prepares a statement on a Christmas truce</h2>
+<p>US Secretary of State Marco Rubio said in Brussels that President Trump &ldquo;is serious about doing whatever we can to end the war in Ukraine&rdquo; and that the war &ldquo;is going to end through a negotiated settlement&rdquo;, with &ldquo;acceptable terms to both sides&rdquo; and &ldquo;security guarantees to ensure that there&rsquo;s never going to be a war again&rdquo;, according to the US Mission to NATO. Hours earlier, Kremlin spokesman Dmitry Peskov said Moscow is preparing a statement on a possible ceasefire for Catholic Christmas, 25 December, and that Vladimir Putin will address the G20 in Miami by video from his Valdai residence without taking part in the debates, TASS (Russian state media) reported. Who sits at the table when those guarantees are drafted, if Putin speaks to the G20 and Ukraine has not been invited? Kirill Dmitriev, head of the sanctioned Russian Direct Investment Fund, told investors in Miami that after the conflict his fund, &ldquo;jointly with some American funds&rdquo;, would set up a reconstruction fund for the affected regions, Politico reported via the Kyiv Independent, which recalls that the World Bank, the EU, the UN and Kyiv put direct damage at more than $195 billion and needs at nearly $588 billion over ten years. Wadephul, for his part, urged Europeans to &ldquo;collectively appeal to China&rdquo; to use its influence over Moscow. However, the reconstruction business is being sketched between Moscow and American funds while the Union, which holds about €260 billion in frozen Russian central bank assets, debates sanctions; CEAFE advocates a pan-European negotiation between Russia, the EU and Ukraine that addresses security for both sides, with a militarily neutral Ukraine and trade as the incentive for a lasting peace. Whoever pays for the rebuilding will want a say in the peace.</p>
+<p class="sources"><a href="https://x.com/USNATO/status/2132436699355521476">US Mission to NATO</a> · <a href="https://tass.com/politics/2234535">TASS (Russian state media)</a> · <a href="https://t.me/tassagency_en/101397">TASS (Putin at the G20)</a> · <a href="https://kyivindependent.com/putin-envoy-proposes-fund-to-profit-from-rebuilding-ukraine-after-years-of-destroying-it/">Kyiv Independent</a> · <a href="https://x.com/clashreport/status/2132441562433155168">Clash Report (Wadephul)</a></p>
+<h2 id="s3">Update: Eisenkot&rsquo;s government approves the 7 October state inquiry and Europe offers &ldquo;a new chance&rdquo;</h2>
+<p>Israel&rsquo;s government unanimously approved Prime Minister Gadi Eisenkot&rsquo;s proposal for an independent state commission of inquiry into the failures of 7 October 2023, which will examine the period 2014–2026, including decisions on hostage deals, and publish interim findings within a year, the Times of Israel reports; President Isaac Herzog welcomed it and will consult the president of the Supreme Court. Netanyahu had long resisted such a commission. Will an inquiry into Israel&rsquo;s own failures change the policy in Gaza and the West Bank that Europeans are asking about? Germany&rsquo;s Wadephul said &ldquo;let&rsquo;s give the new government in Israel a new chance&rdquo;, France&rsquo;s Jean-Noël Barrot hoped it would &ldquo;mark a turning point&rdquo;, and Germany&rsquo;s representation to the EU welcomed Kallas&rsquo;s upcoming visit, noting that Israel has announced it will implement the 20-point plan for Gaza and that humanitarian access is &ldquo;now crucial&rdquo;. New foreign minister Yair Lapid also reaffirmed support for Ukraine&rsquo;s sovereignty and territorial integrity in a call with Andrii Sybiha. However, Israeli forces detained more than 75 Palestinians across the West Bank on Monday, including senior Hamas figure Hassan Yousef, Anadolu (Turkish state agency) reports. A reset is judged on the ground, not by the tone of the phone calls.</p>
+<p class="sources"><a href="https://x.com/IsraeliPM/status/2132410129983160584">Prime Minister of Israel</a> · <a href="https://x.com/TimesofIsrael/status/2132445680782250152">The Times of Israel</a> · <a href="https://x.com/TimesofIsrael/status/2132429087784538442">The Times of Israel (Herzog)</a> · <a href="https://x.com/clashreport/status/2132437776628916419">Clash Report (Wadephul)</a> · <a href="https://x.com/clashreport/status/2132431243186778367">Clash Report (Barrot)</a> · <a href="https://x.com/germanyintheeu/status/2132432839568199721">Germany in the EU</a> · <a href="https://x.com/clashreport/status/2132420423019098327">Clash Report (Lapid)</a> · <a href="https://x.com/anadoluagency/status/2132427898380255697">Anadolu (Turkish state agency)</a></p>
+<h2 id="s4">Spain asks Brussels to postpone lifting sanctions on Delcy Rodríguez, and Kallas agrees to wait</h2>
+<p>Kaja Kallas said the EU sanctions on Venezuela&rsquo;s acting president, Delcy Rodríguez, &ldquo;should be lifted because we don&rsquo;t usually sanction the head of state&rdquo;, but that &ldquo;the Spanish government has asked to postpone this decision&rdquo; and &ldquo;we will honor their decision, as we need everybody on board&rdquo;. Madrid had led the push for relief, but the People&rsquo;s Party of incoming Prime Minister Alberto Núñez Feijóo urged the caretaker Sánchez government to oppose it, and the outgoing cabinet argued that Spanish law prevents an acting executive from taking decisions of such significance, Euronews reports, on the day Pedro Sánchez meets Feijóo. Does a government in transition set the EU&rsquo;s policy towards Caracas, or does it simply avoid tying its successor&rsquo;s hands? Washington lifted its own sanctions on Rodríguez in April, so the Union now trails the US on a country whose oil has reopened mainly to American companies; asked why the US needs Venezuelan oil, Marco Rubio replied that &ldquo;this is the West, this is where we live&rdquo;. The PP wants all political prisoners freed first, and Feijóo only aims to form a government by mid-January. However, lifting the sanctions requires unanimity, so any capital could have stopped it; this time the brake came from the country that had proposed it. For a few weeks, Madrid&rsquo;s political calendar is Brussels&rsquo; Venezuela policy.</p>
+<p class="sources"><a href="https://x.com/clashreport/status/2132416491043672126">Clash Report (Kallas)</a> · <a href="https://x.com/euronews/status/2132429627591413922">Euronews</a> · <a href="https://x.com/elmercurioAON/status/2132249986628739434">El Mercurio AON (Rubio)</a> · <a href="https://x.com/F_CEAFE/status/2132413663080517859">@F_CEAFE</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

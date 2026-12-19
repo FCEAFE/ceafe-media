@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — sábado, 19 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">sábado, 19 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Actualización: F-16 rumanos derriban un dron sobre el mar Negro y la UE activa un Protocolo de Emergencia y 70 millones de euros tras los ataques atribuidos a Rusia</h2>
+<p>Pilotos de la Fuerza Aérea rumana a bordo de cazas F-16 derribaron un dron que violó el espacio aéreo nacional sobre el mar Negro alrededor de las 16:00 hora local del sábado —el sexto derribo y la 58.ª violación aérea registrada desde febrero de 2022—, anunció el Ministerio de Defensa de Rumanía, horas después de que el presidente Nicușor Dan culpara formalmente a Rusia de los ataques en tres oleadas del viernes contra tres cargueros frente a la costa rumana y la Unión Europea anunciara un paquete urgente de respuesta. Dan declaró que Bucarest dispone de «pruebas científicas del examen de los restos de los drones» y trayectorias que no dejan «ninguna duda» de que despegaron desde la Crimea ocupada por Rusia, mientras el capitán turco del petrolero Oris Sofi sigue desaparecido en el mar tras saltar por la borda para escapar del incendio. Con 18 buques comerciales alcanzados recientemente en el mar Negro occidental y decenas de marinos muertos este año —más que las 24 víctimas mortales registradas por la Organización Marítima Internacional en el estrecho de Ormuz—, ¿puede Europa seguir tratando la disuasión marítima en su flanco oriental como una carga nacional improvisada? La alta representante Kaja Kallas anunció la elaboración de un Protocolo de Emergencia de la UE para coordinar apoyos rápidos ante actos hostiles por debajo del umbral de ataque armado y prometió acelerar el Centro de Seguridad Marítima del Mar Negro, mientras la presidenta de la Comisión Europea, Ursula von der Leyen, comprometió 70 millones de euros adicionales para reforzar la búsqueda y salvamento frente a Rumanía y Bulgaria; António Costa, Emmanuel Macron, Jean-Noël Barrot, Antonio Tajani y los ministerios de Exteriores de Grecia y Suecia condenaron unos ataques a los que se sumó el impacto nocturno de un globo de contrabando procedente de Bielorrusia contra un avión de Ryanair estacionado en Kaunas, Lituania. Sin embargo, anunciar protocolos y movilizar 70 millones de euros en salvamento no despliega todavía un escudo naval y antidrón europeo permanente en el mar Negro, donde Bucarest volvió a despegar cazas F-16 de fabricación estadounidense mientras el Ministerio de Defensa ruso reivindicaba ataques contra infraestructuras portuarias y buques de apoyo ucranianos. Convertir la solidaridad de Bruselas en disuasión marítima creíble exigirá pasar con rapidez de los comunicados a buques, sensores e interceptores operativos bajo mando europeo.</p>
+<p class="sources"><a href="https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/">Ministerio de Defensa de Rumanía / Kyiv Independent</a> · <a href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo">BBC</a> · <a href="https://x.com/i/status/2134301488251867180">Kaja Kallas</a> · <a href="https://x.com/i/status/2134297658470666475">Ursula von der Leyen</a> · <a href="https://x.com/i/status/2134270542966374455">António Costa</a> · <a href="https://x.com/i/status/2134287705496330671">Emmanuel Macron</a> · <a href="https://x.com/i/status/2134302862159015955">Comisión Europea</a> · <a href="https://x.com/i/status/2134327582417940752">Kyiv Independent (Kaunas)</a></p>
+<h2 id="s2">El próximo presidente de Exteriores del Senado de EE. UU. prepara una investigación sobre la guerra con Irán antes de la cita Trump–Eisenkot mientras ministros europeos y árabes se reúnen en Berlín</h2>
+<p>El senador demócrata Chris Coons, que presidirá el Comité de Relaciones Exteriores del Senado estadounidense a partir del 3 de enero de 2027 tras las mayorías logradas por los demócratas en las legislativas de noviembre, declaró a Reuters que planea abrir una investigación temprana sobre cómo el presidente Donald Trump llevó al país a la guerra con Irán, preguntándose «cómo cometió un error tan grande», quién lo asesoró y cómo puede Washington salir del conflicto. El anuncio llega a tres días de que Trump reciba el martes en Mar-a-Lago al primer ministro israelí, Gadi Eisenkot, para redefinir la política sobre Irán, Gaza, Líbano y Siria —incluida la posibilidad de nuevos ataques estadounidenses contra Irán—, y coincide con la reunión celebrada el sábado en Berlín entre ministros de Exteriores de Europa y Oriente Próximo en formato E4–R4 (con presencia de Turquía, Egipto y Arabia Saudí) para abordar la protección de la navegación comercial en el mar Negro, Ormuz y el mar Rojo. Con los votantes estadounidenses castigando ya la inflación energética derivada del conflicto y las rutas comerciales europeas expuestas a la vez en tres estrechos estratégicos, ¿cuánto tiempo pueden permitirse las capitales europeas quedar relegadas al papel de espectadoras en una guerra cuyas facturas energéticas y marítimas pagan de inmediato? En paralelo, el jefe del Estado Mayor de las Fuerzas Armadas iraníes dirigió una carta a la opinión pública estadounidense advirtiendo del coste humano de una nueva confrontación, el titular iraní de Exteriores, Abbas Araghchi, conversó por teléfono con su homólogo paquistaní, Ishaq Dar, y en el flanco oriental el presidente polaco, Karol Nawrocki, calificó el último discurso en vídeo de Vladímir Putin de «vulgar propaganda rusa» tras las acusaciones del viceministro ruso Mijaíl Galuzin contra la UE. Sin embargo, aunque un Senado demócrata abra audiencias en enero y el encuentro de Berlín demuestre que las capitales europeas conservan margen diplomático propio con Turquía, Egipto y Arabia Saudí, ninguna de las dos iniciativas sustituye una capacidad naval europea autónoma ni impide que las decisiones militares de Mar-a-Lago marquen el ritmo de la crisis. Mientras Europa no traduzca su diplomacia regional en medios propios de escolta y seguridad marítima, el precio de su energía y de sus seguros navieros seguirá decidiéndose fuera del continente.</p>
+<p class="sources"><a href="https://www.huffpost.com/entry/senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-reuters_n_6b26844ee4b01f37956b613d">Reuters / HuffPost</a> · <a href="https://x.com/i/status/2134285157678870946">Reuters</a> · <a href="https://x.com/i/status/2134317838827667777">Anadolu Agency</a> · <a href="https://x.com/i/status/2134289415124267408">CCTV+ (medio estatal chino)</a> · <a href="https://x.com/i/status/2134328024598515939">Ministerio de Exteriores de Pakistán</a> · <a href="https://x.com/i/status/2134334242687484092">Clash Report</a></p>
+<h2 id="s3">El Consejo de Seguridad de la ONU sella el fin permanente de la FINUL en el Líbano mientras Nepal y Siria exigen investigar la muerte de cuatro cascos azules</h2>
+<p>El Consejo de Seguridad de Naciones Unidas aprobó la Resolución 2844 por 13 votos a favor y las abstenciones de China y Rusia, reafirmando que el mandato de la Fuerza Provisional de las Naciones Unidas en el Líbano (FINUL) —desplegada desde 1978 con unos 7.500 efectivos y fuertes contingentes europeos— expirará definitivamente el 31 de diciembre de 2026, mientras la delegación estadounidense precisó que todos los cascos azules habrán abandonado el país antes de finales de 2027. El embajador israelí ante la ONU, Danny Danon, respaldado por el Ministerio de Exteriores de Israel, celebró la votación el mismo día en que un ataque israelí con dron mató a dos personas en un vehículo entre Jarmaq y Aishiyeh, en el sur del Líbano, y el ministro israelí de Exteriores, Yair Lapid, cerró su primera semana en el cargo tras conversar con sus homólogos de Estados Unidos, Alemania, Hungría, Egipto y Emiratos Árabes Unidos. Cuando una misión multilateral de casi cinco décadas sostenida en gran medida por soldados y fondos europeos se desmantela bajo presión estadounidense e israelí mientras Israel mantiene posiciones en el sur libanés, ¿de qué instrumentos dispone Europa para evitar un vacío de seguridad en el Mediterráneo oriental? La Resolución 2844 fija como plazo el 31 de marzo de 2027 para decidir sobre el futuro apoyo internacional al Líbano, manteniendo entretanto tareas de desminado, ingeniería y asistencia contra el contrabando marítimo; en paralelo, Nepal —cuyo ministro de Exteriores, Shisir Khanal, exigió «plena rendición de cuentas»— y Siria reclamaron una investigación independiente de la ONU por el ataque israelí del miércoles en el sur de Siria que mató a cuatro cascos azules nepalíes. Sin embargo, clausurar la FINUL sin un acuerdo político ni unas Fuerzas Armadas libanesas capaces de controlar el sur amenaza con convertir la retirada en un periodo de mayor fricción, como ilustran los ataques letales registrados en Líbano y Siria la misma semana de la votación. Las capitales europeas afrontan el cierre de su histórico despliegue multilateral en el Levante sin haber articulado todavía un relevo de seguridad que defienda sus propios intereses mediterráneos.</p>
+<p class="sources"><a href="https://unifil.unmissions.org/en/press-releases">FINUL / UNIFIL</a> · <a href="https://thedefensepost.com/2026/12/19/un-security-council-sets-terms-for-peacekeepers-withdrawal-from-lebanon/">The Defense Post</a> · <a href="https://x.com/i/status/2134336769990561818">Ministerio de Exteriores de Israel</a> · <a href="https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit">Al Jazeera (Líbano)</a> · <a href="https://x.com/i/status/2134303157878731208">Al Jazeera (Nepal y Siria)</a> · <a href="https://x.com/i/status/2134341226870501865">Yair Lapid</a></p>
+<p>Documento: Press releases and statements — <a href="https://unifil.unmissions.org/en/press-releases">Press releases and statements</a></p>
+<h2 id="s4">Valerii Zaluzhnyi dimite como embajador de Ucrania en el Reino Unido tras encabezar una encuesta como principal rival de Zelenski</h2>
+<p>Valerii Zaluzhnyi, popular ex comandante en jefe de las Fuerzas Armadas de Ucrania, presentó este sábado su dimisión repentina como embajador en el Reino Unido, semanas después de encabezar una encuesta de opinión que lo situaba como el principal rival político potencial del presidente Volodímir Zelenski. Fuentes cercanas a Zaluzhnyi señalaron a Bloomberg que el exgeneral prepara una eventual candidatura presidencial en Ucrania, reabriendo un delicado debate político interno en un país que sigue combatiendo bajo ley marcial una guerra de agresión rusa a gran escala. ¿Refuerza una competencia política abierta entre el jefe del Estado en tiempos de guerra y su antiguo mando militar la resiliencia democrática de Kiev, o brinda a Moscú y a sectores escépticos en Washington un nuevo flanco para explotar divisiones ucranianas en un momento decisivo para la seguridad europea? Destituido de la jefatura militar antes de asumir la embajada en Londres, Zaluzhnyi conserva un amplio prestigio entre la tropa y la sociedad civil, justo cuando Ucrania soporta bombardeos rusos crecientes contra su red eléctrica —donde las compañías energéticas advierten de que las reparaciones rápidas ya no bastan frente a la escala de los daños— y avanza hacia la Unión Europea tras la apertura por el Consejo, el 18 de diciembre, de los dos últimos bloques negociadores de adhesión. Sin embargo, el respaldo militar, financiero e industrial de Europa a Kiev no puede depender de nombres propios en la política interna ucraniana, porque el interés estratégico europeo en frenar a Rusia y anclar a Ucrania a la Unión permanece intacto gobierne quien gobierne. Bruselas y las capitales europeas deberán vincular sus compromisos de defensa y adhesión a las instituciones ucranianas y no a liderazgos individuales conforme se intensifique la pugna electoral en Kiev.</p>
+<p class="sources"><a href="https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador">The Guardian</a> · <a href="https://x.com/i/status/2134289914623598829">Bloomberg</a> · <a href="https://x.com/i/status/2134333166379036949">Kyiv Independent</a> · <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/">Consejo de la UE</a></p>
+<p>Documento: Consejo de la UE — <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/">Consejo de la UE</a></p>
+<h2 id="s5">Francia despliega un A400M en Groenlandia mientras el Reino Unido y Mauricio fijan una hoja de ruta de dos meses sobre las islas Chagos</h2>
+<p>El Ejército del Aire y del Espacio francés anunció este sábado el despliegue de un avión de transporte europeo A400M Atlas del escuadrón ET 1/61 «Touraine» en Groenlandia para su primera instrucción operativa de «gran frío», el mismo día en que el primer ministro de Mauricio, Navinchandra Ramgoolam, confirmó que su país y el Reino Unido han fijado una «hoja de ruta creíble para alcanzar una solución aceptable en los próximos dos meses» sobre el archipiélago de Chagos y la base aérea anglo-estadounidense de Diego García. Londres había congelado en abril su pacto anterior —por el que cedía la soberanía a Mauricio y pagaba una media de 101 millones de libras anuales para arrendar la base— después de que Donald Trump retirara el apoyo de Estados Unidos, aunque Downing Street puntualizó esta semana que todavía no existe un nuevo acuerdo firmado y las conversaciones trilaterales entre Londres, Washington y Port Louis se retomarán a comienzos de 2027. ¿Qué revela sobre la autonomía estratégica europea el contraste entre una potencia nuclear británica obligada a congelar un tratado bilateral porque la Casa Blanca se opone y una presencia ártica francesa ejecutada con una plataforma aérea europea propia? El despliegue del A400M en Groenlandia llega en un momento de abierta presión estadounidense sobre el Ártico y demuestra que Europa dispone de medios de proyección propios cuando existe voluntad política para utilizarlos. Sin embargo, mientras la instrucción ártica francesa exhibe autonomía operativa concreta en el Extremo Norte, la parálisis británica en Diego García ilustra hasta qué punto la postura estratégica de Londres sigue subordinada al visto bueno político de Washington. Entre el Ártico y el Índico, la lección para los socios europeos es directa: solo los intereses respaldados por capacidades europeas y decisión propia resisten los vaivenes de la Casa Blanca.</p>
+<p class="sources"><a href="https://x.com/i/status/2134338321904222337">Ministerio de las Fuerzas Armadas de Francia</a> · <a href="https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo">BBC News</a> · <a href="https://x.com/i/status/2134330417901715734">Reuters</a></p>
+<h2 id="s6">La organización de IA liderada por China celebra su primer plenario en Shanghái para rivalizar con el Pax Silica estadounidense</h2>
+<p>El ministro de Exteriores chino, Wang Yi, reclamó reglas internacionales conjuntas frente a un desarrollo descontrolado de la inteligencia artificial durante la primera sesión plenaria del consejo de la Organización Mundial de Cooperación en Inteligencia Artificial (WAICO, por sus siglas en inglés), celebrada este sábado en Shanghái con la asistencia de delegaciones como la iraní. Creada en julio y presentada por la agencia estatal china Xinhua como el inicio de «una nueva fase de operaciones sustantivas», la WAICO se configura como el contrapeso institucional de Pekín frente a la iniciativa estadounidense Pax Silica, la campaña impulsada por Donald Trump para aislar las cadenas globales de suministro de inteligencia artificial y semiconductores de la influencia china. Mientras Washington articula un bloque tecnológico bajo control estadounidense mediante vetos de exportación y listas negras y Pekín agrupa a Estados no occidentales en torno a su propio foro en Shanghái, ¿dónde está el polo tecnológico independiente de Europa? El diario South China Morning Post (propiedad de Alibaba) destacó la advertencia de Wang Yi sobre la fragmentación de la gobernanza global de la IA, mientras Bloomberg subrayaba cómo las restricciones estadounidenses vigentes desde 2022 al acceso chino a chips avanzados reconfiguran las cadenas mundiales de cómputo y Euronews repasaba los recientes esfuerzos diplomáticos de la UE en Kazajistán y el Corredor Medio para acercarse a Asia Central. Sin embargo, firmar comunicados de conectividad euroasiática o acatar restricciones dictadas desde Washington sobre campeones europeos como ASML sin edificar una capacidad europea soberana de cómputo, modelos y estándares deja a la Unión atrapada entre dos esferas tecnológicas rivales. Si Europa no acompaña su ambición regulatoria con escala industrial propia en semiconductores e inteligencia artificial, las reglas del siglo digital se redactarán en Washington y Shanghái, no en Bruselas.</p>
+<p class="sources"><a href="https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session">SCMP (propiedad de Alibaba)</a> · <a href="https://x.com/i/status/2134271467697369368">Ministerio de Exteriores de China</a> · <a href="https://x.com/i/status/2134270498171244672">IRNA (medio estatal iraní)</a> · <a href="https://x.com/i/status/2134321624551711042">Bloomberg</a> · <a href="https://x.com/i/status/2134298030702465266">Euronews</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

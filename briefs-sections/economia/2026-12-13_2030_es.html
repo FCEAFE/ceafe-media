@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — domingo, 13 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">domingo, 13 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Greer: EE. UU. no cederá ante las amenazas de represalia china por los límites a los chips</h2>
+<p>El representante comercial de EE. UU., Jamieson Greer, afirmó el domingo en el programa This Week de ABC que Washington no sacrificará la seguridad nacional para calmar a Pekín por el endurecimiento de sus controles a la exportación de semiconductores: «A China siempre le gusta tomar represalias cuando un país hace algo que no le gusta. Pero también tenemos que proteger la seguridad nacional», dijo, en defensa de los nuevos requisitos de licencia para la venta de chips avanzados a algunos países y de los proyectos de ley que avanzan en el Congreso para imponer salvaguardias a su uso en el extranjero. ¿Quién paga cuando Washington aprieta y Pekín responde? Las reglas se escriben en Estados Unidos pero se aplican a centros de datos y compradores de terceros países, Europa incluida, que deben certificar el destino de los chips estadounidenses, mientras la respuesta china suele caer sobre quien tiene más a mano: Pekín ya ha ralentizado las entregas de tierras raras y ha advertido de que responderá si se endurecen los límites. Las declaraciones llegan antes de la cena del martes entre Donald Trump y Xi Jinping tras el G20 de Doral, con la tregua comercial a punto de expirar el 10 de enero, y The Wall Street Journal informa de una «prueba de un milisegundo» diseñada en el Congreso para mantener los chips de IA de Nvidia fuera de China, a la que se ha resistido su consejero delegado, Jensen Huang. Sin embargo, Greer también dijo que la Administración quiere ampliar el comercio de bienes corrientes, como los agrícolas, y que las restricciones tecnológicas pueden ajustarse a medida que las innovaciones pierden valor estratégico. Las leyes que se aprueban en Washington siguen obligando a empresas que nunca votaron por ellas.</p>
+<p class="sources"><a href="https://news.bloomberglaw.com/international-trade/us-wont-bow-to-china-threats-over-chip-curbs-trade-chief-says">Bloomberg Law</a> · <a href="https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab">AP</a> · <a href="https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f">WSJ</a> · <a href="https://x.com/i/status/2132159876897841639">Bloomberg en X</a></p>
+<h2 id="s2">Pekín tacha de discriminatoria la ley francesa contra la moda ultrarrápida y amenaza con «medidas necesarias»</h2>
+<p>El Ministerio de Comercio de China afirmó el domingo que la ley francesa contra la moda ultrarrápida impone restricciones discriminatorias a las plataformas chinas de comercio electrónico transfronterizo y «distorsiona gravemente la competencia leal por vía legislativa»; ante una pregunta que recordaba que responsables franceses han señalado a Shein, Romwe y AliExpress como principales objetivos, su portavoz dijo que la norma, «con el pretexto» de estándares medioambientales, puede vulnerar el principio de no discriminación de la OMC y «ya constituye una barrera comercial contra China», e instó a París a corregirla, advirtiendo de que Pekín «tomará las medidas necesarias». ¿Puede un Estado miembro defender solo su industria textil cuando la respuesta llega de la segunda economía del mundo? Una represalia podría caer sobre cualquier sector exportador francés, mientras la política comercial es competencia de la UE. La Ley 2026-602, de 8 de julio de 2026, ya obliga a los vendedores en línea a indicar dónde se fabrican las prendas y endureció el malus ecológico desde el 1 de septiembre; la prohibición de publicidad de la moda ultrarrápida y de su promoción por influencers entra en vigor el 1 de enero de 2027. Sin embargo, las empresas afectadas aún no están definidas: el decreto sigue en consulta pública hasta el 5 de enero, de modo que Pekín protesta contra un objetivo que el propio París todavía no ha fijado. Frente a Pekín, París pesa lo que pese la Unión que tenga detrás.</p>
+<p class="sources"><a href="https://gmt8press.com/flash/detail/1485986">GMT Eight (MOFCOM)</a> · <a href="https://www.legifrance.gouv.fr/loda/id/LEGITEXT000054400421">Légifrance</a> · <a href="https://www.gossement-avocats.com/blog/fast-fashion-mode-ultra-express-le-gouvernement-consulte-le-public-sur-les-projets-de-decret-et-darrete-dapplication-de-la-loi-du-8-juillet-2026-pour-une-entree-en-vigueur-le-1e/">Gossement Avocats</a></p>
+<h2 id="s3">La rusa A7, respaldada por el Kremlin, movió más de 10.000 millones de dólares en Tether para eludir las sanciones, según el FT</h2>
+<p>La empresa de pagos moscovita A7, respaldada por el Estado ruso y copropiedad del banco de la industria de defensa Promsvyazbank, recibió 10.400 millones de dólares en la criptomoneda estable USDT de Tether durante seis meses de 2025 para ayudar a empresas rusas a pagar importaciones pese a las sanciones, según un análisis del Financial Times de documentos internos filtrados, que identificó 169 monederos controlados por A7 con 10.800 millones recibidos en total y un máximo mensual de más de 2.800 millones en julio de 2025. ¿Qué eficacia tiene un paquete de sanciones que una criptomoneda estable puede sortear? Las mayores fuentes de USDT fueron monederos atribuidos a la plataforma HashKey de Hong Kong (1.130 millones) y a HTX, registrada en Seychelles (1.050 millones), y Tether solo congeló seis de los 169 monederos; HTX niega haber ayudado a sabiendas a A7 y HashKey afirma que nunca la aceptó como cliente. Los documentos describen también 361.000 millones de rublos, unos 4.300 millones de dólares, en efectivo cambiados por USDT en unas diez semanas en dos rascacielos de Moscú junto con Grinex, plataforma sancionada por EE. UU., y una pequeña exportadora alemana de maquinaria cercana a Fráncfort figuraba entre las empresas occidentales cuyos clientes usaron A7. Sin embargo, la mayoría de esos monederos quedaron abandonados a finales de 2025, tras las sanciones estadounidenses y un ataque informático contra la empresa. El 22.º paquete europeo, previsto para el lunes, se medirá por los resquicios que cierre.</p>
+<p class="sources"><a href="https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059">The Block (FT)</a> · <a href="https://en.ilsole24ore.com/art/fintech-linked-to-the-kremlin-uses-tether-to-launder-10-billion-AJjL0pkC">Il Sole 24 Ore</a> · <a href="https://x.com/i/status/2132159086703636821">FT en X</a></p>
+<h2 id="s4">Exxon se prepara para aprobar 45.000 millones de dólares en GNL en Mozambique y Papúa Nueva Guinea</h2>
+<p>ExxonMobil y sus socios se disponen a aprobar en las próximas semanas unos 30.000 millones de dólares de inversión en Rovuma LNG, en Mozambique, y 14.500 millones en Papua LNG, donde son socios TotalEnergies y Santos y cuya decisión final podría llegar la semana próxima, según el Financial Times, recogido por CNBC. ¿De quién será el gas que sustituya al del Golfo y al ruso? Los ataques iraníes contra Ras Laffan, en Catar, dejaron fuera de servicio en marzo casi una quinta parte de la capacidad de licuefacción mundial de Exxon, que desde entonces ha elevado su participación en ambos proyectos y su objetivo de ventas de GNL para 2030 hasta 50 millones de toneladas anuales; su responsable de GNL, Peter Clarke, dice que estudiará más inversiones en EE. UU. y ampliará su negocio de trading para ser una «potencia global» del GNL, también como exportadora desde la costa del golfo de México con Golden Pass, su empresa conjunta con QatarEnergy. La prohibición europea del GNL ruso entra en vigor el 1 de enero de 2027, cuando los compradores que pierden ese suministro competirán con Asia por los cargamentos. Sin embargo, las nuevas plantas tardarán años: los volúmenes perdidos en Ras Laffan y en Ormuz hay que reponerlos este invierno, no a final de la década. La seguridad energética que se compra hoy se entrega en 2030.</p>
+<p class="sources"><a href="https://www.cnbc.com/2026/12/13/exxon-lng-plants-mozambique-papua-new-guinea.html">CNBC</a> · <a href="https://ft.trib.al/ii1bFUI">FT</a> · <a href="https://x.com/i/status/2132163654694871317">FT en X</a></p>
+<h2 id="s5">Actualización: Vietnam eliminará los aranceles a los bienes industriales de EE. UU., que mantiene el 20 %</h2>
+<p>El acuerdo que Donald Trump y el líder vietnamita To Lam firmarán el lunes en el G20 de Doral ya tiene contenido: Vietnam reducirá a cero los aranceles sobre todos los bienes industriales estadounidenses y eliminará los de casi todos los productos agrícolas, según dijo el representante comercial Jamieson Greer en Fox News Sunday, que lo calificó de «un gran mercado nuevo para Estados Unidos». ¿Qué recibe Hanói a cambio? Greer no lo dijo; según The Economic Times, EE. UU. mantendrá un arancel recíproco del 20 % sobre los productos vietnamitas, con algunas exenciones, en línea con el marco del otoño de 2025, después de haber amenazado con un 35 % si fracasaban las negociaciones. El déficit comercial de bienes de EE. UU. con Vietnam alcanzó 178.300 millones de dólares en 2025, un 44,6 % más, y 225.500 millones en los diez primeros meses de 2026, el mayor déficit bilateral estadounidense; la semana pasada se anunció además una Torre Trump en Hanói. Sin embargo, aún no está claro si la firma del lunes fija el arancel definitivo para la mayoría de los productos vietnamitas o abre nuevas conversaciones. Un acuerdo asimétrico parece un buen acuerdo cuando la alternativa era el 35 %.</p>
+<p class="sources"><a href="https://www.investing.com/news/world-news/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says-5084018">Investing.com</a> · <a href="https://www.channelnewsasia.com/world/vietnam-cut-tariffs-us-industrial-goods-zero-6713496">CNA</a> · <a href="https://economictimes.indiatimes.com/news/international/world-news/vietnam-to-scrap-tariffs-on-many-us-products-white-house/articleshow/136705457.cms">The Economic Times</a> · <a href="https://x.com/i/status/2132143676696453234">Reuters en X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

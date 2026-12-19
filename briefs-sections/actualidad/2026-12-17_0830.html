@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Thursday, 17 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Thursday, 17 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: EU leaders promise Ukraine its last negotiating clusters by year-end and pick a Spaniard to run the ECB</h2>
+<p>EU leaders meeting in Brussels agreed to open the last two clusters of Ukraine&rsquo;s accession talks, including the one on agriculture, &ldquo;by the end of the year&rdquo;, Ursula von der Leyen said, and Poland dropped its objection after Donald Tusk said he had secured &ldquo;protection for the Polish agricultural market&rdquo;. Can the promise be kept before 31 December? Anadolu reported that Hungary and Slovakia still stand in the way of unanimity, and European Pravda, cited by Euromaidan Press, wrote that Budapest ties its consent to a deal on the next EU budget and to a new €45 billion loan for Ukraine in 2027. As CEAFE reported in the previous edition, the leaders shortened the summit to dine with Narendra Modi; they also invited Volodymyr Zelensky at the last minute, which Reuters read as a show of support after Donald Trump questioned at the G20 in Miami whether the Ukrainian president wants peace, and they appointed Pablo Hernández de Cos, the Spanish general manager of the Bank for International Settlements, to succeed Christine Lagarde at the European Central Bank from 7 February. António Costa and Emmanuel Macron asked that the holiday truce from 24 December to 8 January become &ldquo;a lasting armistice&rdquo;. However, the special budget summit is only due to open on 21 January, so the price Budapest names cannot be settled inside the deadline the leaders set themselves. CEAFE notes that a lasting armistice needs a pan-European negotiation with Moscow and Kyiv at the table, addressing Russia&rsquo;s security demands and offering the carrot as well as the stick. A date written into the conclusions now hangs on a budget nobody has agreed.</p>
+<p class="sources"><a href="https://agenceurope.eu/en/bulletin/article/14005/2/after-a-difficult-g20-summit-europeans-reaffirm-support-for-ukraine">Agence Europe</a> · <a href="https://x.com/business/status/2133393009660006542">Bloomberg</a> · <a href="https://x.com/anadoluagency/status/2133427022185542033">Anadolu</a> · <a href="https://euromaidanpress.com/2026/12/16/poland-drops-its-objection-now-hungary-ties-opening-ukraines-last-eu-talks-clusters-to-the-eu-budget-and-a-e45">Euromaidan Press</a> · <a href="https://x.com/Reuters/status/2133408110735704161">Reuters</a> · <a href="https://www.reuters.com/world/eu-leaders-appoint-de-cos-next-ecb-head-2026-12-16/">Reuters: De Cos</a> · <a href="https://x.com/KyivIndependent/status/2133369618710364239">Kyiv Independent</a></p>
+<h2 id="s2">The US House rejects the defence policy bill, which may fail for the first time since 1961</h2>
+<p>The US House of Representatives voted 216 to 205 against the $1.15 trillion National Defense Authorization Act, with only four Democrats in favour and 15 Republicans against, raising the prospect, Reuters reported, that Congress fails to pass it for the first time since its creation in 1961. What does a stalled defence law say about Washington&rsquo;s commitments? Reuters wrote that Democrats objected mainly to the extra spending on the war on Iran, which Trump began with Israel on 28 February without congressional authorisation, while fiscal conservatives refused more military spending; The New York Times called it a setback that could make it the first in 65 years to fail. The Pentagon will not shut down, but pay rises, new construction projects and new policy provisions would be put on hold, and the options left include the Senate&rsquo;s text or a &ldquo;skinny&rdquo; bill next year. However, the vote is also a blow to Defense Secretary Pete Hegseth, who pushed for a massive increase in military spending while championing a war that Reuters describes as deeply unpopular. For European governments buying American weapons, it is one more sign that what Washington supplies depends on a Congress that cannot agree on its own defence law.</p>
+<p class="sources"><a href="https://www.reuters.com/legal/government/lawmakers-year-end-dilemma-how-pass-must-pass-us-defense-bill-2026-12-16/">Reuters</a> · <a href="https://x.com/Reuters/status/2133419484421431614">Reuters on X</a> · <a href="https://x.com/nytimes/status/2133424196701016311">The New York Times</a> · <a href="https://www.congress.gov/bill/119th-congress/house-bill/11244">Congress.gov: H.R. 11244</a></p>
+<p>Document: Congress.gov: H.R. 11244 — <a href="https://www.congress.gov/bill/119th-congress/house-bill/11244">Congress.gov: H.R. 11244</a></p>
+<h2 id="s3">Zelensky says Trump is &ldquo;taking Russia&rsquo;s side&rdquo;, while Trump thanks Putin for the largest prisoner exchange</h2>
+<p>Volodymyr Zelensky said that when the US president claims Vladimir Putin wants to end the war and the Ukrainian president does not, &ldquo;that is nonsense. It shows that he is taking Russia&rsquo;s side&rdquo;, and he warned of &ldquo;dangerous signals&rdquo;. Hours later Donald Trump wrote on Truth Social that &ldquo;2,004 prisoners of war have been returned home… with another 1,400 to follow before the end of the year&rdquo;, thanking Putin, Zelensky, Steve Witkoff and Jared Kushner. Who is setting the terms of the next round? Moscow&rsquo;s ambassador-at-large Alexei Galuzin told TASS, Russian state media, that Russia is ready for the next trilateral round &ldquo;once the necessary conditions are in place&rdquo;, and Bloomberg reported that Zelensky backs extending the holiday truce if Russia honours it and is open to meeting Putin in a neutral country. The Washington Post, citing The Times, reported that the British government opened an inquiry after a leaked memo by its ambassador in Washington said Trump&rsquo;s &ldquo;friendship&rdquo; with Putin was preventing peace. However, the exchange shows that the channel between Washington, Moscow and Kyiv works when all three want it to, while Moscow&rsquo;s envoy Rodion Miroshnik used TASS to attack Friedrich Merz. The terms of an end to this war are being drafted in rooms where Europeans have no seat.</p>
+<p class="sources"><a href="https://x.com/ZelenskyyUa/status/2133311560793669824">Volodymyr Zelensky</a> · <a href="https://x.com/KyivIndependent/status/2133401740103815236">Kyiv Independent</a> · <a href="https://truthsocial.com/@realDonaldTrump/117798650705900310">Truth Social: Donald Trump</a> · <a href="https://x.com/washingtonpost/status/2133351515133747493">The Washington Post</a> · <a href="https://x.com/business/status/2133331369719738578">Bloomberg</a> · <a href="https://t.me/tassagency_en/101698">TASS (Russian state media): Galuzin</a> · <a href="https://x.com/tassagency_en/status/2133403067173233017">TASS (Russian state media): Miroshnik</a></p>
+<h2 id="s4">Update: four Nepalese UN peacekeepers killed by Israeli fire in the Golan, as Israel approves 2,000 new settlement homes</h2>
+<p>Four Nepalese peacekeepers of the UN Disengagement Observer Force were killed when Israeli fire struck their position in the Golan, the demilitarised zone along the Israel–Syria border, UN News reported; the Israel Defense Forces called it &ldquo;accidental artillery fire&rdquo; and said the Chief of Staff had opened an initial inquiry. Who will investigate the deaths of blue helmets? India strongly condemned the attack and asked for an immediate and thorough investigation, and Türkiye&rsquo;s foreign ministry called it &ldquo;another example of Israel&rsquo;s disregard for international law&rdquo;, according to Anadolu. As CEAFE reported last night, the UN first gave a toll of two; Euronews and the UN have since raised it to four. However, the same day Israel approved plans for more than 2,000 settlement units in the occupied West Bank, the first such move under Prime Minister Gadi Eisenkot&rsquo;s government, according to Anadolu and Reuters. A government that presented itself as a change of course has begun with an old decision.</p>
+<p class="sources"><a href="https://x.com/UN_News_Centre/status/2133411868312211715">UN News</a> · <a href="https://x.com/IDF/status/2133269416519315753">IDF</a> · <a href="https://x.com/euronews/status/2133418845348257998">Euronews</a> · <a href="https://x.com/timesofindia/status/2133426967177560169">Times of India</a> · <a href="https://x.com/anadoluagency/status/2133304523502354662">Anadolu: Türkiye MFA</a> · <a href="https://x.com/anadoluagency/status/2133434514550464986">Anadolu: settlements</a> · <a href="https://x.com/Reuters/status/2133437041840914585">Reuters</a></p>
+<h2 id="s5">The race to succeed Guterres stays deadlocked after the Security Council&rsquo;s eleventh straw poll</h2>
+<p>In the Security Council&rsquo;s eleventh informal poll for the next UN Secretary-General, Rebeca Grynspan received 10 &ldquo;encourage&rdquo; votes and five &ldquo;discourage&rdquo;, Rafael Grossi eight and seven, and the UAE&rsquo;s Lana Nusseibeh eight and five with two &ldquo;no opinion&rdquo;, according to PassBlue. Can a candidate favoured by Washington survive a single permanent-member veto? The Washington Post reported that Nusseibeh, the candidate favoured by the Trump administration, received a &ldquo;discourage&rdquo; vote, &ldquo;tantamount to a veto&rdquo;, from one of the five permanent members, and Euronews recalled that a candidate needs at least nine encouragements and no veto from the five. dpa described the Council as deadlocked over who should succeed António Guterres. However, the outgoing Secretary-General used his remaining weeks to blame the big powers for a war-ridden world, Reuters reported. Whoever wins will inherit an office the same powers keep weakening.</p>
+<p class="sources"><a href="https://x.com/pass_blue/status/2133287204994867665">PassBlue</a> · <a href="https://x.com/washingtonpost/status/2133392332791652785">The Washington Post</a> · <a href="https://x.com/dpa_intl/status/2133411916764590467">dpa</a> · <a href="https://x.com/euronews/status/2133440747734974783">Euronews</a> · <a href="https://x.com/Reuters/status/2133414391852806506">Reuters</a></p>
+<h2 id="s6">Japan moves towards nuclear-powered submarines and closer supply chains with Taiwan</h2>
+<p>Japan&rsquo;s government proposes deciding on nuclear-powered submarines in fiscal year 2027, Kyodo reported, citing a source, after Prime Minister Sanae Takaichi briefed Donald Trump in Miami on the year-end revision of security policy that paves the way for higher defence spending, according to The Japan Times. Does Tokyo intend to turn a taboo into a programme? Japan and Taiwan also agreed to enhance supply-chain cooperation in five priority areas, including economic resilience, The Japan Times reported, and South Korea&rsquo;s defence ministry published the joint statement of its minister&rsquo;s meeting with Pete Hegseth at the Pentagon on 15 December. However, a submarine decision in 2027 is a proposal from a source, not a cabinet decision. Asia&rsquo;s allies are arming on Washington&rsquo;s timetable, each at its own pace.</p>
+<p class="sources"><a href="https://x.com/kyodo_english/status/2133396957670625470">Kyodo</a> · <a href="https://x.com/japantimes/status/2133409739186790634">Japan Times</a> · <a href="https://x.com/japantimes/status/2133306972510314972">Japan Times: Takaichi</a> · <a href="https://x.com/ROK_MND/status/2133387208258363621">ROK Ministry of National Defense</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

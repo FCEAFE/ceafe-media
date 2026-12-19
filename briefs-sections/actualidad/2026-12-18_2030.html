@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Friday, 18 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Friday, 18 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">EU states deadlock on car pact as Brussels floats opening &lsquo;Made in EU&rsquo; to Japan, South Korea and Canada and moves to delay Brexit EV tariffs</h2>
+<p>European Union ambassadors failed to reach agreement on revising CO₂ emissions rules for cars and vans or on the geographic scope of the &lsquo;Made in Europe&rsquo; local-content rule under the Industrial Accelerator Act, prompting the Irish Council Presidency to postpone Friday&rsquo;s Coreper meeting without a new date, even as the European Commission floats allowing Japan, South Korea and Canada to qualify for the new auto rules if they align with Brussels&rsquo; tougher trade stance on China. On the same day, EU sources indicated that the bloc and the United Kingdom are poised to agree a two-year extension of post-Brexit electric-vehicle rules of origin to avoid 10% tariffs on cross-Channel trade from 1 January 2027. Does conditioning the &lsquo;Made in EU&rsquo; label on third-country alignment against Beijing carry real strategic leverage if the 27 member states cannot even agree who counts as an industrial partner or how fast to decarbonise? In Council talks, a broad group of capitals pressed to recognise Japan and South Korea as industrial partners — leading Dublin to propose counting their auto components until 2030 with a three-year review — while on CO₂ the presidency proposed extending the averaging period for vans to five years (2030–2034), alongside the European Parliament&rsquo;s 15 December mandate setting a 95% cut by 2035 with credits for low-carbon European steel. On the external trade front, the Commission highlighted the EU–India trade deal alongside €500 million for Indian industrial decarbonisation, while Canadian Prime Minister Mark Carney hailed a free-trade pact with New Delhi to which India attributed $250 billion in Canadian investment commitments over fifteen years. However, extending local-content privileges to non-EU partners while repeatedly rolling over tariff deadlines with London risks diluting the industrial preference European automakers and battery suppliers need just as Chinese groups consolidate factories inside the single market. Without a settled pact among Germany, France and Italy early in 2027, Brussels&rsquo; external trade leverage will remain brittle.</p>
+<p class="sources"><a href="https://x.com/i/status/2133895822324416902">Bloomberg</a> · <a href="https://x.com/i/status/2133966793328730312">Bloomberg (Made in EU)</a> · <a href="https://x.com/i/status/2133926016481423427">Bloomberg (EU car talks)</a> · <a href="https://www.eunews.it/en/2026/12/18/the-automotive-package-and-the-made-in-europe-initiative-remain-in-limbo-ahead-of-the-councils-consideration/">Eunews</a> · <a href="https://www.politico.eu/article/eu-countries-close-in-on-deal-to-dodge-brexit-ev-tariffs/">POLITICO Europe</a> · <a href="https://x.com/i/status/2133917184162161064">European Commission</a> · <a href="https://x.com/i/status/2133936617941348567">Reuters</a></p>
+<h2 id="s2">Trump administration weighs military plans on Cuba after warning Havana following 709 pardons</h2>
+<p>US President Donald Trump posted on Truth Social that his administration&rsquo;s pressure on Cuba has yielded 709 pardons and issued a direct warning to the Castros, hours before CNN reported, citing three current US officials and one former official, that high-level military planning is underway for a potential US operation on the island, on the same day the US military announced a Caribbean strike that killed three people aboard a suspected drug-smuggling vessel. How much diplomatic and economic autonomy does Europe retain in Latin America when Washington pairs unilateral military planning in the Caribbean with fresh extraterritorial sanctions against European actors dealing with Havana? The Cuba disclosures come alongside an active US agenda across Eurasia: at the Pentagon, the US and Indian navies signed a ten-year bilateral submarine rescue agreement to boost Indo-Pacific interoperability, while the US Under Secretary of State signed a joint statement on the sidelines of the Miami G20 with Uzbekistan towards a civil nuclear 123 agreement and a memorandum with Kazakhstan on US small modular reactors. In the Southern Cone, Argentina&rsquo;s lower house approved tougher sanctions against British companies drilling for oil in the Falkland Islands, sending the bill to the Senate. However, a unilateral military escalation against Cuba risks alienating Latin American and European partners already wary of Washington&rsquo;s extraterritorial coercion, even as the State Department frames its Asian nuclear and naval pacts as anchors of technological partnership. How Havana and regional capitals respond to the Pentagon leaks will show whether White House pressure extracts further concessions or triggers a broader Caribbean crisis.</p>
+<p class="sources"><a href="https://truthsocial.com/@realDonaldTrump/117807239709781012">Donald Trump (Truth Social)</a> · <a href="https://x.com/i/status/2133947348757745879">CNN</a> · <a href="https://x.com/i/status/2133912683552383463">Reuters</a> · <a href="https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4680966/united-states-and-india-sign-landmark-submarine-rescue-agreement-to-enhance-und/">US Navy</a> · <a href="https://x.com/i/status/2133982303470948616">US State Department</a> · <a href="https://x.com/i/status/2133963370873143479">Al Jazeera</a></p>
+<p>Document: US Navy — <a href="https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4680966/united-states-and-india-sign-landmark-submarine-rescue-agreement-to-enhance-und/">US Navy</a></p>
+<h2 id="s3">Update: E4-R4 ministers in Berlin demand an end to Hormuz attacks and propose a Black Sea truce</h2>
+<p>The foreign ministers of France, Germany, Italy and the United Kingdom met their counterparts from Saudi Arabia, Egypt, Pakistan and Turkey in Berlin on Friday under the E4–R4 format and issued a joint statement demanding an immediate halt to attacks on merchant vessels and civilian infrastructure in the Strait of Hormuz and Bab el-Mandeb, while proposing a limited Black Sea ceasefire and confidence-building measures on Iran. German Foreign Minister Johann Wadephul accused Tehran of holding &lsquo;world trade hostage&rsquo; and demanded a genuine willingness to pursue a constructive diplomatic path, hours after the European External Action Service condemned Iranian attacks on at least eight commercial vessels in a single day and UKMTO&rsquo;s weekly tally recorded twelve strikes on merchant shipping between 11 and 16 December. Will a ministerial communiqué in Berlin and condemnations from Brussels be enough to bring down war-risk insurance premia and freight rates hitting European industry in a crisis whose pace is set between Washington, Jerusalem and Tehran? Iranian Foreign Minister Abbas Araghchi dismissed the Berlin meeting as provocative and said no serious talks are underway with Washington, as Tehran demanded compensation from five Arab states and the IRGC Navy tightened intelligence surveillance over ship-to-ship crude transfers in the Gulf; separately, Israeli Prime Minister Gadi Eisenkot authorised international forces to enter Gaza and Egyptian training for a Palestinian police force, while Iraqi federal forces regained control of Jurf al-Sakhar after more than twelve years under the Iran-aligned militia Kataib Hezbollah. However, Araghchi held bilateral phone calls on Friday with his German and Egyptian counterparts, and bringing the E4 together with four regional powers gives Europe a diplomatic channel of its own that unilateral statements cannot match. CEAFE notes that turning Berlin&rsquo;s declarations into safe sea lanes requires offering verifiable incentives alongside verbal pressure.</p>
+<p class="sources"><a href="https://www.auswaertiges-amt.de/de/newsroom/2815976-2815976">German Foreign Office</a> · <a href="https://x.com/i/status/2133982981559660599">GermanyDiplo</a> · <a href="https://www.eeas.europa.eu/eeas/iran-statement-spokesperson-0_en">EEAS</a> · <a href="https://x.com/i/status/2133972775161209342">Clash Report</a> · <a href="https://x.com/i/status/2133932762876776818">UKMTO via sentdefender</a> · <a href="https://x.com/i/status/2133899987830427713">IRNA</a> · <a href="https://x.com/i/status/2133908636187435496">Abbas Araghchi</a></p>
+<p>Document: Iran: Statement by the Spokesperson — <a href="https://www.eeas.europa.eu/eeas/iran-statement-spokesperson-0_en">Iran: Statement by the Spokesperson</a></p>
+<h2 id="s4">Update: Zelensky proposes extending holiday truces as Germany ratifies Claims Commission and Russia enables forced buyouts of foreign investors</h2>
+<p>Ukrainian President Volodymyr Zelensky told reporters on Friday that Kyiv has proposed extending temporary holiday truces with Russia, on the same day Germany ratified the Council of Europe convention establishing the International Claims Commission for Ukraine and Sweden pledged an additional SEK 715 million ($68 million) in military aid, including $56 million for the Czech ammunition initiative. In parallel, former German Chancellor Gerhard Schröder stepped down from the supervisory board of Russian hypermarket chain Hyperglobus just two months after joining, citing the EU&rsquo;s 22nd sanctions package banning EU citizens from serving on Russian corporate boards, while Moscow authorised majority shareholders in Russian companies to force out non-resident foreign investors and the Bank of Russia held its benchmark interest rate at 14%. Can European legal instruments and holiday pauses open a durable path out of the war when, as POLITICO Europe reported, Zelensky concluded after the Miami G20 that trying to woo the White House is a waste of time? CEAFE notes that lasting peace in Europe requires a pan-European negotiation with Russia and Ukraine that combines firmness with realistic, mutually beneficial avenues of engagement, rather than relying solely on protracted attrition in which European capitals lack decisive weight in the Moscow–Washington channel. However, Russia&rsquo;s forced-buyout rule shows the Kremlin is ready to escalate economic reprisals against European corporate assets still operating in Russia, even under wartime interest rates. The window to turn a holiday pause into substantive talks narrows as winter deepens.</p>
+<p class="sources"><a href="https://x.com/i/status/2133948470587203705">Kyiv Independent</a> · <a href="https://x.com/i/status/2133895346069623002">POLITICO Europe</a> · <a href="https://x.com/i/status/2133972326358335902">Germany in the EU</a> · <a href="https://x.com/i/status/2133949182176043181">Reuters (Schröder)</a> · <a href="https://x.com/i/status/2133908654176846083">Bloomberg (Russian buyouts)</a> · <a href="https://x.com/i/status/2133910141678346332">TASS</a></p>
+<h2 id="s5">Belgian intelligence uncovers mobile spyware targeting an EU official and a POLITICO journalist in Brussels</h2>
+<p>Two Belgian intelligence officials confirmed in a report sent to Belgium&rsquo;s Ministry of Defence and security agencies that sophisticated commercial spyware was used in March to intercept a phone call between a POLITICO journalist and a European Union official in Brussels, prompting members of the European Parliament on Friday to press the European Commission for binding action against commercial spyware. Although Belgian counter-intelligence did not attribute the intrusion to a named perpetrator, it assessed that the operation was probably carried out by an undemocratic state or a wealthy actor seeking insight into European policymaking. How exposed are EU deliberations if foreign or private operators can tap phones at the institutional heart of Brussels without rapid attribution or a credible deterrent? The disclosure caps a week of heightened hybrid pressure on European infrastructure and communications, following the cyberattack on Poland&rsquo;s Orlen and warnings from Warsaw and Helsinki over Russian cyber operations targeting messaging apps. However, national security and intelligence powers remain jealously guarded by member states, which previously blocked European Parliament efforts to impose strict controls on spyware vendors. Parliamentary pressure on the Commission will test whether Brussels can close basic counter-intelligence gaps without colliding once again with national vetoes.</p>
+<p class="sources"><a href="https://x.com/i/status/2133960959307780334">POLITICO Europe</a> · <a href="https://x.com/i/status/2133981602552143902">POLITICO Europe (MEPs)</a></p>
+<h2 id="s6">Update: Beijing and Pyongyang condemn Japan&rsquo;s security overhaul as Tokyo responds to a magnitude 7.2 earthquake off Hokkaido</h2>
+<p>China&rsquo;s Foreign Ministry and state news agency Xinhua condemned Japan&rsquo;s &lsquo;remilitarisation&rsquo; after Tokyo formally adopted its three updated national security documents, while North Korea accused the Japanese government of preparing to become a &lsquo;war state&rsquo; by opening a study into nuclear-powered submarines. In parallel, Chinese President Xi Jinping signed orders promulgating new regulations on joint military exercises between Chinese and foreign forces and on military healthcare, while Japanese Prime Minister Sanae Takaichi activated the Kantei Crisis Management Centre after a magnitude 7.2 earthquake struck off the eastern coast of Hokkaido. Will coordinated diplomatic pressure from Beijing and Pyongyang slow Japan&rsquo;s 90 trillion yen five-year security overhaul, or accelerate deterrence alignment across the Indo-Pacific? The rapid Chinese and North Korean responses reflect a classic action-reaction cycle triggered by Tokyo&rsquo;s strategic shift, echoing Europe&rsquo;s own debate over rearmament and industrial capacity even as Japan manages immediate civil-protection demands. However, Beijing&rsquo;s warnings coincide with its own military institutionalisation and maritime expansion in the South China Sea, limiting their persuasiveness among neighbouring states. How Japan balances its alliance with the United States against building up its domestic defence industry will shape East Asia&rsquo;s security architecture for the next decade.</p>
+<p class="sources"><a href="https://x.com/i/status/2133936718017667197">Chinese Foreign Ministry</a> · <a href="https://x.com/i/status/2133955684047941948">Xinhua</a> · <a href="https://x.com/i/status/2133895347890200884">Xinhua (PLA rules)</a> · <a href="https://x.com/i/status/2133940525375828279">Reuters</a> · <a href="https://x.com/i/status/2133919102905327939">Sanae Takaichi</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

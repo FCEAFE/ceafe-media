@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Tuesday, 15 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Tuesday, 15 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: Šefčovič plans a US trip to push back on the MATCH Act</h2>
+<p>EU Trade Commissioner Maroš Šefčovič said he will &ldquo;probably&rdquo; have to travel to the United States early next year to push back against the MATCH Act, a bill that would extend US controls on chip-equipment exports to China to foreign suppliers and threatens ASML, he told Politico in an interview on Monday. &ldquo;We demonstrated very, very clearly that we know how to protect sensitive technologies. We have a very stringent regime for dual use, and we are simply not leaking sensitive technology,&rdquo; he said, adding: &ldquo;What we would expect is that allies like the United States would discuss this issue with us and not impose these measures on us.&rdquo; He hopes the legislation will grant exemptions or fair treatment to allies and to companies that follow the rules. Who decides what European chip-equipment makers may sell? Šefčovič has already raised the bill with US Trade Representative Jamieson Greer and Commerce Secretary Howard Lutnick, and has met House China Committee chair John Moolenaar, one of its original co-sponsors. The Netherlands leads the opposition: Prime Minister Rob Jetten said on Monday that he would ask Trump to have the MATCH Act removed from the National Defense Authorization Act, now stalled in Congress. Germany is exposed through Zeiss, which makes ASML&rsquo;s mirrors and lenses, and Trumpf, which supplies its lasers. Export controls remain a national prerogative in the EU, Šefčovič noted, while trade policy belongs to the Commission. MEPs and the Commission debate tonight how to protect European semiconductor supply chains from extraterritorial control under the MATCH and CROSSTALK Acts. On the same trip Šefčovič wants to ensure that last year&rsquo;s Turnberry trade truce is &ldquo;fully respected&rdquo;, pressing Washington to lower tariffs on steel-containing products that remain above the agreed 15% ceiling. CEAFE has followed this tug-of-war since May, when the Dutch government was already pushing back against new US restrictions on ASML&rsquo;s exports to China. However, the calendar is not on Brussels&rsquo; side: the trip would come early next year, while the bill stays alive inside an NDAA that is stalled but not abandoned, and the exemption the Commission seeks can only be granted in Washington. Europe&rsquo;s most valuable chip company still waits for an ally&rsquo;s permission.</p>
+<p class="sources"><a href="https://x.com/i/status/2132755467369615543">X</a> · <a href="https://x.com/i/status/2132743016867668175">X</a> · <a href="https://www.politico.eu/article/eu-trade-chief-plans-us-trip-to-lobby-against-chip-export-curbs/">Politico</a> · <a href="https://x.com/i/status/2058658083702734962">X</a></p>
+<p>Document: MATCH Act — <a href="https://www.govinfo.gov/app/details/BILLS-119hr8170ih">MATCH Act</a></p>
+<h2 id="s2">Update: India says its $500 billion of US purchases is an intention, not a commitment</h2>
+<p>India&rsquo;s Commerce and Industry Minister, Piyush Goyal, said on Tuesday that the $500 billion of US goods India plans to buy over five years under the interim trade deal is an &ldquo;intention to procure&rdquo;, not a legally binding commitment. &ldquo;There is no clawback. There is no legal binding. But I do see that we will need this kind of import,&rdquo; he said, adding that US Trade Representative Jamieson Greer&rsquo;s use of the word &ldquo;commitment&rdquo; was &ldquo;more out of enthusiasm&rdquo;. Purchases will depend on commercial terms and availability: India wants 1,500 aircraft, &ldquo;but if Boeing doesn&rsquo;t supply it to me, I can&rsquo;t do anything about it.&rdquo; How firm is the number Washington presented as a win? Data-centre equipment, including Nvidia chips and GPUs, alone will require $150–200 billion of imports, Goyal said, and across all sectors the $500 billion &ldquo;will be exceeded&rdquo;. Reaching $100 billion a year would nearly double India&rsquo;s US imports from $53.5 billion in FY2026, the Indian Express notes. The legal scrubbing of the text will take two to 2.5 months on both sides, followed by cabinet approval in New Delhi. The rupee rose to a two-week high on the deal. Neither official text yet gives the final US tariff rate on Indian goods, and New Delhi is expected to sign its free trade agreement with the EU on Wednesday. However, purchase pledges were also the core of Washington&rsquo;s 2025 framework with the EU, which promised $750 billion of US energy over three years, and India&rsquo;s reading shows how much of such figures rests on buyers&rsquo; choices. A deal both sides celebrate is already being read differently in each capital.</p>
+<p class="sources"><a href="https://x.com/i/status/2132747554165006526">X</a> · <a href="https://x.com/i/status/2132758852894396652">X</a> · <a href="https://x.com/i/status/2132777687051542627">X</a> · <a href="https://www.business-standard.com/economy/news/500-billion-us-buying-plan-is-an-intent-not-binding-commitment-goyal-126121500705_1.html">Business Standard</a> · <a href="https://indianexpress.com/article/business/india-us-trade-deal-imports-not-legally-binding-piyush-goyal-narednra-modi-donald-trump-11006214/">Indianexpress</a> · <a href="https://www.ndtv.com/world-news/no-clawback-india-says-500-billion-us-trade-is-intention-not-obligation-12465311">Ndtv</a></p>
+<h2 id="s3">Euro area industrial output rises 0.2% in October but is 0.2% lower than a year earlier</h2>
+<p>Eurostat said on Tuesday that seasonally adjusted industrial production rose 0.2% in the euro area in October from September and was stable in the EU, after gains of 0.3% and 0.5% in September. Compared with October 2025, output fell 0.2% in the euro area and rose 0.5% in the EU. Where is the growth, and where is the decline? In the euro area, monthly output of capital goods rose 1.4% and of non-durable consumer goods 2.5%, while energy fell 1.8% and durable consumer goods 3.0%. Germany, the bloc&rsquo;s largest manufacturer, recorded a 3.2% monthly drop, with Sweden down 3.0% and Slovakia 2.9%; Ireland rose 11.5%. Over the year, euro-area output of capital goods grew 3.0%, while durable and non-durable consumer goods fell 2.8% and 4.2%. The figures come two days before the European Central Bank&rsquo;s rate decision on 17 December. However, a monthly rise led by capital goods sits alongside falling consumer-goods output and a German decline, so the headline says little about a broad industrial recovery. Europe&rsquo;s factories are producing more machines than goods for its households.</p>
+<p class="sources"><a href="https://ec.europa.eu/eurostat/product?code=4-15122026-ap">European Commission</a></p>
+<p>Document: Industrial production up by 0.2% in the euro area and stable in the EU Euro indicators — <a href="https://ec.europa.eu/eurostat/product?code=4-15122026-ap">Industrial production up by 0.2% in the euro area and stable in the EU Euro indicators</a></p>
+<h2 id="s4">IEA: electricity jobs drive energy hiring as overall growth slows to 1.6%</h2>
+<p>The International Energy Agency said on Tuesday in its World Energy Employment 2026 report that the global energy sector added 1.3 million jobs in 2025, bringing its workforce to 78.2 million. Growth slowed to 1.6%, about half the average rate of the previous three years, but still outpaced the wider economy. Who will build the grids and power plants? Electricity-related employment grew nearly 6%, more than three times the sector average; renewables added 400,000 jobs and nuclear and gas-fired power together nearly 300,000. Nearly 60% of the 750 energy companies and experts surveyed reported labour and skills shortages, up for a second year, with data centres adding to competition for workers. &ldquo;Governments need to act now to ensure the availability of skilled workers in order to avoid constraints on the development of energy infrastructure,&rdquo; said IEA Executive Director Fatih Birol. The IEA expects the 2026 energy crisis to bring a temporary boost of about 800,000 oil and gas jobs as supplies and routes are diversified, and projects demand for electricity-related workers to rise by 7.4 million by 2035 under current policies. However, the same report that counts new jobs finds skills shortages rising, and Europe&rsquo;s energy build-out depends on electricians and engineers it does not yet have. The constraint on the energy transition may turn out to be people rather than money.</p>
+<p class="sources"><a href="https://x.com/i/status/2132717471089954889">X</a> · <a href="https://www.iea.org/news/electricity-jobs-surge-even-as-global-energy-employment-growth-slows-amid-economic-and-geopolitical-uncertainty">IEA</a> · <a href="https://www.iea.org/reports/world-energy-employment-2026">IEA</a></p>
+<p>Document: Electricity jobs surge even as global energy employment growth slows amid economic and geopolitical uncertainty — <a href="https://www.iea.org/news/electricity-jobs-surge-even-as-global-energy-employment-growth-slows-amid-economic-and-geopolitical-uncertainty">Electricity jobs surge even as global energy employment growth slows amid economic and geopolitical uncertainty</a></p>
+<p>Document: World Energy Employment 2026 — <a href="https://www.iea.org/reports/world-energy-employment-2026">World Energy Employment 2026</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

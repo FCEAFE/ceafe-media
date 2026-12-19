@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Tuesday, 15 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Tuesday, 15 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Nvidia halts China shipments of the AI chips that comply with US rules</h2>
+<p>Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, including the L20, RTX Pro 5000 and RTX Pro 6000D, two people familiar with the matter told Reuters. The company also cancelled small December shipments of its new RTX Pro 5500, whose commercial deliveries were due to start in the first quarter of 2027; ByteDance, Alibaba and Tencent had ordered more than 3 million of those cards, worth over $35 billion at list price, according to Reuters in October. Nvidia did not comment. Is this compliance, or the end of the &ldquo;China-compliant&rdquo; chip as a business model? Revenue from customers headquartered in China and Hong Kong rose to $11.05 billion in the quarter to 25 October, from $2.97 billion a year earlier, and Nvidia had already stopped shipping licensed Hopper data-centre products, H200 included, in November. Its delayed 10-Q disclosed SEC, Justice Department and Commerce Department investigations into customer ties and export-control compliance, and a $400 million charge for excess H200 inventory. The halt comes as Washington tightens licensing for offshore buyers of advanced chips, as Congress probes the diversion of Nvidia hardware to China, and on the day Donald Trump and Xi Jinping are due to meet at the G20 in Miami. The South China Morning Post reported that Jensen Huang skipped Trump&rsquo;s G20 dinner amid the China export scrutiny. However, a pause is not a ban: the chips remain legal to sell, the sources did not say how long the suspension will last, and every Chinese order Nvidia gives up is an order Huawei&rsquo;s Ascend line can try to fill. What US law no longer needs to forbid, US politics now discourages.</p>
+<p class="sources"><a href="https://x.com/i/status/2132709748420096294">@CNBC</a> · <a href="https://x.com/i/status/2132678293296234967">@SCMPNews</a> · <a href="https://www.streetinsider.com/Reuters/Exclusive-Nvidia+halts+China+shipments+of+AI+chips+that+comply+with+US+export+rules%2C+sources+say/27474469.html">streetinsider.com</a> · <a href="https://www.trendforce.com/news/2026/12/10/news-nvidias-delayed-10-q-h200-china-shipments-halted-successor-licenses-not-being-pursued-key-takeaways/">trendforce.com</a> · <a href="https://www.cbsnews.com/news/nvidia-stops-shipping-hopper-chips-china/">cbsnews.com</a></p>
+<h2 id="s2">Update: Washington closes bilateral deals with India and Vietnam at the G20, without the US tariff rates</h2>
+<p>Donald Trump and Narendra Modi confirmed in Doral on Monday the &ldquo;substantial conclusion&rdquo; of an Interim Bilateral Trade Agreement, and both sides will now begin the internal processes needed to sign it. US Trade Representative Jamieson Greer said India committed to &ldquo;eliminate or reduce tariffs on all U.S. industrial goods&rdquo; and a wide range of farm products, and to buy $500 billion of US energy, aircraft and parts, technology products and coal over five years. Trump called it &ldquo;one of the biggest&rdquo; trade deals and spoke of Boeing purchases. The same evening, Trump and Vietnam&rsquo;s President To Lam confirmed the substantial conclusion of their Agreement on Reciprocal, Fair and Balanced Trade, under which Vietnam eliminates tariffs on US industrial goods and most farm products. What does the other side get? Neither text gives the final US tariff rate on Indian or Vietnamese goods, Reuters and the Japan Times note, while Greer stresses that the Indian deal &ldquo;keeps important tariff protections in place for American workers&rdquo;. Bilateral US–India trade already exceeds $240 billion a year, and the stated goal is $500 billion by 2030. Energy purchases were also the core of Washington&rsquo;s 2025 framework with the EU, which promised $750 billion of US energy over three years, and New Delhi is expected to sign its free trade agreement with the EU on Wednesday. However, media described both deals as &ldquo;signed&rdquo;, while the official statements speak only of negotiations concluded and texts still to be signed. Buyers in New Delhi and Brussels are now competing for the same US cargoes and the same Boeing delivery slots.</p>
+<p class="sources"><a href="https://x.com/i/status/2132706020745265303">@AJEnglish</a> · <a href="https://x.com/i/status/2132600284350464139">@AJEnglish</a> · <a href="https://x.com/i/status/2132693381189132762">@Reuters</a> · <a href="https://x.com/i/status/2132619142402601360">@Reuters</a> · <a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement">ustr.gov</a> · <a href="https://in.usembassy.gov/united-states-and-india-reach-substantial-conclusion-of-interim-bilateral-trade-agreement-negotiations/">in.usembassy.gov</a> · <a href="https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/">whitehouse.gov</a></p>
+<p>Document: Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement — <a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement">Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement</a></p>
+<p>Document: United States and India Reach Substantial Conclusion of Interim Bilateral Trade Agreement Negotiations — <a href="https://in.usembassy.gov/united-states-and-india-reach-substantial-conclusion-of-interim-bilateral-trade-agreement-negotiations/">United States and India Reach Substantial Conclusion of Interim Bilateral Trade Agreement Negotiations</a></p>
+<p>Document: Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade — <a href="https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/">Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade</a></p>
+<h2 id="s3">British AI cloud firm Nscale explored a reverse merger with US-listed Ionic Digital as its funding tightens</h2>
+<p>Nscale, the loss-making British AI cloud company in which Nvidia is a major investor, explored a merger with its US data-centre partner Ionic Digital to obtain a backdoor stock-market listing and fresh cash, but the talks ended in recent days without a deal, two people told Reuters. An Nscale spokesperson said it &ldquo;was simply an idea brought to us by bankers — no direct discussions were had with Ionic&rdquo;, and that the company did not sign a non-disclosure agreement. Who would have controlled one of Europe&rsquo;s few large AI-compute companies? Ionic, a Nasdaq-listed former crypto miner, holds $561 million in cash and no debt and was valued at $2.5 billion last week; it leases Nscale a Texas site under a 126-month contract worth $1.95 billion. Nscale has delayed its IPO, put a $45 billion West Virginia campus meant to supply Anthropic on hold, and scrapped a $1.65 billion purchase of Anyscale; Google and Broadcom approached it last month, and it discussed with Google an equity investment tied to buying Google&rsquo;s AI chips. CEAFE notes that the company&rsquo;s growth has followed American chips, American customers and American sites, a pattern it described in April: «Key 🇬🇧 companies are owned by 🇺🇲, or more dependent on the Pentagon contracts (workers, R&amp;D, investments) than domestic ones». However, no deal was signed and Nscale disputes that talks ever took place. The next funding round will show whose capital Europe&rsquo;s AI cloud depends on.</p>
+<p class="sources"><a href="https://x.com/i/status/2132674539720937664">@Reuters</a> · <a href="https://x.com/F_CEAFE/status/2049610581250818199">@F_CEAFE</a> · <a href="https://live.euronext.com/en/financial-news/exclusive-nscale-explored-ionic-digital-merger-recent-days-financial-pressures">live.euronext.com</a> · <a href="https://www.investing.com/news/stock-market-news/ai-cloud-firm-nscale-weighed-ionic-digital-merger-before-talks-collapsed--reuters-5086014">investing.com</a></p>
+<h2 id="s4">Update: Takaichi presses von der Leyen over &ldquo;Made in Europe&rdquo; car rules as MEPs back them</h2>
+<p>Japan&rsquo;s Prime Minister Sanae Takaichi told European Commission President Ursula von der Leyen in Miami on Monday of her &ldquo;major concerns&rdquo; that the Industrial Accelerator Act and the Clean Energy Vehicle subsidy could exclude Japanese-made electric vehicles, and urged the EU not to treat products from like-minded countries unfairly. Their joint statement stresses &ldquo;avoiding unintended disruptions&rdquo; to bilateral trade and investment and commits both sides to keep discussing the IAA, with a High-Level Economic Dialogue in early 2027; a senior EU official will travel to Tokyo. Takaichi raised the same concern with Giorgia Meloni, Nikkei reports. Who is &ldquo;Made in Europe&rdquo; for? On the same day, the European Parliament&rsquo;s industry, trade and internal-market committees backed the car rules with preferences extended to the UK, EFTA, Japan and South Korea, a requirement that 75% of car components excluding batteries be produced in Europe, and 20% of lithium sourced in the EU after six years, despite Chinese threats of retaliation, Euronews reports. The Council, Parliament and Commission start trilogue talks in January. Tokyo has lobbied Berlin and Paris directly, with Takaichi voicing &ldquo;strong concern&rdquo; to Friedrich Merz in October and asking Emmanuel Macron for an appropriate response in November. However, every partner added to the list dilutes the preference that was meant to rebuild Europe&rsquo;s own supply chain against Chinese imports. The text the trilogue writes will decide whether &ldquo;European&rdquo; means a place of production or a list of friends.</p>
+<p class="sources"><a href="https://x.com/i/status/2132684586974904712">@business</a> · <a href="https://x.com/i/status/2132583938329547059">@ReutersTech</a> · <a href="https://www.japantimes.co.jp/business/2026/12/15/economy/japan-takaichi-concerns-eu-industrial-policies/">japantimes.co.jp</a> · <a href="https://www.nippon.com/en/articles/-/58932">nippon.com</a> · <a href="https://app.1848.nl/document/item/583507">app.1848.nl</a> · <a href="https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats">euronews.com</a></p>
+<h2 id="s5">November data miss forecasts: industry slows for a second month and investment falls 8.9%</h2>
+<p>China&rsquo;s National Bureau of Statistics said on Tuesday that industrial output rose 4.6% year-on-year in November, down from 4.8% in October and below the 5% forecast in a Reuters poll, while retail sales grew 0.5% against 0.7% expected. Fixed-asset investment fell 8.9% in January–November, a wider drop than the 8.1% of the first ten months, and home prices fell again, Bloomberg reports. How long can exports carry the factories? High-tech manufacturing grew 18.3% and electronic equipment 21.9%, according to ING, while car sales fell 20.5% as the effect of earlier trade-in subsidies faded; excluding cars, retail sales rose 2.8%. The NBS describes the economy as &ldquo;generally stable&rdquo;, with output of lithium-ion batteries up 27.7% and industrial robots up 17.2%. Beijing said it will expand government spending next year, with more transfers to local governments, Bloomberg reported overnight. However, weak domestic demand alongside booming high-tech output is precisely the mix that pushes Chinese surpluses abroad, the overcapacity Japan and the EU raised at the G20. Europe will feel China&rsquo;s slowdown less in its exports than in the price of what China cannot sell at home.</p>
+<p class="sources"><a href="https://x.com/i/status/2132693392274477525">@business</a> · <a href="https://x.com/i/status/2132658175254126651">@globaltimesnews</a> · <a href="https://x.com/i/status/2132683335428104204">@business</a> · <a href="https://english.www.gov.cn/archive/statistics/202612/15/content_WS6b20a47ac6d00ca5f9a0eeaf.html">english.www.gov.cn</a> · <a href="https://www.business-standard.com/world-news/china-s-industrial-output-growth-slows-to-4-6-in-nov-retail-sales-rise-126121500158_1.html">business-standard.com</a> · <a href="https://think.ing.com/articles/china-november-data/">think.ing.com</a></p>
+<p>Document: National Economy was Generally Stable with Evident Trend of Innovation-Driven and High-Quality Development in November — <a href="https://english.www.gov.cn/archive/statistics/202612/15/content_WS6b20a47ac6d00ca5f9a0eeaf.html">National Economy was Generally Stable with Evident Trend of Innovation-Driven and High-Quality Development in November</a></p>
+<h2 id="s6">Qatar tells Edison more LNG is coming in 2027 as European gas drops below €70</h2>
+<p>QatarEnergy told some Asian and European buyers, including Italy&rsquo;s Edison, in calls this month that it expects to increase contracted LNG deliveries next year, three sources told Reuters. Edison expects about two-thirds of the cargoes due under its long-term contract, which covers 6.4 bcm a year, roughly 10% of Italy&rsquo;s consumption; its last contracted monthly cargo arrived in March, after the force majeure declared over damage at Ras Laffan. Will two-thirds be enough for a winter that started with low storage? European gas fell below €70 a megawatt-hour on Monday for the first time this heating season, Bloomberg reports. Egypt has asked exporters to delay cargoes because demand is weaker than expected, cutting December intake to three shipments from 12, which leaves more LNG for Europe. Kpler data show November loadings at Ras Laffan were the highest since the war began but only 40% of the pre-war level. However, a recovery that depends on ships crossing Hormuz remains hostage to the same strait where tankers have been hitting mines this month. The price has fallen; the dependence has not.</p>
+<p class="sources"><a href="https://x.com/i/status/2132596575205515576">@Reuters</a> · <a href="https://x.com/i/status/2132565045838024801">@business</a> · <a href="https://x.com/i/status/2132567562659484123">@business</a> · <a href="https://www.nst.com.my/business/corporate/2026/12/1599334/qatar-tells-some-asian-european-buyers-lng-flows-will-increase">nst.com.my</a> · <a href="https://usnewzradar.com/article/european-gas-drops-below-70-for-first-time-this-heating-season-e109cd">usnewzradar.com</a> · <a href="https://africa.dailynewsegypt.com/egypt-delay-lng-cargoes/">africa.dailynewsegypt.com</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

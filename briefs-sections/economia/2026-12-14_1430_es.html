@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — lunes, 14 de diciembre de 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">lunes, 14 de diciembre de 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">La Haya y Bruselas plantan cara a Washington, que quiere controlar el negocio de ASML en China a través de sus piezas estadounidenses</h2>
+<p>El primer ministro neerlandés, Rob Jetten, dijo que presionará al presidente Donald Trump en el G20 de Miami para bloquear o acotar las restricciones estadounidenses propuestas a la venta y el mantenimiento en China de las máquinas de litografía por inmersión de ASML, según el South China Morning Post, y el comisario europeo de Comercio, Maroš Šefčovič, añadió el lunes que Washington debería consultar a sus aliados europeos en lugar de imponerles nuevos controles a la exportación de semiconductores: «No estamos filtrando tecnología sensible», dijo a Bloomberg. ¿Puede regularse desde Washington una máquina construida en Veldhoven porque algunas de sus piezas vienen de California? Ese es el anclaje jurídico: componentes fabricados en EE. UU., como los láseres de fuente de luz de Cymer, la filial de ASML en San Diego, dan a Washington base para controlar algunas herramientas fabricadas fuera, y las disposiciones de la ley MATCH incluidas en la versión de la Cámara de Representantes de la ley de defensa obligarían a Washington, en ciertas condiciones, a extender sus controles a equipos designados fabricados en países aliados. La UE ya pidió a Washington el 30 de noviembre que no le impusiera sus restricciones sobre chips a China, y Šefčovič calificó de «señal política importante» que China reconociera su desequilibrio comercial con la UE, recordatorio de que Bruselas negocia con las dos capitales mientras su empresa tecnológica más valiosa queda en medio. CEAFE sigue este frente desde mayo, cuando informó de la primera objeción de La Haya al proyecto de ley estadounidense, y Francia se sumó a los Países Bajos el 28 de noviembre. Sin embargo, la decisión no está en manos europeas: la ley MATCH se redacta en el Congreso de EE. UU., y los Países Bajos pueden presionar, pero no vetar. La máquina más estratégica de Europa es europea de nombre, pero su licencia de exportación puede firmarse en Washington.</p>
+<p class="sources"><a href="https://sc.mp/b9epa">SCMP</a> · <a href="https://bloom.bg/4lOsWLP">Bloomberg</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-14/eu-trade-chief-calls-xi-s-g20-meeting-important-political-signal">Bloomberg (señal de Xi)</a> · <a href="https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe">Euronews</a> · <a href="https://x.com/business/status/2132428090659770497">@business</a> · <a href="https://x.com/i/status/2058658195761930743">@F_CEAFE (mayo)</a> · <a href="https://x.com/i/status/2126633034845745553">@F_CEAFE (Francia)</a></p>
+<p>Documento: Ley MATCH (Multilateral Alignment of Technology Controls on Hardware Act), H.R. 8170, Congreso de EE. UU. — <a href="https://www.govinfo.gov/app/details/BILLS-119hr8170ih">Ley MATCH (Multilateral Alignment of Technology Controls on Hardware Act), H.R. 8170, Congreso de EE. UU.</a></p>
+<h2 id="s2">El Ifo recorta la previsión de Alemania por la energía cara y el Banco de Inglaterra se prepara para otra subida por la guerra de Irán</h2>
+<p>El Instituto Ifo rebajó el lunes su previsión para la economía alemana a un crecimiento del 1,2 % este año, el 1,1 % en 2027 y el 0,7 % en 2028, frente al 1,4 %, el 1,2 % y el 0,8 % de otoño; «la recuperación sigue intacta, pero descansa aún sobre una base estrecha. La sostienen sobre todo la política fiscal y la demanda exterior al calor del auge de la inteligencia artificial», dijo su jefe de previsiones, Timo Wollmershäuser. ¿Qué recuperación es esta, que pierde 300.000 empleos en dos años? El Ifo prevé que el empleo caiga en 210.000 personas este año y en otras 90.000 en 2027, que el paro se mantenga en el 6,4 % hasta 2028 y que la inflación suba del 2,7 % al 3,3 % el año que viene, con la energía un 10,2 % más cara en 2027, en parte porque expira el descuento en el combustible; The Wall Street Journal vincula el recorte a la inflación derivada de la guerra de Irán, y se espera que el Banco de Inglaterra vuelva a subir los tipos el 17 de diciembre para contener ese mismo riesgo, según Reuters. El tercer trimestre creció solo un 0,1 %, lastrado por un nuevo repunte de los precios de la energía, el nivel bajo y prolongado de los ríos y los cambios de producción en la industria del automóvil, y días antes un estudio del Ifo Dresde concluyó que algo más de una de cada cuatro regiones alemanas sufre una pérdida permanente de industria. Sin embargo, el Ifo espera que la recuperación se amplíe el año que viene, porque más empresas planean aumentar la inversión, y ve la capacidad de nuevo plenamente utilizada a finales de 2027, ya que el crecimiento potencial es solo del 0,2-0,3 % anual. La mayor economía de Europa crece con dinero público y demanda extranjera de IA mientras su factura energética no deja de subir.</p>
+<p class="sources"><a href="https://www.ifo.de/en/press-release/2026-12-14/ifo-institute-lowers-forecast-high-energy-prices-hold-back-recovery">Ifo</a> · <a href="https://x.com/WSJ/status/2132428720694526140">The Wall Street Journal</a> · <a href="https://x.com/Reuters/status/2132427906739503146">Reuters (BoE)</a></p>
+<p>Documento: Ifo: «ifo Institute Lowers Forecast: High Energy Prices Hold Back Recovery» — <a href="https://www.ifo.de/en/press-release/2026-12-14/ifo-institute-lowers-forecast-high-energy-prices-hold-back-recovery">Ifo: «ifo Institute Lowers Forecast: High Energy Prices Hold Back Recovery»</a></p>
+<h2 id="s3">Pekín prevé crecer en torno al 4,6 % en 2026 con un comercio de bienes que sube un 20,8 % en once meses</h2>
+<p>Un responsable de la Oficina de la Comisión Central de Asuntos Financieros y Económicos dijo el lunes que la economía china crecerá en torno al 4,6 % en 2026, con un PIB por habitante superior a 100.000 yuanes, en una rueda de prensa sobre la Conferencia Central de Trabajo Económico del 9 y 10 de diciembre, según Xinhua (medio estatal chino); el comercio de bienes aumentó un 20,8 % en los once primeros meses, y los nuevos motores de crecimiento aportaron más del 40 % del crecimiento. Si el comercio crece más de cuatro veces más rápido que la economía, ¿adónde van las mercancías? Buena parte de la respuesta está en Europa, cuyo déficit comercial con China supera los mil millones de euros al día, y en el «equilibrio dinámico» que Xi Jinping ofreció a los líderes de la UE en Miami. Global Times (medio estatal chino) destacó que China encabezó el crecimiento de las exportaciones de servicios, con un 18 % entre el cuarto trimestre de 2025 y el tercero de 2026, y el Ministerio de Exteriores calificó a China de «supercomprador» en su rueda de prensa del lunes. Sin embargo, el Financial Times defendió ese mismo día lo contrario y describió a China como «decepcionante como economía y como mercado». Las cifras de Pekín describen una superpotencia comercial; los puertos europeos la ven en los contenedores.</p>
+<p class="sources"><a href="https://www.news.cn/20261214/b301400d27d2400c9d079093dfbcded7/c.html">Xinhua (medio estatal chino)</a> · <a href="https://x.com/i/status/2132429254055088427">Xinhua (X)</a> · <a href="https://x.com/i/status/2132406130660020629">Global Times (medio estatal chino)</a> · <a href="https://x.com/i/status/2132427948380787082">Exteriores de China</a> · <a href="https://x.com/i/status/2132408020000715091">Financial Times</a></p>
+<h2 id="s4">Modi firmará el miércoles en Bélgica el acuerdo de libre comercio entre la India y la UE mientras Washington cierra su pacto con Vietnam</h2>
+<p>Está previsto que el primer ministro indio, Narendra Modi, firme el miércoles en Bélgica el acuerdo de libre comercio entre la India y la UE, según CNBC, después de que Canadá y la India cerraran un acuerdo de asociación económica que cubre más del 95 % de su comercio. ¿Dará un pacto con el país más poblado del mundo a Europa la diversificación que exigen los aranceles de Washington y los superávits de Pekín? La India llega con un déficit comercial récord en noviembre, impulsado por las importaciones de petróleo, plata y electrónica, según Bloomberg. Mientras tanto, Vietnam aprobó una inversión de 900 millones de dólares en una Trump Tower en Hanói y Vietnam Airlines acordó el arrendamiento de 19 aviones por 3.300 millones, mientras ambos Gobiernos daban por concluido su pacto comercial, que se firmará esta semana; Washington había fijado aranceles del 20 % con acuerdo y del 35 % sin él, según Reuters citado por CNA. Sin embargo, los acuerdos de Washington llegan con amenazas arancelarias y pedidos de compra incluidos, mientras el de Bruselas es fruto de años de negociación entre dos bloques. Los acuerdos firmados bajo amenaza duran lo que dura la amenaza.</p>
+<p class="sources"><a href="https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html">CNBC</a> · <a href="https://x.com/i/status/2132419089704390829">Bloomberg</a> · <a href="https://www.channelnewsasia.com/asia/vietnam-boeing-airline-deals-trump-tower-6714371">CNA</a> · <a href="https://x.com/i/status/2132422871905456546">Reuters</a></p>
+<h2 id="s5">El regulador británico bloquea la compra de Substantial por nexfibre, de 2.000 millones de libras</h2>
+<p>La Autoridad de Competencia y Mercados (CMA) del Reino Unido bloqueó el lunes la compra propuesta de Substantial por nexfibre, por 2.000 millones de libras, tras una investigación a fondo que concluyó que la operación reduciría sustancialmente la competencia en la banda ancha mayorista, sobre todo en las Midlands y el norte de Inglaterra, incluidas Birmingham, Bradford y Mánchester; The Telegraph la presentó como una fusión de Virgin Media O2. ¿Quién construye redes de fibra si el operador dominante puede comprar a sus competidores? La respuesta de la CMA es que menos redes mayoristas supondrían precios más altos para los proveedores de internet y, al final, para los hogares. La investigación se centró en las redes de fibra que se solapan en ciudades inglesas, donde Substantial compite con la red mayorista de nexfibre. Sin embargo, la decisión afecta a una sola operación nacional y deja abierta otra consolidación en la fibra británica. Las autoridades de competencia vuelven a anteponer el precio al tamaño.</p>
+<p class="sources"><a href="https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns">CMA</a> · <a href="https://www.telegraph.co.uk/business/2026/12/14/britain-blocks-vmo2-2bn-broadband-merger/">The Telegraph</a> · <a href="https://x.com/i/status/2132410524797178048">@CMAgovUK</a></p>
+<p>Documento: CMA: «nexfibre / Substantial merger blocked over broadband price rise concerns» — <a href="https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns">CMA: «nexfibre / Substantial merger blocked over broadband price rise concerns»</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

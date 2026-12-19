@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Wednesday, 16 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Wednesday, 16 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: India signs &ldquo;the mother of all deals&rdquo; with Brussels and joins Horizon Europe, as EU leaders shorten their summit to dine with Modi</h2>
+<p>The European Union and India signed their free trade agreement in Brussels, which the Council called &ldquo;the largest trade deal ever concluded by the EU and India&rdquo;, covering about a fifth of world trade and a quarter of the world&rsquo;s population; Ursula von der Leyen called it &ldquo;the mother of all deals&rdquo;. On the same day India became the 25th country associated with Horizon Europe, for Pillar II, the programme&rsquo;s largest, and the EU naval operation ATALANTA signed an agreement with the Indian Navy on information sharing, training and counter-piracy in the Indian Ocean, Kaja Kallas announced. Is this a market opening or a strategic choice of partners? Reuters described it as India&rsquo;s &ldquo;historic policy pivot&rdquo; towards free trade with the developed world, and POLITICO Europe read it as the bloc seeking partners to reduce its reliance on China. Euronews reported that India secured a separate annex guaranteeing it any flexibility the EU grants others under its carbon border tax (CBAM), and that the EU pledged €500 million over two years to cut emissions in Indian industry. The deal closes a path that began on 27 January 2026, when Modi announced, alongside António Costa and von der Leyen, the conclusion of the negotiations, and on 10 December the Council authorised the signature. However, the EU summit that welcomes Modi tonight is a scaled-back one: Spain&rsquo;s change of government derailed the planned negotiation of the next EU budget, so the 27 will dine with him instead of bargaining over cuts and rebates. Brussels has found a large partner abroad on the very evening it postponed its own accounts.</p>
+<p class="sources"><a href="https://x.com/EUCouncil/status/2133228088976982511">EU Council</a> · <a href="https://x.com/vonderleyen/status/2133217410287104204">Ursula von der Leyen</a> · <a href="https://x.com/HorizonEU/status/2133252704273338749">Horizon Europe</a> · <a href="https://x.com/kajakallas/status/2133233748044902805">Kaja Kallas</a> · <a href="https://x.com/Reuters/status/2133257136452870594">Reuters</a> · <a href="https://x.com/POLITICOEurope/status/2133244718054088963">POLITICO Europe</a> · <a href="https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature">Euronews live</a> · <a href="https://x.com/i/status/2016137131425398821">@F_CEAFE</a> · <a href="https://x.com/i/status/2130945538854113438">@F_CEAFE</a></p>
+<h2 id="s2">Update: Kushner asks Russians, Ukrainians and Europeans to &ldquo;take some risks&rdquo; as the prisoner exchange ends and Zelensky offers to step down</h2>
+<p>Jared Kushner said in Belarus, after the second day of the largest prisoner exchange of the war, &ldquo;I urge the Russian side, and I urge the Ukrainian side and the European side, that both sides have to go out of their comfort zone a little bit, take some risks&rdquo;, adding that Washington had &ldquo;not put pressure on Russia&rdquo; nor on Ukraine and that &ldquo;three ceasefires&rdquo; were coming for the holidays. The Russian defence ministry said 502 servicemen were swapped for 502 on Wednesday, 1,002 in two days, with UAE and US mediation, and the White House put the total due to return at 3,404. Who is meant to take the risks, if the mediator says it presses no one? Volodymyr Zelensky said he was ready to step down if that ended the war: &ldquo;If the price is me, I&rsquo;m ready yesterday&rdquo;, Reuters reported; Dmitry Peskov replied by inviting him again to Moscow: &ldquo;Why talk online when you can fly to Moscow?&rdquo; Bloomberg reported that Vladimir Putin has told aides he will take all of Donbas by June and only then negotiate, although Western intelligence officials doubt his army can do it, and Latvia&rsquo;s intelligence service warned that Russia is planning false-flag provocations in Europe to blame Ukraine. However, the humanitarian track does advance: families on both sides got their soldiers back through a channel opened in Abu Dhabi, not in a European capital. CEAFE notes that the risk worth taking is a pan-European negotiation with Moscow and Kyiv at the same table, one that offers the carrot as well as the stick and answers Russia&rsquo;s security demands as well as Ukraine&rsquo;s.</p>
+<p class="sources"><a href="https://x.com/clashreport/status/2133237422624330192">Clash Report, Kushner</a> · <a href="https://x.com/clashreport/status/2133235201085968812">Clash Report, Kushner on pressure</a> · <a href="https://x.com/jaredkushner/status/2133208103634047456">Jared Kushner</a> · <a href="https://x.com/mfa_russia/status/2133191272856973600">Russian MFA</a> · <a href="https://x.com/WhiteHouse/status/2133221484156039649">White House</a> · <a href="https://x.com/Reuters/status/2133185419852357774">Reuters</a> · <a href="https://x.com/clashreport/status/2133243759089357281">Clash Report, Peskov</a> · <a href="https://x.com/business/status/2133241066333647074">Bloomberg, Donbas</a> · <a href="https://x.com/business/status/2133204294580990328">Bloomberg, Latvia</a></p>
+<h2 id="s3">Macron asks &ldquo;Who wants peace?&rdquo; and Zelensky turns on Hegseth over interceptors, while Witkoff says &ldquo;today is about prisoner releases&rdquo;</h2>
+<p>Emmanuel Macron, back from Miami, rebuked Donald Trump&rsquo;s claim that Putin wants peace more than Zelensky: &ldquo;If any country desires peace, it is Ukraine&rdquo;, Euronews reported, and he posted the question &ldquo;Who wants peace?&rdquo; after receiving the Ukrainian president in Paris. Zelensky thanked him for &ldquo;all the aid packages&rdquo; and, according to Euronews, took aim at US defence secretary Pete Hegseth over anti-ballistic interceptors that are not reaching Ukraine. Asked in Belarus to explain the delay, Steve Witkoff answered only: &ldquo;I think today is about prisoner releases.&rdquo; If the supplier and the mediator are the same government, can the deliveries be separated from the negotiation? The Paris meeting launched the work of the Anti-Ballistic Coalition behind FREYJA, which Zelensky said will start in 2027 as &ldquo;an alternative to the American Patriot systems&rdquo;, the Kyiv Independent reported; POLITICO Europe said Belgium and Canada joined, and Spain is among the listed partners. However, an alternative that exists only from next year does not change the bargaining of this winter, and the man who complains about slow deliveries is the same one now offering to resign. Europe has the Élysée photograph; the timetable for the talks is still being set in Minsk and Abu Dhabi.</p>
+<p class="sources"><a href="https://x.com/euronews/status/2133215321397842317">Euronews, Macron</a> · <a href="https://x.com/RPFranceUE/status/2133237809833975969">Macron via RP France UE</a> · <a href="https://x.com/ZelenskyyUa/status/2133238091368243591">Volodymyr Zelensky</a> · <a href="https://x.com/euronews/status/2133255041033416963">Euronews, Hegseth</a> · <a href="https://x.com/clashreport/status/2133238009000579505">Clash Report, Witkoff</a> · <a href="https://x.com/KyivIndependent/status/2133244334896038344">Kyiv Independent</a> · <a href="https://x.com/POLITICOEurope/status/2133225376369295850">POLITICO Europe</a></p>
+<h2 id="s4">Israeli fire kills Nepalese UN peacekeepers in the Golan, and Eisenkot&rsquo;s first crisis abroad is with the United Nations</h2>
+<p>The Israeli army said one of its artillery shells &ldquo;inadvertently struck a UN facility&rdquo; in the security zone in southern Syria, and Prime Minister Gadi Eisenkot ordered a thorough investigation. UN Secretary-General António Guterres expressed &ldquo;profound sorrow&rdquo; for two Nepalese peacekeepers killed and twelve wounded, noting that Israel had acknowledged its fire struck the position, Anadolu reported; UN sources quoted by Al Jazeera put the dead at three, and Israeli Army Radio later at four. How much does a &ldquo;reset&rdquo; with Israel weigh when the first test is the death of blue helmets? Nepal and India condemned the attack, US envoy Tom Barrack said Washington was &ldquo;deeply saddened&rdquo; and praised Syria&rsquo;s restraint, and Yair Lapid called Nepal&rsquo;s foreign minister to offer condolences. Minutes earlier, Emmanuel Macron had congratulated Eisenkot on his new government and hoped the two countries would &ldquo;open a new chapter&rdquo;, after discussing Lebanon, Syria, the West Bank, Gaza and Iran. However, Spain&rsquo;s defence ministry marked the same day twenty years of Spanish troops in southern Lebanon under UNIFIL, a reminder that European soldiers also wear the blue helmet a few kilometres away. The inquiry Eisenkot has promised will be read in New Delhi and Kathmandu as closely as in Brussels.</p>
+<p class="sources"><a href="https://x.com/IDF/status/2133211284359221549">IDF</a> · <a href="https://x.com/IsraeliPM/status/2133232707081482296">Israeli PM</a> · <a href="https://www.aa.com.tr/en/world/un-chief-expresses-sorrow-over-israeli-killing-of-nepalese-peacekeepers-in-syrias-golan/4161757">Anadolu, Guterres</a> · <a href="https://x.com/AJEnglish/status/2133237230970032217">Al Jazeera</a> · <a href="https://x.com/anadoluagency/status/2133255348945322019">Anadolu, death toll</a> · <a href="https://x.com/anadoluagency/status/2133250804299575427">Anadolu, Barrack</a> · <a href="https://x.com/anadoluagency/status/2133252305709388180">Anadolu, Nepal</a> · <a href="https://x.com/EmmanuelMacron/status/2133245038595297753">Emmanuel Macron</a> · <a href="https://x.com/yairlapid/status/2133238768391901621">Yair Lapid</a> · <a href="https://x.com/Defensagob/status/2133254860032057775">Ministerio de Defensa</a></p>
+<h2 id="s5">Guterres leaves with a warning that &ldquo;impunity is contagious&rdquo; and accuses the world of double standards between Iran and North Korea</h2>
+<p>At his final year-end press conference, António Guterres said &ldquo;the more violations go unpunished, the more they encourage others. Impunity is contagious&rdquo;, and that &ldquo;conflicts are multiplying, drawing in ever more actors&rdquo;, according to UN News. He said the international community had applied &ldquo;double standards&rdquo; on non-proliferation, with North Korea &ldquo;to a certain extent, spared&rdquo; compared with Iran, and that stronger engagement &ldquo;should have taken place long ago&rdquo; to stop Pyongyang becoming a nuclear power, Anadolu reported. Pressed on the special rapporteur Francesca Albanese, he said criticism of the Israeli government&rsquo;s actions &ldquo;has nothing to do with antisemitism&rdquo;, and urged countries close to Israel to make it understand the need to change course. If the outgoing Secretary-General names double standards, who will apply a single one at the Security Council? Guterres closed by saying &ldquo;the UN Charter has no expiry date&rdquo;. However, his farewell comes the week the G20 adopted a declaration without consensus and the day UN peacekeepers died under fire from a member state. The next Secretary-General inherits an institution whose authority Europeans defend in words more than in budgets.</p>
+<p class="sources"><a href="https://x.com/UN_News_Centre/status/2133235820207423817">UN News, impunity</a> · <a href="https://x.com/UN_News_Centre/status/2133235626740707834">UN News, conflicts</a> · <a href="https://x.com/UN_News_Centre/status/2133243002969866601">UN News, Charter</a> · <a href="https://x.com/anadoluagency/status/2133246400682975480">Anadolu, double standards</a> · <a href="https://x.com/anadoluagency/status/2133247219272679657">Anadolu, North Korea</a> · <a href="https://x.com/anadoluagency/status/2133240509548098015">Anadolu, Albanese</a> · <a href="https://x.com/anadoluagency/status/2133241785702863351">Anadolu, Israel</a></p>
+<h2 id="s6">Update: Erdoğan seeks buyers for his S-400s in Indonesia and Russia to win back the US jets, and warns Europe over &ldquo;Made in EU&rdquo;</h2>
+<p>Recep Tayyip Erdoğan said on his flight back from Miami that Turkish officials had held contacts with Indonesia over the Russian S-400 air defence systems Ankara wants to offload, and that &ldquo;we are in close consultation with the Russian side on how to move the matter forward&rdquo;, Defense News reported from a transcript released by his office; Jakarta has said it has no plans to buy them. He called Donald Trump&rsquo;s remark that the F-35s were &ldquo;all set to go&rdquo; &ldquo;extremely positive, encouraging and reassuring&rdquo;. Can a NATO ally resell a Russian system with Moscow&rsquo;s consent and present it as a gesture to Washington? A president&rsquo;s assurance has no legal effect on its own: under the Arms Export Control Act major sales must be notified to Congress, which can block them, the FY2020 NDAA bars F-35 transfers to Türkiye while it possesses the S-400, and Ankara remains under CAATSA sanctions imposed in December 2020. Erdoğan also warned that Türkiye will develop its own alternatives &ldquo;if the mistake persists&rdquo; over the EU&rsquo;s &ldquo;Made in EU&rdquo; preference, adding that &ldquo;no policy that excludes Türkiye can succeed in Europe&rdquo;, Anadolu reported. The dispute dates back to July 2019, when Turkey was expelled from the F-35 programme for buying the S-400; in October that year CEAFE already noted that in that game of S-400s, F-35s and Syria the EU had no say because it still lacked a European defence. However, the Democrat-controlled Congress taking office in January is the one that will have to lift those bans, and it is the same Congress expected to press Trump on China. The deal Erdoğan describes depends on three capitals, and the one that decides is on Capitol Hill.</p>
+<p class="sources"><a href="https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/">Defense News</a> · <a href="https://x.com/clashreport/status/2133204242769052149">Clash Report</a> · <a href="https://x.com/anadoluagency/status/2133200834494149113">Anadolu, F-35</a> · <a href="https://x.com/anadoluagency/status/2133200988865503592">Anadolu, &ldquo;Made in EU&rdquo;</a> · <a href="https://x.com/i/status/1183349099887841280">@F_CEAFE</a> · <a href="https://x.com/i/status/1189073796210348033">@F_CEAFE</a></p>
+<h2 id="s7">The White House sells the G20 as &ldquo;America First&rdquo;, Beijing&rsquo;s state press celebrates Xi, and Washington Post critics see an embrace of Russia</h2>
+<p>The White House wrote that &ldquo;President Trump united the world at this summit, abandoning the climate extremism and anti-growth policies of the past&rdquo;, and the State Department shared his claim that America is the &ldquo;undisputed leader of the world&rdquo;. The Washington Post reported instead that Trump &ldquo;embraced Russia&rdquo;, saying at the summit that Ukraine is the impediment to peace, while Bloomberg wrote that the summit gave Lula a platform to challenge his influence and Reuters that G20 leaders charted a different course from Trump on key issues. Whose version of Miami will last? Global Times (Chinese state media) said in an editorial that the schedule showed &ldquo;an unprecedented level of importance and respect&rdquo; from the US side for Xi Jinping, and the South China Morning Post (owned by Alibaba) reported that Trump&rsquo;s conciliatory signals on Taiwan and chip exports after a two-and-a-half-hour dinner with Xi could be tested once Democrats take control of Congress. However, the détente has limits on the ground: a Chinese court jailed a South Korean chip engineer for eight years on espionage charges, his daughter told Reuters. Each capital left Florida with the story it needed for home.</p>
+<p class="sources"><a href="https://x.com/WhiteHouse/status/2133250807277535249">White House</a> · <a href="https://x.com/StateDept/status/2133196608577941957">State Department</a> · <a href="https://x.com/washingtonpost/status/2133249626723553758">Washington Post</a> · <a href="https://x.com/business/status/2133248323746140320">Bloomberg</a> · <a href="https://www.reuters.com/world/china/g20-leaders-chart-different-course-trump-key-issues-2026-12-15/">Reuters, G20</a> · <a href="https://x.com/globaltimesnews/status/2133234036860711082">Global Times (Chinese state media)</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3378353/will-trumps-olive-branches-chips-and-taiwan-survive-new-congress">SCMP</a> · <a href="https://x.com/Reuters/status/2133254611024654364">Reuters, espionage</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

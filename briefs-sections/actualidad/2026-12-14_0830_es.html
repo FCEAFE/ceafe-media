@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — lunes, 14 de diciembre de 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">lunes, 14 de diciembre de 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Xi dice a Costa y von der Leyen que China «apoya» la autonomía estratégica de la UE, pero pide a Bruselas que no se diversifique lejos de Pekín</h2>
+<p>Xi Jinping dijo el domingo por la noche en Miami a António Costa y Ursula von der Leyen, al margen del G20, que China «siempre ve a la UE como un socio y apoya su autonomía estratégica», que la cooperación «pesa más que la competencia» y que Pekín se compromete a un «equilibrio dinámico» en el comercio, según Xinhua, mientras Reuters informa de que añadió que el impulso de la UE para diversificar su comercio no debe significar excluir a China. ¿Qué vale la autonomía estratégica si Pekín solo la aplaude como distancia de Washington, igual que Washington solo la aplaude como distancia de Pekín? Von der Leyen respondió que el diálogo «debe dar ahora resultados tangibles y duraderos en acceso al mercado, igualdad de condiciones y cadenas de suministro fiables» y reiteró la petición a China de que apoye «una vía creíble hacia la paz en Ucrania». El South China Morning Post, propiedad de Alibaba, señala que fue la primera reunión en persona entre Xi y los máximos dirigentes institucionales de la UE desde julio de 2025. En otra reunión, Xi pidió a Friedrich Merz que ayude a llevar a la Unión hacia un «equilibrio de mayor nivel y mejor calidad»; Merz escribió que hablaron de «cadenas de suministro fiables, competencia leal y mercados abiertos», y dpa informa de que instó a Xi a usar su influencia sobre Rusia para ayudar a acabar con la guerra de Ucrania. Sin embargo, Pekín mantuvo la misma noche dos reuniones con Europa, una con la Unión y otra con Berlín, el tipo de trato por separado que una sola voz europea haría más difícil. La autonomía de Europa se medirá por lo que decida por sí misma, no por quién la elogie.</p>
+<p class="sources"><a href="https://x.com/vonderleyen/status/2132271462123725090">Ursula von der Leyen</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3377946/china-commits-dynamic-balance-trade-xi-jinping-tells-eu-leaders-g20-sidelines">SCMP</a> · <a href="https://x.com/XHNews/status/2132332678821421525">Xinhua (medio estatal chino)</a> · <a href="https://x.com/ChinaMilBugle/status/2132326259837583688">China Military Bugle</a> · <a href="https://x.com/Reuters/status/2132324809765785998">Reuters</a> · <a href="https://x.com/bundeskanzler/status/2132305123057799601">Bundeskanzler</a> · <a href="https://x.com/dpa_intl/status/2132340184758861839">dpa</a> · <a href="https://x.com/F_CEAFE/status/2132282852741886382">@F_CEAFE</a></p>
+<h2 id="s2">El G20 de Trump corre el riesgo de acabar sin declaración mientras Washington colecciona acuerdos arancelarios bilaterales</h2>
+<p>La cumbre del G20 que se abre hoy en el complejo Doral de Donald Trump corre el riesgo de terminar sin declaración conjunta por primera vez desde 2008, según el South China Morning Post: Brasil, China, Rusia, Indonesia y la Unión Africana se oponen a un texto comercial redactado por EE. UU. que relajaría normas básicas de la Organización Mundial del Comercio, y Brasil ha presentado una objeción formal al apartado de energía, lo que dejaría a Washington solo con una declaración de la presidencia. Si el anfitrión de un foro multilateral lo usa para reescribir las reglas de la OMC, ¿quién queda para defenderlas? Al mismo tiempo, el Representante Comercial de EE. UU. anunció que «Vietnam eliminará los aranceles a todas las exportaciones estadounidenses», un mensaje que compartió la cuenta de CEAFE, y Bloomberg informa de que ambos países firmarán el acuerdo este lunes, semanas después de que Washington amenazara con subir aranceles; Trump dijo además que EE. UU. e India están «más cerca» de un acuerdo comercial y, preguntado por la ausencia de Sudáfrica, respondió que «la Unión Africana está aquí… Es un territorio mucho mayor». Sin embargo, Canadá e India, ambos presionados por Washington este año, han respondido con un acuerdo entre ellos: Mark Carney y Narendra Modi cerraron un Acuerdo de Asociación Económica Integral y otros 20 resultados, entre ellos defensa y antiterrorismo; Carney afirmó que el orden basado en reglas «se está desmoronando» y Modi pidió «nuevas asociaciones, y no bloques» para la «autonomía estratégica». Las potencias medias dibujan su propio mapa mientras el anfitrión de la cumbre discute sobre el viejo.</p>
+<p class="sources"><a href="https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us">SCMP</a> · <a href="https://x.com/USTradeRep/status/2132150698020377045">USTR</a> · <a href="https://x.com/business/status/2132344843934298480">Bloomberg</a> · <a href="https://x.com/clashreport/status/2132350438427254899">Clash Report</a> · <a href="https://timesofindia.indiatimes.com/india/india-canada-clinch-historic-milestone-cepa-also-security-defence-pacts-as-modi-carney-seek-new-world-strategic-autonomy/articleshow/136708065.cms">The Times of India</a> · <a href="https://x.com/PIB_India/status/2132346755035627837">PIB India</a></p>
+<h2 id="s3">Kubilius quiere que el E5, con el Reino Unido, sea el consejo de seguridad de Europa; CEAFE advierte de un caballo de Troya de EE. UU.</h2>
+<p>El comisario europeo de Defensa, Andrius Kubilius, escribió el domingo que «el formato E5 debería ser la base de un Consejo de Seguridad Europeo», citando el informe de la Conferencia de Seguridad de Múnich «Hard Core Europe: The E5 as an Engine of European Defense», que agrupa a Francia, Alemania, Italia, Polonia y el Reino Unido. ¿Puede construirse un consejo de seguridad para Europa en torno a un país que salió de la Unión y depende de EE. UU. para su disuasión nuclear? CEAFE respondió que «#EUDefence significa la política de defensa propia de la UE. Por desgracia, no podemos fiarnos del Reino Unido, y menos aún implicarlo en el desarrollo de nuestra política de defensa. Siempre actúa como caballo de Troya de EE. UU. La UE es lo bastante grande para desarrollar su propia #ESDP autónoma. Cuando los intereses coincidan, podemos cooperar con otros, incluido el Reino Unido», una línea que ya trazó en febrero, cuando describió el intento de Londres de volver a acercarse al proyecto europeo como un caballo de Troya de Washington. Ese mismo fin de semana, el primer ministro británico, Andy Burnham, prometió «denunciar la invasión ilegal de Ucrania por Rusia» si Vladímir Putin interviene por videoconferencia en el G20, a lo que Trump respondió: «Estoy seguro de que serán respetuosos». Sin embargo, la Unión ya tiene sus propias instituciones para fijar su política de defensa, del Alto Representante al Consejo, y un directorio de cinco capitales con un Estado no miembro de la UE en el centro dejaría fuera de la sala a los otros 23 Estados miembros de la UE. Un directorio de cinco no es un paso hacia un ejército europeo; es un rodeo para evitarlo.</p>
+<p class="sources"><a href="https://x.com/KubiliusA/status/2132210141764432070">Andrius Kubilius</a> · <a href="https://securityconference.org/en/publications/munich-security-brief/hard-core-europe-engine-european-defense/">Munich Security Conference</a> · <a href="https://x.com/F_CEAFE/status/2132281316552970673">@F_CEAFE</a> · <a href="https://x.com/F_CEAFE/status/2022659974007263277">@F_CEAFE (feb. 2026)</a> · <a href="https://x.com/Reuters/status/2132300811833151909">Reuters</a> · <a href="https://x.com/clashreport/status/2132350998706286699">Clash Report</a></p>
+<p>Documento: Munich Security Brief «Hard Core Europe: The E5 as an Engine of European Defense» (Munich Security Conference) — <a href="https://securityconference.org/en/publications/munich-security-brief/hard-core-europe-engine-european-defense/">Munich Security Brief «Hard Core Europe: The E5 as an Engine of European Defense» (Munich Security Conference)</a></p>
+<h2 id="s4">Actualización: Eisenkot nombra a Ron Prosor embajador en Washington mientras Trump dice que su «actitud es similar» a la de Netanyahu</h2>
+<p>El primer ministro israelí, Gadi Eisenkot, nombró a Ron Prosor, actual embajador en Alemania, próximo embajador de Israel en EE. UU. dos días después de asumir el cargo, y prepara con Donald Trump una reunión en Mar-a-Lago la próxima semana, según The Times of Israel. Si Trump tiene razón y la «actitud» de Eisenkot sobre Irán «es similar» a la de Netanyahu, ¿qué se pide exactamente a Europa que premie cuando el nuevo Gobierno le pide aparcar las sanciones? El ministro de Exteriores egipcio, Badr Abdelatty, celebró las palabras del ministro de Exteriores Yair Lapid sobre el sufrimiento palestino y dijo esperar que se traduzcan en acciones concretas, mientras en Tel Aviv miles de manifestantes de derechas se enfrentaban a los antidisturbios después de que Netanyahu prometiera una «lucha implacable» contra su sucesor, y una encuesta citada por Anadolu indica que el 57 % de los israelíes no espera que el Gobierno complete su mandato de cuatro años. Sin embargo, el responsable humanitario de la ONU, Tom Fletcher, ha pedido ampliar con rapidez la ayuda a Gaza ante la llegada del invierno, un recordatorio de que el cambio se mide sobre el terreno. Las caras nuevas de Jerusalén se juzgarán en Gaza, no en la lista de invitados de Mar-a-Lago.</p>
+<p class="sources"><a href="https://x.com/TimesofIsrael/status/2132339872702534045">The Times of Israel</a> · <a href="https://www.timesofisrael.com/liveblog_entry/eisenkot-trump-working-on-meeting-at-floridas-mar-a-lago-next-week/">The Times of Israel (Mar-a-Lago)</a> · <a href="https://x.com/anadoluagency/status/2132286101649760344">Anadolu (agencia estatal turca)</a> · <a href="https://x.com/anadoluagency/status/2132309607611834720">Anadolu (Egipto)</a> · <a href="https://x.com/japantimes/status/2132284593147363350">The Japan Times</a> · <a href="https://x.com/anadoluagency/status/2132324718787039284">Anadolu (encuesta)</a> · <a href="https://x.com/dpa_intl/status/2132311823512682948">dpa</a></p>
+<h2 id="s5">Japón entrega a Manila su primer equipo de defensa de su programa de ayuda en seguridad mientras Washington dice que el 3 % de Tokio no basta</h2>
+<p>Japón ha concedido a Filipinas una donación de 4.300 millones de yenes, unos 28 millones de dólares, para un sistema de radar costero de la Armada filipina y drones de vigilancia para su Fuerza Aérea, y su embajada en Manila afirmó que el radar será el primer equipo de defensa transferido en el marco de la Ayuda Oficial de Seguridad (OSA) japonesa; el canje de notas lo firmaron el 12 de diciembre el embajador Kitagawa Katsuro y la secretaria de Exteriores Maria Theresa Lazaro. ¿Construye Tokio la seguridad asiática en torno a su propia industria o se limita a cubrir los huecos que EE. UU. pide a sus aliados que cubran? Funcionarios estadounidenses se dicen «animados» por el plan de la primera ministra Sanae Takaichi de elevar el gasto en defensa y partidas relacionadas al 3 % del PIB en 2031, pero han dado a entender que hace falta más, según The Japan Times, y Kyodo informa de que el borrador de la Estrategia de Seguridad Nacional se comprometerá a «llegar rápidamente a una conclusión» sobre submarinos de propulsión nuclear con sistemas de lanzamiento vertical y calificará la actividad de China como «el mayor desafío estratégico». Sin embargo, Corea del Sur confirmó un presupuesto de defensa para 2027 de 72,66 billones de wones, con la partida de mejora de capacidades un 11,7 % más alta, bajo el lema «nuestra seguridad, por nosotros mismos», para dotarse de las capacidades clave de una defensa combinada dirigida por Corea tras el traspaso del control operacional en tiempo de guerra. Seúl ha escrito la autosuficiencia en su presupuesto; Tokio aún negocia cuánto es suficiente.</p>
+<p class="sources"><a href="https://x.com/TaiwanMonitor/status/2132117118183235586">Taiwan Monitor</a> · <a href="https://x.com/F_CEAFE/status/2132284916205338963">@F_CEAFE</a> · <a href="https://x.com/japantimes/status/2132343669772476793">The Japan Times</a> · <a href="https://english.kyodonews.net/articles/-/94411">Kyodo News</a> · <a href="https://x.com/ROK_MND/status/2132332866797195569">Ministerio de Defensa de Corea del Sur</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

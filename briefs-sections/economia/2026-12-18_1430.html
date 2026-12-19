@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Friday, 18 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Friday, 18 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Europe prepares to cut off Russian LNG on 1 January as TotalEnergies expands US gas bet in Texas</h2>
+<p>The European Union&rsquo;s ban on Russian liquefied natural gas (LNG) imports takes effect on 1 January 2027 in the middle of winter, cutting off the bloc&rsquo;s second-largest LNG supplier just as French energy major TotalEnergies deepens its long-term stake in US gas. Under a strategic framework deal announced on Thursday with US developer NextDecade, TotalEnergies agreed to take a 25% equity stake in both Rio Grande LNG Train 6 and the two-train, 12 million-tonne-per-year (MTPA) RG2 project in Texas, signed a 20-year offtake contract for 1.5 MTPA from Train 6 — with 1.25 MTPA indexed to Henry Hub — committed to a second 3 MTPA offtake for RG2 and agreed to buy $121 million of NextDecade shares to lift its stake to roughly 22.8%. Can European industry absorb both the mid-winter loss of Russian LNG and an even deeper structural anchor to US gas without suffering another blow to competitiveness? According to Kpler data from 17 December, around 80% of cargoes from Russia&rsquo;s Yamal LNG terminal in 2026 were discharged in the EU — roughly 15.8 million tonnes over twelve months, for which Urgewald estimates European buyers paid €8.7 billion between January and October — and replacing that winter volume while Middle East tanker attacks keep Brent near $89 strains European gas balances. Kpler projects total Yamal exports will fall to 14.4 million tonnes in 2027 as longer Asian voyages stretch Russia&rsquo;s 14 Arc7 icebreaking tankers, while TotalEnergies&rsquo; deal supports 18 MTPA of new US liquefaction subject to final investment decisions and US antitrust clearance in the first quarter of 2027. However, shifting from Russian gas to multi-decade, Henry Hub-indexed US contracts does not give Europe energy autonomy: it changes supplier, at a much higher price, and that supplier already uses this dependence to pursue other objectives. LNG carries the costs of liquefaction and shipping, and the Draghi report on European competitiveness noted that US LNG shipments were around 50% more expensive than average pipeline gas in 2022; in October 2026, moreover, the European gas price averaged 9.5 times the US price, according to US Energy Information Administration data (TTF at $28.51 per million Btu and Henry Hub at $2.99), and on 22 October, in the middle of the midterm election campaign, US Energy Secretary Doug Burgum posted that natural gas was now 11 times cheaper in America than in Europe or Asia. The cumulative cost is considerable: the think tank Ember estimates that the EU&rsquo;s fossil-fuel import bill in 2021–2024, after the pandemic and Russia&rsquo;s invasion of Ukraine, was about €930 billion higher than before the crisis. And Washington has already shown how it can use that dependence: in early October 2026, ahead of the midterm elections, it pressed Europe to release its strategic diesel reserves under the threat of a ban on US diesel exports, in order to bring down fuel prices at home; the G7 then agreed to release 100 million barrels of reserves, coordinated by the International Energy Agency. An energy dependence can thus become political leverage, and replacing it with another one is not the same as overcoming it. As the 1 January cutoff arrives, Europe is closing its last major Russian gas tap without having built a low-cost energy base of its own to replace it.</p>
+<p class="sources"><a href="https://x.com/i/status/2133861102920314949">Bloomberg</a> · <a href="https://markets.ft.com/data/announce/detail?dockey=600-202612171615BIZWIRE_USPRX____20261217_BW295984-1">TotalEnergies / NextDecade</a> · <a href="https://www.kpler.com/blog/stranded-or-re-routed-what-the-eu-ban-means-for-yamal-lng">Kpler</a> · <a href="https://www.politico.eu/article/cut-off-europe-russia-rewire-arctic-gas-trade-lng-eu-ban/">POLITICO Europe</a> · <a href="https://www.elysee.fr/emmanuel-macron/2026/10/02/declaration-des-chefs-detat-et-de-gouvernement-du-g7-sur-la-securite-energetique-mondiale-et-la-stabilite-des-marches">G7 statement (Élysée, 2 October 2026)</a> · <a href="https://www.iea.org/news/executive-director-participates-in-g7-leaders-meeting-on-energy-security-and-markets">IEA</a> · <a href="https://www.reuters.com/business/energy/us-tells-france-germany-release-diesel-stocks-or-face-us-export-ban-sources-say-2026-10-01/">Reuters</a> · <a href="https://www.oxfordenergy.org/wpcms/wp-content/uploads/2026/10/SP38-Revisiting-the-Energy-Findings-and-Recommendations-of-Draghis-Report.pdf">Draghi report (Oxford Institute for Energy Studies)</a> · <a href="https://www.brusselstimes.com/2379919/europe-paying-12-times-more-for-gas-than-us-as-prices-surge">The Brussels Times</a> · <a href="https://x.com/SecretaryBurgum/status/2113289472779444497">US Energy Secretary Doug Burgum (X, 22 October 2026)</a> · <a href="https://ember-energy.org/latest-insights/shockproof-how-electrification-can-strengthen-eu-energy-security">Ember, Shockproof (16 October 2025)</a> · <a href="https://www.eia.gov/outlooks/steo/">EIA, Short-Term Energy Outlook</a></p>
+<p>Document: Déclaration des chefs d’État et de gouvernement du G7 sur la — <a href="https://www.elysee.fr/emmanuel-macron/2026/10/02/declaration-des-chefs-detat-et-de-gouvernement-du-g7-sur-la-securite-energetique-mondiale-et-la-stabilite-des-marches">Déclaration des chefs d’État et de gouvernement du G7 sur la</a></p>
+<p>Document: Executive Director participates in G7 Leaders’ meeting on energy security and markets — <a href="https://www.iea.org/news/executive-director-participates-in-g7-leaders-meeting-on-energy-security-and-markets">Executive Director participates in G7 Leaders’ meeting on energy security and markets</a></p>
+<p>Document: Draghi report (Oxford Institute for Energy Studies) — <a href="https://www.oxfordenergy.org/wpcms/wp-content/uploads/2026/10/SP38-Revisiting-the-Energy-Findings-and-Recommendations-of-Draghis-Report.pdf">Draghi report (Oxford Institute for Energy Studies)</a></p>
+<p>Document: Short-Term Energy Outlook - U.S. Energy Information Administration (EIA) — <a href="https://www.eia.gov/outlooks/steo/">Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)</a></p>
+<h2 id="s2">Eurozone national central banks expose widening divergence as ECB hawks leave 2027 rate hikes open</h2>
+<p><img alt="DNB economic projections — Dutch economy" src="https://www.dnb.nl/media/u5bhnt1a/anp-foto-winkelen-eindhoven.jpg"></p>
+<p>Coordinated macroeconomic forecasts released on Friday by Eurozone national central banks exposed a sharp split between northern economies lifted by public spending and artificial intelligence and a stagnating France, while several European Central Bank policymakers signalled that Thursday&rsquo;s rate hike to 2.75% may not be the last. The Bank of France slashed its French GDP growth forecast to 0.2% in 2026 and around 0.5% in 2027, with inflation at 2.9% and a public deficit of 5.4% of GDP next year; by contrast, the Bundesbank doubled its calendar-adjusted German growth estimate for 2026 to 1.0% (1.1% in 2027), De Nederlandsche Bank lifted Dutch growth to 1.8% in both 2026 and 2027 on global AI semiconductor-equipment demand, and the Bank of Spain kept Spanish growth at 2.6% in 2026 and 2.2% in 2027. How can a single monetary policy govern a currency union where France borders on stagnation with a 5.4% deficit while Germany, the Netherlands and Spain face sticky inflation near 3%? ECB Governing Council member Peter Kazimir warned on Friday that further hikes may be needed in 2027, echoing Estonian governor Ulo Kaasik on the Middle East energy shock, while Bundesbank President Joachim Nagel credited infrastructure and defence outlays for Germany&rsquo;s rebound. However, additional ECB tightening to contain imported energy inflation risks choking private investment and driving up sovereign borrowing costs in fiscally strained economies like France, where the central bank noted only aerospace, naval and defence exports are keeping activity afloat. Europe&rsquo;s monetary union enters 2027 caught between imported energy inflation and deeply unequal national fiscal capacities.</p>
+<p class="sources"><a href="https://x.com/i/status/2133828624507646457">Bloomberg</a> · <a href="https://www.dnb.nl/en/general-news/press-release-2026/the-economy-grows-faster-than-expected-inflation-remains-persistently-high/">DNB</a> · <a href="https://www.sueddeutsche.de/wirtschaft/konjunkturprognose-bundesbank-sieht-anhaltenden-aufschwung-und-hohe-inflation-dpa.urn-newsml-dpa-com-20090101-261218-930-169226">Süddeutsche Zeitung</a> · <a href="https://www.lefigaro.fr/conjoncture/la-banque-de-france-revise-sa-prevision-de-croissance-2027-fortement-a-la-baisse-20261218">Le Figaro</a> · <a href="https://www.pressdigital.es/articulo/economia/2026-12-18/6137521-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion">Bank of Spain / PressDigital</a></p>
+<p>Document: DNB — <a href="https://www.dnb.nl/en/general-news/press-release-2026/the-economy-grows-faster-than-expected-inflation-remains-persistently-high/">DNB</a></p>
+<h2 id="s3">Eurostat: EU posts €145 billion services surplus in 2025, masking €183 billion deficit with the United States</h2>
+<p><img alt="Eurostat — EU international trade in services 2025" src="https://pbs.twimg.com/media/HZzvvT0XkAA4e8Q.jpg"></p>
+<p>European Union countries exported €1.632 trillion in services outside the bloc in 2025, up 2% from 2024, while extra-EU services imports rose 6% to €1.487 trillion, leaving an overall surplus of €145 billion, Eurostat reported on Friday. Behind that headline figure, however, the United States accounted for €546 billion — 37% of all services imported by the EU from third countries — against €363 billion (22%) in EU services exports to the US market, producing a bilateral European services deficit of €183 billion. Why does Washington&rsquo;s trade rhetoric focus exclusively on manufactured goods while glossing over a €183 billion annual services surplus drawn from Europe? Across cloud infrastructure, enterprise software, intellectual-property royalties and financial services, US corporations hold dominant positions in Europe, even as the EU recorded services surpluses with Switzerland (€71 billion), the United Kingdom (€57 billion) and China excluding Hong Kong (€21 billion). Figures that illustrate, once again, why European sovereignty is only credible if it is exercised together. However, because Brussels rarely puts services-market access or digital levies on the table during tariff disputes, Europe&rsquo;s strongest commercial lever against Washington stays largely unused while European goods exporters absorb US tariff pressure. Until EU trade policy places services and digital dependence on the same ledger as merchandise, transatlantic talks will remain structurally tilted against Europe.</p>
+<p class="sources"><a href="https://ec.europa.eu/eurostat/product?code=ddn-20261218-2">Eurostat</a> · <a href="https://x.com/i/status/2133865102440870147">@EU_Eurostat</a></p>
+<p>Document: EU exports of services top €1 632 billion News articles — <a href="https://ec.europa.eu/eurostat/product?code=ddn-20261218-2">EU exports of services top €1 632 billion News articles</a></p>
+<h2 id="s4">US Congress approves 15-year ban on Chinese connected cars after raising equity cap to 20% to spare Mercedes-Benz</h2>
+<p><img alt="Capitol press conference on the Connected Vehicle Security Act" src="https://images.euronews.com/articles/stories/10/04/01/49/1200x675_cmsv2_2d265cfa-b2ae-5e98-9763-dc7c38a73fb4-10040149.jpg"></p>
+<p>The US House of Representatives gave final bipartisan approval to the Connected Vehicle Security Act of 2026 (H.R. 8730), sending President Donald Trump legislation that bans the import, manufacture and sale of automobiles and connected-vehicle technologies linked to China for at least 15 years starting 1 January 2027. At the last minute, lawmakers lifted the maximum permitted Chinese equity stake in an automaker from 15% to 20% from 2030 onward (with a 25% ceiling through 2029), an adjustment sparing Germany&rsquo;s Mercedes-Benz, where Chinese investors hold 19.67% — 9.98% via BAIC Group and 9.69% through Geely founder Li Shufu&rsquo;s Tenaciou3. What remains of European industrial sovereignty when a flagship German carmaker&rsquo;s access to the US market hinges on a five-percentage-point parliamentary tweak in Washington? Sweden&rsquo;s Volvo Cars, 78.65% owned by Geely, avoids immediate exclusion only through a separate carve-out for automakers that have built vehicles in the United States for at least five years and sold passenger cars there for twenty, within a law that also extends the 15-year ban to Russia, Iran and North Korea. However, the reprieve is strictly conditional: any future rise in Chinese ownership of Mercedes-Benz above 20% after 2029, or any software component deemed China-linked under US rules, could trigger exclusion from the world&rsquo;s most profitable auto market. Washington&rsquo;s extraterritorial supply-chain statutes are now dictating the shareholding and technical architecture of Europe&rsquo;s automotive champions from Capitol Hill.</p>
+<p class="sources"><a href="https://www.congress.gov/bill/119th-congress/house-bill/8730">US Congress (H.R. 8730)</a> · <a href="https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b">Euronews</a></p>
+<p>Document: US Congress (H.R. 8730) — <a href="https://www.congress.gov/bill/119th-congress/house-bill/8730">US Congress (H.R. 8730)</a></p>
+<h2 id="s5">Huawei aims to double AI chip shipments above 2 million in 2027 despite HBM memory bottlenecks</h2>
+<p>Huawei Technologies aims to more than double its artificial-intelligence chip shipments in 2027 to over 2 million units, Reuters exclusively reported on Friday citing people familiar with the plan, up from more than 1 million Ascend processors delivered in 2026. The Chinese group is pushing to capture domestic share after Nvidia curbed sales in China under US diversion scrutiny and halted several export-tailored accelerators, including the L20 and RTX Pro 5000, 5500 and 6000D. Can China&rsquo;s foundry and memory ecosystem sustain a doubling of AI-chip output under US curbs on advanced equipment? Although SMIC has surpassed 40% wafer yields and Huawei is ramping two 7-nanometre plants in Shenzhen, Chinese DRAM leader CXMT sits near 40% yields on HBM3E high-bandwidth memory, capping supply at around 800,000 units in 2027 and forcing Huawei to explore HBM2/HBM2E or LPDDR5 workarounds, while Global Times (Chinese state media) warned that US proposals for remote chip tracking would accelerate Chinese substitution. However, even if memory bottlenecks trim Huawei&rsquo;s final 2027 tally, the emergence of two vertically integrated ecosystems — the United States (Nvidia–Micron) and China (Huawei–SMIC–CXMT) — leaves Europe further behind, supplying critical lithography via ASML yet lacking domestic AI-accelerator designers and HBM fabrication. The global semiconductor split is hardening into two self-sufficient superpowers while Europe remains a parts supplier for other powers&rsquo; compute infrastructure.</p>
+<p class="sources"><a href="https://x.com/i/status/2133828381460377630">@Reuters</a> · <a href="https://x.com/i/status/2133868728815423965">Global Times</a> · <a href="https://www.huaweicentral.com/huawei-aims-to-ship-2-million-ai-chips-in-2027-as-nvidia-curbs-gpu-sales/">Huawei Central</a></p>
+<h2 id="s6">Update: Cyberattack on Poland&rsquo;s Orlen spreads across four Central European countries and halts Warsaw gas trading</h2>
+<p><img alt="Cyberattack on Orlen — Euronews" src="https://pbs.twimg.com/media/HZzto7hWwAAOStv.jpg"></p>
+<p>A sweeping cyberattack on Polish energy group Orlen spread across four Central European countries, disrupting card payments at petrol stations in Poland, delaying aircraft refuelling at Warsaw Chopin Airport, hitting wholesale fuel distribution in Czechia, forcing the closure of roughly 100 fuel stations in Slovakia and 30 in Lithuania, and halting the firm&rsquo;s gas trading on the Polish Power Exchange (TGE). Orlen disconnected its flagship Płock refinery from corporate IT networks as a precaution — keeping refining operations running — and told Polish state agency PAP that the intrusion &ldquo;very likely originated from the East&rdquo;. How exposed are Europe&rsquo;s energy markets when a single cyber intrusion at one national operator simultaneously disrupts retail payments, aviation fuelling and wholesale gas trading across four member states? Polish government spokesman Adam Szłapka called the situation serious amid European warnings over hybrid campaigns against critical infrastructure just days before the EU&rsquo;s Russian LNG ban takes effect. However, pre-emptively isolating the Płock refinery prevented physical refining damage and demonstrated that air-gapping industrial networks from corporate IT remains the most effective barrier against total paralysis. Safeguarding European energy security is no longer only about diversifying pipelines and LNG terminals, but about jointly hardening the digital systems that run them.</p>
+<p class="sources"><a href="https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries">Euronews</a> · <a href="https://x.com/business/status/2133860341322809761">Bloomberg</a></p>
+<h2 id="s7">Update: Beijing deflects Trump&rsquo;s US crude refining pitch, condemns EU&rsquo;s 22nd sanctions package and signals tariff-truce extension talks</h2>
+<p><img alt="Chinese Foreign Ministry spokesman Guo Jiakun" src="https://pbs.twimg.com/media/HZzwac2bAAEARDk.jpg"></p>
+<p>Chinese Foreign Ministry spokesman Guo Jiakun avoided giving details on Friday regarding President Donald Trump&rsquo;s proposal — confirmed a day earlier by US Energy Secretary Chris Wright — to ship American crude to China for refining, referring technical questions to competent authorities while stating that &ldquo;mutually beneficial cooperation and maintaining stable development of trade ties serve the interests of both China and the United States&rdquo;. At the same briefing, asked about the EU&rsquo;s 22nd sanctions package against Russia adopted on 17 December, Guo said &ldquo;China firmly opposes unilateral sanctions that have no basis in international law or authorisation from the UN Security Council&rdquo;. Does the stark contrast in Beijing&rsquo;s tone toward Washington and Brussels underscore a growing asymmetry in how major powers treat the European Union? That same day, China Daily (Chinese state media) reported that China&rsquo;s Commerce Ministry said Beijing and Washington would work to extend their bilateral Kuala Lumpur tariff truce, while Guo&rsquo;s measured answer on crude keeps commercial channels open without waiving China&rsquo;s 20% tariff on US oil. However, while the United States and China actively manage their rivalry through bilateral truces and pragmatic energy outlets, Brussels absorbs Beijing&rsquo;s diplomatic pushback over extraterritorial sanctions without securing equivalent commercial concessions for European industry. Europe risks absorbing the economic cost of sanctions escalation while Washington and Beijing negotiate bilateral release valves over its head.</p>
+<p class="sources"><a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261218_12082567.html">Chinese Foreign Ministry</a> · <a href="https://x.com/i/status/2133844674376773926">Global Times / X</a> · <a href="https://x.com/i/status/2133885723321532689">China Daily / X</a></p>
+<p>Document: Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 18, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China — <a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261218_12082567.html">Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 18, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

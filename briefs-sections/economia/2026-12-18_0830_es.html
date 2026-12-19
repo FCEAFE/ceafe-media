@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — viernes, 18 de diciembre de 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">viernes, 18 de diciembre de 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">El Banco de Japón sube su tipo oficial al 1,5 %, máximo desde 1995, mientras Tokio prepara un presupuesto récord de 140 billones de yenes</h2>
+<p>El Consejo de Política Monetaria del Banco de Japón votó el viernes por 7 a 2 elevar el tipo de referencia a un día sin garantía en 25 puntos básicos hasta alrededor del 1,5 %, con efecto a partir del 21 de diciembre, y subió el tipo básico de préstamo al 1,75 %. Es la tercera subida de 2026 —tras junio y septiembre, la primera vez desde 1989 que el banco central encarece el dinero tres veces en un año—, la séptima bajo el gobernador Kazuo Ueda y el nivel más alto desde abril de 1995; el comunicado citó la persistente presión de los precios industriales por la demanda mundial de inteligencia artificial, el encarecimiento del crudo y la depreciación del yen. ¿Puede Japón endurecer la política monetaria mientras expande el gasto público hasta máximos históricos sin tensionar los mercados mundiales de deuda? El jueves por la noche, Kyodo News informó de que el Gobierno de la primera ministra Sanae Takaichi prepara un presupuesto inicial para el ejercicio fiscal 2027 superior a 140 billones de yenes (865.000 millones de dólares), tercer récord consecutivo frente a los 122,31 billones de 2026, con un gasto total por encima de 150 billones al sumar el presupuesto suplementario; unos rendimientos japoneses más altos compiten ya por el capital institucional con la deuda soberana europea. La decisión llega menos de 24 horas después de que el Banco Central Europeo aplicara su tercera subida de 2026 hasta el 2,75 % ante la persistencia de la inflación energética ligada a Oriente Próximo, mientras el Banco de Inglaterra mantenía el 4 % en una votación de 5 a 4. Sin embargo, Japón afronta este ciclo con más de 7,1 billones de dólares en efectivo y depósitos de los hogares saliendo de cuentas sin remuneración, mientras los Gobiernos de la zona euro operan bajo reglas fiscales más estrictas y con un crecimiento más débil. El coste mundial de financiación sube ya desde ambos extremos de Eurasia a la vez, estrechando el margen de los tesoros y las empresas europeas para refinanciarse.</p>
+<p><img alt="El gobernador del Banco de Japón, Kazuo Ueda, entra en la sede del banco central en Tokio para la reunión de política monetaria de diciembre (Nippon.com / Jiji Press)" src="https://nippon.ismcdn.jp/mwimgs/5/9/1200wm/img_59e3bec71ffe0b5e73031aeeb6a19c7d35416.jpg"></p>
+<p class="sources"><a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf">Banco de Japón</a> · <a href="https://www.nippon.com/en/articles/-/59168">Nippon.com</a> · <a href="https://english.kyodonews.net/articles/-/94898">Kyodo News</a> · <a href="https://x.com/i/status/2133760670654951496">Bloomberg</a> · <a href="https://x.com/i/status/2133736202234995016">Bloomberg (depósitos)</a></p>
+<p>Documento: Banco de Japón — <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf">Banco de Japón</a></p>
+<h2 id="s2">Actualización: Lutnick revela ante el Senado que el equipo comercial de Trump bloqueó incluir en la lista negra a las chinas CXMT, DeepSeek y más de cien empresas</h2>
+<p>El secretario de Comercio de Estados Unidos, Howard Lutnick, declaró el jueves ante el Comité Bancario del Senado que no siguió adelante con la inclusión en la Entity List del fabricante chino de memorias CXMT, el laboratorio de IA DeepSeek y «más de cien empresas» porque el equipo comercial de la Administración frenó la medida. Según la transcripción de la audiencia, el Comité interministerial de Revisión de Uso Final había recomendado incluir a CXMT y DeepSeek, pero «nuestro equipo comercial decidió no ponerlas en la lista»; Lutnick señaló al secretario del Tesoro, Scott Bessent, y al representante comercial, Jamieson Greer, como responsables y añadió, según Bloomberg, que «lo cedió en la negociación» después de que Pekín amenazara con frenar los envíos de tierras raras a Estados Unidos. ¿Qué implica esa confesión para los aliados europeos a los que Washington presiona de forma recurrente para alinearse con sus restricciones a los semiconductores? Si las designaciones por seguridad nacional recomendadas por el propio comité de Comercio pueden aparcarse de la noche a la mañana como moneda de cambio bilateral por tierras raras, empresas europeas como ASML y los Gobiernos de la UE acaban asumiendo costes comerciales y diplomáticos por unas reglas que Washington suspende cuando le conviene. El testimonio completa las declaraciones recogidas en la edición de las 20:30 en las que Lutnick avanzó que espera «muy pronto» una imputación por el contrabando de chips de Nvidia, y coincide con la difusión en medios estatales chinos de que Donald Trump dijo a Xi Jinping que Washington está dispuesto a «cooperar» en chips. Sin embargo, la arquitectura extraterritorial sigue intacta y legisladores estadounidenses de ambos partidos continúan impulsando restricciones legales más duras a la exportación de equipos de semiconductores hacia China, manteniendo a los proveedores europeos bajo una presión regulatoria permanente. El régimen estadounidense de controles a la exportación resulta estricto para los aliados y negociable para Pekín cada vez que los minerales críticos entran en la mesa.</p>
+<p class="sources"><a href="https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/">Tech Policy Press (transcripción)</a> · <a href="https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia">NPR</a> · <a href="https://x.com/i/status/2133657232692912235">Bloomberg</a> · <a href="https://x.com/i/status/2133718902848765968">X (audiencia)</a> · <a href="https://x.com/i/status/2133729932907827541">X (tierras raras)</a></p>
+<h2 id="s3">Micron compromete 25.000 millones de dólares en su primera planta estadounidense de empaquetado HBM en Nueva York mientras advierte del freno de los controles a la exportación</h2>
+<p>Micron Technology anunció el jueves una inversión de 25.000 millones de dólares para construir en Marcy (Nueva York) su primera planta estadounidense de empaquetado avanzado de memoria de alto ancho de banda (HBM), junto con una colaboración de 600 millones con el especialista en carburo de silicio Wolfspeed. La instalación prevé generar unos 3.000 empleos directos y 15.000 indirectos, con I+D y línea piloto desde 2028 y producción de HBM, vHBM y vEIM a partir de 2031, respaldada por 1.200 millones en créditos fiscales Green CHIPS del Estado de Nueva York y 200 millones en infraestructuras; en virtud del acuerdo con Wolfspeed, Micron tomará una participación de 200 millones con una prima del 20 %, alquilará salas limpias en Mohawk Valley y codesarrollará soluciones térmicas de SiC de 300 mm. ¿Dónde queda la autonomía europea en inteligencia artificial cuando Estados Unidos despliega más de 250.000 millones en su propio plan de memoria avanzada mientras Europa carece de fabricación propia de HBM? En los resultados del primer trimestre fiscal de 2027 publicados el mismo día, los ingresos de Micron se multiplicaron por más de cuatro interanual hasta 63.610 millones de dólares, con un margen bruto del 86,7 % y previsión de 68.000 millones para el segundo trimestre; aun así, la acción cayó más de un 7 % fuera de hora tras advertir la dirección de que «las licencias de control de exportaciones, la regulación y financiación de centros de datos y la debilidad del consumo» lastran la demanda a corto plazo. Sin embargo, la espera de cinco años hasta 2031 para lograr producción comercial en Marcy ilustra la lentitud de la soberanía física en semiconductores incluso con subsidios federales y estatales masivos. Sin una base industrial, tecnológica y de defensa común, Europa seguirá dependiendo de decisiones tomadas en Washington o en Pekín.</p>
+<p><img alt="El consejero delegado de Micron Technology, Sanjay Mehrotra (CNBC)" src="https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&amp;w=1920&amp;h=1080"></p>
+<p class="sources"><a href="https://www.semiconductors.org/sia-applauds-microns-25-billion-advanced-semiconductor-packaging-investment-in-new-york/">Semiconductor Industry Association</a> · <a href="https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml">Semiconductor Today</a> · <a href="https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf">Micron (Q1 FY27)</a> · <a href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html">CNBC</a> · <a href="https://x.com/i/status/2133683649568461007">X (anuncio)</a></p>
+<p>Documento: Micron (Q1 FY27) — <a href="https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf">Micron (Q1 FY27)</a></p>
+<h2 id="s4">El secretario de Energía Wright afirma que Washington mantiene conversaciones iniciales para enviar crudo estadounidense a refinar en China</h2>
+<p>El secretario de Energía de Estados Unidos, Chris Wright, declaró el jueves que Washington mantiene contactos iniciales con Pekín para animar a las empresas energéticas a enviar crudo estadounidense a China para su refino, subrayando que cualquier acuerdo sería «empresarial» y «no de Gobierno a Gobierno», y sin precisar volúmenes. Wright dijo a Reuters que al presidente Trump «le encantaría ver» más crudo de Estados Unidos, Venezuela y el conjunto del hemisferio occidental rumbo a China, y señaló que no ha habido ventas «significativas» de petróleo venezolano a China desde que Washington asumió el control de las exportaciones petroleras de Venezuela en enero. ¿Por qué importa a Europa un canal bilateral de refino entre Washington y Pekín en pleno choque energético del Golfo? Si Estados Unidos utiliza el crudo del hemisferio occidental —incluidos los barriles venezolanos bajo su control— para tejer entendimientos comerciales con China, ambas potencias ganan otra palanca sobre los flujos mundiales de destilados mientras el refino europeo sigue expuesto a las interrupciones en Oriente Próximo y a costes de importación transatlánticos más altos. Las declaraciones siguen a los comentarios de Trump en la cumbre del G20 en Miami el 14 de diciembre; según datos de S&amp;P Global citados por Oil &amp; Gas 360, Estados Unidos envió crudo a China por última vez a comienzos de 2025 antes de que la escalada arancelaria frenara los envíos, y Pekín mantiene todavía un arancel del 20 % sobre el crudo estadounidense. Sin embargo, el énfasis de Wright en que serían operaciones estrictamente privadas —interpretado por Bloomberg como señal de que el alcance podría ser menor de lo previsto— implica que nada se moverá si Pekín no levanta o exime ese arancel del 20 % y los operadores no ven márgenes superiores a otros destinos atlánticos. La diplomacia energética entre Washington y Pekín se reabre en silencio mientras Europa sigue absorbiendo el golpe inflacionista de la crisis del Golfo.</p>
+<p class="sources"><a href="https://www.oilandgas360.com/u-s-explores-oil-supply-agreement-with-china-for-refining-energy-secretary-says/">Oil &amp; Gas 360</a> · <a href="https://x.com/i/status/2133703815991898577">Reuters</a> · <a href="https://x.com/i/status/2133766716853248448">Bloomberg</a> · <a href="https://x.com/i/status/2133618733973221382">X (G20)</a></p>
+<h2 id="s5">Nvidia promete neutralidad en su compra de Hugging Face por 12.900 millones mientras EE. UU. endurece el control sobre las «reverse acquihires»</h2>
+<p>Nvidia intenta convencer a los escépticos de su compra de Hugging Face por 12.930 millones de dólares —la plataforma de IA de código abierto fundada por tres emprendedores franceses con sede en Nueva York, que reúne a más de 18 millones de desarrolladores, 3 millones de modelos y 500.000 conjuntos de datos— prometiendo preservar la neutralidad del portal, informó Bloomberg el jueves. El vicepresidente de Nvidia Justin Boitano aseguró que la compañía mantiene el cierre previsto para el primer semestre de 2027 sujeto a autorizaciones, el mismo día en que el Departamento de Justicia y la Comisión Federal de Comercio (FTC) publicaron una declaración conjunta que clasifica las llamadas <em>reverse acquihires</em> —licenciar la tecnología de una empresa emergente y contratar a su equipo clave— como adquisiciones de activos sujetas a notificación previa bajo la ley Hart-Scott-Rodino cuando superen los umbrales legales. ¿Puede seguir siendo realmente neutral un repositorio de modelos abiertos una vez que pasa a manos del proveedor dominante de los chips necesarios para entrenarlos y ejecutarlos? Aunque Hugging Face esté domiciliada en Nueva York, su origen francés y su papel central en la distribución de modelos abiertos en Europa implican que su integración en Nvidia daría a un único gigante estadounidense del <em>hardware</em> el control sobre el principal escaparate usado por investigadores, empresas y administraciones europeas. Nvidia acordó el 2 y 3 de septiembre de 2026 la compra de Hugging Face por 12.930,3 millones de dólares (unos 11.900 millones para los accionistas más hasta 1.000 millones en acciones de retención, según el formulario 8-K), y Reuters informó el 28 de octubre de pesquisas del Departamento de Justicia. Sin embargo, endurecer las notificaciones antimonopolio en Estados Unidos vigila la concentración interna sin crear una alternativa de propiedad europea a Hugging Face ni impedir que el talento tecnológico nacido en Europa escale y venda en el mercado de capitales estadounidense. El control sobre los bienes comunes de la IA de código abierto se está volviendo tan estratégico como el control sobre los chips que los sustentan.</p>
+<p class="sources"><a href="https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability">Departamento de Justicia / FTC</a> · <a href="https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/">Nvidia Blog</a> · <a href="https://financefeeds.com/nvidia-hugging-face-8k-filing-12-9-billion-deal/">FinanceFeeds (8-K)</a> · <a href="https://x.com/i/status/2133636100585316398">Bloomberg</a> · <a href="https://x.com/i/status/2133682907256410430">X (DOJ/FTC)</a></p>
+<p>Documento: Office of Public Affairs Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires — <a href="https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability">Office of Public Affairs Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires</a></p>
+<h2 id="s6">Mistral presenta los modelos abiertos preliminares Mistral 5 Nano y Flash preentrenados con Nvidia</h2>
+<p>La francesa Mistral AI lanzó el jueves versiones preliminares de dos modelos de pesos abiertos: Mistral 5 Nano (95.000 millones de parámetros totales, 7.000 millones activos) y Mistral 5 Flash (422.000 millones totales, 24.000 millones activos), ambos con una ventana de contexto de un millón de tokens. Los modelos fueron preentrenados conjuntamente por Mistral y la Nemotron Coalition de Nvidia y posentrenados por Mistral; la compañía sostiene que Flash iguala a las últimas entregas de DeepSeek, GLM y Qwen con un tamaño aproximadamente un 33 % menor y supera a todos los modelos de pesos abiertos construidos en Estados Unidos, mientras la evaluación independiente de Artificial Analysis otorgó a Mistral 5 Flash 40,4 puntos en su Intelligence Index, situándolo como el mejor modelo abierto desarrollado fuera de China. ¿Demuestra el mejor resultado europeo hasta la fecha en los ránquines de código abierto una autonomía tecnológica real, o deja al descubierto el cuello de botella que persiste? Bajo la licencia de Mistral, las organizaciones con ingresos anuales superiores a 1.000 millones de dólares o que ofrezcan el modelo como servicio requieren una licencia comercial, posicionando al laboratorio parisino para monetizar la adopción empresarial en Europa mientras los modelos abiertos chinos dominan las descargas. El lanzamiento ofrece a empresas y administraciones europeas una opción creíble no china y ajena a los laboratorios estadounidenses para despliegues abiertos de gran contexto, acortando una brecha de rendimiento que se había ampliado con fuerza durante el último año. Sin embargo, el hecho de que Mistral haya tenido que preentrenar su lanzamiento estrella junto a Nvidia y la Nemotron Coalition subraya que incluso la principal empresa europea de IA sigue dependiendo de la arquitectura de cómputo y las alianzas estadounidenses para competir en la frontera. Europa sabe diseñar pesos de primera línea, pero todavía no dispone de la infraestructura soberana de cómputo necesaria para entrenarlos en solitario.</p>
+<p class="sources"><a href="https://mistral.ai/news/mistral-5/">Mistral AI</a> · <a href="https://x.com/i/status/2133629913743663493">X (anuncio)</a> · <a href="https://x.com/i/status/2133629915870245139">X (benchmarks)</a> · <a href="https://x.com/i/status/2133640764735598733">Artificial Analysis</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Saturday, 19 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Saturday, 19 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Bouygues Telecom, Free-Groupe iliad and Orange sign a binding €20.35 billion deal to buy SFR from Altice France</h2>
+<p>Bouygues Telecom, Free-Groupe iliad and Orange signed a binding agreement on 19 December with Altice France to acquire telecoms operator SFR for €20.35 billion ($21.70 billion), advancing a four-to-three consolidation of the French mobile and broadband market. The deal carries immediate industrial weight for Europe: unlike recent transatlantic takeovers that drain strategic assets out of the bloc, three French operators are keeping a core national network inside European hands, while committing to a €750 million upfront deposit and a social pact signed on 18 December with the UNSA, CFDT and CFTC unions that guarantees employment for all 8,000 affected workers for up to 24 months after closing. Under the asset-sharing framework outlined since June, Bouygues Telecom will shoulder 42% of the purchase price, Free-Groupe iliad 31% and Orange 27%, absorbing a perimeter that generated €8 billion in revenue in 2025. However, France&rsquo;s Autorité de la concurrence warned in July that its review will take at least 18 months, pushing any closing toward late 2027 and leaving open whether Brussels or Paris will impose structural remedies that blunt the scale advantages European telecoms have long sought against US hyperscalers. Whether Europe&rsquo;s competition authorities finally treat domestic telecoms scale as a pillar of strategic autonomy will be tested over the next year and a half.</p>
+<p class="sources"><a href="https://x.com/i/status/2134214687302496400">X</a> · <a href="https://www.corporate.bouyguestelecom.fr/archives-communique-presse/acquisition-de-sfr-bouygues-telecom-free-groupe-iliad-et-orange-signent-un-accord-engageant-avec-altice-france-et-un-accord-social-avec-les-organisations-syndicales/">Bouygues Telecom</a> · <a href="https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html">Franceinfo</a></p>
+<h2 id="s2">US BIS adds 47 entities, including Megaspeed&rsquo;s Indonesian affiliate, to its Entity List over AI-chip diversion as Trump closes the Bessent–Lutnick rift</h2>
+<p>The US Department of Commerce&rsquo;s Bureau of Industry and Security (BIS) added 47 foreign entities on 18 December to its Entity List, including the Indonesian subsidiary of Singaporean cloud operator Megaspeed, to curb the diversion of advanced Nvidia AI chips to restricted users in China. The designations widen Washington&rsquo;s extraterritorial reach across Southeast Asian cloud and data-centre intermediaries, raising fresh compliance risks for European hardware suppliers, integrators and cloud customers that rely on US-origin compute stacks and forcing Taipei&rsquo;s Ministry of Economic Affairs to announce on 19 December a domestic investigation into whether blacklisted Taiwanese firms also breached local export rules. The crackdown came one day after Commerce Secretary Howard Lutnick faced bipartisan Senate Banking Committee questioning over how few firms had been added to the Entity List under his tenure, and follows Nvidia&rsquo;s own move to push downstream US-rule enforcement onto AI cloud providers. In parallel, President Donald Trump said he had straightened out the internal dispute between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick over semiconductor exports to China, while Chinese Foreign Minister Wang Yi called for global guardrails on artificial intelligence. However, neither China&rsquo;s Ministry of Commerce (MOFCOM) nor its Foreign Ministry had issued a formal counter-measure by midday Saturday, and industry executives note that blacklisting individual regional affiliates rarely closes grey-market compute channels for long. European semiconductor and cloud firms remain exposed to unilateral US licensing shifts with no reciprocal EU safeguard.</p>
+<p class="sources"><a href="https://x.com/i/status/2133987928103665781">X</a> · <a href="https://x.com/i/status/2134129098133762079">X</a> · <a href="https://x.com/i/status/2134213662894141950">X</a> · <a href="https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary">Al Jazeera</a> · <a href="https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html">CNBC</a> · <a href="https://x.com/i/status/2134169382691406082">Reuters (Bessent–Lutnick)</a></p>
+<h2 id="s3">US trade court orders IEEPA tariff refunds for tens of thousands of importers as Washington expands rebates for small businesses</h2>
+<p>Judge Richard K. Eaton of the US Court of International Trade ordered the federal government on 18 December to process tariff refunds for tens of thousands of importers covered by a class-action suit over duties imposed under the International Emergency Economic Powers Act (IEEPA) that the US Supreme Court ruled illegal, while the Trump administration separately agreed to extend refund processing to smaller importers with up to $30 billion at stake. The rulings expose the legal fragility of Washington&rsquo;s unilateral tariff regime and matter directly to European exporters whose supply chains absorbed emergency US duties over the past year, even though the EU&rsquo;s actual overall trade surplus with the United States is far narrower than White House rhetoric suggests: in 2025 the EU recorded a €199.6 billion surplus in goods (Eurostat), nearly offset by an estimated €183 billion deficit in services (Eurostat, 18 December 2026), leaving a combined balance of roughly +€20 billion—around 1% of total transatlantic trade (Council of the EU; approximately €16.6 billion on rounded Eurostat figures)—while part of Europe&rsquo;s US arms purchases is not captured in standard customs or services tables. The Justice Department had opposed the class-action refund order, and smaller US importers had been excluded from earlier reimbursement tracks. However, Justice Department lawyers may still appeal Judge Eaton&rsquo;s order on finally liquidated entries, meaning months of litigation could delay cash repayments even as new Section 232 investigations keep tariff uncertainty alive. European manufacturers cannot assume that US judicial checks will restore predictable transatlantic market access.</p>
+<p class="sources"><a href="https://x.com/i/status/2134058892011147567">X</a> · <a href="https://x.com/i/status/2134141697458065661">X</a> · <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260226-1">Eurostat</a> · <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261218-2">Eurostat</a> · <a href="https://www.consilium.europa.eu/en/infographics/eu-us-trade/">Consejo de la UE</a></p>
+<p>Document: Trade in goods with the United States in 2025 News articles — <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260226-1">Trade in goods with the United States in 2025 News articles</a></p>
+<p>Document: EU exports of services top €1 632 billion News articles — <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261218-2">EU exports of services top €1 632 billion News articles</a></p>
+<p>Document: Consejo de la UE — <a href="https://www.consilium.europa.eu/en/infographics/eu-us-trade/">Consejo de la UE</a></p>
+<h2 id="s4">Washington sanctions Iranian oil networks and a China–Cuba solar joint venture while lifting sanctions on six firms and nine tankers</h2>
+<p>The US Treasury and State Department unveiled parallel sanctions packages on 18 December targeting petroleum and petrochemical trade networks tied to Iran across India, China, the UAE, Türkiye, Oman and Pakistan, alongside Executive Order 14404 designations against 11 entities and five individuals in Cuba&rsquo;s financial, manufacturing and solar-energy sectors. The measures deepen the secondary-sanctions pressure on European banks, insurers and renewable-energy suppliers that trade across third countries, and drew an immediate rebuke on 19 December from the Chinese Embassy in Havana, which condemned the sanctioning of a China–Cuba solar joint venture as unilateral coercion while Cuban authorities projected a 12% GDP contraction this year under Washington&rsquo;s fuel squeeze. The latest Cuba designations follow OFAC&rsquo;s 18 December actions on London-linked Havana networks and extend US pressure directly into civilian clean-energy hardware, even as the Treasury simultaneously lifted September 2025 sanctions on Dubai-based Babylon Navigation DMCC, five Marshall Islands affiliates and nine Liberia-flagged tankers without offering a public explanation. However, combining sweeping new extraterritorial listings with unexplained delistings underscores how unpredictable US sanctions enforcement has become for international shipping and trade finance. Compliance departments in Europe face growing legal exposure to policy turns made solely in Washington.</p>
+<p class="sources"><a href="https://x.com/i/status/2134071265086275852">X</a> · <a href="https://x.com/i/status/2134136680789545155">X</a> · <a href="https://x.com/i/status/2134217198839238784">X</a> · <a href="https://x.com/i/status/2134001517208248735">X</a> · <a href="https://x.com/i/status/2134182998098485650">X</a> · <a href="https://x.com/i/status/2134027170318373294">X</a> · <a href="https://www.forth.news/lists/state/Ci9YsXKDHjn5orR2EwHTE">US State Dept / Forth</a> · <a href="https://www.aol.com/articles/us-treasury-lifts-sanctions-six-091631000.html">AOL / Reuters</a></p>
+<h2 id="s5">Trump credits India with a $600 billion pledge as the fine print diverges from New Delhi&rsquo;s $500 billion deal and Canada announces $250 billion</h2>
+<p>President Donald Trump claimed on 18 December that India will scrap tariffs on US goods and invest $600 billion in the United States, while Indian press reports highlighted that the fine print of the bilateral agreement signed with Prime Minister Narendra Modi at the Florida G20 summit covers selective tariff cuts and a five-year commitment to buy $500 billion in US goods rather than an unconditional $600 billion investment pledge. The competing headlines matter for European exporters and negotiators chasing an EU–India trade agreement, as Washington and Ottawa—whose Commerce Minister Piyush Goyal separately cited a $250 billion Canadian investment commitment in India—vie to lock in preferential access to Asia&rsquo;s fastest-growing major economy. Under the first phase of the US–India pact, both governments aim to more than double annual bilateral trade in goods and services from roughly $240 billion in 2025 to $500 billion by 2030. However, trade analysts in Delhi note that key tariff concessions remain unfinalised and that India&rsquo;s exact market-access gains in the United States are still unclear, leaving considerable distance between headline figures and enforceable schedules. Brussels risks losing commercial ground in India unless it matches political announcements with concrete industrial and tariff offers.</p>
+<p class="sources"><a href="https://x.com/i/status/2133959637317943476">X</a> · <a href="https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo">BBC</a></p>
+<h2 id="s6">Trump calls Taiwan&rsquo;s chips &lsquo;made in China&rsquo; as Micron warns on demand pressures and Stellantis prepares US price hikes</h2>
+<p>President Donald Trump told reporters in Florida on 18 December that advanced chips &ldquo;are made in Taiwan, to be exact, they&rsquo;re made in China&rdquo; while questioning the logic of restricting chip exports to China, on the same day memory maker Micron Technology flagged export-control and Chinese consumer-demand pressures despite posting its seventh consecutive quarter of record revenue and Stellantis prepared at least 2% US vehicle price increases from January due to soaring AI-driven memory-chip costs. The juxtaposition reveals a sharp contradiction at the heart of global semiconductor supply chains: US export controls and AI data-centre demand are simultaneously inflating component costs for European-headquartered automakers like Stellantis while political messaging from Washington blurs Taiwan&rsquo;s distinct industrial status. Micron CEO Sanjay Mehrotra said high-bandwidth memory for 2027 is sold out and projected overall memory shortages through 2028, yet Micron shares slid nearly 7% overnight as investors weighed regulatory and China-demand headwinds. However, Stellantis&rsquo;s need to pass higher memory-chip bills straight onto car buyers shows that AI hyperscaler demand is already crowding out legacy automotive electronics, with European factories facing the same component squeeze. Europe&rsquo;s automotive sector remains caught between US tech inflation and shifting export-control politics it does not control.</p>
+<p class="sources"><a href="https://x.com/i/status/2134053659176554807">X</a> · <a href="https://x.com/i/status/2134136764788777049">X</a> · <a href="https://x.com/i/status/2134231110829986076">X</a> · <a href="https://www.chosun.com/english/industry-en/2026/12/19/MOTLB6G7P5GIRJIKWVH5RNSWDE/">Chosun Ilbo</a> · <a href="https://www.manilatimes.net/2026/12/19/business/foreign-business/micron-flags-pressure-on-chip-demand/2494680">Manila Times</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

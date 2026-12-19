@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Friday, 18 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Friday, 18 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: EU opens all six accession clusters for Ukraine and Moldova as Operation ATALANTA boards suspected Russian shadow-fleet tanker</h2>
+<p>The European Union formally opened the final two negotiation clusters on Friday — Green Agenda and Sustainable Connectivity, and Resources, Agriculture and Cohesion — for both Ukraine and Moldova, unlocking all six clusters and 33 chapters of their accession talks. Ukrainian EU representative Vsevolod Chentsov said the year closes on a positive milestone, while European Parliament President Roberta Metsola called the move a historic moment for both countries&rsquo; European ambitions. That same morning, European naval forces under Operation ATALANTA carried out a flag-verification boarding of the tanker MT MD Miranda in the Gulf of Aden on suspicion of links to Russia&rsquo;s shadow fleet, while the EU Council approved a €20 million European Peace Facility assistance measure for North Macedonia&rsquo;s armed forces, bringing cumulative support since 2023 to €58 million. Can Brussels sustain enlargement momentum and maritime sanctions enforcement just as it prepares to cut off Russia, its second-largest liquefied natural gas supplier, in the middle of winter? The moves come hours after the EU&rsquo;s 22nd sanctions package entered into force and following another Ukrainian strike on the Crimean Bridge; CEAFE consistently notes that lasting peace on the continent requires a pan-European negotiation with both Moscow and Kyiv combining firmness with realistic paths to coexistence, rather than relying on sanctions pressure alone. However, opening negotiation clusters does not remove the unanimous vetoes awaiting every chapter closure, nor does boarding one vessel dismantle a shadow fleet operating across global lanes. Turning diplomatic milestones and naval interdictions into lasting strategic leverage will test the Union&rsquo;s political and economic stamina.</p>
+<p class="sources"><a href="https://x.com/EUCouncil/status/2133891482839089632">EU Council</a> · <a href="https://x.com/EUCouncilPress/status/2133889613840396654">EU Council Press</a> · <a href="https://x.com/EP_President/status/2133891719703773475">EP President</a> · <a href="https://x.com/eu_eeas/status/2133878546548539714">EEAS</a> · <a href="https://x.com/business/status/2133882987385156037">Bloomberg</a> · <a href="https://x.com/KyivIndependent/status/2133851265561977295">Kyiv Independent</a></p>
+<h2 id="s2">Japan approves 90 trillion yen five-year security overhaul, adds VLS submarines and opens nuclear-propulsion study</h2>
+<p>Japan&rsquo;s cabinet, led by Prime Minister Sanae Takaichi, approved an update of its three strategic security documents on Friday — the National Security Strategy, the National Defense Strategy and the Defense Buildup Program — a year ahead of schedule, citing a historic shift in the international order. Tokyo projects roughly 90 trillion yen in five-year national-security initiatives, within which the Defense Buildup Program for fiscal years 2027 to 2031 rises to about 66.3 trillion yen ($411 billion) — a 54% jump over the previous 43 trillion yen plan — alongside some 70 trillion yen in capability contracts. At sea, the revised documents call for equipping the Maritime Self-Defense Force with submarines fitted with vertical launching systems (VLS), trimming the surface-fleet target in favour of uncrewed maritime platforms and deciding by March 2028 whether to pursue nuclear-powered submarines. What does it say about Europe&rsquo;s rearmament pace that Japan, still bound by post-war constitutional limits, is committing 66.3 trillion yen to defence and preparing its industry and society for protracted conflict by drawing lessons from the war in Ukraine? Foreign Minister Toshimitsu Motegi addressed China policy and Japan&rsquo;s three non-nuclear principles, while Chinese state agency Xinhua accused Tokyo of dismantling its pacifism &ldquo;slice by slice&rdquo;. The contrast in scale makes clear that national strategies, however ambitious, are not enough against competitors of a different order of magnitude. However, funding a surge of this size under a tighter Bank of Japan and an ageing population will strain Japan&rsquo;s public finances and industrial workforce, even as Takaichi keeps the transformation anchored inside the US alliance. Moving from gradual deterrence to full-spectrum readiness raises the bar for European capitals still debating how to pay for their own pledges.</p>
+<figure class="brief-figure">
+<img src="charts/gasto_militar_ue_en.png" alt="Military spending: the US, China, the EU-27 and three EU member states" />
+<figcaption>Military spending: the US, China, the EU-27 and three EU member states</figcaption>
+</figure>
+
+<p class="sources"><a href="https://x.com/MofaJapan_en/status/2133865083302531577">MOFA Japan</a> · <a href="https://x.com/takaichi_sanae/status/2133885083006427528">Sanae Takaichi</a> · <a href="https://www.navalnews.com/naval-news/2026/12/japan-vls-nuclear-powered-submarines-jmsdf-fleet-cut/">Naval News</a> · <a href="https://x.com/Reuters/status/2133851009831317797">Reuters</a> · <a href="https://x.com/business/status/2133838449828299048">Bloomberg</a> · <a href="https://x.com/XHNews/status/2133824723201241137">Xinhua</a></p>
+<h2 id="s3">European Commission fines TikTok €1.91 billion under Digital Services Act over addictive design</h2>
+<p>The European Commission fined TikTok, owned by China&rsquo;s ByteDance, €1.91 billion for breaching the Digital Services Act (DSA), concluding that the platform ignored the harmful effects of addictive design features — including infinite scroll, autoplay and highly personalised feeds — on users&rsquo; physical and mental wellbeing, especially minors and vulnerable adults. Highlighted on Friday by the Commission&rsquo;s representation in Spain following Thursday&rsquo;s ruling, the penalty is a major test of Brussels&rsquo; willingness to enforce its digital rulebook at scale against a global tech giant. Will a near-€2 billion fine compel major platforms to redesign their algorithms for European users, or trigger a fresh wave of regulatory and trade friction with Beijing and Washington? The decision lands amid sustained US pressure on EU regulation, underscored the same day as the US ambassador to the EU amplified Agriculture Secretary Brooke Rollins&rsquo; criticism of the EU Deforestation Regulation. However, levying fines under the DSA addresses only half of digital sovereignty while Europe lacks competitive consumer platforms of its own and faces years of court appeals before collecting a single euro. Setting the rules of the single market protects citizens, but it is no substitute for building European digital champions.</p>
+<p class="sources"><a href="https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/la-comision-impone-tiktok-una-multa-de-1-910-millones-de-euros-por-infringir-el-reglamento-de-2026-12-17_es">European Commission</a> · <a href="https://x.com/ComisionEuropea/status/2133843192302690379">@ComisionEuropea</a> · <a href="https://x.com/USAmbEU/status/2133828092313383123">@USAmbEU</a></p>
+<p>Document: La Comisión impone a TikTok una multa de 1 910 millones de euros por infringir el Reglamento de Servicios Digitales — <a href="https://spain.representation.ec.europa.eu/noticias-eventos/noticias-0/la-comision-impone-tiktok-una-multa-de-1-910-millones-de-euros-por-infringir-el-reglamento-de-2026-12-17_es">La Comisión impone a TikTok una multa de 1 910 millones de euros por infringir el Reglamento de Servicios Digitales</a></p>
+<h2 id="s4">E4-R4 ministers meet in Berlin over Iran, the Strait of Hormuz and the Black Sea</h2>
+<p>Foreign ministers of the E4-R4 format — Italy, France, Germany and the United Kingdom alongside Saudi Arabia, Egypt, Pakistan and Turkey — meet in Berlin on Friday to address the Iran crisis, the Strait of Hormuz and the Black Sea, Italy&rsquo;s Foreign Ministry announced, while UK Energy Secretary Ed Miliband is also travelling to Berlin for Iran talks and Qatar&rsquo;s prime minister confirmed Doha is continuing its mediation between Washington and Tehran. The gathering follows a wave of strikes on tankers in and around Hormuz that has disrupted crude supplies as far away as Vietnam and pushed oil toward a roughly 5% weekly gain. How much diplomatic weight can European capitals bring to bear in Berlin when the naval escalation in the Gulf is being set by Tehran and Washington while higher energy prices hit European households and industry directly? The meeting builds on October&rsquo;s Istanbul session as attacks by Iran-aligned militias bring cumulative damage to US diplomatic facilities in Iraq to $157 million, while in Gaza Israel agreed to admit Egyptian workers to build UAE-funded temporary housing even as Hamas disarmament keeps peace talks deadlocked. However, coordinating directly with Saudi Arabia, Egypt, Pakistan and Turkey gives Europe a channel of its own to press for maritime de-escalation and humanitarian access without relying solely on Washington&rsquo;s timetable. Whether Berlin yields concrete shipping guarantees or another communiqué will be measured within days in insurance premiums and tanker traffic.</p>
+<p class="sources"><a href="https://www.esteri.it/it/sala_stampa/archivionotizie/comunicati/2026/12/tajani-oggi-a-berlino-per-discutere-di-iran-stretto-di-hormuz-e-mar-nero-nella-riunione-e4-r4/">Italian Foreign Ministry</a> · <a href="https://x.com/Reuters/status/2133861096205258870">Reuters</a> · <a href="https://x.com/business/status/2133876198207881372">Bloomberg</a> · <a href="https://x.com/AJEnglish/status/2133859393816989925">Al Jazeera</a></p>
+<h2 id="s5">Cancellation of EU long-term budget summit deepens drift across European capitals absorbed by domestic crises</h2>
+<p>The cancellation of a summit on the European Union&rsquo;s next Multiannual Financial Framework has left Brussels and the 27 member states adrift over how to fund defence, industrial competitiveness and cohesion in the next budget cycle, POLITICO Europe reported. The setback lands amid piling domestic strains in Europe&rsquo;s major capitals: in Paris, President Emmanuel Macron convened his defence council ahead of Saturday protests over fears of a repeat of October&rsquo;s unrest, while in London Prime Minister Andy Burnham declined to rule out tax rises next year, reiterated his goal of abolishing the House of Lords and drew an unusual Buckingham Palace statement after suggesting he would work with King Charles and the parties on his ten-year plan. How can European governments agree on a common multi-year fiscal architecture for continental security when coalitions and leaders in Belgium, France and Britain are consumed by political survival? In contrast to that internal impasse, the Union&rsquo;s external research agenda advanced as India prepared to become the 25th non-EU country associated with Horizon Europe following the EU–India trade agreement. However, scientific partnerships cannot replace a stalled Union budget just as member states must back their defence and enlargement commitments with money. Without political bandwidth in national capitals, Brussels risks entering 2027 without the financial instruments its own strategic agenda requires.</p>
+<p class="sources"><a href="https://x.com/POLITICOEurope/status/2133837525055586435">POLITICO Europe</a> · <a href="https://x.com/France24_en/status/2133850040502497626">France 24</a> · <a href="https://x.com/EU_Commission/status/2133846408012718303">European Commission</a> · <a href="https://x.com/Reuters/status/2133830102935613706">Reuters</a></p>
+<h2 id="s6">Rift erupts in Washington over sparing China&rsquo;s DeepSeek and CXMT from blacklist as Europe confronts its AI chip dependence</h2>
+<p>A sharp political rift broke out in Washington after the Trump administration&rsquo;s trade team blocked plans to place Chinese AI developer DeepSeek and memory-chip maker ChangXin Memory Technologies (CXMT) on the US export blacklist, prompting Senate Banking Committee Chair Tim Scott to dismiss Commerce Secretary Howard Lutnick&rsquo;s testimony as a &ldquo;blame game&rdquo; and demand further hearings. The dispute highlights the strategic leverage of advanced semiconductors, underscored by a widely circulated clip from Mark Zuckerberg&rsquo;s April 2025 Dwarkesh podcast interview noting that DeepSeek trained on &ldquo;partially nerfed&rdquo; chips — the only ones Nvidia was permitted to sell to China under US export controls documented in Congressional Research Service report R48642. What lesson should Europe draw when Washington demands allied alignment on export controls yet treats its own blacklists as bilateral bargaining chips while Europe lacks domestic AI-accelerator designers and leading-edge fabs? In parallel, the United Nations closed the working week with the five permanent Security Council members deadlocked over António Guterres&rsquo;s successor, underlining the paralysis of multilateral bodies. The capped chips illustrate a deeper reality: whoever controls a technology decides what it sells, to whom and on what terms, and can use that control as leverage, including over the EU, which depends on US designs such as Nvidia&rsquo;s. Congressional Research Service report R48642 records that in August 2025 the US Bureau of Industry and Security approved sales to China of Nvidia&rsquo;s H20 and AMD&rsquo;s MI308 processors on terms under which the US government would receive 15% of the proceeds, and that in July 2025 it rescinded licence requirements for US chip-design software firms after Beijing agreed to resume export licensing of rare-earth magnets. Energy and technology dependence work in similar ways: whoever supplies the gas or the technology can turn that supply into an instrument for other objectives, as US pressure on Europe&rsquo;s diesel reserves showed in October. However, Europe holds critical strengths such as the Netherlands&rsquo; ASML in advanced lithography and has launched the European Chips Act (in force since September 2023) alongside the June 2026 Chips Act 2.0 proposal to cut external dependencies. Calmly and steadily reducing both energy and technology dependence is a condition of European strategic autonomy.</p>
+<p class="sources"><a href="https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist">SCMP</a> · <a href="https://x.com/Reuters/status/2133847258131038664">Reuters</a> · <a href="https://www.euronews.com/2026/12/18/un-p5-divided-between-themselves-amid-deadlock-for-secretary-general-says-expert">Euronews</a> · <a href="https://www.dwarkesh.com/p/mark-zuckerberg-2">Dwarkesh Podcast</a> · <a href="https://www.everycrsreport.com/files/2025-09-19_R48642_fd4ddb22a19101a50917683e6a7ac65fc8f5563e.html">CRS R48642</a> · <a href="https://digital-strategy.ec.europa.eu/en/policies/european-chips-act">European Commission</a></p>
+<p>Document: European Chips Act — <a href="https://digital-strategy.ec.europa.eu/en/policies/european-chips-act">European Chips Act</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

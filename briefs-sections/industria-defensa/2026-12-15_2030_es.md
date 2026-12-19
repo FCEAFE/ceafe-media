@@ -1,0 +1,43 @@
+# Industria de Defensa / Defence Industry — 15 de diciembre de 2026, edición de las 20:30
+
+## Actualización: los ministros de la ESA respaldan una nave tripulada europea y destinan 100 millones de euros a prepararla
+
+Los Estados miembros de la ESA, reunidos en Roma el 15 de diciembre, aprobaron la Resolución para Impulsar la Exploración Espacial Europea, que encarga a la agencia preparar una capacidad europea autónoma para llevar astronautas a la órbita terrestre baja y traerlos de vuelta. «Hoy Europa ha tomado una decisión histórica», afirmó el director general, Josef Aschbacher. ¿Hasta dónde llegan 100 millones de euros para una nave tripulada? La resolución reserva esa cifra para estudios preparatorios y tecnología, con el Ariane 6 como lanzador de referencia, además de 100 millones para actividades robóticas lunares, entre ellas Luna Bridge y misiones gemelas con Japón, y 60 millones para los Módulos de Servicio Europeos 7 y 8 dentro de un acuerdo con la NASA sobre Artemis. La ESA estudiará también un puesto orbital europeo con presencia humana tras la ISS, mientras que el trabajo sobre Marte se centra en el rover Rosalind Franklin, cuyo lanzamiento está previsto en 2028. El comisario europeo Andrius Kubilius señaló que Europa tiene «ciencia de primer nivel, industria competitiva, experiencia operativa. Pero nos falta escala». Sin embargo, son presupuestos de estudio: la decisión de construir la nave queda para el consejo ministerial de 2028. Europa ha decidido querer su propio transporte para sus astronautas; ahora tendrá que pagarlo.
+
+[ESA, 15 dic 2026](https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration) · [Resolución de la ESA (PDF)](https://media.esa.int/global/public/document/official-documents-pdf-/2026/12/imm26-resolution.pdf) · [@esa](https://x.com/esa/status/2132876056092717506) · [@esa](https://x.com/esa/status/2132887762747433398) · [@KubiliusA](https://x.com/KubiliusA/status/2132874699310842294)
+
+## Terma completa la compra del fabricante de satélites Space Inventor
+
+El grupo danés de defensa Terma ha completado la adquisición de Space Inventor, fabricante de satélites con sede en Aalborg, según anunció el 14 de diciembre, con el objetivo de convertirse en «una empresa de satélites líder del norte de Europa». ¿Es esta la consolidación que mantiene el conocimiento espacial en Europa? Space Inventor, fundada en 2015, fabrica en casa cerca del 95 % de los subsistemas de sus satélites, y la unidad espacial resultante tendrá más de 500 especialistas bajo la dirección del jefe de Espacio de Terma, Mats Warstedt. Ambas empresas ya colaboraron en BIFROST, el demostrador de vigilancia danés y sueco lanzado en junio de 2025. «Europa necesita poder construir y operar su propia capacidad espacial», dijo la consejera delegada de Terma, Henriette Hallberg Thygesen. Sin embargo, Terma, con unos 2.700 empleados, sigue siendo pequeña frente a los constructores de constelaciones estadounidenses que se llevan los grandes contratos militares. Un comprador europeo ha mantenido en manos europeas a un fabricante europeo de satélites.
+
+[Terma, 14 dic 2026](https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/) · [Via Satellite](https://www.satellitetoday.com/manufacturing/2026/12/15/terma-completes-space-inventor-acquisition/) · [@SpaceNews_Inc](https://x.com/SpaceNews_Inc/status/2132893867342995933)
+
+## General Atomics reabre la producción del MQ-9A Reaper con su propio dinero
+
+General Atomics Aeronautical Systems anunció el 15 de diciembre que reabre la línea del MQ-9A Reaper en San Diego por su cuenta y riesgo, antes de tener pedidos, para reponer las pérdidas de la Fuerza Aérea de EE. UU. en las operaciones de este año contra Irán. La empresa invertirá hasta 250 millones de dólares en recuperar la fabricación y unos 350 millones en gasto anticipado en la cadena de suministro, y duplicará su capacidad de reparación de Reapers. ¿Qué supone para las fuerzas aéreas europeas que vuelan el Reaper? GA-ASI afirma haber fabricado 575 MQ-9A para EE. UU. y aliados como el Reino Unido, Francia, España, Italia y los Países Bajos, y la línea había cerrado en 2025 por falta de pedidos. Breaking Defense señala que la reapertura choca con los planes del Pentágono de sustituir el Reaper. Sin embargo, el dron europeo de media altitud, el Eurodrone, sigue en desarrollo. El sostenimiento de los drones armados de Europa depende de una línea de producción en California.
+
+[GA-ASI](https://ow.ly/LSgj510geI7) · [@GenAtomics_ASI](https://x.com/GenAtomics_ASI/status/2132838283944001882) · [@BreakingDefense](https://x.com/BreakingDefense/status/2132888471786094865)
+
+## Polonia compra vehículos terrestres no tripulados GOBLIN de fabricación polaca
+
+La Agencia de Armamento de Polonia firmó el 15 de diciembre un contrato con la empresa polaca Macro-System para sistemas terrestres no tripulados GOBLIN, en versiones de combate y reconocimiento y logística, por casi 37 millones de esloti, con entregas en 2027. ¿Qué compra un pedido pequeño de robots? El vehículo puede llevar una estación de armas remota, como una ametralladora de 12,7 mm, remolcar hasta seis toneladas y evacuar heridos en camilla, y cabe en una furgoneta de reparto estándar; el contrato incluye formación, logística y documentación técnica. Sin embargo, la cifra es modesta al lado de las grandes compras polacas de blindados y aviones extranjeros. Varsovia también compra en casa.
+
+[Portal Obronny, 15 dic 2026](https://portalobronny.se.pl/polityka-obronna/wojsko-polskie-zamawia-polskie-bezzalogowe-systemy-ladowe-goblin-podpisano-umowe-aa-HLt2-D6qC-kVEz.html) · [MON](https://www.gov.pl/web/obrona-narodowa/bojowe-gobliny-dla-wojska-polskiego) · [@WBGroup_PL](https://x.com/WBGroup_PL/status/2132855669812289888)
+
+## Hermeus logra el mayor contrato de la historia de la DIU para aviones de alta velocidad
+
+La empresa estadounidense Hermeus anunció el 15 de diciembre que la Unidad de Innovación de Defensa (DIU) ha ampliado su contrato en 920,5 millones de dólares, hasta un techo de 1.150 millones hasta 2030, el mayor de la historia de la DIU, para preparar su avión Quarterhorse para misiones militares. ¿Qué paga ese dinero? Pruebas y lanzamiento de cargas a alta velocidad, autonomía de vuelo y de misión, tecnología de estatorreactor e integración de sistemas de misión, con Anduril y Northrop Grumman como socios. El Quarterhorse 2.2 ha alcanzado Mach 1,78 en sus ensayos en vuelo. Sin embargo, Europa tiene sus propias start-ups hipersónicas, como Hypersonica. Washington apuesta mil millones por la velocidad.
+
+[Hermeus, 15 dic 2026](https://www.hermeus.com/article/diu-expansion) · [@hermeuscorp](https://x.com/hermeuscorp/status/2132890936900547033)
+
+## El misil antiaéreo SİPER Bloque 2 de Roketsan se dispara por primera vez en vertical
+
+El fabricante turco de misiles Roketsan anunció el 15 de diciembre que su interceptor de largo alcance SİPER Bloque 2 completó un disparo de lanzamiento vertical en el que cambió de objetivo en vuelo y destruyó un blanco a gran distancia y altitud. Aselsan presentó la prueba como parte de la defensa aérea por capas «Cúpula de Acero» de Turquía. ¿Qué cambia para Ankara un interceptor de largo alcance propio? Reduce la necesidad turca de sistemas extranjeros como el S-400 o el Patriot. Sin embargo, su rendimiento operativo aún no se ha demostrado fuera de los campos de pruebas. Turquía sigue levantando su propio escudo.
+
+[@roketsan](https://x.com/roketsan/status/2132885073615552880) · [@aselsan](https://x.com/aselsan/status/2132889153142394916)
+
+## Gravitics firma un contrato de carga de 270 millones de dólares para la Axiom Station
+
+Gravitics y Axiom Space anunciaron un acuerdo ampliado de servicios de carga por 270 millones de dólares para la futura Axiom Station, informó Axiom el 15 de diciembre. «Cada hora que una tripulación dedica a mover equipos y suministros es una hora que no dedica a la carga útil», dijo el consejero delegado de Axiom, Jonathan Cirtain. ¿Quién atenderá a los astronautas europeos después de la ISS? Las estaciones comerciales estadounidenses ya contratan su logística mientras la ESA estudia su propio puesto orbital. Sin embargo, la resolución de la ESA deja abierta la participación en estaciones comerciales y de socios. La órbita baja se está convirtiendo en un mercado.
+
+[@GraviticsInc vía @Axiom_Space](https://x.com/Axiom_Space/status/2132873321134121148) · [@Axiom_Space](https://x.com/Axiom_Space/status/2132868984458395784)

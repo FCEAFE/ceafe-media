@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Tuesday, 15 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Tuesday, 15 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: Trump toasts Merz&rsquo;s &ldquo;strongest&rdquo; speech after the Chancellor confronts Lavrov, as Europeans line up against Putin at the G20</h2>
+<p>Friedrich Merz asked Sergei Lavrov across the G20 table in Doral &ldquo;how many more Russian soldiers do you want to sacrifice for this senseless war, Mr Lavrov?&rdquo;, after saying that Vladimir Putin &ldquo;was invited but did not come. He talks but does not listen. He is playing for time. We are ready for serious negotiations&rdquo;; hours later, at the leaders&rsquo; dinner at Mar-a-Lago, Donald Trump told the room that &ldquo;Germany was more strong than any other speech. Where did you go? Where are you? You really went after somebody today, didn&rsquo;t you?&rdquo;, and added that among the leaders there are &ldquo;a few I don&rsquo;t respect even in the slightest&rdquo;. Was it praise or a warning to the ally that spoke loudest? The European front was unusually uniform: Ursula von der Leyen told Putin &ldquo;you chose to start this war. So you can end it any day. Why not today?&rdquo;, Emmanuel Macron said sanctions can be lifted by turning &ldquo;the coming ceasefire into an armistice&rdquo;, Britain&rsquo;s Foreign Secretary Ed Miliband said Putin alone can end the war, and Ireland&rsquo;s Micheál Martin joined the rebuke. Italy&rsquo;s Giorgia Meloni answered Putin&rsquo;s own video address: &ldquo;the hardest blow to global growth and peace in recent years came precisely from Russia&rsquo;s choice to unjustly invade Ukraine.&rdquo; Lavrov, however, spent the evening talking to JD Vance, Marco Rubio, Steve Witkoff and Elon Musk at the reception, according to Maria Zakharova as relayed by TASS (Russian state media), while Trump told reporters that &ldquo;it takes two to tango&rdquo; and that Volodymyr Zelensky &ldquo;needs to work on&rdquo; his relationship with Putin. However, Macron&rsquo;s offer is the only European line that puts a carrot next to the stick; CEAFE notes that a lasting settlement needs a pan-European negotiation in which Russia, the EU and Ukraine discuss the security of both sides and a neutral Ukraine, rather than European speeches answered by American side-meetings, in a negotiation where the EU has a microphone but no chair. The applause went to Berlin; the private conversations went to Washington.</p>
+<p class="sources"><a href="https://x.com/bundeskanzler/status/2132601702566003026">Bundeskanzler (Merz to Lavrov)</a> · <a href="https://x.com/bundeskanzler/status/2132546918836264994">Bundeskanzler (Putin)</a> · <a href="https://www.yahoo.com/news/politics/articles/trump-singles-merz-strong-speech-041843384.html">DPA via Yahoo</a> · <a href="https://www.youtube.com/watch?v=vw6XD4aPccs">CNBC-TV18 (Trump&rsquo;s toast, video)</a> · <a href="https://x.com/anadoluagency/status/2132692695546057184">Anadolu (Turkish state agency)</a> · <a href="https://x.com/vonderleyen/status/2132546287463473548">Ursula von der Leyen</a> · <a href="https://x.com/EmmanuelMacron/status/2132596083734032523">Emmanuel Macron</a> · <a href="https://x.com/AJEnglish/status/2132683331976519984">Al Jazeera (Miliband)</a> · <a href="https://x.com/business/status/2132653133360710075">Bloomberg (Martin)</a> · <a href="https://x.com/tassagency_en/status/2132687557087346922">TASS (Russian state media)</a> · <a href="https://x.com/washingtonpost/status/2132631732415242598">The Washington Post</a> · <a href="https://x.com/atrupar/status/2132535477047558349">@atrupar (Meloni)</a></p>
+<h2 id="s2">Trump says Ankara has &ldquo;actually done it&rdquo; on the S-400s and the F-35 deal is agreed, but nothing is signed until Congress speaks</h2>
+<p>Donald Trump said after meeting Recep Tayyip Erdoğan on the sidelines of the G20 in Doral that Washington and Ankara had reached an agreement on Türkiye&rsquo;s purchase of F-35 fighters, &ldquo;Yeah, I think we can say we did&rdquo;, that Türkiye had agreed to get rid of its Russian S-400 air-defence systems and &ldquo;actually done it&rdquo;, and that it also wants F-16s, &ldquo;and we can do that now&rdquo;; he said he knows where the S-400s are going but would not say, and the number of jets is still being negotiated because Ankara wants &ldquo;a large number&rdquo;. Erdoğan welcomed &ldquo;positive progress&rdquo; on Türkiye&rsquo;s return to the programme and said he wants to &ldquo;remove obstacles&rdquo; to defence cooperation between the two NATO allies, the Turkish Communications Directorate said. What is this agreement worth on paper? Nothing yet: under the Arms Export Control Act a sale of this size must be notified to Congress, which can block it; the FY2020 NDAA bars F-35 transfers to Türkiye while it possesses the S-400 unless the president certifies otherwise, and Türkiye&rsquo;s defence procurement agency has been under CAATSA sanctions since December 2020, with bipartisan scepticism in Congress, as The Hill notes. Indonesia&rsquo;s defence ministry denied any plan to buy the systems, Russia&rsquo;s ambassador in Jakarta said Ankara cannot transfer them without Moscow&rsquo;s consent, Pete Hegseth said on 1 December that the transfer must be verified first, and Trump also linked Ankara&rsquo;s goodwill to a &ldquo;Cuba situation&rdquo; he did not explain. However, the same Washington that sanctioned an ally in 2020 for buying Russian equipment now floats Iraq as a possible buyer of those very systems, with a sanctions waiver under consideration, Türkiye Today reported. A handshake at a golf resort is not an export licence.</p>
+<p class="sources"><a href="https://x.com/Reuters/status/2132717309982581139">Reuters</a> · <a href="https://www.turkiyetoday.com/world/trump-says-turkiye-and-us-struck-f-35-deal-in-talks-with-erdogan-at-g20-3234541">Türkiye Today</a> · <a href="https://thehill.com/policy/defense/6280143-trump-turkey-s400-us-f-35-jets/">The Hill</a> · <a href="https://aa.com.tr/en/turkiye/erdogan-welcomes-positive-progress-in-dialogue-with-us-on-turkiyes-return-to-f-35-program/4159211">Anadolu (Turkish state agency)</a> · <a href="https://www.hurriyetdailynews.com/trump-signals-f-35-deal-with-turkiye-after-erdogan-talks-230569">Hürriyet Daily News</a> · <a href="https://www.al-monitor.com/originals/2026/12/trump-says-turkey-has-reached-deal-sell-russian-s-400s-will-get-f-35s">Al-Monitor</a></p>
+<h2 id="s3">Washington bids Guterres farewell with &ldquo;ineffective&rdquo; as the UN heads for a January without a Secretary-General</h2>
+<p>Dan Negrea, the US deputy ambassador to the UN, told the General Assembly session convened to pay tribute to António Guterres that the organisation &ldquo;has proven ineffective at engaging in major crises over the past 10 years. In the meantime, the UN has grown more bloated, and it has moved into politically divisive areas it was never meant to tackle&rdquo;, and that &ldquo;it is time to turn the page and restore the relationship between the UN Secretary-General and its host nation&rdquo;, Reuters reported; Negrea appeared to be answering Guterres&rsquo;s remark to Die Zeit that &ldquo;when you&rsquo;re dealing with a bully, it&rsquo;s best to avoid any contact&rdquo;. Who will lead the UN on 1 January? Nobody, for now: Bloomberg reports the Security Council deadlock means Guterres&rsquo;s term could end on 31 December without a successor for the first time in the organisation&rsquo;s history. The Emirati candidate Lana Nusseibeh is down to a single permanent-member objection, Britain&rsquo;s, over the UAE&rsquo;s alleged role in Sudan&rsquo;s war, and an eleventh straw poll is due on Wednesday; the same day, eight states including Saudi Arabia, Egypt, Qatar and Türkiye voiced &ldquo;grave concern&rdquo; at the military escalation in Sudan&rsquo;s Blue Nile region. Guterres used his farewell address to call for renewed commitment to peace, human rights and international law. However, two of the five vetoes that decide the race are European, and neither London nor Paris casts it on behalf of a common EU position. The UN may start 2027 without a head, and Europe will still sit there without a single voice.</p>
+<p class="sources"><a href="https://www.investing.com/news/stock-market-news/us-delivers-parting-shot-to-un-chiefguterres-5086086">Reuters via Investing.com</a> · <a href="https://x.com/Reuters/status/2132707222245474810">Reuters (farewell)</a> · <a href="https://x.com/business/status/2132708512136413218">Bloomberg</a> · <a href="https://www.cnbctv18.com/world/un-secretary-general-election-guterres-successor-race-explained-20054488.htm">CNBC-TV18</a> · <a href="https://x.com/KSAmofaEN/status/2132632553953661040">Saudi MFA (joint statement on Sudan)</a></p>
+<h2 id="s4">Xi receives Macron and Burnham one by one in Miami, and London offers Balmoral to Li Qiang</h2>
+<p>Chinese President Xi Jinping told Emmanuel Macron that China–France relations &ldquo;have stood the test of international changes&rdquo; and that both should jointly tackle AI governance, energy security and climate change, and told Andy Burnham, in their first face-to-face meeting, that &ldquo;mutual respect&rdquo; best serves both countries and that they should deepen cooperation in finance, biomedicine, new energy and AI, according to China&rsquo;s Foreign Ministry and Xinhua (Chinese state media); Burnham, who promised a &ldquo;long-term and consistent&rdquo; approach to China, told Xi that King Charles will invite Premier Li Qiang to Balmoral when he visits Britain in January, the highest-level Chinese visit since 2015, the South China Morning Post (owned by Alibaba) and Reuters reported. Which Europe is Beijing dealing with when it sees Paris and London in separate rooms, the day after offering Costa and von der Leyen three proposals for China–EU relations? Burnham also said the UK will meet its defence spending targets and that private money can help, Reuters reported. However, Paris and London each came for their own exports and investments, and no European state on its own has the weight to set terms with an economy of China&rsquo;s size, as CEAFE has long argued. Bilateral warmth is cheap for Beijing when Europe arrives in instalments.</p>
+<p class="sources"><a href="https://x.com/MFA_China/status/2132679898557034868">MFA China (Macron)</a> · <a href="https://x.com/MFA_China/status/2132679889585107160">MFA China (Burnham)</a> · <a href="https://x.com/XHNews/status/2132714753059680341">Xinhua (Chinese state media, France)</a> · <a href="https://x.com/XHNews/status/2132707280743539050">Xinhua (Chinese state media, UK)</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3378080/burnham-seeks-draw-era-cold-relations-china-end-he-meets-xi">SCMP</a> · <a href="https://x.com/Reuters/status/2132709829852459374">Reuters (Balmoral)</a> · <a href="https://x.com/ReutersBiz/status/2132683341916713239">Reuters (defence spending)</a> · <a href="https://www.thehindu.com/news/international/chinas-premier-li-qiang-to-visit-uk-in-highest-level-trip-since-2015/article71816534.ece">The Hindu</a></p>
+<h2 id="s5">Pyongyang names Japan as a target as Tokyo delays its Aegis destroyers, and Robles visits the DMZ</h2>
+<p>North Korea plans to revise its nuclear buildup goals in response to what it calls growing military threats from the US, South Korea and Japan, KCNA (North Korean state media) reported, citing a ruling-party official who warned that Japan had made itself a target, after Tokyo deployed long-range supersonic missiles to Hokkaido last week, Reuters and Kyodo reported; Pyongyang also called a UN watchdog&rsquo;s estimate of its arsenal &ldquo;exorbitantly misdiagnosed&rdquo;, Bloomberg said. Is Tokyo&rsquo;s buildup deterring Pyongyang or giving it a pretext? Reuters reported, in an exclusive, that Japan plans to delay by several years the replacement of four ageing Aegis missile-defence destroyers because of budget pressure, while Seoul&rsquo;s 2027 defence budget raises spending on &ldquo;self-reliant defence&rdquo; and the transfer of wartime operational control by 32.1% to 11.92 trillion won. Spain&rsquo;s acting Defence Minister Margarita Robles, on an official visit to South Korea, toured Panmunjom in the demilitarised zone after meeting Vice Minister Lee Doo-hee, with whom she agreed that the Middle East and North Korea&rsquo;s nuclear and missile advances are a serious threat to the international community, Korea&rsquo;s defence ministry said. However, Seoul&rsquo;s defence industry has already won some of Europe&rsquo;s largest land-equipment orders, Poland&rsquo;s K2 tanks and K9 howitzers, so every European defence minister who lands in Seoul raises the question of what Europe will end up buying there. The Korean peninsula is far away, but its order book reaches Europe.</p>
+<p class="sources"><a href="https://x.com/Reuters/status/2132714783170232550">Reuters</a> · <a href="https://english.kyodonews.net/articles/-/94525">Kyodo</a> · <a href="http://www.kcna.kp/en/article/detail/d180dc4c634bc8ae07af66f336a8d3aa">KCNA (North Korean state media)</a> · <a href="https://x.com/business/status/2132699687060656609">Bloomberg</a> · <a href="https://x.com/Reuters/status/2132663215368679626">Reuters (Aegis)</a> · <a href="https://x.com/ROK_MND/status/2132703168027099445">ROK Ministry of National Defense</a> · <a href="https://x.com/Defensagob/status/2132716533138718814">Spanish Ministry of Defence</a> · <a href="https://www.yna.co.kr/view/AKR20261214155800504">Yonhap</a></p>
+<h2 id="s6">Update: Delcy Rodríguez pardons more than 1,000 people and Rubio speaks of &ldquo;all political prisoners&rdquo;</h2>
+<p>Venezuela&rsquo;s acting President Delcy Rodríguez signed a decree pardoning &ldquo;more than 1,000 individuals who were prosecuted or convicted for acts of violence and political destabilisation&rdquo;, of whom &ldquo;more than 300 were deprived of their liberty&rdquo;, called it the &ldquo;largest&rdquo; pardon in the country&rsquo;s history, and said more than 200 others would get additional measures; Foro Penal confirmed more than 100 releases on Monday night, including Perkins Rocha, lawyer to opposition leader María Corina Machado, and the list is due in the Gaceta Oficial on Tuesday. Hours later Marco Rubio welcomed &ldquo;the release of all political prisoners in Venezuela&rdquo; as &ldquo;an important step toward durable peace and reconciliation&rdquo;. All of them? Foro Penal counted 319 political prisoners on 8 December and does not yet know how many are covered, and critics describe the releases as public relations by a government that still includes Maduro-era leaders, Al Jazeera reported. The decree, which also covers soldiers accused of rebellion left out of February&rsquo;s amnesty law, comes as Brussels weighs lifting its sanctions on Rodríguez, a step Spain asked to postpone and Kaja Kallas agreed to delay, as this section reported on 14 December. However, Washington has already declared the job done while the EU is still waiting for the list. The prisons are opening, and the sanctions calendar is now Europe&rsquo;s to decide.</p>
+<p class="sources"><a href="https://x.com/SecRubio/status/2132661119596572702">Marco Rubio</a> · <a href="https://apnews.com/article/venezuela-delcy-rodriguez-pardon-prisoners-6a31c9dd274ade7b7fa1b005322f10f4">AP</a> · <a href="https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon">Al Jazeera</a> · <a href="https://www.bbc.com/mundo/articles/cmp3eke9ek73o">BBC News Mundo</a> · <a href="https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1000-detainees/a-80225744">DW</a> · <a href="https://x.com/Reuters/status/2132707273965207610">Reuters</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

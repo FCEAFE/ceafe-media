@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Tuesday, 15 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Tuesday, 15 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: Lavrov promises Merz a dossier on &ldquo;Zelensky&rsquo;s Nazi regime&rdquo; as London stands by an envoy who says Trump&rsquo;s &ldquo;friendship&rdquo; with Putin blocks peace</h2>
+<p>Sergei Lavrov used the G20&rsquo;s second plenary in Miami to answer Friedrich Merz directly: &ldquo;Merz said there&rsquo;s no Nazism in Ukraine or in Europe. I will make sure to send a compilation of video materials, photos, and other materials&rdquo; on what he called &ldquo;Zelensky&rsquo;s Nazi regime&rdquo;, the Russian foreign minister said. Merz had called Vladimir Putin&rsquo;s brief video appearance at the summit &ldquo;a complete failure&rdquo;, POLITICO reported, and repeated that envoys from Ukraine, Europe and the United States are ready &ldquo;at any time&rdquo; for structured peace talks in the United Arab Emirates or Switzerland, warning that economic pressure on Moscow will intensify until it negotiates, Anadolu (Turkish state agency) reported. Can Europe press for a seat at that table when the summit host is himself named as an obstacle? In a leaked memo to Prime Minister Andy Burnham, first reported by The Times, British ambassador Christian Turner wrote that &ldquo;the president&rsquo;s personal animus towards Iran (given assassination threats) and his &lsquo;friendship&rsquo; with Putin remain blockers to finding a way forward&rdquo;, and called Trump &ldquo;more &lsquo;angry bird&rsquo; than &lsquo;lame duck&rsquo;&rdquo;; Downing Street has opened an inquiry into a &ldquo;serious&rdquo; leak while Burnham stands by his envoy, POLITICO reported. The Kremlin dismissed the European criticism of Putin as predictable, Reuters reported, while Lavrov spoke with Vice President JD Vance and Secretary of State Marco Rubio on the sidelines, according to Bloomberg, and Bloomberg also noted that Merz basked in Trump&rsquo;s praise for his dressing-down of Putin. However, the American negotiators themselves would not say on CNN that Russia invaded Ukraine, as a clip shared by Aaron Rupar shows of Jared Kushner and Steve Witkoff. CEAFE notes that a lasting settlement needs Europeans negotiating directly with both Moscow and Kyiv, offering guarantees to each side as well as pressure; for now the terms are being drafted in rooms where Europe holds only a folding chair.</p>
+<p class="sources"><a href="https://x.com/clashreport/status/2132885407763206189">Clash Report (Lavrov)</a> · <a href="https://x.com/POLITICOEurope/status/2132867256472219824">POLITICO (Merz)</a> · <a href="https://x.com/anadoluagency/status/2132870816266060195">Anadolu (Turkish state agency)</a> · <a href="https://vist.ly/5yrkx">POLITICO (Turner memo)</a> · <a href="https://x.com/POLITICOEurope/status/2132885146990780767">POLITICO Europe</a> · <a href="https://x.com/anadoluagency/status/2132883144231584174">Anadolu (inquiry)</a> · <a href="https://x.com/Reuters/status/2132872955277566293">Reuters (Kremlin)</a> · <a href="https://x.com/business/status/2132856988161724501">Bloomberg (Lavrov talks)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-15/merz-basks-in-trump-s-praise-for-his-dressing-down-of-putin">Bloomberg (Merz)</a> · <a href="https://x.com/atrupar/status/2132890918508179711">Aaron Rupar (CNN clip)</a></p>
+<h2 id="s2">Update: Trump tells Erdoğan the F-35s and F-16s are &ldquo;all set to go&rdquo;, but Congress still holds the key</h2>
+<p>Donald Trump told Recep Tayyip Erdoğan at a signing ceremony on the sidelines of the G20 that Türkiye&rsquo;s purchase of F-35 and F-16 fighters is &ldquo;all set to go&rdquo; and that the jets would be &ldquo;delivered quickly&rdquo;: &ldquo;You fully qualify,&rdquo; he said, adding that he had spoken to Marco Rubio, Al Jazeera and Reuters reported. Asked about Ankara&rsquo;s Russian S-400 air-defence systems, Trump answered: &ldquo;President Erdogan took care of that problem. It&rsquo;s fine.&rdquo; Does a presidential &ldquo;yes&rdquo; make a sale? It is a political statement without legal effect until Congress acts: under the Arms Export Control Act major sales must be notified to Congress, which can block them; the FY2020 NDAA bars F-35 transfers to Türkiye while it possesses the S-400 unless the administration certifies otherwise, and the State Department must report to Congress that Ankara no longer holds the system; Türkiye has also been under CAATSA sanctions since December 2020. Washington removed Türkiye from the F-35 programme in 2019 after it bought the S-400, and neither leader said where the Russian batteries would go, although Bloomberg reported on Monday that they were being transferred to Indonesia. CEAFE has followed this bargaining since October 2019, when it wrote that the trade-off between the S-400, the F-35, Syria and the Kurds was being played out in Europe&rsquo;s neighbourhood without the EU having a say, because there was still no European defence. However, an S-400 moved to Jakarta does not leave the Russian supply chain; it only changes address, and it hands a Russian system to a buyer that also courts Western suppliers. What is signed in Miami may yet be worth little on Capitol Hill.</p>
+<p class="sources"><a href="https://aje.news/8me7y6">Al Jazeera</a> · <a href="https://x.com/AJEnglish/status/2132889031377838155">Al Jazeera on X</a> · <a href="https://x.com/anadoluagency/status/2132867004272939050">Anadolu (Turkish state agency)</a> · <a href="https://x.com/i/status/1189073796210348033">CEAFE, Oct 2019</a></p>
+<h2 id="s3">Washington signs a Caucasus route to Europe with Türkiye and Central Asia, and Europe is not at the ceremony</h2>
+<p>&ldquo;I&rsquo;m thrilled to announce that Kazakhstan, Uzbekistan, and Türkiye are joining the United States, Armenia, and Azerbaijan in creating the Trump Route Accords Declaration,&rdquo; Donald Trump said in Miami, in remarks published by the State Department; the six countries signed a declaration on the road and rail corridor linking Azerbaijan with its Nakhchivan exclave across southern Armenia, Anadolu reported, and Kazakhstan and Uzbekistan pledged 350 million dollars for the Central Asian leg, according to Bloomberg. Who will run the shortest land route between Central Asia and the European market? Al Jazeera described the deal as an expansion of a corridor &ldquo;linking Asia and Europe through the South Caucasus&rdquo;, and Marco Rubio wrote: &ldquo;We made history in Miami today.&rdquo; Erdoğan, speaking at the ceremony, extended his &ldquo;gratitude to my dear friend&rdquo; Trump. However, the European Union, which has promoted the Trans-Caspian corridor through its Global Gateway strategy and is the destination of much of the cargo, was not among the signatories. The road to Europe is being paved, and the toll booth carries an American name.</p>
+<p class="sources"><a href="https://x.com/StateDept/status/2132859371335884953">State Department</a> · <a href="https://x.com/anadoluagency/status/2132872058447052802">Anadolu (Turkish state agency)</a> · <a href="https://x.com/business/status/2132876408313569387">Bloomberg</a> · <a href="https://x.com/AJEnglish/status/2132895966059713016">Al Jazeera</a> · <a href="https://x.com/SecRubio/status/2132878644687048717">Marco Rubio</a> · <a href="https://x.com/Communications/status/2132877310344720700">Turkish Presidency (Communications)</a></p>
+<h2 id="s4">Washington warns NATO allies against &ldquo;protectionism&rdquo; on the day four Europeans order Patriot interceptors made in Germany</h2>
+<p>&ldquo;Allies need the best possible products for our warfighters to prevail on the battlefield. Protectionism in Europe undermines that goal — and only our adversaries benefit,&rdquo; the US Mission to NATO wrote, as allies weigh European preference in joint purchases. The same day the NATO Support and Procurement Agency awarded COMLOG, a joint venture of Raytheon and MBDA, a 2.42 billion euro contract for Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden, the first under a new five-year framework, to be built at a new plant in Schrobenhausen, Germany, NATO said. Is this European preference or Buy American with a German postcode? The design and the system remain American, so the four buyers still depend on US release decisions, while the factory, the jobs and part of the know-how stay in Europe; Anadolu put the deal at 2.67 billion dollars. EU defence commissioner Andrius Kubilius pointed to the SAFE payments to Latvia, Lithuania and Romania as &ldquo;a concrete example of the EU turning its commitments into action, strengthening our defence industry&rdquo;. CEAFE already pointed out in November 2019 that more than half of an extra €560 million for the Bundeswehr&rsquo;s equipment went to US Patriots. However, Trump himself said in Miami that &ldquo;we had a couple that blew up when we had foreign countries running our Patriot system. They had no clue because it&rsquo;s complicated&rdquo;, which is precisely the dependence a European system would avoid. Every euro spent on a licensed American missile buys protection today and leverage for Washington tomorrow.</p>
+<p class="sources"><a href="https://x.com/USAmbNATO/status/2132839024062542103">US Mission to NATO</a> · <a href="https://www.nato.int/en/news-and-events/articles/news/2026/12/15/four-allies-to-purchase-patriot-interceptors-through-natos-procurement-agency">NATO</a> · <a href="https://x.com/anadoluagency/status/2132845651297788068">Anadolu (Turkish state agency)</a> · <a href="https://x.com/KubiliusA/status/2132869006663025137">Andrius Kubilius</a> · <a href="https://x.com/clashreport/status/2132864614580867408">Clash Report (Trump)</a> · <a href="https://x.com/i/status/1196929435481628673">CEAFE, Nov 2019</a></p>
+<p>Document: Four Allies to purchase Patriot interceptors through NATO&rsquo;s procurement agency — <a href="https://www.nato.int/en/news-and-events/articles/news/2026/12/15/four-allies-to-purchase-patriot-interceptors-through-natos-procurement-agency">Four Allies to purchase Patriot interceptors through NATO&rsquo;s procurement agency</a></p>
+<h2 id="s5">Slovakia ties Ukraine&rsquo;s and Moldova&rsquo;s EU bids to Balkan disputes as Parliament moves to close the case against Hungary</h2>
+<p>At a meeting of national experts from the 27 member states on 15 December, Hungary and Slovakia were the last two holdouts on the common positions for Ukraine and Moldova, and Bratislava is seeking to link their accession to disputes involving Serbia and Montenegro, four EU diplomats told the Kyiv Independent; the hold-up is not over the tougher language on agriculture. How long can one capital&rsquo;s veto set the pace of enlargement for a continent at war? The European Parliament, for its part, has concluded that there is no longer a clear risk of a serious breach of EU values in Hungary and that the Article 7 procedure opened in 2018 is &ldquo;no longer warranted&rdquo;, and EU countries could soon formally close it after a vote that split the EPP and the Socialists and Democrats, Euronews reported. In Budapest, Prime Minister Peter Magyar said his government will consult banks on moving part of the country&rsquo;s deposits into a new infrastructure fund, Bloomberg reported. However, clearing Hungary does not remove unanimity: Slovakia now shows that a single government can still hold two candidate countries hostage to unrelated quarrels. Enlargement keeps moving at the speed of its most reluctant member.</p>
+<p class="sources"><a href="https://x.com/KyivIndependent/status/2132887191684587639">Kyiv Independent</a> · <a href="https://x.com/EuroParlPress/status/2132839347372310735">European Parliament press</a> · <a href="https://x.com/euronews/status/2132877544999514264">Euronews</a> · <a href="https://x.com/business/status/2132889707113505221">Bloomberg</a></p>
+<h2 id="s6">Update: Kallas says Israel&rsquo;s new government &ldquo;wants change&rdquo; and sees a chance to reset EU–Israel relations</h2>
+<p>&ldquo;The new Israeli government wants change – change from the extremist policies of the previous government,&rdquo; EU foreign policy chief Kaja Kallas said at a joint news conference in Jerusalem with Foreign Minister Yair Lapid, adding that &ldquo;there is an opportunity to put EU-Israel relations on a new footing&rdquo;, Al Jazeera reported; Lapid said the EU, Israel&rsquo;s largest trading partner, &ldquo;shares our core values&rdquo;. Will the reset come with conditions? Kallas also warned that settler violence and settlement expansion are undermining the prospects for a Palestinian state and that humanitarian conditions in Gaza remain catastrophic, Anadolu reported, and she is the first foreign dignitary to visit since Prime Minister Gadi Eisenkot replaced Benjamin Netanyahu. However, Belgian MEP Marc Botenga questioned the consistency of the line: &ldquo;The EU has always said that Russia should pay for the reconstruction of the damages in Ukraine, I don&rsquo;t hear them saying the same thing about Israel.&rdquo; A new chapter is opening in Jerusalem, and Europe will be judged on whether it applies the same rules to friends and rivals.</p>
+<p class="sources"><a href="https://aje.news/zk3z7y">Al Jazeera</a> · <a href="https://x.com/AJEnglish/status/2132888416304140668">Al Jazeera on X</a> · <a href="https://x.com/anadoluagency/status/2132892233481285966">Anadolu (Turkish state agency)</a> · <a href="https://x.com/euronews/status/2132895262158856570">Euronews (Botenga)</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

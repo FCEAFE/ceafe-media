@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — lunes, 14 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">lunes, 14 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Putin dice al G20 por vídeo que lo de Ucrania «no es una invasión» y que Kiev debe probar su legitimidad antes de cualquier tratado de paz</h2>
+<p>Vladímir Putin, por videoconferencia ante los líderes del G20 reunidos en el Trump National Doral de Miami, afirmó que «muy a menudo oímos condenas de la supuesta invasión ilegal de Ucrania por tropas rusas», pero que «no es una invasión», y fijó dos condiciones para un tratado: «Los actuales dirigentes de Ucrania deben, en primer lugar, confirmar su legitimidad y, en segundo lugar, para concluir un acuerdo, confirmar la legitimidad del Tribunal Constitucional de Ucrania. Sin esto, es imposible concluir un tratado de paz o celebrar un referéndum», según TASS (medio estatal ruso). También dijo a los europeos que romper los lazos con Rusia y las «interminables sanciones» han «cargado a Europa con desindustrialización, más deuda e inflación». ¿Es una apertura o una nueva condición previa? Celebra la disposición de Kiev a firmar en la misma frase en la que cuestiona quién puede firmar en Kiev, y llegó minutos después de que Donald Trump anunciara en la cumbre que Rusia y Ucrania habían aceptado tres treguas navideñas, del 24 al 26 de diciembre, del 31 de diciembre al 2 de enero y del 6 al 8 de enero, una pausa pactada entre la Casa Blanca y el Kremlin mientras Volodímir Zelenski no estaba invitado a Miami. Giorgia Meloni respondió desde la mesa que «el golpe más duro al crecimiento mundial y a la paz en los últimos años vino de la decisión de Rusia de invadir injustamente Ucrania»; Friedrich Merz dijo que la pausa de Navidad «no basta», y el primer ministro británico, Andy Burnham, que pidió a Putin «acabar con esta guerra ya», quiso dejar claro que «el Reino Unido no busca la escalada ni la derrota estratégica de Rusia». El finlandés Alexander Stubb añadió que solo un encuentro cara a cara entre Putin y Zelenski puede terminar la guerra. Sin embargo, cada voz europea en la sala habló como líder nacional que reacciona a un calendario redactado entre Washington y Moscú; CEAFE señala que un acuerdo duradero exige una negociación paneuropea entre Rusia, la UE y Ucrania que pese la seguridad de ambas partes, una Ucrania militarmente neutral y la zanahoria del comercio restablecido junto al palo. Tres treguas son un comienzo; el texto que venga después se sigue escribiendo sin Bruselas.</p>
+<p class="sources"><a href="https://tass.com/politics/2234909">TASS (medio estatal ruso)</a> · <a href="https://x.com/clashreport/status/2132520176667316725">Clash Report (Putin, invasión)</a> · <a href="https://x.com/clashreport/status/2132519046914728309">Clash Report (Putin, Europa)</a> · <a href="https://x.com/AJEnglish/status/2132518310793113902">Al Jazeera (treguas)</a> · <a href="https://x.com/atrupar/status/2132535477047558349">Aaron Rupar (Meloni)</a> · <a href="https://x.com/AJEnglish/status/2132535402439594311">Al Jazeera (Merz)</a> · <a href="https://x.com/clashreport/status/2132517655089447135">Clash Report (Burnham)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-14/finland-s-stubb-says-putin-zelenskyy-must-meet-for-war-to-end">Bloomberg (Stubb)</a></p>
+<h2 id="s2">Xi advierte al G20 de que «el proteccionismo no protege» mientras Trump ofrece petróleo de EE. UU. para refinerías chinas y Jetten presiona contra la MATCH Act</h2>
+<p>El presidente chino, Xi Jinping, dijo en el plenario del G20 en Miami que «la forma correcta de abordar los desequilibrios comerciales no es imponer restricciones a los flujos comerciales, sino ampliar la cooperación y promover un equilibrio al alza», y que «el proteccionismo no puede proteger ni impulsar nuevas industrias ni nuevos empleos»; Donald Trump, que lo presentó como «un amigo», dijo en su discurso de apertura que espera cerrar con Xi un acuerdo para enviar petróleo estadounidense a China para su refino, y añadió: «os venderemos petróleo a todos». ¿Quién fija en Europa las condiciones cuando las dos mayores economías se reprochan los aranceles ante las cámaras y negocian barriles en privado? Bloomberg describió cómo la pelea arancelaria saltó al escenario público a los pocos minutos de la apertura, y Xinhua (medio estatal chino) destacó las palabras afectuosas de Trump hacia Xi. La víspera, Xi había ofrecido a Costa y a von der Leyen tres propuestas para las relaciones China-UE, del «respeto mutuo» a «gestionar adecuadamente las fricciones comerciales y económicas», según Global Times (medio estatal chino). El primer ministro neerlandés, Rob Jetten, dijo por su parte que pedirá a Trump que se oponga a la MATCH Act, el proyecto de ley que endurecería las restricciones a la exportación de equipos para chips a China y que, según POLITICO, extendería las normas estadounidenses de control de exportaciones a países y empresas europeos. Sin embargo, Países Bajos pide alivio a Washington capital por capital, cuando el mercado de ASML lo decide un proyecto de ley en el Congreso; la UE aplica estos controles aunque le cuesten mercados, y Washington ya ha concedido exenciones a sus propias empresas, como mostró la licencia de la OFAC a Chevron para seguir operando en la Venezuela de Maduro. El G20 se abrió con dos superpotencias haciendo ofertas; Europa llegó con peticiones.</p>
+<p class="sources"><a href="https://x.com/clashreport/status/2132515545547444656">Clash Report (Xi, comercio)</a> · <a href="https://x.com/clashreport/status/2132514875079376936">Clash Report (Xi, proteccionismo)</a> · <a href="https://x.com/anadoluagency/status/2132512375177678875">Anadolu (petróleo a China)</a> · <a href="https://x.com/atrupar/status/2132512018590527620">Aaron Rupar (Trump, petróleo)</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins-with-cameras-on">Bloomberg</a> · <a href="https://x.com/XHNews/status/2132530659508068465">Xinhua (medio estatal chino)</a> · <a href="https://www.globaltimes.cn/page/202612/1376251.shtml">Global Times (medio estatal chino)</a> · <a href="https://x.com/AJEnglish/status/2132512329291952590">Al Jazeera (Jetten)</a> · <a href="https://x.com/POLITICOEurope/status/2132496662316691680">POLITICO Europe</a></p>
+<p>Documento: Ley MATCH (Multilateral Alignment of Technology Controls on Hardware Act), H.R. 8170, Congreso de EE. UU. — <a href="https://www.govinfo.gov/app/details/BILLS-119hr8170ih">Ley MATCH (Multilateral Alignment of Technology Controls on Hardware Act), H.R. 8170, Congreso de EE. UU.</a></p>
+<h2 id="s3">Riad firma la carta de oferta para hasta 48 F-35 mientras Trump dice a Mohamed bin Salmán «cuídate, estamos contigo»</h2>
+<p>Arabia Saudí ha firmado la carta de oferta y aceptación para hasta 48 cazas F-35A, el último paso antes de negociar con Lockheed Martin y con el fabricante de motores RTX un contrato de hasta 24.300 millones de dólares, según Bloomberg, que cita a tres personas conocedoras del asunto, en información recogida por Clash Report; las autoridades saudíes y Lockheed declinaron comentar. El techo coincide con el paquete que el Departamento de Estado aprobó el 17 de septiembre para 48 aviones y 49 motores, que un aviso del Federal Register desglosó en 7.300 millones para aviones y motores y 17.000 millones para apoyo y formación, y el Congreso dejó pasar el plazo de 30 días sin bloquearlo. ¿Qué compra Riad con un caza cuyo software, repuestos y mejoras siguen en manos estadounidenses, y qué compra Washington con él? La venta llega mientras los hutíes siguen atacando el reino, desde un ataque con drones contra Riad que la coalición liderada por Arabia Saudí dice haber frustrado hasta los llamamientos a evacuar el puerto de Yeda, y mientras Euronews informa de que Washington quiere que Riad reconozca a Israel antes de que avance el acuerdo nuclear a 30 años firmado en julio; Mohamed bin Salmán, conectado a distancia al G20, calificó la libertad de navegación en el estrecho de Ormuz de «pilar fundamental» de la economía mundial, y Trump le respondió: «Mohamed, cuídate. Estamos contigo». AIPAC había pedido en septiembre al Congreso que exigiera pruebas de que la venta preserva la ventaja militar cualitativa de Israel. CEAFE sigue esta venta desde el 5 de noviembre de 2025, cuando Reuters informó de que la petición saudí había superado un trámite clave en el Pentágono, y dos semanas después Trump anunció que la aprobaría en vísperas de la visita de Mohamed bin Salmán. Sin embargo, el mayor comprador del Golfo se ata durante décadas a un único proveedor justo cuando los fabricantes europeos cortejan la región, en una guerra cuyo rumbo los europeos seguimos desde la banda. La carta de oferta está firmada; el precio real se pagará en treinta años de contratos de apoyo.</p>
+<p class="sources"><a href="https://clashreport.com/defense/articles/saudi-arabia-48-f35-jets-lockheed-talks-ycnn22on01p/">Clash Report (cita a Bloomberg)</a> · <a href="https://x.com/clashreport/status/2132517315237286022">Clash Report (MBS)</a> · <a href="https://x.com/clashreport/status/2132516115251421498">Clash Report (Trump a MBS)</a> · <a href="https://x.com/euronews/status/2132492140039274697">Euronews</a> · <a href="https://x.com/anadoluagency/status/2132490840165462481">Anadolu (Yeda)</a> · <a href="https://x.com/F_CEAFE/status/1986055776843305113">@F_CEAFE (nov. 2025)</a></p>
+<h2 id="s4">Actualización: Moscú convoca a la embajadora de la UE por los rendimientos de los activos congelados y Minsk al encargado de negocios, mientras se adopta formalmente el 22.º paquete</h2>
+<p>El Ministerio de Exteriores ruso convocó a Malena Mard, jefa de la Delegación de la UE en Moscú, por las declaraciones de la Comisión sobre los planes de «seguir usando ilegalmente los ingresos generados por los activos del Banco Central de Rusia congelados ilícitamente en el bloque» para financiar a Kiev, y le dijo que esas acciones muestran «la intención de la UE de prolongar el conflicto de Ucrania» y que «Rusia sigue dispuesta a tomar todas las medidas necesarias para proteger sus intereses legítimos», según TASS (medio estatal ruso); el Ministerio de Exteriores de Bielorrusia convocó al encargado de negocios de la UE, Steen Nørlov, por «declaraciones y acciones destructivas de la dirección del SEAE». Las protestas llegaron cuando el SEAE confirmó que el Consejo había adoptado formalmente el 22.º paquete de sanciones contra Rusia, además de sanciones a una unidad cibernética del CGRI por los ataques a la refrigeración de supermercados franceses, y Suecia respaldó la declaración de Kaja Kallas sobre la «intensificación de la campaña híbrida» de Rusia. ¿Cuánta palanca dan todavía a Europa los activos congelados si se gastan antes de que se abra cualquier negociación? El italiano Antonio Tajani siguió oponiéndose a la prohibición total de visados a turistas rusos que propone Dinamarca con un «no estamos en guerra con Rusia», y la calificó de «problemática» y «equivocada». Sin embargo, la misma Unión que acuerda un horizonte de sanciones a tres años no logra ponerse de acuerdo sobre quién puede visitarla de vacaciones, y Moscú responde a cada paso con una convocatoria, no con una contraoferta. Las notas diplomáticas circulan en ambas direcciones; el diálogo, no.</p>
+<p class="sources"><a href="https://tass.com/politics/2234763">TASS (medio estatal ruso)</a> · <a href="https://x.com/BelarusMFA/status/2132519079332254154">MAE de Bielorrusia</a> · <a href="https://x.com/eu_eeas/status/2132522500441481638">SEAE</a> · <a href="https://x.com/SweMFA/status/2132532645238284583">MAE de Suecia</a> · <a href="https://x.com/euronews/status/2132529494850506976">Euronews (Tajani)</a></p>
+<h2 id="s5">Nebenzia advierte en el Consejo de Seguridad de que Occidente «no debe poner a prueba la determinación de Rusia» sobre Kaliningrado</h2>
+<p>El embajador ruso ante la ONU, Vasili Nebenzia, dijo en una sesión del Consejo de Seguridad sobre Ucrania que Occidente no debe poner a prueba la determinación de Rusia «en medio de debates sobre la posible anexión de Kaliningrado» y que cualquier intento de invadir territorio ruso «recibiría una respuesta firme», según TASS (medio estatal ruso). El Consejo se reunió mientras UN News titulaba que el ciclo de ataques crecientes contra civiles en Ucrania «debe terminar ya», y en Ginebra el alto comisionado de la ONU para los Derechos Humanos, Volker Türk, dijo al Consejo de Derechos Humanos que «casi cinco años después de la invasión a gran escala de Ucrania por Rusia, la vida diaria es una lucha por sobrevivir», después de que un informe de la ONU del 9 de diciembre situara el daño a civiles en su nivel más alto desde principios de 2022. ¿Quién habla en Europa de anexionar Kaliningrado, y por qué Moscú lo lleva a la ONU el día del G20? El enclave, encajado entre Polonia y Lituania, ha sido un foco recurrente de tensión en las últimas semanas, con Londres y París desmintiendo afirmaciones rusas sobre él, como recogió esta sección el 13 de diciembre. El 5 de diciembre, Lituania suspendió nuevos despliegues de tropas en la frontera con Kaliningrado ante la creciente tensión. Sin embargo, ningún Gobierno de la UE ha propuesto cambiar el estatus del enclave, y convertir un «debate» sin nombre en una advertencia en el Consejo de Seguridad permite a Moscú presentarse como la parte amenazada. Una frontera que nadie discute oficialmente ya está en la agenda del Consejo.</p>
+<p class="sources"><a href="https://t.me/tassagency_en/101428">TASS (medio estatal ruso, Telegram)</a> · <a href="https://news.un.org/en/story/2026/12/1168998">UN News</a> · <a href="https://www.ohchr.org/en/statements-and-speeches/2026/12/high-commissioner-turk-ukraine-war-against-civilians">ACNUDH (Türk)</a> · <a href="https://x.com/UN_News_Centre/status/2132514896608977304">UN News en X</a> · <a href="https://x.com/F_CEAFE/status/2129119093940736474">@F_CEAFE (Lituania, 5 dic.)</a></p>
+<p>Documento: ACNUDH: declaración del alto comisionado Volker Türk sobre la guerra en Ucrania — <a href="https://www.ohchr.org/en/statements-and-speeches/2026/12/high-commissioner-turk-ukraine-war-against-civilians">ACNUDH: declaración del alto comisionado Volker Türk sobre la guerra en Ucrania</a></p>
+<h2 id="s6">Burnham descarta el euro como precio de volver a la UE: «Ninguno. Ni uno. Nunca»</h2>
+<p>El primer ministro británico, Andy Burnham, dijo en Miami que «no hay ningún escenario, mientras yo sea primer ministro, en el que Gran Bretaña abandone la libra. Ninguno. Ni uno. Nunca», mientras prepara las opciones para la futura relación del Reino Unido con la Unión Europea, según POLITICO; en la misma cumbre presentó su enfoque sobre la seguridad de la IA como uno que EE. UU. «puede aceptar, hasta la palabra &ldquo;guardrails&rdquo;», y Trump lo saludó por su «gran victoria electoral arrolladora». ¿Qué relación ofrece Londres si el punto de partida es la lista de lo que nunca aceptará? Burnham también presiona a los socios del G20 contra el candidato emiratí a secretario general de la ONU, según Bloomberg. Sin embargo, un país que ajusta sus reglas de IA al vocabulario de Washington mientras fija líneas rojas a Bruselas deja ver dónde está su primera lealtad, la razón por la que CEAFE sostiene desde hace tiempo que la UE debe construir su política de defensa sobre sus propios miembros. Londres llama a la puerta, pero con sus condiciones escritas de antemano.</p>
+<p class="sources"><a href="https://www.politico.eu/article/uk-would-never-join-euro-as-price-of-reversing-brexit-says-andy-burnham/">POLITICO Europe (libra)</a> · <a href="https://x.com/POLITICOEurope/status/2132524481813823793">POLITICO Europe (IA)</a> · <a href="https://x.com/clashreport/status/2132516309514805302">Clash Report (Trump)</a> · <a href="https://x.com/business/status/2132478226815401995">Bloomberg</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

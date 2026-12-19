@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Monday, 14 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Monday, 14 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Beijing condemns Washington&rsquo;s new quantum and semiconductor controls and promises &ldquo;necessary measures&rdquo;</h2>
+<p>China&rsquo;s Ministry of Commerce said on Monday that the United States has &ldquo;overstretched the concept of national security&rdquo; and &ldquo;abused export controls&rdquo; with the rules the Commerce Department published in the Federal Register on 11 December, which add controls on four categories of quantum and semiconductor items. A MOFCOM spokesperson said Washington keeps politicising and weaponising technology and trade, harming companies &ldquo;including those of China and the United States&rdquo;, and that Beijing will assess the impact, urge the US to correct its practice and &ldquo;take necessary measures&rdquo; to defend its rights. Which measures, and against whom? China&rsquo;s past answers to US chip rules have been export curbs on gallium, germanium, graphite and rare earths, the inputs that European industry also buys, so a Sino-American escalation is rarely contained between the two capitals. The reply came on the opening day of the G20 in Miami, where Xi Jinping and Donald Trump are due to meet for the fourth time this year. Quantum is now a controlled field on both sides of the Atlantic: SIPRI noted the same afternoon that at least 38 states, including all EU member states, South Korea and the US, have adopted export controls on quantum computers and related equipment, while their coordination and application remain uneven. However, MOFCOM named no product, company or date, so for now the response is a warning rather than a measure. The pattern is familiar: Washington writes the rule, Beijing answers with a threat, and European exporters wait to see which list they end up on.</p>
+<p class="sources"><a href="https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_dc205f0daed2497db4e4028586707ee3.html">MOFCOM</a> · <a href="https://x.com/i/status/2132466483662049550">@globaltimesnews</a> · <a href="https://x.com/i/status/2132506061609242704">@SIPRIorg</a></p>
+<p>Document: MOFCOM: spokesperson’s response on US export controls on quantum and semiconductor items — <a href="https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_dc205f0daed2497db4e4028586707ee3.html">MOFCOM: spokesperson’s response on US export controls on quantum and semiconductor items</a></p>
+<p>Document: Federal Register (BIS): “Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies” — <a href="https://public-inspection.federalregister.gov/2026-25447.pdf">Federal Register (BIS): “Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies”</a></p>
+<p>Document: SIPRI: “Export Controls on Quantum Computing Technology: Comparing EU, South Korean and US Controls” — <a href="https://www.sipri.org/publications/2026/research-reports/export-controls-quantum-computing-technology-comparing-eu-south-korean-and-us-controls">SIPRI: “Export Controls on Quantum Computing Technology: Comparing EU, South Korean and US Controls”</a></p>
+<h2 id="s2">DeepSeek trains its new model on Nvidia and Huawei chips as US senators demand a crackdown</h2>
+<p>DeepSeek said on Monday that its updated DeepSeek-V4.1-Flash-1214 model was trained on both Nvidia GPUs and Huawei&rsquo;s Ascend 950DT processors; the model is live on its website, app and API with unchanged pricing, Quartz reported. The South China Morning Post added that DeepSeek disclosed for the first time that it is working towards self-improving AI, and Bloomberg noted the company gave no details on which Nvidia chips it used or how it obtained them. If a Chinese lab still trains on Nvidia hardware, what are the US controls actually stopping? The same day the Washington Post reported that a bipartisan group of senators will urge Commerce Secretary Howard Lutnick to launch an immediate crackdown on Nvidia AI chip exports, before his Senate Banking Committee testimony on Thursday, and Chinese server maker H3C cut a planned purchase-credit guarantee for Nvidia products to $1 billion from $2 billion (Reuters). The announcement landed hours before the G20 opened in Miami and fits Beijing&rsquo;s push to reduce reliance on US technology by pairing domestic Huawei silicon with whatever foreign chips remain available. However, Huawei&rsquo;s Ascend line now carries a frontier-class training run, which suggests that each new US restriction also accelerates the Chinese substitute. Europe, which has neither an Nvidia nor an Ascend, watches the chip war from the customer&rsquo;s side of the counter.</p>
+<p class="sources"><a href="https://qz.com/deepseek-flash-model-nvidia-huawei-chips-121426">qz.com</a> · <a href="https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips">scmp.com</a> · <a href="https://wapo.st/4AKv3VT">wapo.st</a> · <a href="https://x.com/i/status/2132504650196586927">@business</a> · <a href="https://x.com/i/status/2132513591299559635">@SCMPNews</a> · <a href="https://x.com/i/status/2132479486469820510">@washingtonpost</a> · <a href="https://x.com/i/status/2132503415230005581">@Reuters</a></p>
+<h2 id="s3">EU companies raised R&amp;D spending by only 1.1% in 2025, and China is now half a point behind</h2>
+<p>The European Commission&rsquo;s Joint Research Centre published the 2026 EU Industrial R&amp;D Investment Scoreboard on Monday: EU companies increased nominal R&amp;D investment by 1.1% to €243 billion in 2025, the weakest performance among the major regions, while US companies grew 8.8% to €668 billion and China, Japan and the rest of the world rose between 6% and 7%. Global R&amp;D by the top 2,500 investors rose 6.5% to €1,449 billion. How long will the EU stay second? Its share of Scoreboard R&amp;D fell from 23.2% in 2015 to 16.8% in 2025, while China&rsquo;s more than doubled from 7.5% to 16.3%, so the EU&rsquo;s lead narrowed from 15.7 to 0.5 percentage points; China&rsquo;s companies invested €236 billion, only €7 billion less than Europe&rsquo;s. The EU slowdown was driven largely by a 3.4% fall in automotive R&amp;D, against rises of about 8% in the US and China, although EU firms still account for 41% of global automotive R&amp;D. ICT software and hardware explained 81% of global R&amp;D growth, and Amazon, Alphabet, Meta, Microsoft and Apple alone made up 15.5% of all Scoreboard R&amp;D, twice their 2015 share. However, the Scoreboard counts 406 EU companies in the global top 2,500, and EU software (+9.8%), energy (+7.5%) and health (+5.1%) R&amp;D grew well above the EU average. Europe&rsquo;s research budget is still large, but it is concentrated in the sector that is shrinking fastest.</p>
+<p class="sources"><a href="https://knowledge-for-policy.ec.europa.eu/publication/2026-eu-industrial-rd-investment-scoreboard_en">European Commission</a> · <a href="https://x.com/i/status/2132483971619721570">@EU_JRC</a> · <a href="https://x.com/i/status/2132478776013422671">@EUScienceInnov</a></p>
+<p>Document: The 2026 EU Industrial R&amp;D Investment Scoreboard (European Commission, JRC) — <a href="https://knowledge-for-policy.ec.europa.eu/publication/2026-eu-industrial-rd-investment-scoreboard_en">The 2026 EU Industrial R&amp;D Investment Scoreboard (European Commission, JRC)</a></p>
+<h2 id="s4">QatarEnergy cuts 2027 LNG to India by a third, and Saudi crude output falls 12%</h2>
+<p>India&rsquo;s largest LNG importer, Petronet LNG, told the stock exchanges on Monday that QatarEnergy will cut its contracted LNG supplies by a third in 2027, citing damage to production facilities amid continuing hostilities in West Asia; the force majeure declared in March remains in force &ldquo;due to continuing hostilities in the region and blockage of Strait of Hormuz&rdquo;. Saudi Arabia, for its part, notified OPEC that its crude production fell nearly 12% in November from the October wartime peak, to 9.3 million barrels a day (Bloomberg; Seeking Alpha). Where does Asia buy the cargoes Qatar cannot deliver? Petronet lost 9-10 cargoes a month in the first eight months of the year, about 75-80 cargoes, and received only six from QatarEnergy; every replacement cargo bought on the spot market competes with Europe, which already relies on US LNG. Petronet&rsquo;s contract was extended in 2024 to 2048, with volumes split between GAIL (60%), Indian Oil (30%) and BPCL (10%). OPEC trimmed its 2026 oil demand growth forecast to 120,000 b/d from 180,000, while its Secretary-General Haitham al-Ghais told Al Jazeera that Saudi Arabia and Aramco have repeatedly restored the East-West pipeline quickly after Houthi attacks. However, the contract allows Petronet to recover lost cargoes for a year after it expires in May 2028, so part of the shortfall is deferred rather than lost. A war fought in the Gulf is now priced into gas contracts that run until 2048.</p>
+<p class="sources"><a href="https://www.thehindu.com/business/Industry/qatarenergy-to-cut-lng-supplies-to-petronet-by-a-third-in-2027/article71814231.ece">thehindu.com</a> · <a href="https://seekingalpha.com/news/4682157-saudi-says-crude-production-retreated-12-last-month">seekingalpha.com</a> · <a href="https://x.com/i/status/2132479489972089068">@business</a> · <a href="https://x.com/i/status/2132463133272756725">@business</a> · <a href="https://x.com/i/status/2132521494312022373">@AJEnglish</a> · <a href="https://th-i.thgim.com/public/incoming/wchx31/article71814569.ece/alternates/LANDSCAPE_1200/2026-11-18T060018Z_651548272_RC24MEAOIIO8_RTRMADP_3_IRAN-CRISIS-QATAR-LNG.JPG">th-i.thgim.com</a></p>
+<h2 id="s5">IEA says strategic minor minerals more than doubled in price, as the LME fights an aluminium squeeze</h2>
+<p>The International Energy Agency said on Monday that critical mineral prices rebounded in 2025 and early 2026 after declining in recent years, as supply conditions tightened, and that strategic minor minerals saw the sharpest increases, with prices more than doubling &ldquo;amid new export controls &amp; strong demand growth&rdquo;. The same day the London Metal Exchange stepped up its intervention in a squeezed aluminium market, halving the premiums at which liquidity must be provided and cutting the backwardation cap and the delivery deferral threshold by 50%, from Tuesday (Reuters via Mining.com). Who pays when export controls become a price? The cost of aluminium for immediate delivery is at its highest in almost four decades, with LME-registered stocks at a 36-year low of 208,675 tonnes and the nearby premium over three months at $334 a tonne, after exceeding $400 three weeks ago. The IEA ties the rise to export controls, and China is the main supplier of most of the minor minerals in question; the LME, owned by Hong Kong Exchanges and Clearing, cited &ldquo;continued exceptional market circumstances&rdquo; for its temporary measures. However, higher prices also make mining and refining projects outside China viable again, which is precisely what Western stockpiling and diversification plans have lacked. The bill for the metals war arrives first at Europe&rsquo;s smelters and factories.</p>
+<p class="sources"><a href="https://www.mining.com/web/lme-widens-action-to-calm-squeezed-aluminum-market/">mining.com</a> · <a href="https://www.iea.org/files/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf">IEA</a> · <a href="https://x.com/i/status/2132524636474593750">@IEA</a> · <a href="https://x.com/i/status/2132505995653828951">@business</a></p>
+<p>Document: IEA: Global Critical Minerals Outlook 2026 (PDF) — <a href="https://www.iea.org/files/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf">IEA: Global Critical Minerals Outlook 2026 (PDF)</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

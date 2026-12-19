@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Wednesday, 16 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Wednesday, 16 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Trump tells Xi that Washington&rsquo;s Taiwan policy is unchanged and offers more chips, as the G20 adopts a declaration without Brazil</h2>
+<p>Donald Trump told Xi Jinping over a private dinner at Trump National Doral in Miami that US policy toward Taiwan &ldquo;remains unchanged&rdquo;, China&rsquo;s state agency Xinhua reported, adding that the two leaders agreed to cooperate in the chip sector and that Trump said the United States was &ldquo;willing&rdquo; to export more chips to China. It was their fourth meeting this year, more time together in 2026 than any two American and Chinese leaders in history, The Wall Street Journal noted, and Trump had said that guard rails for artificial intelligence would be the &ldquo;most important&rdquo; topic. Who writes the rules on AI if the two powers settle them at a dinner table? At the summit itself Trump &ldquo;totally&rdquo; rejected global AI rules and left open only a bilateral understanding with Beijing, while China and European leaders pressed for international safeguards, Reuters and France 24 reported. The gap behind that table is measurable: in the EU&rsquo;s own 2026 Industrial R&amp;D Investment Scoreboard, the EU&rsquo;s share of corporate R&amp;D fell from 23.2% in 2015 to 16.8% in 2025, while China&rsquo;s rose from 7.5% to 16.3%, and none of the ten largest contributors to last year&rsquo;s increase was European. The summit closed with a &ldquo;Doral Declaration&rdquo; adopted without Brazil, which fought the US-drafted language on trade and energy, breaking the G20&rsquo;s practice of consensus texts, the South China Morning Post (owned by Alibaba) reported; China signed it, and the White House hailed the first G20 declaration with no mention of climate change. US trade chief Jamieson Greer is meanwhile eyeing a short-term extension of the US-China trade truce, Reuters reported. However, the ally that made the effort to be heard before that dinner was Japan: Sanae Takaichi secured 35 minutes with Trump ahead of it, the SCMP reported, after a summit in which she also obtained a handshake with Xi, The Japan Times reported. The technology that will shape the next decade is being negotiated by two capitals, and Brussels reads the minutes afterwards.</p>
+<p class="sources"><a href="https://x.com/XHNews/status/2133056165454176432">Xinhua (Chinese state agency), Taiwan</a> · <a href="https://x.com/XHNews/status/2133056312418451578">Xinhua, chips</a> · <a href="https://x.com/SCMPNews/status/2133061423932854669">SCMP, &ldquo;willing&rdquo; to export chips</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight">SCMP, G20 takeaways</a> · <a href="https://x.com/WSJ/status/2133063544954392639">The Wall Street Journal</a> · <a href="https://x.com/Reuters/status/2133023701801308326">Reuters, AI</a> · <a href="https://x.com/France24_en/status/2133010210536984984">France 24</a> · <a href="https://x.com/Reuters/status/2133077191168602329">Reuters, truce</a> · <a href="https://x.com/AJEnglish/status/2133041934738268643">Al Jazeera, White House on climate</a> · <a href="https://x.com/SCMPNews/status/2133074602536702047">SCMP, Takaichi</a> · <a href="https://x.com/japantimes/status/2133028559358931032">The Japan Times, Takaichi</a> · <a href="https://knowledge-for-policy.ec.europa.eu/publication/2026-eu-industrial-rd-investment-scoreboard_en">European Commission, 2026 EU Industrial R&amp;D Investment Scoreboard</a></p>
+<p>Document: The 2026 EU Industrial R&amp;D Investment Scoreboard — <a href="https://knowledge-for-policy.ec.europa.eu/publication/2026-eu-industrial-rd-investment-scoreboard_en">The 2026 EU Industrial R&amp;D Investment Scoreboard</a></p>
+<h2 id="s2">Trump says Putin wants a deal and Zelensky does not, and suggests the Ukrainian leader step down</h2>
+<p>Donald Trump closed the G20 summit by saying: &ldquo;I believe that Putin wants to make a deal. I don&rsquo;t believe that Zelensky wants to make a deal. Now, I may be wrong — but I just don&rsquo;t believe it.&rdquo; Asked about Volodymyr Zelensky&rsquo;s offer to step aside and not run again if Russia stops the war, Trump said the Ukrainian president should step down and not seek re-election if he is genuinely willing to do so, Reuters reported; The Washington Post wrote that Trump &ldquo;blasted Ukraine and embraced Russia&rdquo;. Can a peace be built when the mediator chooses which side&rsquo;s leader must go? The answer came the same evening in the form of Russian ballistic missiles over Kyiv, fired while the first stage of the US-brokered prisoner exchange was under way. Emmanuel Macron said France will work with partners &ldquo;in coming days&rdquo; to turn the ceasefire into an armistice: &ldquo;Our proposal is, essentially, that the guns do not start firing again,&rdquo; Anadolu (Turkish state agency) reported, and Canada&rsquo;s Mark Carney told Putin that if he quotes the UN Charter to justify the invasion, &ldquo;he should take the time to read it&rdquo;. A UN-mandated inquiry also found that Russian authorities committed the crime against humanity of persecution by imposing their school curriculum, including military training, on children in occupied areas, UN News reported. CEAFE notes that a lasting settlement needs a pan-European negotiation between Russia, the EU and Ukraine that also addresses Russia&rsquo;s security demands under the principle of indivisible security, with a militarily neutral Ukraine, and that offers the carrot as well as the stick. However, Macron&rsquo;s armistice plan is being drafted in Paris while the terms that matter are discussed between Washington and Moscow. On this front, the EU is not the one deciding.</p>
+<p class="sources"><a href="https://x.com/RapidResponse47/status/2132975460279828939">Rapid Response 47 (White House)</a> · <a href="https://x.com/Reuters/status/2133068351777747442">Reuters, step down</a> · <a href="https://x.com/Reuters/status/2132958888714702889">Reuters, Zelensky offer</a> · <a href="https://x.com/washingtonpost/status/2132987469020664092">The Washington Post</a> · <a href="https://x.com/AJEnglish/status/2133053313629188259">Al Jazeera, Kyiv</a> · <a href="https://x.com/Reuters/status/2132991626435789103">Reuters, prisoner exchange</a> · <a href="https://x.com/japantimes/status/2133061448448327918">The Japan Times</a> · <a href="https://x.com/anadoluagency/status/2132963913830383769">Anadolu (Turkish state agency), Macron</a> · <a href="https://x.com/MarkJCarney/status/2132939441941442953">Mark Carney</a> · <a href="https://x.com/UN_News_Centre/status/2133034386194829527">UN News</a></p>
+<h2 id="s3">Modi signs the EU–India trade deal in Brussels today, with a defence protocol attached, days after pledging $500 billion to Washington</h2>
+<p>Narendra Modi travels to Brussels on Wednesday to sign the free-trade agreement between the European Union and India on the first day of a two-day visit, his first to Brussels in a decade, where he will meet António Costa and Ursula von der Leyen, Al Jazeera reported. The deal cuts or removes tariffs on 99% of Indian exports to the EU and 97% of EU exports to India, is worth $180 billion a year, and the EU expects it to double its exports to India and support about 800,000 jobs; EU car tariffs fall to 30-35% and then to 10% over several years. The two sides will also sign a defence protocol on maritime security, counterterrorism, cyber defence and defence equipment procurement, and a mobility agreement for Indian students and skilled workers. Is this the start of a European trade policy that no longer depends on Washington? The timing points that way: at the G20 in Miami, Brazil, Canada and Mexico agreed to create a group to strengthen trade and security ties and reduce their reliance on the United States, which has imposed tariffs on all three, The Wall Street Journal reported, and India held a first leaders&rsquo; summit with Australia and Canada on technology. However, India arrives in Brussels after agreeing with Washington to buy $500 billion in American planes, energy and technology over five years, according to the State Department. Partners are diversifying, but none of them is choosing between Washington and Brussels; they are buying from both.</p>
+<p class="sources"><a href="https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal">Al Jazeera, Modi in Brussels</a> · <a href="https://x.com/AJEnglish/status/2133070374149456016">Al Jazeera (X)</a> · <a href="https://x.com/WSJ/status/2133034128241029232">The Wall Street Journal</a> · <a href="https://x.com/PIB_India/status/2133062068815511835">PIB India, ACITI</a> · <a href="https://x.com/StateDept/status/2132926550433763665">State Department</a></p>
+<h2 id="s4">Erdoğan tells Macron and Merz that the &ldquo;Made in EU&rdquo; rules break the Customs Union, the third partner in three days to attack European preference</h2>
+<p>Recep Tayyip Erdoğan told Emmanuel Macron that the EU&rsquo;s draft Industrial Accelerator Act, &ldquo;in its current form&rdquo;, excludes Türkiye, hurts joint investments with France and violates the Customs Union, and told Friedrich Merz that the &ldquo;Made in EU&rdquo; proposal would harm joint Turkish-German investments and weaken Europe&rsquo;s competitiveness, Anadolu (Turkish state agency) reported from his talks at the G20. Why do so many partners rush to object to a rule that only asks Europe to buy European? Because it would work: this week Japan&rsquo;s Sanae Takaichi told von der Leyen and Costa that Japanese industry fears the same act. The act&rsquo;s whole point is that public money spent on strategic goods creates jobs, R&amp;D and capacity inside the Union. However, the United States, which preaches open markets to Europe, runs Buy American rules, ITAR controls and CFIUS screening that keep its own defence and strategic market closed to foreign control. Every partner asks Europe for an exception; the hard part is building the European market first.</p>
+<p class="sources"><a href="https://x.com/anadoluagency/status/2132940152389468515">Anadolu (Turkish state agency), Macron</a> · <a href="https://x.com/anadoluagency/status/2132946230732816583">Anadolu (Turkish state agency), Merz</a></p>
+<h2 id="s5">Havana pardons 709 prisoners and Caracas frees more than 200 as Trump promises Cuba &ldquo;very positive&rdquo; changes</h2>
+<p>Cuba announced presidential pardons for 709 prisoners ahead of Christmas, a decision the government said it had communicated to Pope Leo, Reuters reported, citing the state newspaper Granma. Donald Trump predicted &ldquo;very positive&rdquo; changes for Cuba in the next two years, after earlier floating a US military intervention to remove its Communist government, Bloomberg reported, and Marco Rubio said a deal would be &ldquo;a process, not a singular event&rdquo;, adding: &ldquo;They&rsquo;re very stubborn… that&rsquo;s why their country&rsquo;s a failure.&rdquo; Is this a gesture to the Vatican or a response to pressure from Washington? Venezuela points to the second: more than 200 prisoners have been released since acting President Delcy Rodríguez announced her pardon on 14 December, the rights group Foro Penal said, well below the &ldquo;more than 1,000&rdquo; announced by Caracas and repeated by Trump. The State Department has already set the frame: &ldquo;American dominance in the Western Hemisphere will never be questioned again,&rdquo; it wrote on 2 December. However, the same Washington that demands open markets from Europe treats its own hemisphere as a zone where it alone sets the terms. The Caribbean is changing on a timetable written in Washington.</p>
+<p class="sources"><a href="https://x.com/Reuters/status/2133077181341257805">Reuters, Cuba</a> · <a href="https://x.com/business/status/2133021829891608809">Bloomberg, Trump on Cuba</a> · <a href="https://x.com/StateDept/status/2132971356555784332">State Department, Rubio</a> · <a href="https://x.com/Reuters/status/2133048255332147233">Reuters, Venezuela</a> · <a href="https://x.com/CNN/status/2133023307460964462">CNN</a> · <a href="https://x.com/StateDept/status/2128311176035483652">State Department, 2 Dec</a></p>
+<h2 id="s6">Trump will host Eisenkot and weighs a deal with Iran, as the EU reviews its curbs on Israel</h2>
+<p>Donald Trump said he is considering a deal with Iran while threatening to strike its heavily fortified Pickaxe Mountain nuclear site if Tehran resumes activity there, saying the United States had &ldquo;knocked out&rdquo; Iran&rsquo;s nuclear capabilities, Al Jazeera reported. He also confirmed he will host Israel&rsquo;s new prime minister, Gadi Eisenkot, &ldquo;in the coming week&rdquo;, calling him a &ldquo;great warrior&rdquo; who shares Benjamin Netanyahu&rsquo;s stance on Iran. What changes with the new Israeli government, then? On Iran, little by Trump&rsquo;s own account; Eisenkot&rsquo;s eight-member security cabinet held its first meeting on Tuesday, Anadolu reported. The EU is nonetheless reviewing its Horizon Europe curbs on Israel as a reset begins, Euronews reported, and Kaja Kallas told Palestinian Prime Minister Mohammad Mustafa in Ramallah that &ldquo;encouraging signals from the new Israeli government on settler violence must translate into concrete action on the ground&rdquo;. Haaretz reported that a US plan for Lebanon includes private security firms, which Beirut objects to. However, Brussels is easing research curbs before any of those signals has been tested, while the decision on war or a deal with Iran stays in Washington, in a war in which Europeans have no influence. Europe offers rewards; others decide the strikes.</p>
+<p class="sources"><a href="https://x.com/AJEnglish/status/2133035814862905605">Al Jazeera, Iran</a> · <a href="https://x.com/AJEnglish/status/2133008050143543429">Al Jazeera, Pickaxe Mountain</a> · <a href="https://x.com/AJEnglish/status/2132917356850544714">Al Jazeera, Eisenkot</a> · <a href="https://x.com/anadoluagency/status/2133019286008701179">Anadolu (Turkish state agency)</a> · <a href="https://x.com/euronews/status/2132952943167242641">Euronews</a> · <a href="https://x.com/kajakallas/status/2132931956144767124">Kaja Kallas</a> · <a href="https://x.com/haaretzcom/status/2133038187064811529">Haaretz</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

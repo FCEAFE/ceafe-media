@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Sunday, 13 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Sunday, 13 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: Canada and India conclude their trade deal, paying for farm access with pension-fund investment</h2>
+<p>Prime Minister Mark Carney announced in Ottawa on Saturday, alongside Narendra Modi, that Canada and India have concluded negotiations on a Comprehensive Economic Partnership Agreement under which Canada will remove tariffs on 97.77% of its tariff lines, covering 99.64% of trade value, and commits to promoting more than $100 billion of investment in India over 15 years, according to the Hindustan Times and India&rsquo;s PIB. Trade Minister Maninder Sidhu said India will buy Canadian lentils and yellow peas duty-free up to set volumes and that Canadian pension funds will invest in Indian projects, with interest in nuclear power and airports. If a G7 economy hit by US tariffs can close a deal with India in about a year, what is holding back bigger trading blocs? Indian textile exporters alone gain duty-free access to a $15.89 billion Canadian import market where they now sell about $770 million, and the stated goal is to more than double bilateral trade to $50 billion by 2030. Carney told Modi the visit comes &ldquo;at a unique moment when the world is being remade&rdquo; and that &ldquo;while others retreat, India and Canada are determined to move forward together&rdquo;; CNBC recalls Ottawa has been diversifying away from the United States since Trump&rsquo;s tariffs hit its exports. However, India kept sensitive farm and industrial products out, and the text still needs legal review and a debate in the Canadian Parliament before signature, expected next year. Ottawa is buying its way into the Indian market with its pensioners&rsquo; savings.</p>
+<p class="sources"><a href="https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html">CNBC</a> · <a href="https://www.hindustantimes.com/india-news/indiacanada-trade-pact-5-key-takeaways-from-the-landmark-deal-101797136617272.html">Hindustan Times</a> · <a href="https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282">CBC</a> · <a href="https://x.com/i/status/2132047557807292853">PIB India</a> · <a href="https://x.com/i/status/2132024803582198005">Clash Report (Carney)</a> · <a href="https://x.com/AJEnglish/status/2131917050922906048">Al Jazeera</a></p>
+<h2 id="s2">Saudi Arabia&rsquo;s Kingdom Holding, controlled by Alwaleed, agrees to buy 17% of Riyad Bank from the sovereign fund for $3.8 billion</h2>
+<p>Kingdom Holding Company, the Saudi investment group controlled by Prince Alwaleed bin Talal, signed a memorandum of understanding with the Public Investment Fund (PIF), Saudi Arabia&rsquo;s sovereign fund, to buy 680 million shares in Riyad Bank, about 17% of one of the kingdom&rsquo;s largest banks, at 21 riyals each: 14.28 billion riyals, or $3.8 billion, it told the Tadawul exchange on Sunday. Where will the money come from? Kingdom Holding says it will fund the purchase partly by selling international investments in the US, Canada, Russia, China, France, Spain, the UK, Australia and elsewhere, so Saudi stakes in Western companies, European ones included, could come to market; it has just sold 4.27% of Four Seasons Holdings for $469.6 million as part of what it calls capital recycling. The state sits on both sides of the deal, as the PIF has owned 16.87% of Kingdom Holding since May 2022. However, this is only a preliminary agreement, subject to a definitive contract and regulatory and internal approvals. Gulf capital is coming home, and some of it may leave Europe.</p>
+<p class="sources"><a href="https://www.thenationalnews.com/business/banking/2026/12/13/saudis-kingdom-holding-signs-initial-pact-to-buy-17-of-riyad-bank-from-pif-for-38bn/">The National</a> · <a href="https://x.com/i/status/2132020211620434215">X</a> · <a href="https://x.com/i/status/2132018963039023156">X</a></p>
+<h2 id="s3">Beijing promises a &ldquo;more proactive&rdquo; fiscal policy for 2027, with bonds for security and equipment renewal</h2>
+<p>China will pursue a &ldquo;more proactive and effective&rdquo; fiscal policy next year, with an &ldquo;appropriate&rdquo; level of deficit, debt and spending, according to the readout of a meeting chaired on Friday by Finance Minister Lan Fo&rsquo;an to implement the Central Economic Work Conference; Beijing will issue ultra-long special treasury bonds for national strategies, &ldquo;security capacity in key areas&rdquo;, large-scale equipment renewal and consumer goods trade-ins. Will the money go to Chinese households or to more factories that European producers will have to compete with? The readout lists both, boosting consumption and raising basic pensions alongside equipment renewal, while the ministry pledges to keep defusing local government debt. Energy self-sufficiency is part of the same push: state broadcaster CCTV reported on Sunday that annual shale oil output will &ldquo;soon&rdquo; exceed 10 million tonnes, up from more than 8.5 million in 2025, and China Daily argued on the eve of the Trump–Xi meeting that stable trade relations benefit companies. However, the readout gives no deficit or bond quota figures, which Beijing usually sets at the National People&rsquo;s Congress in March. The size of China&rsquo;s stimulus will be known in spring; where it goes will show up later in Europe&rsquo;s trade balance.</p>
+<p class="sources"><a href="https://www.chinadaily.com.cn/a/202612/13/WS6b1e2bc0e4b03ebf851a1e37.html">China Daily</a> · <a href="https://theedgemalaysia.com/node/829514">The Edge Malaysia</a> · <a href="https://x.com/i/status/2132052920166457783">X</a> · <a href="https://x.com/i/status/2131986232058028280">X</a> · <a href="https://x.com/i/status/2132038828273946736">X</a></p>
+<h2 id="s4">Trump will sign a trade deal with Vietnam at the G20 and then dine with Xi, with the truce expiring on 10 January</h2>
+<p>Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit at Doral, Florida, and host Xi Jinping for dinner on Tuesday, CNBC reports citing the White House, whose officials expect no announcements from the dinner; the US–China trade truce expires on 10 January 2027, and Trump has said it will be extended, but Beijing has not confirmed. Is Washington weaving a web of bilateral deals around China while Europe watches from the sidelines? Every deal it signs with an Asian supplier sets rules of origin and market access that European exporters will have to live with without having negotiated them. Beijing is pushing too: its Commerce Ministry summoned General Motors and other US carmakers over Washington&rsquo;s Connected Vehicle Security Act, which would reportedly ban Chinese-built cars, and reminded them not to undermine the stability of trade relations, according to Global Times. However, when Washington bans Chinese cars Beijing answers within days, while Brussels usually adapts when US rules squeeze European companies. At the G20 deals are signed in pairs, and Europe is in none of them.</p>
+<p class="sources"><a href="https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html">CNBC</a> · <a href="https://x.com/i/status/2131849546485440965">X</a> · <a href="https://x.com/i/status/2131939676521103740">X</a> · <a href="https://x.com/F_CEAFE/status/2132043287951274328">Global Times via @F_CEAFE</a></p>
+<h2 id="s5">The ECB and the Bank of England poised to complete a round of G7 rate rises</h2>
+<p>The European Central Bank and the Bank of England are expected to raise interest rates on Thursday and the Bank of Japan on Friday, completing a round of G7 tightening after rate rises by the Federal Reserve and the Bank of Canada last week, according to Bloomberg. Can Frankfurt curb with rates prices that energy is pushing up? Energy prices have soared since the war with Iran began in late February, and Europe&rsquo;s ban on Russian LNG takes effect on 1 January 2027. However, raising the price of money does not open Hormuz or make a single cargo cheaper, though it does make dearer the debt European states use to finance their rearmament. On Thursday we will learn how much someone else&rsquo;s war costs Europe.</p>
+<p class="sources"><a href="https://theedgemalaysia.com/node/829506">The Edge Malaysia (Bloomberg)</a> · <a href="https://x.com/i/status/2131874252173213752">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

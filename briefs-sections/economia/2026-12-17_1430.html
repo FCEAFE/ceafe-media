@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Thursday, 17 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Thursday, 17 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: Beijing confirms it will extend the Kuala Lumpur trade truce</h2>
+<p>China&rsquo;s Ministry of Commerce said on Thursday that the two countries&rsquo; economic and trade teams will &ldquo;implement a further extension&rdquo; of the joint arrangements agreed in Kuala Lumpur, guided by the consensus reached by Xi Jinping and Donald Trump, &ldquo;to provide stable expectations&rdquo; for businesses on both sides. Spokesperson Huang Ling was answering a question on whether the truce, due to expire on 10 January 2027, had been extended. Bloomberg Law and the South China Morning Post describe it as the first confirmation from Chinese officials; the day before, Beijing had declined to confirm it.</p>
+<p>For how long, and on what terms? Huang gave no new end date, and no US statement has been published. The Kuala Lumpur arrangements suspended the extra 24% US reciprocal tariff, the 50% affiliates rule in US export controls and the Section 301 measures on Chinese shipbuilding and logistics, while China suspended its countermeasures and the rare-earth export controls it announced on 9 October 2025. US Trade Representative Jamieson Greer said on 15 December he was confident of an extension before 10 January but preferred a shorter one, and the Financial Times reads Thursday&rsquo;s words as a signal rather than a deal.</p>
+<p>For European manufacturers the rare-earth suspension is the part that matters most, because their magnet and permanent-motor supply chains run through China just as American ones do. However, an extension negotiated bilaterally gives Europe no seat and no guarantee: the same licences can be withdrawn the day talks with Washington go wrong.</p>
+<p>Europe&rsquo;s supply of critical minerals still depends on a truce in which it has no say.</p>
+<p class="sources"><a href="https://x.com/i/status/2133468908736610359">X</a> · <a href="https://x.com/i/status/2133465347940581480">X</a> · <a href="https://x.com/i/status/2133472463321456915">X</a> · <a href="https://x.com/i/status/2133509018559582239">X</a> · <a href="https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.html">Mofcom</a> · <a href="https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce">SCMP</a> · <a href="https://news.cgtn.com/news/2026-12-17/China-US-to-work-to-further-extend-Kuala-Lumpur-trade-arrangements-1SWQBaCpWmI/p.html">Cgtn</a> · <a href="https://news.bloomberglaw.com/international-trade/china-pledges-to-implement-further-trade-truce-extension-with-us">Bloomberg</a> · <a href="https://www.cna.com.tw/news/acn/202612170228.aspx">CNA</a></p>
+<p><img alt="MOFCOM spokesperson Huang Ling at the 17 December press conference (Global Times)" src="https://pbs.twimg.com/media/HZuapQob0AAqlE1.jpg"></p>
+<p>Document: 商务部召开例行新闻发布会（2026年12月17日） — <a href="https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.html">商务部召开例行新闻发布会（2026年12月17日）</a></p>
+<h2 id="s2">Beijing opens preliminary foreign-subsidy probes into the China units of three EU companies</h2>
+<p>China&rsquo;s Ministry of Commerce said on Thursday it had &ldquo;recently&rdquo; opened preliminary investigations into the effect of foreign subsidies on the China-based entities of three EU companies and sent them questionnaires. Spokesperson Huang Ling said the EU grants large export credits and concessional loans to specific industries and that subsidies received by some EU firms from the EU and member states may be passed on to their Chinese entities, harming &ldquo;fair competition&rdquo;. MOFCOM will decide on the basis of the findings whether to open formal investigations; it did not name the companies or their sectors.</p>
+<p>Is this China&rsquo;s mirror image of the EU Foreign Subsidies Regulation? The wording follows the FSR almost point by point. Brussels has used that regulation since July 2023 against Chinese firms in wind turbines, security scanners and e-commerce; Beijing ruled in January 2025 that it was a trade barrier, and its justice ministry declared the EU probes of Nuctech and JD.com improper extraterritorial measures in 2026. In September MOFCOM had already summoned several French companies to explain the subsidies they receive.</p>
+<p>At the same briefing MOFCOM answered the EU Chamber of Commerce&rsquo;s report on the business climate in China by saying Chinese firms in Europe face tighter investment screening and abuse of trade-defence tools, and foreign ministry spokesperson Guo Jiakun said &ldquo;China is not the source of Europe&rsquo;s problems, but a partner in solving them&rdquo;. However, by keeping the targets anonymous Beijing turns the probe into leverage that hangs over every EU company with Chinese operations, not just three.</p>
+<p>The tool Brussels built to defend its market now has a Chinese twin aimed at European balance sheets.</p>
+<p class="sources"><a href="https://x.com/i/status/2133470561175003337">X</a> · <a href="https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.html">Mofcom</a> · <a href="https://www.zaobao.com.sg/news/china/story20261217-10168771">Zaobao</a> · <a href="https://www.thepaper.cn/newsDetail_forward_34721858">Thepaper</a></p>
+<p><img alt="Chinese foreign ministry spokesperson Guo Jiakun (Global Times)" src="https://pbs.twimg.com/media/HZucKeDbYAA4TM7.jpg"></p>
+<p>Document: 商务部召开例行新闻发布会（2026年12月17日） — <a href="https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.html">商务部召开例行新闻发布会（2026年12月17日）</a></p>
+<h2 id="s3">US AppLovin makes a binding $1.5 billion offer for French adtech group Criteo</h2>
+<p>AppLovin, the US mobile-advertising company, has made a binding offer to buy Criteo for $27.50 a share in cash, valuing the Paris-based advertising-technology group at about $1.5 billion (about $1.2 billion net of cash), the two companies announced on Wednesday. The price is about 55% above Criteo&rsquo;s 30-day average before reports of a sale emerged in July. Criteo can accept by exercising a put option after consulting its French works council and completing its planned move of legal domicile to the United States; closing is expected in mid-2027, subject to shareholder, regulatory and foreign-investment approvals.</p>
+<p>What leaves Europe with Criteo? It serves about 17,000 performance advertisers with commerce and retail-media data and the AI models built on them, and Reuters says the deal would let AppLovin launch its consumer advertising business in the EU. Criteo&rsquo;s filing shows that the sale process involved about 30 strategic and financial counterparties, after an approach led by US fund Vista Equity Partners.</p>
+<p>Criteo was one of the few French tech companies listed on Nasdaq and is now finishing a redomiciliation that already pointed west. However, the French foreign-investment review that the deal must pass gives Paris a formal chance to set conditions on data and jobs.</p>
+<p>Another European data business is set to answer to Silicon Valley rather than to Paris.</p>
+<p class="sources"><a href="https://x.com/i/status/2133470003735265632">X</a> · <a href="https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm">SEC</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-16/applovin-agrees-to-buy-french-ad-firm-criteo-for-1-5-billion">Bloomberg</a> · <a href="https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12">Businessinsider</a></p>
+<p>Document: SEC.gov | Your Request Originates from an Undeclared Automated Tool — <a href="https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm">SEC.gov | Your Request Originates from an Undeclared Automated Tool</a></p>
+<h2 id="s4">Update: German, French and Dutch employers jointly warn against the US export-control bill</h2>
+<p>The German, French and Dutch employers&rsquo; federations BDI, MEDEF and VNO-NCW said in a joint statement on Wednesday that the US MATCH Act threatens industries on both sides of the Atlantic, international supply chains and transatlantic relations, and urged European leaders to defend Europe&rsquo;s right to set its own export-control and economic-security policy. Together with Dutch industrial companies they told members of the Dutch parliament that the bill affects not only ASML but the whole European industry and chip supply chain. Dutch Prime Minister Rob Jetten said the Netherlands, France, Germany and others are working to stop the bill &ldquo;until the very last minute&rdquo;.</p>
+<p>Can Europe still stop a law written in Washington? The MATCH Act travels inside the US defence authorisation bill, which the House of Representatives rejected on Thursday for the third time in less than a week, so its fate is tied to a fight over defence spending that has nothing to do with chips.</p>
+<p>The bill would let Washington extend its controls to European chip-equipment makers&rsquo; sales and servicing in China, which this section has followed since MEPs called it &ldquo;extra-territoriality on steroids&rdquo;. However, each House defeat only delays the vote: the export-control provisions have not been removed from the text.</p>
+<p>Europe&rsquo;s largest business lobbies are now asking for the economic sovereignty their governments have so far only talked about.</p>
+<p class="sources"><a href="https://www.vno-ncw.nl/artikelen/europese-ondernemersorganisaties-waarschuwen-voor-brede-gevolgen-match-act">Vno Ncw</a> · <a href="https://agenceurope.eu/en/bulletin/article/112582/5">Agence Europe</a> · <a href="https://www.globaltimes.cn/page/202612/1376429.shtml">Global Times</a> · <a href="https://www.politico.eu/article/eu-lawmakers-condemn-double-standards-us-match-act/">Politico</a></p>
+<p>Document: MATCH Act — <a href="https://www.govinfo.gov/app/details/BILLS-119hr8170ih">MATCH Act</a></p>
+<h2 id="s5">Update: US Senate passes the ban on Chinese cars until 2042 and Beijing promises to protect its companies</h2>
+<p>The US Senate unanimously passed legislation banning Chinese cars from the US market until at least 2042, with the Commerce Department able to extend the ban indefinitely on national-security grounds; the House was due to give final approval on Thursday before the bill goes to Donald Trump. The revised text applies until 2029 to carmakers with 25% or more Chinese ownership and then to those with 20%. Mercedes-Benz, just under 20% Chinese-owned, has endorsed it. China&rsquo;s foreign ministry spokesperson Guo Jiakun urged Washington to stop &ldquo;overstretching national security&rdquo; and said China will &ldquo;take measures to firmly safeguard&rdquo; its companies&rsquo; rights.</p>
+<p>What happens to European carmakers with Chinese shareholders? The ownership threshold puts groups such as Mercedes-Benz, whose biggest shareholders include Geely and BAIC, on the edge of the rule, and Beijing summoned GM and other US carmakers on Saturday over the bill.</p>
+<p>The US move closes the market Europe is trying to manage with tariffs and minimum-price undertakings. However, with the US shut, more Chinese exports will head for Europe, the world&rsquo;s most open large car market.</p>
+<p>Washington&rsquo;s wall makes Europe the main outlet for Chinese cars.</p>
+<p class="sources"><a href="https://asia.nikkei.com/business/automobiles/us-senate-passes-chinese-car-ban-through-at-least-2042">Nikkei</a> · <a href="https://www.politico.com/live-updates/2026/12/16/congress/senate-chinese-car-ban-01217124">Politico</a> · <a href="https://cnevpost.com/2026/12/17/us-senate-passes-chinese-car-ban/">Cnevpost</a></p>
+<h2 id="s6">Canada&rsquo;s CGI bids over €1 billion for French IT-services group Aubay</h2>
+<p>Canadian IT-services company CGI will file an all-cash tender offer at €80 a share for Aubay, the French digital-services group, valuing it at over €1 billion, the two companies announced on Thursday. The price is 42.6% above Wednesday&rsquo;s close. Aubay&rsquo;s founders and top managers, holding about 44.3% of the capital, have agreed to tender their shares, and Aubay&rsquo;s board welcomed the proposal unanimously in principle. Aubay&rsquo;s shares jumped about 40%.</p>
+<p>Why does a mid-sized French firm matter? Aubay employs 9,530 people in seven European countries and had revenue of €601.6 million in 2025, much of it from banks, insurers and public administrations; with it, CGI&rsquo;s European consulting workforce would exceed 52,000. The offer needs merger-control, foreign-investment and foreign-subsidies approvals, with completion expected in the second quarter of 2027.</p>
+<p>European IT-services consolidation keeps being led from outside the EU. However, a Canadian buyer is not subject to US-style extraterritorial data laws in the same way, and Aubay&rsquo;s operations stay in Europe.</p>
+<p>The integrators who run European banks&rsquo; systems are changing owners one by one.</p>
+<p class="sources"><a href="https://x.com/i/status/2133460952624341185">X</a> · <a href="https://x.com/i/status/2133525169868042707">X</a> · <a href="https://www.cgi.com/en/aubay-cgi-announce-proposal-combine-aubay-operations-with-cgi">CGI</a> · <a href="https://finance.yahoo.com/markets/stocks/articles/aubay-shares-soar-40-cgi-090548337.html">Yahoo</a></p>
+<h2 id="s7">Oil climbs again as tanker attacks spread, and the IEA says gas prices pushed coal to a record</h2>
+<p>Brent crude rose 2.1% to $88.02 a barrel early on Thursday and WTI 2% to $79.90, about 5.5% higher over two sessions, as attacks on tankers spread across the Gulf: drone strikes on two tankers loading near Basra, another tanker hit off Saudi Arabia and one sunk north-east of Djibouti. Later in the morning Iran&rsquo;s army and the IRGC navy said tankers had caught fire after hitting mines east of the Strait of Hormuz. US crude stocks fell by 2.1 million barrels to 422.5 million in the week to 11 December, against expectations of a rise. The same day the International Energy Agency said global coal demand will rise slightly in 2026 to another record, instead of the decline it expected before the Hormuz crisis, because the jump in gas prices made countries burn more coal.</p>
+<p>How much more can Europe absorb? The IEA says coal demand in Germany, Japan and Korea is above its earlier forecasts because more coal power cut LNG imports, while India leads growth (+7%) and China&rsquo;s demand is flat for a second year.</p>
+<p>Brent is still far below this year&rsquo;s peak of $118.03 on 29 April. However, every new attack in the Gulf feeds straight into the gas and electricity bills of European industry, which already pays far more for gas than its US competitors.</p>
+<p>Germany&rsquo;s return to coal is the clearest measure of what the Hormuz crisis costs Europe.</p>
+<p class="sources"><a href="https://x.com/i/status/2133439567336218632">X</a> · <a href="https://x.com/i/status/2133526331782787324">X</a> · <a href="https://x.com/i/status/2133479065113727208">X</a> · <a href="https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/">Thenationalnews</a> · <a href="https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices">IEA</a> · <a href="https://www.iea.org/reports/coal-2026">IEA</a></p>
+<p>Document: Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices — <a href="https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices">Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices</a></p>
+<p>Document: Coal 2026 — <a href="https://www.iea.org/reports/coal-2026">Coal 2026</a></p>
+<h2 id="s8">Ifo business climate barely rises as companies turn gloomier about 2027</h2>
+<p>The Ifo institute&rsquo;s business climate index for Germany rose to 90.7 points in December from 90.6, below some analysts&rsquo; forecasts; companies rated their current business better (89.9 from 89.4) but expectations for the first half of 2027 fell to 91.5 from 91.9. &ldquo;The recovery of the German economy remains modest as the year draws to a close,&rdquo; said Ifo president Clemens Fuest. The index fell in manufacturing, trade and construction and rose only in services; Ifo says the electrical industry is booming while the car industry remains in crisis.</p>
+<p>Is the recovery built on public money? On the same day Bloomberg reported that Germany aims to sell a record €596 billion of federal debt in 2027 to fund defence and infrastructure, and Ifo cut its growth forecast on Monday to 1.2% for 2026 and 1.1% for 2027, citing higher energy prices.</p>
+<p>LBBW economist Jens-Oliver Niklasch said the German economy is &ldquo;basically at a standstill&rdquo;. However, retailers reported sluggish Christmas sales, a sign that households are not yet sharing in state-led spending.</p>
+<p>Europe&rsquo;s largest economy enters 2027 running on debt rather than on its factories.</p>
+<p class="sources"><a href="https://x.com/i/status/2133516814579642542">X</a> · <a href="https://x.com/i/status/2133506998532534372">X</a> · <a href="https://www.ifo.de/en/survey/ifo-business-climate-index-germany">IFO</a> · <a href="https://www.rte.ie/news/business/2026/1217/1603223-german-business-morale/">RTE</a> · <a href="https://finanzmarktwelt.de/ifo-index-dezember-2-414810/">Finanzmarktwelt</a></p>
+<p>Document: ifo Business Climate Index for Germany Survey Series — <a href="https://www.ifo.de/en/survey/ifo-business-climate-index-germany">ifo Business Climate Index for Germany Survey Series</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

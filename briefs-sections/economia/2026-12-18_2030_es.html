@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — viernes, 18 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">viernes, 18 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Volvo Cars acuerda vender el 75 % de su planta belga de Gante a su matriz china Geely por 343 millones de euros</h2>
+<p>Volvo Cars anunció este viernes la venta del 75 % de su fábrica de Gante (Bélgica) a sus accionistas chinos de control, Geely Holding y Geely Auto, por un valor patrimonial preliminar de 343 millones de euros (unos 3.880 millones de coronas suecas), al tiempo que traspasará su planta de Chengdu (China) a una filial de Geely Auto por 1.428 millones de yuanes. Bajo la nueva empresa conjunta —participada en un 40 % por Geely Holding (183 millones de euros), un 35 % por Geely Auto (160,1 millones) y un 25 % por Volvo Cars—, la factoría belga, que facturó 5.490 millones de euros y obtuvo 109 millones de beneficio neto en 2025, se transformará en un centro europeo multimarca para ensamblar vehículos de Volvo y de otras marcas de Geely, con el traspaso de la mayor parte de sus más de 6.000 trabajadores y cierre previsto para junio de 2027. ¿Erosiona desde dentro la soberanía industrial europea que una fábrica comunitaria emblemática pase a control operativo directo chino justo cuando los Veintisiete bloquean sus propias reglas «Made in Europe»? La operación amplía una estrategia de implantación europea de Geely que el archivo de CEAFE sigue desde su empresa conjunta de 780 millones de dólares con Mercedes-Benz en enero de 2020; como apuntó el analista Matthias Schmidt, asumir el control directo de Gante permite a Geely utilizar una huella productiva dentro de la UE para sortear los aranceles a los vehículos eléctricos fabricados en China y eventuales cuotas a los híbridos. Sin embargo, el acuerdo puede sostener a corto plazo el empleo y la carga de trabajo en Flandes mientras varias factorías europeas tradicionales sufren ajustes de plantilla, aunque el control sobre baterías, plataformas y cadena de suministro siga residiendo en China. Que las autoridades europeas examinen este traspaso como una cuestión de inversión extranjera estratégica y no como una simple reordenación intragrupo marcará el precedente para el resto de la automoción continental.</p>
+<p class="sources"><a href="https://x.com/i/status/2133897331019813012">Bloomberg</a> · <a href="https://news.cision.com/volvo-car-ab--publ-/r/volvo-cars--geely-holding-and-geely-auto-to-form-a-jv-to-turn-volvo-car-gent-into-a-multi-brand-manu,c4438878">Volvo Cars (Gante)</a> · <a href="https://news.cision.com/volvo-car-ab--publ-/r/volvo-cars-to-divest-chengdu-plant-to-geely-auto-and-continue-manufacturing-cars-at-the-plant-under-,c4438822">Volvo Cars (Chengdu)</a> · <a href="https://x.com/i/status/1214858681659142144">Archivo CEAFE (8 ene. 2020)</a></p>
+<h2 id="s2">Nvidia exige a los proveedores de nube de IA vigilar las reglas de exportación de EE. UU. aguas abajo y alarga las entregas hasta doce meses</h2>
+<p>Nvidia ha exigido a los proveedores especializados de computación en la nube para inteligencia artificial («neoclouds») que le notifiquen directamente cualquier infracción conocida o sospechosa de los nuevos controles de exportación estadounidenses y que verifiquen a los usuarios finales situados detrás de sus clientes directos, además de entregar los registros de esas comprobaciones cuando el fabricante lo requiera, según documentos consultados por CNBC este viernes tras la norma de acceso remoto aprobada el 19 de noviembre por la Oficina de Industria y Seguridad estadounidense (BIS). ¿Qué ocurre con la infraestructura europea de IA cuando un único proveedor estadounidense de semiconductores actúa como ejecutor privado del régimen extraterritorial de Washington y alarga de ocho a doce meses el plazo de entrega de un pequeño clúster de servidores? El giro llega apenas dos semanas después de que el consejero delegado de Nvidia, Jensen Huang, asegurase ante el Senado estadounidense que era «casi imposible» rastrear al cliente del cliente, y enlaza directamente con el debate sobre chips parcialmente capados recogido en la edición de las 14:30: como documenta el informe CRS R48642 del Servicio de Investigación del Congreso de EE. UU. sobre los aceleradores capados H20 y MI308, quien controla la tecnología decide qué vende, a quién y en qué condiciones, y puede utilizar ese control como palanca —también sobre una Unión Europea que en la declaración de Turnberry del 21 de agosto de 2025 se propuso comprar 40.000 millones de dólares en chips de IA estadounidenses—. Sin embargo, la ofensiva de verificación de Nvidia responde también a la fuerte presión del Congreso estadounidense sobre el secretario de Comercio, Howard Lutnick, por el desvío de chips hacia China. Para los operadores de nube, investigadores y empresas europeas, depender de hardware y supervisión externos se traduce de inmediato en colas más largas y mayores costes legales en cada ampliación de capacidad de cálculo.</p>
+<p class="sources"><a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">CNBC</a> · <a href="https://x.com/i/status/2133917669388669333">CNBC en X</a> · <a href="https://www.everycrsreport.com/files/2025-09-19_R48642_fd4ddb22a19101a50917683e6a7ac65fc8f5563e.html">CRS R48642</a> · <a href="https://policy.trade.ec.europa.eu/news/joint-statement-united-states-european-union-framework-agreement-reciprocal-fair-and-balanced-trade-2025-08-21_en">Declaración de Turnberry</a></p>
+<p>Documento: Joint Statement on a United States-European Union framework on an agreement on reciprocal, fair and balanced trade — <a href="https://policy.trade.ec.europa.eu/news/joint-statement-united-states-european-union-framework-agreement-reciprocal-fair-and-balanced-trade-2025-08-21_en">Joint Statement on a United States-European Union framework on an agreement on reciprocal, fair and balanced trade</a></p>
+<h2 id="s3">Las refinerías chinas e indias exigen cláusulas de salida en contratos de crudo del Golfo para 2027 mientras el flete en Ormuz alcanza el 25 % del barril</h2>
+<p>Las refinerías de China e India están exigiendo cláusulas de flexibilidad y cancelación sin penalización en sus contratos a plazo de crudo para 2027 con productores de Oriente Próximo tras las interrupciones de suministro de este año, manteniendo sin firmar numerosos acuerdos anuales semanas después del cierre habitual de finales de octubre, informó Reuters este viernes, mientras Bloomberg señalaba un nuevo repunte del seguro de riesgo de guerra en el golfo Pérsico y Kpler situaba el flete de un superpetrolero VLCC entre el Golfo y China en 24 dólares por barril —el 25 % del precio FOB del crudo, frente al 5 % antes del conflicto—. ¿Cuánto puede agravar esta prima bélica estructural la factura energética de una Unión Europea que se dispone a cortar el GNL ruso el 1 de enero, como recogió la edición de las 14:30? El choque en Ormuz golpea sobre una vulnerabilidad previa de gran calado: en octubre de 2026 el gas en Europa costó de media 9,5 veces más que en Estados Unidos según la EIA, el sobrecoste de las importaciones europeas de combustibles fósiles entre 2021 y 2024 rondó los 930.000 millones de euros según Ember, y la propia Comisión Europea estimó en 127.000 millones el sobrecoste potencial de un cierre de Ormuz en noviembre de 2026; según estimaciones de Reuters, las importaciones chinas de crudo de Oriente Próximo caerán en 2026 a mínimos de 2018 (por debajo de 4 millones de barriles diarios) y las indias retrocedieron un 13,6 % entre enero y noviembre. Sin embargo, cuando los compradores asiáticos desvían sus compras fuera del Golfo hacia crudo de la cuenca atlántica, intensifican la competencia por los mismos suministros alternativos de los que depende Europa. La batalla por las cláusulas de 2027 confirma que el riesgo bélico se está incrustando de forma duradera en el precio mundial de la energía.</p>
+<p class="sources"><a href="https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html">OilPrice / Reuters</a> · <a href="https://www.kpler.com/blog/crude-tanker-rates-hit-new-highs-as-hormuz-risk-escalates">Kpler</a> · <a href="https://x.com/i/status/2133941872452083826">Bloomberg</a> · <a href="https://www.eia.gov/outlooks/steo/">EIA</a> · <a href="https://ember-energy.org/latest-insights/shockproof-how-electrification-can-strengthen-eu-energy-security">Ember</a> · <a href="https://fceafe.github.io/ceafe-media/notas/2026-12-18_1430/economia/1-europe-prepares-to-cut-off-russian-lng-on-1-january-as-total_es.html">CEAFE (18 dic. 14:30)</a></p>
+<p>Documento: Short-Term Energy Outlook - U.S. Energy Information Administration (EIA) — <a href="https://www.eia.gov/outlooks/steo/">Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)</a></p>
+<h2 id="s4">El Tesoro de EE. UU. prorroga hasta febrero de 2027 la licencia de venta de Lukoil International y sanciona una red cubana en Londres</h2>
+<p>La Oficina de Control de Activos Extranjeros del Tesoro estadounidense (OFAC) emitió este viernes la Licencia General 131M, que prorroga hasta el 20 de febrero de 2027 la autorización para operaciones ordinarias de mantenimiento, liquidación y negociación de contratos condicionados de venta de Lukoil International GmbH, con sede en Viena, y sus filiales mayoritarias, al tiempo que incorporó a la lista de sancionados (SDN) bajo la Orden Ejecutiva 14404 sobre Cuba a dos directivos radicados en Londres vinculados a Havin Bank Limited (Havana International Bank), así como a firmas ligadas a Irán en Turquía, India y Dubái. ¿Hasta qué punto el calendario de licencias de Washington dicta el futuro de activos energéticos y actores financieros que operan en jurisdicciones europeas? Dado que Lukoil International agrupa desde Austria la cartera europea e internacional de refino y estaciones de servicio de la petrolera rusa, trece prórrogas encadenadas de la OFAC —desde la Licencia General 131A hasta la 131M, junto con la 128D vigente hasta el 24 de abril de 2027 para estaciones minoristas fuera de Rusia— determinan de facto quién puede comprar, financiar o asegurar esos activos en suelo europeo, del mismo modo que las designaciones sobre banqueros residentes en Londres evidencian el alcance extraterritorial de las sanciones unilaterales estadounidenses. Sin embargo, la extensión hasta febrero de 2027 evita una paralización abrupta de redes europeas de distribución de combustible y da margen adicional a compradores no sancionados para cerrar acuerdos condicionados. El episodio confirma que las capitales europeas siguen actuando como espectadoras ante las licencias del Tesoro estadounidense cuando cambian de manos infraestructuras energéticas en su propio continente.</p>
+<p class="sources"><a href="https://ofac.treasury.gov/recent-actions/20261218">OFAC (acciones 18 dic. 2026)</a> · <a href="https://ofac.treasury.gov/faqs/updated/2026-12-18">OFAC (preguntas frecuentes)</a></p>
+<p>Documento: Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Am… — <a href="https://ofac.treasury.gov/recent-actions/20261218">Counter Terrorism, Cuba, Iran-related, and Transnational Criminal Organization Designations, Updates, and Removals; Issuance of Iran-related and Am…</a></p>
+<p>Documento: Frequently Asked Questions Recently Updated — <a href="https://ofac.treasury.gov/faqs/updated/2026-12-18">Frequently Asked Questions Recently Updated</a></p>
+<h2 id="s5">Google DeepMind lanza Gemini Helium y OpenAI estrena GPT-Live-1.2 mientras se agranda la brecha europea en I+D</h2>
+<p>Google DeepMind desplegó a escala global este viernes su nuevo modelo Gemini Helium en plataformas de consumo, desarrollo y empresa, mientras OpenAI estrenó GPT-Live-1.2, que amplía su arquitectura de voz dúplex completa a vídeo en directo y pantalla compartida en ChatGPT y Codex. Las pruebas independientes de Artificial Analysis situaron a Gemini Helium en 55 puntos en su Índice de Inteligencia v5.1 —igualando a Claude Opus 5.5 de Anthropic con alrededor del 32 % del coste por tarea (3,80 dólares frente a 11,99)— y utilizando más de un 40 % menos de tókenes de salida que su predecesor. ¿Por qué importa tanto para el peso económico futuro de Europa otra oleada de lanzamientos de frontera estadounidenses? CEAFE señala que la cuota de la Unión Europea en la inversión empresarial global en I+D del Industrial R&amp;D Investment Scoreboard cayó del 23,2 % en 2015 al 16,8 % en 2025 mientras la de China se duplicó con creces del 7,5 % al 16,3 %, y nueve de los diez mayores contribuyentes al crecimiento mundial de la I+D en 2025 fueron gigantes tecnológicos estadounidenses y asiáticos —ninguno europeo—, con un gasto comunitario además muy concentrado en Alemania (117.500 millones de 243.300 millones), Francia (46.600 millones) y Suecia (19.500 millones). Lo que estos datos ponen de manifiesto es una asimetría de poder, no una diferencia de talento o de voluntad política. Sin embargo, el fuerte abaratamiento por rendimiento de los modelos estadounidenses reduce a corto plazo los costes de adopción para las empresas europeas que integran la IA en sus procesos productivos. Si la Unión no respalda con financiación y escala común una base propia en semiconductores, modelos fundacionales y centros de datos, quedará relegada a mero cliente en la carrera de productividad de la década.</p>
+<p class="sources"><a href="https://x.com/i/status/2133972228161327373">Google DeepMind</a> · <a href="https://x.com/i/status/2133965782585377042">OpenAI</a> · <a href="https://x.com/i/status/2133960979360985268">Artificial Analysis</a></p>
+<h2 id="s6">Reino Unido reforma su red eléctrica con mayor control público entre informaciones de que abandona su meta de energía limpia de 2030</h2>
+<p>La ministra británica de Energía, Miatta Fahnbulleh, presentó este viernes una reforma de las redes eléctricas que introduce un modelo de propiedad mixta con mayor control público junto a operadores privados —situando a Great British Grid como futuro propietario de infraestructuras de transporte— y recorta la saturada cola de conexiones desde más de 700 GW hasta menos de 400 GW para acelerar proyectos estratégicos el próximo año, el mismo día en que el Financial Times, citado por Recharge, informó a través de dos funcionarios de que Londres ha abandonado su objetivo estrella de alcanzar un 95 % de electricidad limpia en 2030 por considerarlo «poco realista», una meta ausente del comunicado oficial de GOV.UK. ¿Refleja la renuncia a una fecha límite de escaparate, combinada con mayor control estatal sobre el transporte eléctrico, un baño de realidad más amplio en Europa sobre los cuellos de botella físicos y el coste industrial de la electricidad? En todo el continente, las colas plurianuales de conexión y las inversiones en red chocan con facturas eléctricas muy superiores a las de Estados Unidos y China, empujando a los gobiernos a priorizar la ejecución física y la contención de costes a la espera del Libro Blanco de la Energía británico previsto para comienzos de 2027. Sin embargo, prescindir de un hito claro para 2030 puede enfriar la financiación privada de renovables y almacenamiento que depende de señales regulatorias estables, aun cuando la reforma de colas desbloquee proyectos viables. El viraje de Londres demuestra que la física de las redes y el recibo energético están reescribiendo la política energética europea en tiempo real.</p>
+<p class="sources"><a href="https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills">GOV.UK</a> · <a href="https://www.rechargenews.com/policy/britain-gives-up-on-flagship-2030-clean-power-target-report/2-1-2091310">Recharge / FT</a> · <a href="https://x.com/i/status/2133923567213461672">Energy UK en X</a></p>
+<p>Documento: Energy reforms to restore public control to bring down bills — <a href="https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills">Energy reforms to restore public control to bring down bills</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

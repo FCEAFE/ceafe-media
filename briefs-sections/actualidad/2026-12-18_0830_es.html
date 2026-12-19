@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — viernes, 18 de diciembre de 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">viernes, 18 de diciembre de 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Rumanía frustra varios complots de sabotaje coordinados por Rusia contra una base de la OTAN, fábricas de armas e infraestructuras energéticas</h2>
+<p>El Ministerio de Defensa y el servicio de inteligencia interior de Rumanía anunciaron el jueves que las autoridades han frustrado múltiples intentos de sabotaje coordinados por Rusia desde finales de noviembre contra la base aérea de la OTAN de Mihail Kogalniceanu, fabricantes estatales y privados de drones y explosivos e infraestructuras energéticas en Bucarest y otras tres provincias. Según Defensa, agentes rusos intentaron reclutar colaboradores a finales de noviembre para vigilar la base del mar Negro, que acoge tropas y aeronaves aliadas. ¿Hasta qué punto están expuestas las fábricas europeas de munición y las redes eléctricas de la retaguardia si Moscú puede tantear al mismo tiempo una base clave de la Alianza y a proveedores industriales privados? La revelación llega tras meses de incidentes híbridos en el norte y el este de Europa y apenas horas después de que Bruselas aprobara su 22.º paquete de sanciones contra Moscú. Sin embargo, la contrainteligencia sigue siendo una competencia estrictamente nacional, lo que deja a las redes transfronterizas de reclutamiento y a las empresas privadas de defensa con niveles de protección muy desiguales en toda la Alianza. Blindar la logística del flanco oriental ha dejado de ser un escenario de guerra para convertirse en una prueba diaria de la resiliencia europea.</p>
+<p class="sources"><a href="https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts">Al Jazeera</a> · <a href="https://x.com/business/status/2133629305808654695">Bloomberg</a> · <a href="https://x.com/dpa_intl/status/2133706109135343657">dpa</a></p>
+<h2 id="s2">Actualización: el TJUE avala las sanciones a Fridman y Aven al entrar en vigor el 22.º paquete mientras el gasto militar ruso se dispara un 54 %</h2>
+<p>El Tribunal de Justicia de la Unión Europea anuló el jueves una sentencia previa y confirmó las sanciones europeas contra los oligarcas rusos Mijaíl Fridman y Piotr Aven, al concluir que se beneficiaron de los responsables rusos de la desestabilización de Ucrania. El fallo coincidió con la entrada en vigor del 22.º paquete de sanciones de la UE: el Servicio Europeo de Acción Exterior confirmó la prohibición total de equipos, símbolos y cargos estatales rusos en competiciones deportivas del bloque, mientras Reuters informó de que Bruselas también sancionó a un empresario ruso que ayudó a financiar la boda de Donald Trump Jr. en las Bahamas y TASS (medio estatal ruso) indicó que el banco serbio API Bank pedirá al Consejo de la UE revisar su inclusión. ¿Pueden el respaldo judicial y los vetos simbólicos doblegar el esfuerzo bélico de Moscú cuando Reuters calcula, a partir de los datos ofrecidos el jueves por el ministro ruso de Defensa, Andréi Beloúsov, que Rusia superó en un 54 % su presupuesto militar de 2026, hasta unos 223.000 millones de dólares o el 8 % del PIB frente a los 145.000 millones previstos inicialmente? Como recogió la edición anterior, el 22.º paquete alcanza además a 64 entidades financieras y 74 buques de la flota fantasma y amplía las medidas económicas a 36 meses. Sin embargo, incluso analistas en Kiev advierten de que a Bruselas le quedan pocas palancas económicas sin explotar mientras Moscú sigue asumiendo un fuerte desgaste fiscal para sostener su maquinaria de guerra. Ganar en los tribunales blinda la arquitectura jurídica de las sanciones, pero la prueba estratégica sigue siendo si la presión por sí sola bastará para sentar a Moscú en una salida viable.</p>
+<p class="sources"><a href="https://x.com/KyivIndependent/status/2133631363454791912">Kyiv Independent</a> · <a href="https://x.com/eu_eeas/status/2133634095674777878">SEAE</a> · <a href="https://x.com/Reuters/status/2133625822489477558">Reuters</a> · <a href="https://x.com/tassagency_en/status/2133710908723482844">TASS (medio estatal ruso)</a> · <a href="https://kyivindependent.com/russia-overspends-on-military-by-54-in-2026-reuters-reports/">Kyiv Independent (gasto militar ruso)</a></p>
+<h2 id="s3">Cae la coalición de Gobierno en Bélgica por un recorte de 10.000 millones en plena presión presupuestaria en Europa</h2>
+<p>El primer ministro belga, Bart De Wever, afirmó el jueves que unas nuevas elecciones podrían ser la única salida tras derrumbarse su coalición de cinco partidos por el plan para recortar 10.000 millones de euros de gasto público, devolviendo la incertidumbre política al país que alberga las sedes de la UE y la OTAN. Al otro lado del canal de la Mancha, el primer ministro británico, Andy Burnham, anunció un plan para abolir la Cámara de los Lores tras 700 años de historia y sustituirla por un senado configurado según los resultados de las próximas elecciones generales, mientras en España la Policía registró la sede de Vox en el marco de una investigación europea por fraude y el Parlamento Europeo aplazó al menos hasta febrero la votación sobre el acuerdo pos-Brexit entre la UE y Gibraltar. ¿Con qué solvencia pueden las capitales europeas sostener inversiones plurianuales en defensa y reformas institucionales cuando el ajuste fiscal tumba gobiernos y frena el calendario parlamentario? En Bruselas, varios eurodiputados interpelaron también a la Comisión tras una investigación que apunta a campañas de software espía a través de anuncios en línea de instituciones comunitarias, al tiempo que el Ejecutivo europeo propuso ampliar las ayudas a los agricultores golpeados por el encarecimiento de la energía y la sequía. Sin embargo, esta fragmentación interna irrumpe justo cuando la Unión afronta decisiones aplazadas sobre su presupuesto septenal y la financiación de Ucrania para 2027. La credibilidad exterior europea dependerá de si las coaliciones nacionales resisten la aritmética presupuestaria del próximo año.</p>
+<p class="sources"><a href="https://x.com/euronews/status/2133707013896949902">Euronews (Bélgica)</a> · <a href="https://x.com/washingtonpost/status/2133691225144193062">Washington Post</a> · <a href="https://x.com/France24_en/status/2133694935505252617">France 24</a> · <a href="https://x.com/euronews/status/2133694622874702183">Euronews (Gibraltar)</a> · <a href="https://x.com/euronews/status/2133690996953108807">Euronews (software espía)</a> · <a href="https://x.com/anadoluagency/status/2133713872859074891">Anadolu</a></p>
+<h2 id="s4">Zelenski muestra cansancio ante la negociación de Trump mientras Witkoff frena declaraciones de detención injusta en Rusia</h2>
+<p>Volodímir Zelenski declaró el jueves que «Rusia quiere que la guerra continúe» y que las conversaciones de paz «no deben posponerse hasta abril», al tiempo que POLITICO Europe informó de que el presidente ucraniano ha agotado su paciencia con la gestión negociadora de Donald Trump tras meses intentando ganarse su respaldo. Por separado, una exclusiva de Reuters reveló que el enviado especial de Trump, Steve Witkoff, lleva tiempo frenando la declaración oficial de detención injusta de ciudadanos estadounidenses encarcelados en Rusia mientras presiona a Moscú para negociar el fin de la guerra, en paralelo a las críticas de un senador republicano contra Witkoff y Jared Kushner por negarse a reconocer que Rusia invadió Ucrania. ¿Qué margen de maniobra conserva Kiev si la diplomacia reservada de Washington cede bazas bilaterales mientras las capitales europeas siguen fuera del canal principal entre Estados Unidos y Rusia? En los márgenes del Consejo Europeo en Bruselas, Zelenski se reunió además con el primer ministro indio, Narendra Modi, para abordar la seguridad en el mar Negro, poco antes de que Modi regresara a Nueva Delhi celebrando tres acuerdos comerciales cerrados con la UE, Estados Unidos y Canadá. Sin embargo, los ataques rusos de invierno contra las redes eléctricas y de calefacción ucranianas no remiten, dejando en evidencia la distancia entre la coreografía diplomática y el frente. CEAFE señala que un arreglo duradero en Europa exige integrar a Moscú en una mesa estructurada en lugar de dejar que acuerdos bilaterales entre Washington y el Kremlin marquen las condiciones al margen de los europeos. Queda por ver si Kiev y sus socios comunitarios logran transformar ese malestar diplomático en un asiento real en la negociación.</p>
+<p class="sources"><a href="https://x.com/POLITICOEurope/status/2133670171181011090">POLITICO Europe</a> · <a href="https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/">Kyiv Independent</a> · <a href="https://x.com/Reuters/status/2133756658559951154">Reuters</a> · <a href="https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/">Defense News</a> · <a href="https://x.com/business/status/2133783329832878141">Bloomberg</a> · <a href="https://x.com/timesofindia/status/2133796904450310475">Times of India</a></p>
+<h2 id="s5">La Cámara de Representantes rechaza la ley de defensa de 1,15 billones mientras el Congreso anula el veto de Trump sobre Epstein</h2>
+<p>La Cámara de Representantes estadounidense rechazó el jueves la ley anual de autorización de defensa (NDAA) de 1,15 billones de dólares, alimentando el temor a que la norma quede bloqueada por primera vez en décadas, el mismo día en que ambas cámaras anularon casi por unanimidad el veto de Donald Trump a la ley que obliga a desclasificar el resto de los archivos del caso Epstein (415-5 en la Cámara y 98-1 en el Senado), mientras un senador mantenía bloqueada la nominación del jefe del Ejército por falta de confianza en el secretario de Defensa, Pete Hegseth. ¿Qué previsibilidad ofrece Estados Unidos a sus aliados europeos en defensa y diplomacia cuando la Casa Blanca encadena rebeliones legislativas y salidas en su cúpula? Trump destituyó además a la embajadora adjunta ante la ONU, Tammy Bruce, tras meses de choques con el embajador Mike Waltz; el subsecretario de Estado para Asuntos Económicos, Jacob Helberg, anunció su dimisión a partir del 5 de enero destacando la alianza tecnológica Pax Silica como su principal legado; y el Departamento de Estado tachó de «inexacta» una cita sobre el presidente de Taiwán que el Ministerio de Exteriores chino atribuyó a Trump tras su encuentro con Xi Jinping. Sin embargo, la rebelión parlamentaria no ha modificado de momento la línea ejecutiva de la Administración en Irán, comercio o reparto de cargas con Europa. Para los gobiernos europeos que calibran sus compras de armamento y su estrategia diplomática, la fricción interna en Washington añade un factor más de incertidumbre de cara a 2027.</p>
+<p class="sources"><a href="https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/">Defense News (NDAA)</a> · <a href="https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/">Defense News (Hegseth)</a> · <a href="https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema">Euronews (anulación del veto)</a> · <a href="https://x.com/WSJ/status/2133653544787939399">WSJ</a> · <a href="https://x.com/UnderSecE/status/2133706245789868403">Jacob Helberg</a> · <a href="https://x.com/Reuters/status/2133781822622347517">Reuters (cita sobre Taiwán)</a></p>
+<h2 id="s6">Catar media entre Washington y Teherán por el tráfico marítimo mientras Londres y Ottawa señalan redes encubiertas iraníes</h2>
+<p>El primer ministro y titular de Exteriores de Catar, el jeque Mohamed bin Abdulrahman Al Thani, aseguró el viernes por la mañana a medios estatales que Doha mantiene su mediación entre Estados Unidos e Irán para lograr un acuerdo que proteja la navegación y asegure el suministro energético, mientras el ministro británico Ed Miliband preparaba su viaje a Berlín para conversaciones sobre Irán. El canciller iraní, Abás Araqchi, había afirmado horas antes que Washington intenta contactar por varias vías pero que «no hay negociaciones serias en marcha», al tiempo que Amnistía Internacional acusó al Ejército estadounidense de haber «violado muy probablemente» el derecho internacional humanitario al alojar tropas en hoteles y apartamentos de ciudades del Golfo durante la guerra con Irán. ¿Puede la mediación discreta en el Golfo estabilizar las rutas energéticas mientras los servicios de inteligencia occidentales denuncian nuevas operaciones encubiertas iraníes en suelo aliado? El director del servicio de inteligencia canadiense (CSIS), Dan Rogers, señaló que los tiroteos contra sinagogas, comercios judíos y el consulado estadounidense en Toronto muestran «rasgos propios del modus operandi iraní» —lo que llevó al primer ministro Mark Carney a exigir a Teherán que cese—, mientras un tribunal británico condenó a nueve y cuatro años de prisión a dos ciudadanos iraníes por espiar en Londres a periodistas para la Guardia Revolucionaria. En paralelo, Egipto firmó con la Junta de Paz impulsada por Estados Unidos y el Comité Nacional para la Administración de Gaza un acuerdo para formar a cerca de 400 palestinos en una nueva policía civil, mientras el nuevo primer ministro israelí, Gadi Eisenkot, afrontaba protestas violentas de la derecha en las calles, su canciller Yair Lapid visitaba Emiratos Árabes Unidos y el ministro de Defensa, Avigdor Lieberman, se reunía con el jefe del CENTCOM, el almirante Brad Cooper, y ordenaba desmantelar puestos avanzados de colonos en Cisjordania. Sin embargo, las capitales europeas siguen relegadas a un papel secundario tanto en la mediación del Golfo como en la arquitectura de posguerra en Gaza pese a su exposición directa en energía y seguridad. Sin un canal diplomático propio y coordinado, Europa se limita a encajar pactos —y represalias— decididos lejos de Bruselas.</p>
+<p class="sources"><a href="https://x.com/AJEnglish/status/2133801700435911087">Al Jazeera (Catar)</a> · <a href="https://x.com/Reuters/status/2133799449365188880">Reuters (Miliband)</a> · <a href="https://www.aa.com.tr/en/world/us-seeking-to-contact-iran-through-multiple-channels-but-no-serious-negotiations-underway-araghchi/4163183">Anadolu (Araqchi)</a> · <a href="https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details">Al Jazeera (Canadá)</a> · <a href="https://www.scmp.com/news/world/europe/article/3378547/uk-jails-2-men-spying-london-based-journalists-irans-revolutionary-guard">SCMP (espías en Reino Unido)</a> · <a href="https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training">Al Jazeera (policía de Gaza)</a> · <a href="https://x.com/AJEnglish/status/2133676110156386539">Al Jazeera (Amnistía)</a> · <a href="https://x.com/haaretzcom/status/2133793153383649307">Haaretz</a> · <a href="https://x.com/dpa_intl/status/2133791116159783327">dpa</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>
