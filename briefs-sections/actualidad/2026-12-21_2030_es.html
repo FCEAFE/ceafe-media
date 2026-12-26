@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — lunes, 21 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">lunes, 21 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Actualización: Bélgica congela la compra de 11 F-35 estadounidenses por 4.000 millones mientras la UE aplaza hasta 2027 las reglas «Made in Europe»</h2>
+<p>El ministro belga de Asuntos Exteriores, Maxime Prévot, anunció este lunes que el Gobierno en funciones de Bélgica ha aplazado la decisión sobre la compra de 11 cazas Lockheed Martin F-35 adicionales, valorada en unos 4.000 millones de euros, pese a la carta remitida por el embajador de Estados Unidos en Bruselas, Bill White, advirtiendo de que cualquier retraso encarecería el programa, desplazaría las entregas y afectaría a la preparación de la OTAN. ¿Pueden las capitales europeas construir una base industrial soberana cuando Washington presiona de forma bilateral a un Ejecutivo interino el mismo día en que los Veintisiete son incapaces de pactar sus propias reglas industriales? Prévot replicó que resulta tan legítimo que el embajador estadounidense defienda los intereses comerciales de su país como que Bélgica, tras la dimisión del primer ministro Bart De Wever este mes, decida con plena soberanía. La relación de Bruselas con el programa F-35 viene de lejos —el primer aparato belga salió de la planta de Fort Worth en diciembre de 2023 y aterrizó en Bélgica en octubre de 2025—, pero la parálisis se extiende al conjunto de la Unión: este mismo lunes los Estados miembros fracasaron en su intento de acordar un mandato de negociación para las normas industriales «Made in Europe» y los estándares de emisiones del automóvil, posponiendo el debate hasta 2027, mientras el presidente turco, Recep Tayyip Erdoğan, advertía a Bruselas de que no puede pedir apoyo de seguridad a Ankara y excluir a Turquía de sus esquemas de seguridad económica, al tiempo que elogiaba la actitud «muy positiva» de Donald Trump sobre el F-35. Sin embargo, el embajador estadounidense ante la OTAN aprovechó la misma jornada para impulsar una base industrial transatlántica integrada, evidenciando que Washington coordina su ofensiva comercial mientras Europa se divide. CEAFE señala: tenemos aquí un nuevo ejemplo de la necesidad de que los europeos actuemos juntos.</p>
+<p class="sources"><a href="https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse/">Politico</a> · <a href="https://x.com/i/status/2135061140321223154">X</a> · <a href="https://x.com/i/status/2135060263111917934">X</a> · <a href="https://x.com/i/status/2135053528209170741">X</a> · <a href="https://x.com/i/status/2135042625329614881">X</a> · <a href="https://x.com/i/status/1733947557980614949">X</a> · <a href="https://x.com/i/status/1978159336221237558">X</a></p>
+<h2 id="s2">La Comisión Europea expresa su «profunda preocupación» por los informes que vinculan al GRU ruso con la explosión en Serbia, que suma ya 17 muertos</h2>
+<p>La Comisión Europea expresó este lunes su «profunda preocupación» ante los informes de inteligencia estadounidense que atribuyen al servicio de inteligencia militar ruso, el GRU, la explosión registrada el 12 de diciembre en la fábrica serbia de explosivos Prva Iskra, en Barič, cerca de Belgrado, cuyo balance mortal ascendió este lunes a 17 fallecidos tras morir un herido crítico en el Hospital Clínico de Zemun, además de más de 1.600 heridos. ¿Qué capacidad real tienen las instituciones europeas y los Gobiernos nacionales para proteger unas cadenas de suministro de munición en plena expansión cuando la atribución de incidentes sigue fragmentada y la seguridad industrial de plantas veteranas queda expuesta? El portavoz comunitario Olof Gill confirmó el despliegue de investigadores europeos y fiscales de Eurojust en Serbia para apoyar las pesquisas, mientras el ministro ruso de Economía, Maxim Reshétnikov, rechazó cualquier implicación de Moscú y ofreció participar en la investigación; en paralelo, el comisario europeo de Defensa, Andrius Kubilius, se reunió con la fiscalía general lituana para estudiar fórmulas jurídicas que tipifiquen como terrorismo los ataques contra infraestructuras y empresas de defensa, y el primer ministro checo, Andrej Babiš, destituyó al director de la agencia nacional de ciberseguridad (NÚKIB), Lukáš Kintr, tras el grave ciberataque sufrido por el Ministerio del Interior el 10 de diciembre. Sin embargo, la Agencia de Seguridad Militar de Serbia (VBA) indicó que sus hallazgos preliminares no muestran pruebas de sabotaje en Barič, recordando que la vigilancia sobre la seguridad industrial interna resulta tan urgente como la defensa frente a amenazas híbridas. CEAFE señala que reforzar la contrainteligencia y la protección de las fábricas europeas debe ir acompañado de una arquitectura de seguridad europea realista y negociada que evite una escalada sin control con una potencia nuclear vecina.</p>
+<p class="sources"><a href="https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/">Politico</a> · <a href="https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts">Theguardian</a> · <a href="https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe">Al Jazeera</a> · <a href="https://x.com/i/status/2135014309952426029">X</a> · <a href="https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack/">Politico</a> · <a href="https://t.me/tassagency_en/102037">TASS</a></p>
+<h2 id="s3">El primer ministro de Groenlandia revela que preparó planes de contingencia ante un posible secuestro por fuerzas de EE. UU. durante la crisis de 2026</h2>
+<p>El primer ministro de Groenlandia, Jens-Frederik Nielsen, reveló este lunes que, en el punto álgido de la crisis diplomática con Washington a principios de 2026, las autoridades groenlandesas prepararon planes para cualquier escenario, incluida la posibilidad de que fuerzas estadounidenses intentaran capturarlo o secuestrarlo tras la captura en enero del dirigente venezolano Nicolás Maduro. ¿Qué queda de la confianza aliada cuando un territorio autónomo perteneciente a un Estado miembro de la Unión Europea y de la OTAN se ve obligado a diseñar protocolos frente a la detención forzosa de su propio jefe de Gobierno por parte de su principal socio militar? Nielsen calificó aquellos preparativos de «completamente macabros» y expresó su deseo de que dentro de diez años parezcan absurdos, una declaración que ilustra la profundidad del seísmo provocado en Dinamarca y el Ártico por la retórica anexionista estadounidense. El trasfondo no es nuevo: desde noviembre de 2019 CEAFE viene advirtiendo de que el interés de Estados Unidos en Groenlandia podría orientarse a separar el territorio de Dinamarca y de la órbita europea, un pulso que pasó por la reapertura del consulado estadounidense en Nuuk en 2020 y llevó a la firma de la Declaración Conjunta UE–Groenlandia–Dinamarca el 7 de septiembre de 2026. Sin embargo, los gestos diplomáticos resultan insuficientes si Europa no respalda la soberanía ártica con presencia económica, infraestructuras y capacidad de disuasión propias. La confesión de Nielsen convierte la autonomía estratégica europea en una exigencia de supervivencia política frente a presiones que ya no provienen solo de adversarios declarados.</p>
+<p class="sources"><a href="https://www.politico.eu/article/greenland-jens-frederik-nielsen-donald-trump-kidnap/">Politico</a> · <a href="https://x.com/i/status/2135040135678844959">X</a> · <a href="https://x.com/i/status/1191019343112486914">X</a> · <a href="https://x.com/i/status/2097071593641939136">X</a></p>
+<h2 id="s4">Actualización: Trump arremete contra los demócratas por bloquear la NDAA y afirma que EE. UU. «está a punto de ganar la guerra con Irán»</h2>
+<p>El presidente de Estados Unidos, Donald Trump, atacó este lunes en dos mensajes en Truth Social a los demócratas del Congreso por bloquear la ley anual de autorización de defensa (NDAA), valorada en 1,15 billones de dólares, asegurando que Washington «está a punto de ganar la guerra con Irán» y acusando a la oposición de entregar a Teherán un «certificado de esperanza» que costará tiempo y vidas. ¿Qué margen real queda para una desescalada en Oriente Medio cuando el bloqueo legislativo en Washington, la fractura política interna en Israel y las represalias iraníes contra los Estados del Golfo se alimentan mutuamente? Mientras Kuwait y Pakistán condenaban el ataque hutí con misiles contra el puerto saudí de Jizán y los ataques contra petroleros en el estrecho de Ormuz seguían encareciendo el crudo, en Israel el ex primer ministro Benjamín Netanyahu atacó públicamente al primer ministro Gadi Eisenkot y al ministro de Defensa, Avigdor Lieberman, por cancelar un gran bombardeo sobre Irán que afirmó haber ordenado doce días atrás, justo en vísperas de la reunión de Eisenkot con Trump en Florida; al mismo tiempo, el Ministerio de Defensa israelí recibió 3.700 toneladas de material militar y reforzó la escolta del ministro de Seguridad Pública, Yair Golan, por amenazas concretas de asesinato. Sin embargo, dentro de Estados Unidos crecen las dudas sobre el rumbo del conflicto, y el próximo presidente del Comité de Relaciones Exteriores del Senado, Chris Coons, ha prometido una revisión inmediata de la guerra con Irán. Europa, entretanto, observa sin asiento decisorio una crisis cuyas ondas expansivas golpean de lleno sus precios energéticos y sus rutas marítimas.</p>
+<p class="sources"><a href="https://truthsocial.com/@realDonaldTrump/117825248937495045">Truthsocial</a> · <a href="https://truthsocial.com/@realDonaldTrump/117824778784050448">Truthsocial</a> · <a href="https://x.com/i/status/2135030670451700031">X</a> · <a href="https://x.com/i/status/2135070313398604079">X</a> · <a href="https://x.com/i/status/2135069632415281597">X</a> · <a href="https://x.com/i/status/2135058815855009861">X</a></p>
+<h2 id="s5">Macron visita la base de Deir Kifa en el sur del Líbano mientras la justicia libanesa abre diligencias contra antiguos dirigentes</h2>
+<p>El presidente francés, Emmanuel Macron, visitó este lunes la base militar de Deir Kifa, en el sur del Líbano, coincidiendo con el cierre de la gira diplomática de su ministro de Exteriores, Jean-Noël Barrot, por Israel y los territorios palestinos, que lo convirtió en el primer canciller europeo en entrar en Gaza desde el inicio de la guerra. ¿Puede el activismo diplomático bilateral de París traducirse en verdadera capacidad de influencia europea en el Levante cuando las decisiones sobre el terreno siguen marcadas por la agenda de seguridad israelí y el respaldo de Washington? Barrot entregó ayuda humanitaria y se reunió con los ministros israelíes Yair Lapid y Yair Golan, así como con sus homólogos turco y alemán, mientras en Beirut la justicia que investiga la explosión del puerto de 2020 emitió una orden de detención contra el ex primer ministro Hassan Diab y abrió diligencias contra el expresidente Michel Aoun. Sin embargo, la visibilidad diplomática de un solo Estado miembro difícilmente estabilizará el Líbano ni aliviará la emergencia humanitaria invernal en Gaza sin una posición política europea común respaldada por compromisos económicos y de seguridad verificables. La presencia francesa en Beirut y Gaza mantiene abierto, al menos, un canal diplomático europeo en una región de la que buena parte de las capitales occidentales se han replegado.</p>
+<p class="sources"><a href="https://x.com/i/status/2135016185523798053">X</a> · <a href="https://x.com/i/status/2135003524828143888">X</a> · <a href="https://x.com/i/status/2135058145705623791">X</a> · <a href="https://x.com/i/status/2135032410593239526">X</a> · <a href="https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast">SCMP</a></p>
+<h2 id="s6">La minera estadounidense Critical Metals acuerda comprar el productor ucraniano de titanio Velta para su reventa a una plataforma aeroespacial occidental</h2>
+<p>La compañía estadounidense Critical Metals Corp. anunció este lunes un acuerdo para adquirir el 100 % del productor ucraniano de titanio Velta Holding —operador de los yacimientos de Byrzulivske y Likarivske, en la región de Kirovohrad— mediante un canje de unos 7,8 millones de acciones más un préstamo sin intereses de 13 millones de dólares, acompañado de una carta de intenciones no vinculante para revender el activo por 31,5 millones de dólares en efectivo y una participación del 33 % a una plataforma privada occidental de la cadena de suministro aeroespacial y de defensa. Mientras el capital estadounidense se adelanta para asegurar materias primas estratégicas clave para la aviación y el armamento, ¿dónde está el instrumento industrial europeo equivalente para garantizar el acceso a los minerales críticos de Ucrania? El titanio es un insumo irremplazable en estructuras aeronáuticas, motores a reacción y sistemas de defensa, ámbitos en los que la industria europea depende en gran medida de proveedores externos y donde asegurar el eslabón primario condiciona la competitividad industrial durante décadas. Sin embargo, mientras la Unión Europea absorbe el grueso de la factura financiera y de estabilidad en su frontera oriental, son inversores estadounidenses quienes toman posiciones tempranas sobre los activos minerales que alimentarán la fabricación aeroespacial de posguerra. Sin un fondo europeo coordinado de materias primas estratégicas, Europa corre el riesgo de financiar la reconstrucción ucraniana mientras cede el control de las cadenas de suministro a capital extracomunitario.</p>
+<p class="sources"><a href="https://kyivindependent.com/us-miner-strikes-deal-to-buy-ukrainian-titanium-producer-velta/">Kyivindependent</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

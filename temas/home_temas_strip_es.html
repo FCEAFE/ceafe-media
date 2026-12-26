@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CEAFE — Temas (preview)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+  <style>
+    body {
+      margin: 0;
+      padding: 24px 18px;
+      background: #ffffff;
+      font-family: "Source Sans 3", "Source Sans Pro", Arial, sans-serif;
+      color: #14181f;
+    }
+    #ceafe-temas-strip {
+      --blue: #003399;
+      --blue-dk: #002266;
+      --blue-lt: #e8eef9;
+      --ink: #14181f;
+      --muted: #5b6472;
+      --rule: #d9dde3;
+      --wash: #f4f6f9;
+      --font-head: "Montserrat", "Source Sans 3", Arial, sans-serif;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 18px 0 6px;
+      border-top: 3px solid var(--blue);
+      border-bottom: 1px solid var(--rule);
+    }
+    #ceafe-temas-strip * { box-sizing: border-box; }
+    .ct-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .ct-title-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .ct-title {
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin: 0;
+    }
+    .ct-sub {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .ct-all {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 12.5px;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      color: var(--blue);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .ct-all:hover { text-decoration: underline; }
+    .ct-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 960px) {
+      .ct-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .ct-grid { grid-template-columns: 1fr; }
+    }
+    .ct-chip {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 5px;
+      padding: 12px 14px;
+      background: var(--wash);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--accent, var(--blue));
+      text-decoration: none;
+      color: var(--ink);
+      transition: background .15s, border-color .15s, transform .15s;
+    }
+    .ct-chip:hover {
+      background: #ffffff;
+      border-color: var(--blue);
+      transform: translateY(-1px);
+    }
+    .ct-chip-name {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 14.5px;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .ct-chip:hover .ct-chip-name { color: var(--blue); }
+    .ct-chip-meta {
+      font-family: var(--font-head);
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .ct-chip-count {
+      font-weight: 700;
+      color: var(--blue);
+    }
+  </style>
+</head>
+<body>
+  <section id="ceafe-temas-strip" aria-label="Temas">
+    <div class="ct-head">
+      <div class="ct-title-wrap">
+        <h2 class="ct-title">Temas</h2>
+        <span class="ct-sub">Dosieres vivos por asunto · Actualización automática en cada edición</span>
+      </div>
+      <a class="ct-all" href="https://fceafe.github.io/ceafe-media/temas/temas_index_es.html">Ver todos los temas →</a>
+    </div>
+    <div class="ct-grid">
+      <a class="ct-chip" href="https://fceafe.github.io/ceafe-media/temas/tema_hegemonia-eeuu_es.html" style="--accent:#7a3b12">
+        <span class="ct-chip-name">Hegemonía de EE. UU.</span>
+        <span class="ct-chip-meta"><span class="ct-chip-count">162 notas</span> · 26 dic 2026</span>
+      </a>
+      <a class="ct-chip" href="https://fceafe.github.io/ceafe-media/temas/tema_ucrania_es.html" style="--accent:#003399">
+        <span class="ct-chip-name">Guerra de Ucrania</span>
+        <span class="ct-chip-meta"><span class="ct-chip-count">380 notas</span> · 26 dic 2026</span>
+      </a>
+      <a class="ct-chip" href="https://fceafe.github.io/ceafe-media/temas/tema_defensa-europea_es.html" style="--accent:#1b4965">
+        <span class="ct-chip-name">Defensa Europea</span>
+        <span class="ct-chip-meta"><span class="ct-chip-count">266 notas</span> · 26 dic 2026</span>
+      </a>
+      <a class="ct-chip" href="https://fceafe.github.io/ceafe-media/temas/tema_oriente-medio_es.html" style="--accent:#8b1e24">
+        <span class="ct-chip-name">Oriente Medio</span>
+        <span class="ct-chip-meta"><span class="ct-chip-count">405 notas</span> · 26 dic 2026</span>
+      </a>
+      <a class="ct-chip" href="https://fceafe.github.io/ceafe-media/temas/tema_china-pacifico_es.html" style="--accent:#9a2a2a">
+        <span class="ct-chip-name">China y Pacífico</span>
+        <span class="ct-chip-meta"><span class="ct-chip-count">409 notas</span> · 26 dic 2026</span>
+      </a>
+      <a class="ct-chip" href="https://fceafe.github.io/ceafe-media/temas/tema_tecnologia_es.html" style="--accent:#4a3b7c">
+        <span class="ct-chip-name">Tecnología</span>
+        <span class="ct-chip-meta"><span class="ct-chip-count">234 notas</span> · 26 dic 2026</span>
+      </a>
+      <a class="ct-chip" href="https://fceafe.github.io/ceafe-media/temas/tema_energia_es.html" style="--accent:#1d5b4c">
+        <span class="ct-chip-name">Energía</span>
+        <span class="ct-chip-meta"><span class="ct-chip-count">142 notas</span> · 26 dic 2026</span>
+      </a>
+      <a class="ct-chip" href="https://fceafe.github.io/ceafe-media/temas/tema_potencias-regionales_es.html" style="--accent:#2e5a3c">
+        <span class="ct-chip-name">Potencias regionales</span>
+        <span class="ct-chip-meta"><span class="ct-chip-count">114 notas</span> · 26 dic 2026</span>
+      </a>
+    </div>
+  </section>
+</body>
+</html>

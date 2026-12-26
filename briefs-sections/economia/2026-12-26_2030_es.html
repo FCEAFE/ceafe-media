@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — sábado, 26 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">sábado, 26 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">La estadounidense Madison Air cierra la compra de la alemana ebm-papst por 4.430 millones de euros en plena ola global de fusiones de refrigeración para centros de datos de IA</h2>
+<p>El grupo estadounidense Madison Air Solutions Corporation ha completado la adquisición del fabricante alemán de ventiladores y motores de precisión ebm-papst por 4.428,8 millones de euros (4.745 millones de dólares) en efectivo, según documentación registrada ante la SEC, en una operación que el diario <em>Seoul Economic Daily</em> situó este sábado en el centro de una ola global de fusiones superior a 26.000 millones de dólares en refrigeración para centros de datos de inteligencia artificial. ¿Cómo podrá construir la Unión Europea capacidad autónoma de cómputo de IA si pierde el control de campeones industriales alemanes como ebm-papst, con 2.236 millones de euros de facturación en 2025/26 y más de 13.000 empleados? La consultora Omdia prevé que el mercado mundial de refrigeración para centros de datos pase de 15.000 millones de dólares en 2025 a hasta 78.000 millones en 2030, y el cierre de Madison Air sigue a la compra de la estadounidense Modexus por la surcoreana Samsung Electronics por 14.500 millones de dólares —tras haber adquirido en 2025 la alemana FläktGroup por 1.500 millones de euros— y al anuncio de Trane Technologies de comprar Baltimore Aircoil Company por 6.750 millones. Sin embargo, el acuerdo de noviembre del grupo industrial suizo-sueco ABB para adquirir a la también alemana Ziehl-Abegg por 2.200 millones de dólares en capital demuestra que el capital europeo puede retener activos térmicos estratégicos cuando actúa con decisión. Sin un mercado europeo de capitales más integrado y un marco real de retención industrial, Europa seguirá sirviendo de cantera de empresas adquiribles en lugar de albergar a los líderes mundiales en infraestructura de IA.</p>
+<p class="sources"><a href="https://en.sedaily.com/business/2026/12/26/samsung-bets-19-trillion-won-as-35-trillion-pours-into-ai">Sedaily</a> · <a href="https://www.stocktitan.net/sec-filings/MAIR/8-k.html">Stocktitan</a> · <a href="https://www.industrial-production.de/economy---business/fiscal-year-2025-2026--ebm-papst-returns-to-growth-thanks-to-ai-and-data-centers.htm">Industrial Production</a> · <a href="https://www.bloomberg.com/news/articles/2026-11-23/abb-buys-german-cooling-firm-ziehl-abegg-for-2-2-billion">Bloomberg</a></p>
+<h2 id="s2">Actualización: Los últimos metaneros de Yamal aceleran hacia terminales europeas antes de que entre en vigor el veto al GNL ruso el 1 de enero</h2>
+<p>Dos buques metaneros procedentes de la planta ártica rusa de Yamal LNG —el <em>Georgiy Ushakov</em>, frente a Francia con atraque previsto este domingo, y el <em>Georgiy Brusilov</em>, cerca de Noruega con llegada prevista el 31 de diciembre— aceleran para descargar en la Unión Europea antes de que el 1 de enero de 2027 entre en vigor la prohibición comunitaria sobre contratos a largo plazo de GNL marítimo ruso, según datos de seguimiento naval recopilados por Bloomberg este sábado. Dado que Rusia sigue cubriendo cerca del 7 % del consumo comunitario de gas, ¿a qué repuntes de precios quedan expuestos los hogares y la industria electrointensiva europea al cortar ese flujo en pleno invierno con reservas inusualmente bajas? El operador belga Fluxys recibió su último cargamento contratado en Zeebrugge el 24 de diciembre y un tercer buque, el <em>Nikolay Zubov</em>, apunta a un destino extracomunitario como Turquía a comienzos de enero; en paralelo al vigésimo segundo paquete de sanciones de la UE del 17 de diciembre —que añade 74 buques de la flota fantasma y veta servicios a buques asegurados en Rusia desde el 19 de marzo de 2027—, el Reino Unido aplica por su cuenta desde el 1 de enero su propio veto británico a seguros y servicios marítimos para el GNL ruso. Sin embargo, aunque sobre el papel el embargo debería limitarse a reordenar los flujos globales desviando gas ruso hacia Asia y Turquía para liberar cargamentos de otros orígenes hacia Europa, los largos desvíos invernales y la escasez de metaneros rompehielos pueden retirar volúmenes relevantes del mercado durante semanas. Sustituir una dependencia concentrada por otra aún mayor respecto a suministros estadounidenses más caros seguirá restando competitividad a la industria europea mientras el continente no amplíe generación propia y diversifique bajo sus propias reglas.</p>
+<p class="sources"><a href="https://x.com/i/status/2136838713426542838">X</a> · <a href="https://x.com/i/status/2136827231746064388">X</a> · <a href="https://www.energyconnects.com/news/gas-lng/2026/december/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/">Energyconnects</a> · <a href="https://www.brusselstimes.com/2462943/final-russian-liquefied-natural-gas-tanker-heads-to-belgium-before-ban">Brusselstimes</a> · <a href="https://www.worldports.org/sanctions-eu-adopts-22nd-russia-sanctions-package/">Worldports</a></p>
+<h2 id="s3">Actualización: Japón advierte de que la Ley MATCH estadounidense amenaza la soberanía de sus aliados mientras Tokio, Seúl y Bruselas miden el impacto</h2>
+<p>El ministro de Comercio de Japón, Ryosei Akazawa, advirtió de que la nueva legislación estadounidense de controles de exportación de semiconductores —que combina la Ley de Modernización de Controles de Exportación y la Ley MATCH aprobadas por unanimidad en el Congreso— puede socavar el derecho soberano de otros países a decidir sus propias restricciones comerciales, sumando la voz de Tokio al malestar europeo y surcoreano tras la noticia recogida en la edición anterior. ¿Conservan los socios tecnológicos de Washington margen real sobre su política industrial cuando un ultimátum de 150 días amenaza con golpear los ingresos de fabricantes como la neerlandesa ASML y la japonesa Tokyo Electron en China? La norma otorga al Congreso supervisión directa sobre chips avanzados de IA, exige trazabilidad contra el contrabando y presiona a los aliados para equiparar sus vetos de maquinaria con los de Estados Unidos; según <em>Financial News</em>, tanto la Unión Europea como el Gobierno de Países Bajos replicaron de inmediato que «todas las opciones están sobre la mesa», mientras el medio estatal chino CGTN presentó este sábado la fractura como prueba de que el unilateralismo de Washington aliena a sus socios. Sin embargo, coordinar una respuesta común entre Europa, Japón y Corea del Sur tropieza con la dependencia en seguridad de cada capital respecto a Washington y con la distinta exposición comercial entre fabricantes de maquinaria y productores de chips. Si Bruselas no fija ahora un límite jurídico firme frente a la coerción extraterritorial, las directrices estadounidenses sobre exportaciones tecnológicas europeas serán cada vez más intrusivas.</p>
+<p class="sources"><a href="https://x.com/i/status/2136835337154691223">X</a> · <a href="https://www.japantimes.co.jp/business/2026/12/23/japan-trade-minister-remark-us-chip-curbs/">Japantimes</a> · <a href="https://en.fnnews.com/news/202612222310469943">Fnnews</a> · <a href="https://news.cgtn.com/news/2026-12-26/Japan-South-Korea-Europe-push-back-against-US-chip-export-controls-1Tc42Gf2sE0/p.html">Cgtn</a></p>
+<h2 id="s4">La OCDE cifra en 104.000 millones de dólares las ayudas energéticas comprometidas para 2026–27 tras la crisis de Oriente Próximo</h2>
+<p>Los gobiernos de las 56 economías seguidas por el Rastreador de Medidas de Apoyo Energético de la OCDE han introducido o ampliado más de 300 programas de alivio desde el estallido de la crisis de Oriente Próximo de 2026, con un coste fiscal bruto estimado de 104.000 millones de dólares para el bienio 2026–27, según un análisis del Departamento de Economía de la OCDE. Aunque la cifra —equivalente al 0,12 % del PIB de 2026— queda lejos de los 800.000 millones de 2022–23, ¿cuánto margen presupuestario queda a unos Estados europeos muy endeudados si las rebajas generalizadas de precios siguen absorbiendo más de la mitad del gasto ante un nuevo choque prolongado? Asia-Pacífico concentra alrededor del 40 % del coste global, encabezada por los subsidios de Japón por 1 billón de yenes (6.170 millones de dólares) y las transferencias a hogares en Corea del Sur por 4,8 billones de wones (3.540 millones), mientras Tailandia (1,7 % del PIB) y Malasia (1,1 %) lideran el esfuerzo relativo; para los gobiernos europeos que vigilan unas reservas invernales ajustadas y el estrecho de Ormuz, el informe retrata con qué rapidez la vulnerabilidad energética se traduce en deuda pública. Sin embargo, los ejecutivos siguen prefiriendo subsidios generalizados sobre combustibles y tarifas porque resultan más rápidos de desplegar y más fáciles de defender políticamente que las ayudas focalizadas por renta. Solo combinar apoyo selectivo con inversión sostenida en generación energética propia ofrecerá a Europa un escudo fiscal duradero frente a crisis recurrentes.</p>
+<p class="sources"><a href="https://oecdecoscope.blog/2026/12/21/energy-price-relief-comes-at-a-cost-how-much-are-governments-spending-new-insights-from-the-oecd-energy-support-measures-tracker/">Oecdecoscope</a></p>
+<h2 id="s5">El Tesoro de EE. UU. publica la norma final de la Ley GENIUS con puerto seguro de 12 meses para emisores estatales de «stablecoins» en dólares</h2>
+<p>El Departamento del Tesoro de Estados Unidos publicó la norma final de desarrollo de la Ley GENIUS, fijando los principios para evaluar si los regímenes estatales de monedas estables (<em>stablecoins</em>) son «sustancialmente similares» al marco federal y concediendo a los emisores estatales existentes un puerto seguro transitorio de hasta doce meses durante su certificación. Al ofrecer seguridad jurídica previsible para que las <em>stablecoins</em> respaldadas por dólares escalen globalmente, ¿refuerza Washington la hegemonía del dólar en liquidaciones transfronterizas y tesorería corporativa mientras la soberanía europea de pagos sigue fragmentada? La norma del 23 de diciembre integra las <em>stablecoins</em> reguladas en dólares en la infraestructura financiera estadounidense; aunque la Unión Europea se adelantó en legislación con el reglamento MiCA, las monedas estables en euros siguen representando una fracción mínima del volumen mundial, manteniendo a empresas y plataformas europeas atadas a rieles en dólares para el comercio tokenizado. Sin embargo, la claridad regulatoria de Washington también ofrece a las autoridades europeas un incentivo para acelerar soluciones operativas de liquidación mayorista y minorista en euros en lugar de confiar únicamente en la regulación. Haber legislado primero no impedirá que las finanzas digitales globales se consoliden en torno al dólar si Europa no despliega instrumentos digitales en euros competitivos.</p>
+<p class="sources"><a href="https://home.treasury.gov/news/press-releases/sb0721">Treasury</a></p>
+<p>Documento: Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor — <a href="https://home.treasury.gov/news/press-releases/sb0721">Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor</a></p>
+<h2 id="s6">El gobernador del Banco de Canadá señala que cada decisión de tipos sigue abierta tras la subida de diciembre en un entorno volátil</h2>
+<p>El gobernador del Banco de Canadá, Tiff Macklem, declaró este sábado a <em>The Globe and Mail</em> que los responsables monetarios deben estar preparados para reaccionar con rapidez y mantener contenida la inflación, subrayando que «cada decisión de tipos de interés está viva» en un entorno económico mundial inusualmente volátil. Apenas días después de que el banco central canadiense aprobara en diciembre una segunda subida de tipos pese a la caída del crudo entre finales de octubre y principios de diciembre, ¿cómo podrá financiar la industria europea su reindustrialización si los costes de capital del G7 siguen elevados por aranceles, fragmentación comercial y choques geopolíticos? El endurecimiento monetario en Ottawa refleja un dilema similar al que afronta el Banco Central Europeo, que subió tipos tres veces en 2026 sin evitar una depreciación anual del euro del 9,1 % frente al dólar mientras el capital global busca mayor crecimiento en activos tecnológicos estadounidenses. Sin embargo, mantener genuinamente abierta cada reunión preserva la credibilidad antiinflacionista si los aranceles o la energía invernal reactivan los precios a principios de 2027. Sin políticas fiscales e industriales europeas que corrijan las brechas de productividad y coste energético, la política monetaria por sí sola no podrá sostener el crecimiento europeo.</p>
+<p class="sources"><a href="https://x.com/i/status/2136859097433587984">X</a> · <a href="https://www.theglobeandmail.com/business/article-tiff-macklem-bank-of-canada-2026-monetary-policy-interest-rates/">Theglobeandmail</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-26/every-canada-rate-move-is-live-macklem-tells-globe-and-mail">Bloomberg</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

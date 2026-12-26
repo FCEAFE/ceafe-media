@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CEAFE — Mercados y Capital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <style>
+    /* CEAFE MERCADOS Y CAPITAL v2 (22 Dec 2026): matches home-v2.html, temas-v2.html & analisis-v2.html */
+    html, body { margin: 0; background: #fff; }
+    #ceafe-mercados {
+      --blue: #003399; --blue-dk: #002266; --blue-lt: #e8eef9;
+      --silver: #999999; --ink: #14181f; --muted: #5b6472; --slate: #6D7B8D; --rule: #d9dde3; --wash: #f4f6f9; --paper: #fff;
+      --font-head: Montserrat, Cabin, "Source Sans Pro", Karla, Arial, Helvetica, sans-serif;
+      --font-body: "Source Sans Pro", "Source Sans 3", Montserrat, Cabin, Karla, Arial, Helvetica, sans-serif;
+      --font-serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+      box-sizing: border-box;
+      width: min(94vw, 1440px);
+      margin: 0 auto;
+      padding: 0 0 40px;
+      color: var(--ink); background: var(--paper);
+      font-family: var(--font-body); font-size: 16px; line-height: 1.45; text-align: left; min-width: 0;
+    }
+    #ceafe-mercados[data-embed="1"] { width: 100%; max-width: 1440px; }
+    #ceafe-mercados *, #ceafe-mercados *::before, #ceafe-mercados *::after { box-sizing: border-box; }
+    #ceafe-mercados a { color: var(--blue); text-decoration: none; }
+    #ceafe-mercados a:hover { text-decoration: underline; }
+    #ceafe-mercados button { font-family: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+    #ceafe-mercados button:focus-visible, #ceafe-mercados a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    #ceafe-mercados img { max-width: 100%; height: auto; display: block; }
+    #ceafe-mercados h1, #ceafe-mercados h2, #ceafe-mercados h3 { margin: 0; text-transform: none; }
+    #ceafe-mercados h2, #ceafe-mercados h3 { font-family: var(--font-head) !important; color: var(--ink) !important; font-weight: 700 !important; }
+
+    /* Standalone masthead */
+    #ceafe-mercados .cmw-mast { display: none; }
+    #ceafe-mercados[data-standalone="1"] .cmw-mast { display: block; border-bottom: 4px solid var(--blue); background: #fff; }
+    #ceafe-mercados .cmw-mast-row { display: flex; align-items: center; gap: 18px; padding: 18px 0 14px; }
+    #ceafe-mercados .cmw-mast-logo { width: 78px; height: 78px; flex: none; }
+    #ceafe-mercados .cmw-mast-name { font-family: var(--font-head); font-weight: 800; font-size: clamp(34px, 5vw, 56px); letter-spacing: .04em; line-height: 1; color: var(--blue); margin: 0; }
+    #ceafe-mercados .cmw-mast-tag { font-family: var(--font-serif); font-style: italic; font-size: clamp(14px, 1.6vw, 19px); color: var(--muted); margin: 6px 0 0; }
+    #ceafe-mercados .cmw-mast-nav { display: flex; gap: 4px; flex-wrap: wrap; border-top: 1px solid var(--rule); }
+    #ceafe-mercados .cmw-mast-nav a { font-family: var(--font-head); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); padding: 11px 16px; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+    #ceafe-mercados .cmw-mast-nav a:hover { text-decoration: none; color: var(--blue); border-bottom-color: var(--silver); }
+    #ceafe-mercados .cmw-mast-nav a[aria-current="page"] { color: var(--blue); border-bottom-color: var(--blue); font-weight: 800; }
+    @media (max-width: 720px) {
+      #ceafe-mercados .cmw-mast-nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+      #ceafe-mercados .cmw-mast-nav a { padding: 9px 9px; font-size: 11px; letter-spacing: .03em; white-space: nowrap; }
+    }
+
+    /* Page head */
+    #ceafe-mercados .cn-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 28px; flex-wrap: wrap; padding: 22px 0 6px; }
+    #ceafe-mercados .cn-title { font-family: var(--font-serif) !important; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 700; color: var(--ink); margin: 0; }
+    #ceafe-mercados .cn-head-right { display: flex; align-items: center; gap: 18px; margin-left: auto; }
+    #ceafe-mercados .cn-lang { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; background: var(--wash); }
+    #ceafe-mercados .cn-lang button { padding: 5px 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--muted); text-align: center; }
+    #ceafe-mercados .cn-lang button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+    #ceafe-mercados .cn-lede { margin: 0 0 16px; color: var(--muted); font-size: 15.5px; max-width: none; }
+
+    /* Jump pills */
+    #ceafe-mercados .ca-jump { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 0 22px; margin: 0 0 24px; border-bottom: 1px solid var(--rule); }
+    #ceafe-mercados .ca-jump a { display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; background: var(--wash); border: 1px solid var(--rule); border-left: 4px solid var(--blue); color: var(--ink) !important; font-family: var(--font-head); font-weight: 700; font-size: 13px; letter-spacing: .02em; transition: background .15s, border-color .15s, transform .15s; }
+    #ceafe-mercados .ca-jump a:hover { background: #fff; border-color: var(--blue); color: var(--blue) !important; text-decoration: none; transform: translateY(-1px); }
+    #ceafe-mercados .ca-pill-count { font-size: 11.5px; font-weight: 700; color: var(--blue); background: var(--blue-lt); padding: 1px 7px; border-radius: 999px; }
+
+    /* KPI strip */
+    #ceafe-mercados .kpi-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 0 0 32px; }
+    @media (max-width: 820px) { #ceafe-mercados .kpi-grid { grid-template-columns: 1fr; } }
+    #ceafe-mercados .kpi-card { background: var(--wash); border: 1px solid var(--rule); border-top: 4px solid var(--blue); padding: 18px 20px; }
+    #ceafe-mercados .kpi-val { font-family: var(--font-head); font-weight: 800; font-size: 34px; line-height: 1.05; color: var(--blue); margin-bottom: 6px; }
+    #ceafe-mercados .kpi-label { font-family: var(--font-head); font-weight: 700; font-size: 14px; color: var(--ink); margin-bottom: 4px; }
+    #ceafe-mercados .kpi-sub { font-size: 13px; color: var(--muted); }
+
+    /* Section boxes */
+    #ceafe-mercados .cn-box { display: flex; flex-direction: column; min-width: 0; border-top: 5px solid var(--blue); padding-top: 12px; margin-bottom: 38px; scroll-margin-top: 18px; }
+    #ceafe-mercados .cn-box-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--blue); }
+    #ceafe-mercados .cn-box h2 { font-size: 22px !important; line-height: 1.25 !important; font-weight: 800 !important; letter-spacing: .02em; color: var(--blue) !important; margin: 0 !important; }
+    #ceafe-mercados .cn-stamp { font-family: var(--font-head); font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap; text-transform: uppercase; letter-spacing: .04em; }
+    #ceafe-mercados .ca-sec-desc { margin: 0 0 16px; font-size: 15px; color: var(--muted); max-width: 92ch; }
+
+    /* Tables */
+    #ceafe-mercados .mk-table-wrap { overflow-x: auto; border: 1px solid var(--rule); }
+    #ceafe-mercados table.mk-table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+    #ceafe-mercados table.mk-table th { background: var(--wash); font-family: var(--font-head); font-weight: 700; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--blue-dk); text-align: left; padding: 10px 12px; border-bottom: 2px solid var(--blue); }
+    #ceafe-mercados table.mk-table td { padding: 10px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    #ceafe-mercados table.mk-table tr:last-child td { border-bottom: 0; }
+    #ceafe-mercados table.mk-table tr:hover td { background: #fafbfd; }
+    #ceafe-mercados .mk-date { white-space: nowrap; font-family: var(--font-head); font-size: 12.5px; font-weight: 600; color: var(--muted); }
+    #ceafe-mercados .mk-co { font-weight: 700; color: var(--ink); }
+    #ceafe-mercados .mk-sub { display: block; font-size: 12.5px; color: var(--muted); font-weight: 400; margin-top: 2px; }
+    #ceafe-mercados .mk-badge { display: inline-block; font-family: var(--font-head); font-weight: 700; font-size: 11px; letter-spacing: .03em; text-transform: uppercase; padding: 2px 7px; border-radius: 2px; background: var(--blue-lt); color: var(--blue); }
+    #ceafe-mercados .mk-badge-eu { background: #e6f4ea; color: #137333; }
+    #ceafe-mercados .mk-badge-us { background: var(--blue-lt); color: var(--blue); }
+    #ceafe-mercados .mk-badge-row { background: #fef3e0; color: #9a5b00; }
+    #ceafe-mercados .mk-src { white-space: nowrap; font-family: var(--font-head); font-size: 12px; font-weight: 600; }
+
+    /* Cards */
+    #ceafe-mercados .mk-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    @media (max-width: 820px) { #ceafe-mercados .mk-cards { grid-template-columns: 1fr; } }
+    #ceafe-mercados .mk-card { background: #fff; border: 1px solid var(--rule); border-left: 4px solid var(--blue); padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+    #ceafe-mercados .mk-card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+    #ceafe-mercados .mk-card-title { font-family: var(--font-head); font-weight: 700; font-size: 15.5px; color: var(--ink); }
+    #ceafe-mercados .mk-card-text { font-size: 14.5px; color: #2b323d; margin: 0; line-height: 1.46; }
+    #ceafe-mercados .mk-card-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+
+    /* Chart of the Month */
+    #ceafe-mercados .cmw-cotw-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+    @media (max-width: 900px) { #ceafe-mercados .cmw-cotw-grid { grid-template-columns: 1fr; } }
+    #ceafe-mercados .cmw-cotw-media { background: #fff; border: 1px solid var(--rule); padding: 12px; }
+    #ceafe-mercados .cmw-cotw-kicker { display: inline-block; font-family: var(--font-head); font-weight: 800; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--blue); background: var(--blue-lt); padding: 4px 10px; margin-bottom: 10px; }
+    #ceafe-mercados .cmw-cotw-title { font-family: var(--font-head) !important; font-weight: 800 !important; font-size: 21px !important; line-height: 1.24; color: var(--ink) !important; margin: 0 0 10px !important; }
+    #ceafe-mercados .cmw-cotw-summary { margin: 0 0 12px; font-size: 15px; line-height: 1.52; color: var(--ink); }
+    #ceafe-mercados .cmw-cotw-bullets { margin: 0 0 12px; padding: 12px 0 0; list-style: none; display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--rule); }
+    #ceafe-mercados .cmw-cotw-bullets li { position: relative; padding-left: 14px; font-size: 14px; line-height: 1.44; color: #2b323d; }
+    #ceafe-mercados .cmw-cotw-bullets li::before { content: ""; position: absolute; left: 0; top: 7px; width: 6px; height: 6px; background: var(--blue); border-radius: 1px; }
+    #ceafe-mercados .cmw-cotw-source { margin: 0 0 14px; font-size: 12px; line-height: 1.42; color: var(--muted); }
+    #ceafe-mercados .cmw-cotw-cta { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; background: var(--blue); color: #fff !important; font-family: var(--font-head); font-weight: 700; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none !important; }
+    #ceafe-mercados .cmw-cotw-cta:hover { background: var(--blue-dk); }
+
+    /* Legal disclaimer */
+    #ceafe-mercados .mk-legal { margin-top: 28px; padding: 16px 20px; background: var(--wash); border: 1px solid var(--rule); border-left: 4px solid var(--slate); font-size: 13px; line-height: 1.5; color: var(--muted); }
+    #ceafe-mercados .mk-legal strong { color: var(--ink); font-family: var(--font-head); text-transform: uppercase; font-size: 11.5px; letter-spacing: .05em; display: block; margin-bottom: 4px; }
+    #ceafe-mercados .cn-muted { color: var(--muted); font-size: 15px; }
+    #ceafe-mercados .cn-error { color: #8b1e24; font-size: 15px; }
+
+    /* Standalone footer */
+    #ceafe-mercados-footer { display: none; }
+    body.ceafe-standalone #ceafe-mercados-footer { display: block; border-top: 1px solid #d9dde3; background: #f4f6f9; color: #5b6472; font-family: Montserrat, Arial, sans-serif; font-size: 12.5px; }
+    #ceafe-mercados-footer .cf-in { width: min(94vw, 1440px); margin: 0 auto; padding: 18px 0; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+    #ceafe-mercados-footer a { color: #003399; text-decoration: none; }
+    #ceafe-mercados-footer a:hover { text-decoration: underline; }
+    #ceafe-mercados-footer .cf-right { display: flex; gap: 18px; }
+    /* justify-20261223 */
+    #ceafe-mercados .cmw-cotw-summary { text-align: justify; text-justify: inter-word; -webkit-hyphens: auto; hyphens: auto; text-indent: 1.5em; }
+    #ceafe-mercados .cmw-cotw-source { text-align: left; text-indent: 0; }
+  </style>
+</head>
+<body>
+<div id="ceafe-mercados" data-lang="es">
+  <header class="cmw-mast">
+    <div class="cmw-mast-row">
+      <img class="cmw-mast-logo" src="https://fceafe.github.io/ceafe-media/home-v2/logo.jpg" alt="CEAFE" onerror="this.style.display='none'">
+      <div>
+        <p class="cmw-mast-name">CEAFE</p>
+        <p class="cmw-mast-tag" data-i18n="tagline">Centro de Estudios y Análisis sobre el Futuro de Europa</p>
+      </div>
+    </div>
+    <nav class="cmw-mast-nav" aria-label="CEAFE">
+      <a href="https://www.ceafe.eu/" data-nav="home" data-i18n="navHome">Inicio</a>
+      <a href="https://www.ceafe.eu/page-2" data-nav="notes" data-i18n="navNotes">Vídeos y Notas diarias</a>
+      <a href="https://www.ceafe.eu/temas" data-nav="topics" data-i18n="navTopics">Temas</a>
+      <a href="https://www.ceafe.eu/analisis" data-nav="analysis" data-i18n="navAnalysis">Publicaciones</a>
+      <a href="https://www.ceafe.eu/yearbook" data-nav="pubs" aria-current="page" data-i18n="navPubs">Mercados y Capital</a>
+      <a href="https://www.ceafe.eu/page-1" data-nav="about" data-i18n="navAbout">Quiénes somos</a>
+    </nav>
+  </header>
+
+  <div class="cn-head">
+    <h1 class="cn-title" data-i18n="title">Mercados y Capital</h1>
+    <div class="cn-head-right">
+      <div class="cn-lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+  <p class="cn-lede" data-i18n="lede">Información económica y financiera verificada sobre defensa, espacio y tecnología estratégica: contratos públicos, operaciones corporativas, rondas privadas y resultados del sector.</p>
+
+  <nav class="ca-jump" aria-label="Secciones de Mercados y Capital">
+    <a href="#contratos"><span data-i18n="pillContracts">Radar de contratos</span> <span class="ca-pill-count" data-cnt-contracts>—</span></a>
+    <a href="#corporativas"><span data-i18n="pillCorp">Operaciones corporativas</span> <span class="ca-pill-count" data-cnt-corp>—</span></a>
+    <a href="#rondas"><span data-i18n="pillRounds">Rondas privadas</span> <span class="ca-pill-count" data-cnt-rounds>—</span></a>
+    <a href="#resultados"><span data-i18n="pillEarn">Pulso de resultados</span> <span class="ca-pill-count" data-cnt-earn>—</span></a>
+    <a href="#grafico-mes" data-i18n="pillChart">Gráfico del mes</a>
+  </nav>
+
+  <section class="kpi-grid" data-kpi-strip aria-label="Cifras de la semana"></section>
+
+  <!-- 1. Radar de contratos -->
+  <section id="contratos" class="cn-box">
+    <div class="cn-box-head">
+      <h2 data-i18n="h1Contracts">1. Radar de contratos y adjudicaciones</h2>
+      <span class="cn-stamp" data-stamp-main></span>
+    </div>
+    <div class="mk-table-wrap">
+      <table class="mk-table">
+        <thead><tr>
+          <th data-i18n="thDate">Fecha</th>
+          <th data-i18n="thCompany">Empresa / Consorcio</th>
+          <th data-i18n="thType">Tipo</th>
+          <th data-i18n="thDetail">Detalle verificado</th>
+          <th data-i18n="thSource">Fuente</th>
+        </tr></thead>
+        <tbody data-tbody-contracts><tr><td colspan="5" class="cn-muted" data-i18n="loading">Cargando datos…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 2. Operaciones corporativas -->
+  <section id="corporativas" class="cn-box">
+    <div class="cn-box-head">
+      <h2 data-i18n="h2Corp">2. Operaciones corporativas (M&amp;A, OPIs y control regulatorio)</h2>
+      <span class="cn-stamp" data-i18n="stampCorp">Registro verificado</span>
+    </div>
+    <div class="mk-cards" data-grid-corp></div>
+  </section>
+
+  <!-- 3. Rondas privadas -->
+  <section id="rondas" class="cn-box">
+    <div class="cn-box-head">
+      <h2 data-i18n="h3Rounds">3. Rondas privadas (Seed, Series A–H)</h2>
+      <span class="cn-stamp" data-stamp-rounds></span>
+    </div>
+    <div class="mk-table-wrap">
+      <table class="mk-table">
+        <thead><tr>
+          <th data-i18n="thDate">Fecha</th>
+          <th data-i18n="thFirm">Empresa</th>
+          <th data-i18n="thRegion">Región</th>
+          <th data-i18n="thStage">Etapa</th>
+          <th data-i18n="thAmount">Importe</th>
+          <th data-i18n="thLead">Inversores principales</th>
+          <th data-i18n="thSource">Fuente</th>
+        </tr></thead>
+        <tbody data-tbody-rounds></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 4. Pulso de resultados -->
+  <section id="resultados" class="cn-box">
+    <div class="cn-box-head">
+      <h2 data-i18n="h4Earn">4. Pulso de resultados y cartera de pedidos</h2>
+      <span class="cn-stamp" data-i18n="stampEarn">Datos objetivos · sin cotización</span>
+    </div>
+    <div class="mk-cards" data-grid-earn></div>
+  </section>
+
+  <!-- 5. Gráfico y dato del mes -->
+  <section id="grafico-mes" class="cn-box">
+    <div class="cn-box-head">
+      <h2 data-i18n="h5Chart">5. Gráfico y dato del mes</h2>
+      <span class="cn-stamp" data-i18n="stampChart">Datos verificados · 2026</span>
+    </div>
+    <div class="cmw-cotw-grid">
+      <div class="cmw-cotw-media" data-monthly-chart></div>
+      <div>
+        <span class="cmw-cotw-kicker" data-i18n="chartKicker">Brecha de escala de capital · 2026</span>
+        <h3 class="cmw-cotw-title" data-i18n="chartTitle">Europa suma más rondas de defensa y espacio que EE. UU., pero capta cuatro veces menos capital</h3>
+        <p class="cmw-cotw-summary" data-chart-summary></p>
+        <ul class="cmw-cotw-bullets" data-chart-bullets></ul>
+        <p class="cmw-cotw-source" data-i18n="chartSource">Fuente: registro verificado de rondas 2026 de CEAFE (comunicados de empresa, SEC Form D y agencias). Conversión aproximada a USD para agregación regional.</p>
+        <a class="cmw-cotw-cta" data-chart-cta href="https://www.ceafe.eu/analisis#graficos" target="_blank" rel="noopener noreferrer" data-i18n="chartCta">Ver archivo de gráficos en Publicaciones →</a>
+      </div>
+    </div>
+  </section>
+
+  <aside class="mk-legal" aria-label="Aviso legal">
+    <strong data-i18n="legalTitle">Aviso legal · Información exclusivamente económica</strong>
+    <span data-legal-text></span>
+  </aside>
+</div>
+
+<footer id="ceafe-mercados-footer">
+  <div class="cf-in">
+    <span class="cf-copy">&copy; <span id="ceafe-mercados-year">2026</span> Fundación CEAFE</span>
+    <div class="cf-right">
+      <a id="ceafe-mercados-priv" href="https://www.ceafe.eu/privacy4ace34bb">Privacidad</a>
+      <a href="mailto:info@ceafe.eu">info@ceafe.eu</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var PAGES_BASE = "https://fceafe.github.io/ceafe-media/";
+  var DATA_URL = PAGES_BASE + "markets.json";
+  var CONFIG = { DEFAULT_LANG: "es", LANG_STORAGE_KEY: "ceafe-lang", URL_LANG: "" };
+
+  try {
+    var params = new URLSearchParams(window.location.search);
+    if (params.get("lang")) CONFIG.URL_LANG = params.get("lang").toLowerCase();
+    if (params.get("data")) DATA_URL = params.get("data");
+    if (CONFIG.URL_LANG === "en" || CONFIG.URL_LANG === "es") {
+      var tg = document.querySelector("#ceafe-mercados .cn-lang");
+      if (tg) tg.style.display = "none";
+    }
+  } catch (e) {}
+
+  var I18N = {
+    es: {
+      title: "Mercados y Capital",
+      tagline: "Centro de Estudios y Análisis sobre el Futuro de Europa",
+      navHome: "Inicio", navNotes: "Vídeos y Notas diarias", navTopics: "Temas", navAnalysis: "Publicaciones", navPubs: "Mercados y Capital", navAbout: "Quiénes somos",
+      lede: "Información económica y financiera verificada sobre defensa, espacio y tecnología estratégica: contratos públicos, operaciones corporativas, rondas privadas y resultados del sector.",
+      pillContracts: "Radar de contratos", pillCorp: "Operaciones corporativas", pillRounds: "Rondas privadas", pillEarn: "Pulso de resultados", pillChart: "Gráfico del mes",
+      h1Contracts: "1. Radar de contratos y adjudicaciones",
+      d1Contracts: "Adjudicaciones verificadas de defensa, espacio y tecnología dual (war.gov, EDA/UE y ministerios nacionales), con enlace a la fuente pública original.",
+      h2Corp: "2. Operaciones corporativas (M&A, OPIs y control regulatorio)",
+      stampCorp: "Registro verificado",
+      d2Corp: "Adquisiciones, fusiones, salidas a bolsa, joint ventures y escrutinio antimonopolio en la base industrial y tecnológica.",
+      h3Rounds: "3. Rondas privadas (Seed, Series A–H)",
+      d3Rounds: "Capital privado captado por startups de defensa, espacio, robótica, semiconductores e IA estratégica, con acumulado 2026 por región.",
+      h4Earn: "4. Pulso de resultados y cartera de pedidos",
+      stampEarn: "Datos objetivos · sin cotización",
+      d4Earn: "Ingresos, cartera de pedidos (backlog), compromisos de inversión industrial y hechos relevantes publicados por compañías del sector. Sin gráficos de precio ni señales de entrada.",
+      h5Chart: "5. Gráfico y dato del mes",
+      stampChart: "Datos verificados · 2026",
+      chartKicker: "Brecha de escala de capital · 2026",
+      chartTitle: "Europa suma más rondas de defensa y espacio que EE. UU., pero capta cuatro veces menos capital",
+      chartSource: "Fuente: registro verificado de rondas 2026 de CEAFE (comunicados de empresa, SEC Form D y agencias). Conversión aproximada a USD para agregación regional.",
+      chartCta: "Ver archivo de gráficos en Publicaciones →",
+      thDate: "Fecha", thCompany: "Empresa / Consorcio", thFirm: "Empresa", thType: "Tipo", thDetail: "Detalle verificado", thSource: "Fuente", thRegion: "Región", thStage: "Etapa", thAmount: "Importe", thLead: "Inversores principales",
+      legalTitle: "Aviso legal · Información exclusivamente económica",
+      loading: "Cargando datos…",
+      error: "No se pudieron cargar los datos de Mercados y Capital en este momento."
+    },
+    en: {
+      title: "Markets & Capital",
+      tagline: "Centre for Studies and Analysis on the Future of Europe",
+      navHome: "Home", navNotes: "Daily Videos & Notes", navTopics: "Topics", navAnalysis: "Publications", navPubs: "Markets & Capital", navAbout: "About us",
+      lede: "Verified economic and financial information on defence, space, and strategic technology: public contracts, corporate deals, private funding rounds, and sector earnings.",
+      pillContracts: "Contracts Radar", pillCorp: "Corporate Deals", pillRounds: "Private Rounds", pillEarn: "Earnings Pulse", pillChart: "Chart of the Month",
+      h1Contracts: "1. Public Contracts & Awards Radar",
+      d1Contracts: "Verified defence, space, and dual-use contract awards (war.gov, EDA/EU, and national ministries), linked to original public sources.",
+      h2Corp: "2. Corporate Deals (M&A, IPOs & Regulatory Review)",
+      stampCorp: "Verified tracker",
+      d2Corp: "Acquisitions, mergers, IPOs, joint ventures, and antitrust reviews across the industrial and technology base.",
+      h3Rounds: "3. Private Funding Rounds (Seed, Series A–H)",
+      d3Rounds: "Private capital raised by defence, space, robotics, semiconductor, and strategic AI startups, with 2026 regional totals.",
+      h4Earn: "4. Sector Earnings & Backlog Pulse",
+      stampEarn: "Objective figures · no price targets",
+      d4Earn: "Revenues, order backlog, industrial capex commitments, and official disclosures from sector companies. No price charts or entry signals.",
+      h5Chart: "5. Chart & Data of the Month",
+      stampChart: "Verified data · 2026",
+      chartKicker: "Capital Scale Gap · 2026",
+      chartTitle: "Europe logs more defence & space rounds than the US, but raises four times less capital",
+      chartSource: "Source: CEAFE verified 2026 funding tracker (company releases, SEC Form D, and wire agencies). Approximate USD conversion for regional aggregation.",
+      chartCta: "View charts archive in Publications →",
+      thDate: "Date", thCompany: "Company / Consortium", thFirm: "Company", thType: "Type", thDetail: "Verified detail", thSource: "Source", thRegion: "Region", thStage: "Stage", thAmount: "Amount", thLead: "Lead investors",
+      legalTitle: "Legal Notice · Economic Information Only",
+      loading: "Loading data…",
+      error: "Markets & Capital data could not be loaded right now."
+    }
+  };
+
+  var root = document.getElementById("ceafe-mercados");
+  var state = { uiLang: "es", data: null };
+
+  function $(sel, scope) { return (scope || root).querySelector(sel); }
+  function $all(sel, scope) { return Array.prototype.slice.call((scope || root).querySelectorAll(sel)); }
+  function t(k) { return (I18N[state.uiLang] && I18N[state.uiLang][k]) || I18N.es[k] || k; }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function preferredLang() {
+    if (CONFIG.URL_LANG === "en" || CONFIG.URL_LANG === "es") return CONFIG.URL_LANG;
+    try {
+      var saved = localStorage.getItem(CONFIG.LANG_STORAGE_KEY);
+      if (saved === "en" || saved === "es") return saved;
+    } catch (e) {}
+    return CONFIG.DEFAULT_LANG;
+  }
+
+  var standalone = false;
+  try { standalone = window.self === window.top; } catch (e) { standalone = false; }
+  if (root && standalone) root.setAttribute("data-standalone", "1");
+  if (root && !standalone) root.setAttribute("data-embed", "1");
+  if (standalone) {
+    document.body.classList.add("ceafe-standalone");
+    var yEl = document.getElementById("ceafe-mercados-year");
+    if (yEl) yEl.textContent = String(new Date().getFullYear());
+  }
+
+  function postHeight() {
+    if (standalone || !root) return;
+    var h = Math.max(400, Math.ceil(root.getBoundingClientRect().height + 8));
+    try { window.parent.postMessage({ type: "ceafe-mercados-height", height: h }, "*"); } catch (e) {}
+  }
+  function bumpHeight() {
+    postHeight();
+    [60, 250, 750, 1800].forEach(function (ms) { setTimeout(postHeight, ms); });
+  }
+
+  function applyNav() {
+    var en = state.uiLang === "en";
+    var base = en ? "https://www.ceafe.eu/en-gb" : "https://www.ceafe.eu";
+    var map = {
+      home: base + "/",
+      notes: base + "/page-2",
+      topics: base + "/temas",
+      analysis: base + "/analisis",
+      pubs: base + "/yearbook",
+      about: base + "/page-1"
+    };
+    $all("[data-nav]").forEach(function (a) { a.href = map[a.getAttribute("data-nav")]; });
+    var cta = $("[data-chart-cta]");
+    if (cta) cta.href = base + "/analisis#graficos";
+    var priv = document.getElementById("ceafe-mercados-priv");
+    if (priv) {
+      priv.textContent = en ? "Privacy" : "Privacidad";
+      priv.setAttribute("href", en ? "https://www.ceafe.eu/en-gb/privacy4ace34bb" : "https://www.ceafe.eu/privacy4ace34bb");
+    }
+  }
+
+  function renderData() {
+    var d = state.data;
+    if (!d) return;
+    var es = state.uiLang !== "en";
+
+    $("[data-cnt-contracts]").textContent = String(d.counts.contracts_total);
+    $("[data-cnt-corp]").textContent = String(d.counts.corporate_total);
+    $("[data-cnt-rounds]").textContent = String(d.counts.rounds_total);
+    $("[data-cnt-earn]").textContent = String(d.counts.earnings_total);
+
+    var genDate = String(d.generated_at || "").slice(0, 10);
+    $("[data-stamp-main]").textContent = (es ? "Actualizado · " : "Updated · ") + genDate;
+
+    $("[data-kpi-strip]").innerHTML = (d.figures_of_week || []).map(function (f) {
+      return '<div class="kpi-card">' +
+        '<div class="kpi-val">' + esc(f.value) + '</div>' +
+        '<div class="kpi-label">' + esc(es ? f.label_es : f.label_en) + '</div>' +
+        '<div class="kpi-sub">' + esc(es ? f.sub_es : f.sub_en) + '</div>' +
+      '</div>';
+    }).join("");
+
+    $("[data-tbody-contracts]").innerHTML = (d.contracts || []).slice(0, 12).map(function (c) {
+      return '<tr>' +
+        '<td class="mk-date">' + esc(c.date) + '</td>' +
+        '<td><span class="mk-co">' + esc(es ? c.company : (c.company_en || c.company)) + '</span><span class="mk-sub">' + esc(es ? c.listing : (c.listing_en || c.listing)) + '</span></td>' +
+        '<td><span class="mk-badge">' + esc(es ? c.type : (c.type_en || c.type)) + '</span></td>' +
+        '<td>' + esc(es ? c.summary : (c.summary_en || c.summary)) + '</td>' +
+        '<td class="mk-src">' + (c.source_url ? '<a href="' + esc(c.source_url) + '" target="_blank" rel="noopener noreferrer">' + esc(c.source_label) + ' ↗</a>' : esc(c.source_label)) + '</td>' +
+      '</tr>';
+    }).join("");
+
+    var renderCard = function (m) {
+      return '<article class="mk-card">' +
+        '<div class="mk-card-top"><span class="mk-card-title">' + esc(es ? m.company : (m.company_en || m.company)) + '</span><span class="mk-date">' + esc(m.date) + '</span></div>' +
+        '<div><span class="mk-badge">' + esc(es ? m.type : (m.type_en || m.type)) + '</span></div>' +
+        '<p class="mk-card-text">' + esc(es ? m.summary : (m.summary_en || m.summary)) + '</p>' +
+        '<div class="mk-card-foot"><span>' + esc(es ? m.listing : (m.listing_en || m.listing)) + '</span><span class="mk-src">' +
+        (m.source_url ? '<a href="' + esc(m.source_url) + '" target="_blank" rel="noopener noreferrer">' + esc(m.source_label) + ' ↗</a>' : esc(m.source_label)) +
+        '</span></div></article>';
+    };
+
+    $("[data-grid-corp]").innerHTML = (d.corporate_deals || d.corporate || []).slice(0, 8).map(renderCard).join("");
+    $("[data-grid-earn]").innerHTML = (d.earnings_pulse || []).slice(0, 6).map(renderCard).join("");
+
+    var reg = d.regional_funding_2026 || { US: { rounds: 0, usd_b_est: 0 }, EU: { rounds: 0, usd_b_est: 0 }, ROW: { rounds: 0, usd_b_est: 0 } };
+    $("[data-stamp-rounds]").textContent = es
+      ? "2026 · EE. UU. ~$" + reg.US.usd_b_est + "B (" + reg.US.rounds + ") · Europa ~$" + reg.EU.usd_b_est + "B (" + reg.EU.rounds + ")"
+      : "2026 · US ~$" + reg.US.usd_b_est + "B (" + reg.US.rounds + ") · Europe ~$" + reg.EU.usd_b_est + "B (" + reg.EU.rounds + ")";
+
+    $("[data-tbody-rounds]").innerHTML = (d.rounds || []).slice(0, 12).map(function (r) {
+      var cls = r.region === "EU" ? "mk-badge-eu" : (r.region === "US" ? "mk-badge-us" : "mk-badge-row");
+      return '<tr>' +
+        '<td class="mk-date">' + esc(r.date) + '</td>' +
+        '<td class="mk-co">' + esc(r.company) + '</td>' +
+        '<td><span class="mk-badge ' + cls + '">' + esc(es ? r.country : (r.country_en || r.country)) + '</span></td>' +
+        '<td>' + esc(es ? r.stage : (r.stage_en || r.stage)) + '</td>' +
+        '<td class="mk-co">' + esc(es ? r.amount : (r.amount_en || r.amount)) + '</td>' +
+        '<td>' + esc(es ? r.lead : (r.lead_en || r.lead)) + '</td>' +
+        '<td class="mk-src">' + (r.source_url ? '<a href="' + esc(r.source_url) + '" target="_blank" rel="noopener noreferrer">' + esc(r.source_label) + ' ↗</a>' : esc(r.source_label)) + '</td>' +
+      '</tr>';
+    }).join("");
+
+    var maxV = Math.max(reg.US.usd_b_est, reg.EU.usd_b_est, 1);
+    var barW = function (v) { return Math.max(10, Math.round((v / maxV) * 355)); };
+    var chartTitle = es ? "Capital privado rastreado en defensa, espacio y tech (2026, mm$)" : "Tracked private capital in defence, space & strategic tech (2026, $bn)";
+    var lUS = es ? "EE. UU. (" + reg.US.rounds + " rondas)" : "United States (" + reg.US.rounds + " rounds)";
+    var lEU = es ? "Europa (" + reg.EU.rounds + " rondas)" : "Europe (" + reg.EU.rounds + " rounds)";
+    var lROW = es ? "Resto del mundo (" + reg.ROW.rounds + " rondas)" : "Rest of World (" + reg.ROW.rounds + " rounds)";
+
+    $("[data-monthly-chart]").innerHTML =
+      '<svg viewBox="0 0 640 270" width="100%" role="img" aria-label="' + esc(chartTitle) + '">' +
+      '<rect width="640" height="270" fill="#ffffff"/>' +
+      '<text x="20" y="30" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="14" fill="#003399">' + esc(chartTitle) + '</text>' +
+      '<line x1="20" y1="42" x2="620" y2="42" stroke="#d9dde3" stroke-width="1"/>' +
+      '<text x="20" y="88" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="13" fill="#14181f">' + esc(lUS) + '</text>' +
+      '<rect x="210" y="68" width="' + barW(reg.US.usd_b_est) + '" height="30" fill="#003399" rx="2"/>' +
+      '<text x="' + (218 + barW(reg.US.usd_b_est)) + '" y="88" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="13" fill="#003399">$' + reg.US.usd_b_est + 'B</text>' +
+      '<text x="20" y="150" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="13" fill="#14181f">' + esc(lEU) + '</text>' +
+      '<rect x="210" y="130" width="' + barW(reg.EU.usd_b_est) + '" height="30" fill="#3a6bc9" rx="2"/>' +
+      '<text x="' + (218 + barW(reg.EU.usd_b_est)) + '" y="150" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="13" fill="#14181f">$' + reg.EU.usd_b_est + 'B</text>' +
+      '<text x="20" y="212" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="13" fill="#14181f">' + esc(lROW) + '</text>' +
+      '<rect x="210" y="192" width="' + barW(reg.ROW.usd_b_est) + '" height="30" fill="#999999" rx="2"/>' +
+      '<text x="' + (218 + barW(reg.ROW.usd_b_est)) + '" y="212" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="13" fill="#5b6472">$' + reg.ROW.usd_b_est + 'B</text>' +
+      '<text x="20" y="254" font-family="Source Sans 3, Arial, sans-serif" font-size="11.5" fill="#5b6472">CEAFE · 2026</text>' +
+      '</svg>';
+
+    $("[data-chart-summary]").textContent = es
+      ? "En el registro verificado de 2026 de CEAFE, las startups europeas acumulan " + reg.EU.rounds + " rondas frente a " + reg.US.rounds + " en Estados Unidos, pero el volumen captado en EE. UU. (~$" + reg.US.usd_b_est + "B) cuadruplica al europeo (~$" + reg.EU.usd_b_est + "B). La fragmentación del mercado europeo limita el tamaño medio de cada ronda."
+      : "In CEAFE's verified 2026 tracker, European startups account for " + reg.EU.rounds + " rounds versus " + reg.US.rounds + " in the United States, yet US capital raised (~$" + reg.US.usd_b_est + "bn) is four times Europe's (~$" + reg.EU.usd_b_est + "bn). Market fragmentation keeps average European ticket sizes smaller.";
+
+    var bullets = es ? [
+      "EE. UU.: ~$" + reg.US.usd_b_est + "B en " + reg.US.rounds + " rondas (tamaño medio ~$" + (reg.US.rounds ? (reg.US.usd_b_est / reg.US.rounds).toFixed(2) : "0") + "B).",
+      "Europa: ~$" + reg.EU.usd_b_est + "B en " + reg.EU.rounds + " rondas (tamaño medio ~$" + (reg.EU.rounds ? (reg.EU.usd_b_est / reg.EU.rounds).toFixed(2) : "0") + "B).",
+      "Lectura CEAFE: la fragmentación de capitales en la UE frena el escalado industrial frente a EE. UU."
+    ] : [
+      "United States: ~$" + reg.US.usd_b_est + "bn across " + reg.US.rounds + " rounds (avg. ~$" + (reg.US.rounds ? (reg.US.usd_b_est / reg.US.rounds).toFixed(2) : "0") + "bn).",
+      "Europe: ~$" + reg.EU.usd_b_est + "bn across " + reg.EU.rounds + " rounds (avg. ~$" + (reg.EU.rounds ? (reg.EU.usd_b_est / reg.EU.rounds).toFixed(2) : "0") + "bn).",
+      "CEAFE takeaway: fragmented EU capital markets constrain industrial scaling compared with the US."
+    ];
+    $("[data-chart-bullets]").innerHTML = bullets.map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("");
+    $("[data-legal-text]").textContent = es ? d.disclaimer.es : d.disclaimer.en;
+    bumpHeight();
+  }
+
+  function setLang(lang, persist) {
+    state.uiLang = lang === "en" ? "en" : "es";
+    if (persist !== false) { try { localStorage.setItem(CONFIG.LANG_STORAGE_KEY, state.uiLang); } catch (e) {} }
+    root.setAttribute("data-lang", state.uiLang);
+    root.lang = state.uiLang;
+    try { document.documentElement.lang = state.uiLang; } catch (e) {}
+    try { document.title = "CEAFE — " + t("title"); } catch (e) {}
+    $all("[data-set-lang]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-set-lang") === state.uiLang ? "true" : "false");
+    });
+    $all("[data-i18n]").forEach(function (el) { el.textContent = t(el.getAttribute("data-i18n")); });
+    applyNav();
+    renderData();
+    bumpHeight();
+  }
+
+  $all("[data-set-lang]").forEach(function (btn) {
+    btn.addEventListener("click", function () { setLang(btn.getAttribute("data-set-lang"), true); });
+  });
+
+  window.addEventListener("load", postHeight);
+  window.addEventListener("resize", postHeight);
+  if (window.ResizeObserver && root) { try { new ResizeObserver(postHeight).observe(root); } catch (e) {} }
+  try { if (document.fonts && document.fonts.ready) document.fonts.ready.then(postHeight); } catch (e) {}
+  setInterval(postHeight, 2000);
+
+  state.uiLang = preferredLang();
+  setLang(state.uiLang, false);
+
+  fetch(DATA_URL + (DATA_URL.indexOf("?") === -1 ? "?" : "&") + "v=" + Math.floor(Date.now() / 300000), { credentials: "omit", mode: "cors" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (data) {
+      state.data = data;
+      renderData();
+    })
+    .catch(function () {
+      var tb = $("[data-tbody-contracts]");
+      if (tb) tb.innerHTML = '<tr><td colspan="5" class="cn-error">' + esc(t("error")) + "</td></tr>";
+      bumpHeight();
+    });
+})();
+</script>
+
+<script>
+/* 22 Dec 2026: top pills jump to their subsection inside the ceafe.eu iframe (the page is not
+   internally scrollable, so a bare #hash does nothing). scrollIntoView scrolls the parent page. */
+(function () {
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute("href").slice(1), el = id && document.getElementById(id);
+    if (!el) return;
+    ev.preventDefault();
+    try { el.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { el.scrollIntoView(); }
+    try {
+      Array.prototype.slice.call(document.querySelectorAll('.ca-jump a')).forEach(function (x) { x.classList.toggle("is-active", x === a); });
+    } catch (e) {}
+    try {
+      var rect = el.getBoundingClientRect();
+      var offset = Math.round(rect.top + (window.scrollY || document.documentElement.scrollTop || 0));
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({ type: "ceafe-scroll-to", offset: offset, id: id }, "*");
+      }
+    } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

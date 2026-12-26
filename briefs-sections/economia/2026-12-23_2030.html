@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Wednesday, 23 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Wednesday, 23 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">China issues immediate rare-earth penalty benchmarks as US BIS blacklists 47 entities including France</h2>
+<p>China&rsquo;s Ministry of Industry and Information Technology (MIIT) published binding administrative penalty discretion benchmarks (工信部原〔2026〕262号) on Wednesday taking immediate effect under the Rare Earth Management Regulations, setting fines of eight to ten times illegal gains — or 1.2 million to 2 million yuan where gains fall below 500,000 yuan — for unauthorised purchasing, processing or selling of rare earths, alongside fines of 200,000 to 1 million yuan for traceability failures. In parallel, the US Bureau of Industry and Security (BIS) published Federal Register rule 91 FR 84485 adding 47 entities across 12 destinations — including France alongside China, Japan, South Korea, Taiwan, Singapore, Malaysia, the UAE, Brazil, Indonesia, Pakistan and Thailand — to the Entity List, while Chinese Foreign Ministry spokesperson Guo Jiakun reiterated Beijing&rsquo;s position on the US chip-curb bill and state outlets Global Times and Xinhua courted Brussels after Foreign Minister Wang Yi told Kaja Kallas that China is &ldquo;a partner, not a rival&rdquo;. What real shield does European industry possess when Washington expands extraterritorial blacklists and Beijing hardens its critical-minerals enforcement apparatus on the very same day? However, Beijing&rsquo;s diplomatic overture to Brussels arrives at the exact moment its industry ministry codifies maximum statutory penalties across the entire rare-earth chain, leaving European manufacturers exposed to administrative leverage from both sides. Without domestic refining, strategic stockpiling and European legal blocking mechanisms, Union firms will remain caught between US Entity List designations and Chinese raw-material control.</p>
+<p class="sources"><a href="https://www.miit.gov.cn/jgsj/ycls/wjfb/art/2026/art_fca8287bf44746db97c8d9e17111b1b9.html">Miit</a> · <a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261223_12085118.html">Fmprc</a> · <a href="https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list">Federalregister</a> · <a href="https://finance.biggo.com/news/0226b93a-634f-42ac-89b7-8055dc210810">Biggo</a> · <a href="https://x.com/i/status/2135760104444367293">X</a> · <a href="https://x.com/i/status/2135764156544622931">X</a></p>
+<p>Document: 工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知 — <a href="https://www.miit.gov.cn/jgsj/ycls/wjfb/art/2026/art_fca8287bf44746db97c8d9e17111b1b9.html">工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知</a></p>
+<p>Document: Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 23, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China — <a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261223_12085118.html">Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 23, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China</a></p>
+<p>Document: Federal Register :: Additions and Revisions to the Entity List — <a href="https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list">Federal Register :: Additions and Revisions to the Entity List</a></p>
+<h2 id="s2">EU gas storage falls to lowest seasonal level since 2012 ahead of Russian LNG ban as energy futures whipsaw over Hormuz</h2>
+<p>US Energy Information Administration (EIA) data, drawing on Gas Infrastructure Europe and Vortexa figures through 14 December, confirm that European Union natural gas storage stands at its lowest seasonal level since 2012 after entering winter roughly 75% full on 31 October compared with 81% a year earlier. How can Europe absorb another winter supply shock when its full ban on Russian liquefied natural gas (LNG) takes effect on 1 January 2027 — after EU imports of Russian LNG rose 6% year-on-year in November to 2.02 billion cubic feet per day (Bcf/d) — and disruptions in the Strait of Hormuz have sidelined more than 10 Bcf/d of Qatari LNG since March, driving EU imports of US LNG 61% above the five-year average to 8.8 Bcf/d? On Wednesday, global energy futures fell sharply — Brent down 3.1%, WTI 3.5% and European gas 5% — after Donald Trump downplayed immediate renewed strikes on Iran, while the Financial Times reported that Wall Street banks expect crude prices to fall in 2027 if hostilities end. However, fresh attacks on oil and LNG tankers off Basra and in Hormuz on the very same day illustrate how fragile verbal reassurance remains while maritime risk persists. Europe enters 2027 having traded Russian pipeline dependence for direct exposure to maritime chokepoints and US LNG pricing power.</p>
+<p class="sources"><a href="https://www.eia.gov/todayinenergy/detail.php?id=68645">EIA</a> · <a href="https://x.com/i/status/2135792459854631019">X</a> · <a href="https://x.com/i/status/2135733437491229116">X</a> · <a href="https://x.com/i/status/2135765386528247855">X</a> · <a href="https://x.com/i/status/2135746637716771076">X</a></p>
+<p>Document: www.eia.gov — <a href="https://www.eia.gov/todayinenergy/detail.php?id=68645">www.eia.gov</a></p>
+<h2 id="s3">Abu Dhabi&rsquo;s IRH agrees $1.25 billion investment in Essar Energy platform including the UK&rsquo;s Stanlow refinery</h2>
+<p>IRH Global Trading, the trading arm of Abu Dhabi-based International Resources Holding (IRH) — a subsidiary of 2PointZero Group within the IHC conglomerate overseeing more than $300 billion in assets — agreed on Wednesday to invest $1.25 billion via preference shares in India&rsquo;s Essar Energy platform, subject to regulatory approvals. Why does a Gulf sovereign-linked trading giant committing capital to an Indian-owned platform matter for Europe? Because the Essar platform, generating roughly $15 billion in annual revenue with plans to invest more than $5 billion in hydrogen, biofuels and sustainable aviation fuel, houses Britain&rsquo;s Stanlow oil refinery (EET Fuels), its terminals and its hydrogen and biofuels units, giving Abu Dhabi long-term crude supply and product offtake leverage over one of northwest Europe&rsquo;s core refining hubs. However, integrated EU energy majors such as TotalEnergies, Eni and Repsol possess the balance-sheet and industrial scale to structure equivalent partnerships in refining and renewable fuels, yet their retreat from traditional refining has left that space to Gulf sovereign capital. Strategic energy assets on the Union&rsquo;s doorstep are increasingly financed and supplied from outside Europe.</p>
+<p class="sources"><a href="https://www.business-standard.com/industry/news/abu-dhabi-s-irh-global-trading-to-invest-1-25-bn-in-essar-energy-126122301287_1.html">Business Standard</a> · <a href="https://x.com/i/status/2135734182164791459">X</a></p>
+<h2 id="s4">US third-quarter GDP confirmed at 4.3% as November PCE inflation climbs to a three-year high of 3.8%</h2>
+<p>The US Bureau of Economic Analysis (BEA) confirmed on Wednesday in its third estimate that US real GDP expanded at an annualised rate of 4.3% in the third quarter of 2026 — accelerating from 2.2% in the second quarter — powered by a 9.4% surge in real value added across private goods-producing industries, while the November Personal Consumption Expenditures (PCE) price index rose 3.8% year-on-year, its highest reading in three years, with core PCE at 3.4%. What does a US economy expanding above 4% alongside sticky price pressures mean for a sluggish Eurozone facing 3.7% inflation without comparable industrial momentum? The figures narrow room for rapid Federal Reserve rate cuts, keep US yields elevated and strengthen the dollar&rsquo;s pull on global savings despite a subdued Wall Street opening and housing-sector strain that has US homebuilder Lennar heading for its worst year since 2008. However, even with housing squeezed by borrowing costs, booming American manufacturing and technology investment widens the transatlantic growth and financing gap. This is the kind of comparison that should guide European decisions: not the narrative, but measurable weight.</p>
+<p class="sources"><a href="https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd">BEA</a> · <a href="https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026">BEA</a> · <a href="https://x.com/i/status/2135766089766158368">X</a> · <a href="https://x.com/i/status/2135780260004184131">X</a> · <a href="https://x.com/i/status/2135737959789814006">X</a> · <a href="https://x.com/i/status/2135792319869653267">X</a></p>
+<p>Document: GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026 — <a href="https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd">GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026</a></p>
+<p>Document: Personal Income and Outlays, November 2026 — <a href="https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026">Personal Income and Outlays, November 2026</a></p>
+<h2 id="s5">Mexico proposes customs re-declaration to Taiwan to stop AI servers inflating its US trade surplus</h2>
+<p>Mexico has approached Taiwanese officials and electronics manufacturers with a proposal to change how shipments of artificial intelligence chips and server components are declared so their value no longer inflates Mexico&rsquo;s goods trade surplus with the United States, Bloomberg reported via Taipei Times. Why is Mexico seeking to rewrite customs accounting with Taiwan? Because US tariff pressure targets bilateral goods deficits head-on: the US goods deficit with Mexico surpassed $200 billion in the first ten months of 2026, with computers and AI servers accounting for roughly three-quarters of that surge after Taiwanese-made components arrive in transit at California&rsquo;s Port of Long Beach, cross the border into Mexico for assembly and return north booked entirely as Mexican exports. However, shifting statistical attribution onto Taiwan would not alter the underlying dependence of US data centres on Asian semiconductor fabrication and cross-border assembly, merely redirecting Washington&rsquo;s scrutiny toward Taipei. The episode shows how US tariff pressure is pushing trading partners to contort customs rules simply to avoid becoming the White House&rsquo;s next target.</p>
+<p class="sources"><a href="https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869993">Taipeitimes</a> · <a href="https://x.com/i/status/2135743063049859410">X</a></p>
+<h2 id="s6">German Federal Patent Court invalidates key Infineon GaN patent claims, says China&rsquo;s Innoscience</h2>
+<p>Chinese power-semiconductor maker Innoscience announced on Wednesday that Germany&rsquo;s Federal Patent Court invalidated on 10 December the core claims of Infineon Technologies&rsquo; gallium nitride (GaN) patent DE 10 2017 103 054 B4 — the basis for the Munich Regional Court&rsquo;s 3 July 2026 infringement judgment against Innoscience — preserving the patent only in a substantially narrower form, and that the Munich court dismissed Infineon&rsquo;s request on 18 December for an additional infringement ruling on the narrowed claims. Can European semiconductor champions defend strategic segments such as power electronics through patent litigation alone against heavily scaled Chinese rivals? Gallium nitride chips are essential for AI data-centre power supplies, electric vehicles, telecoms infrastructure and defence-adjacent systems, one of the few semiconductor niches where European firms such as Germany&rsquo;s Infineon retain global leadership; separately on the European corporate front, Spanish insurer Santa Lucía is in talks to buy back Medvida Partners from US fund Elliott. However, the account comes solely from Innoscience&rsquo;s press release and the July infringement ruling remains before the appellate court, where Infineon retains its broader global patent portfolio and legal arguments. Even so, the setback is a stark reminder that Europe&rsquo;s technological edge cannot rest on courtroom injunctions without competitive domestic manufacturing scale inside the Union.</p>
+<p class="sources"><a href="https://www.prnewswire.com/news-releases/german-federal-patent-court-invalidates-key-infineon-patent-claims-underlying-infringement-judgment-against-innoscience-munich-court-rejects-additional-infringement-claims-302974179.html">Prnewswire</a> · <a href="https://x.com/i/status/2135746041232470192">X</a> · <a href="https://x.com/i/status/2135779483441397832">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

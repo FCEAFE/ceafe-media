@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — domingo, 20 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">domingo, 20 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Zelenski anuncia 9.850 millones de euros de la UE la próxima semana mientras Le Pen descarta nuevos fondos franceses</h2>
+<p>El presidente ucraniano, Volodímir Zelenski, anunció el domingo tras reunirse con sus diplomáticos en Bruselas que Kiev espera recibir 9.850 millones de euros de la Unión Europea la próxima semana —más de 8.000 millones destinados a defensa para cubrir íntegramente el presupuesto militar ucraniano de 2026 y 1.450 millones en asistencia macrofinanciera—, además de nuevos tramos ya acordados para enero. Ese mismo día, la líder opositora francesa Marine Le Pen aseguró que no cortaría toda la ayuda a Ucrania si gana las elecciones, pero descartó nuevos compromisos financieros por el déficit francés y sostuvo que la guerra no terminará por la vía militar, sino mediante negociaciones de paz. ¿Oculta un cheque semanal de 9.850 millones desde Bruselas la creciente tensión fiscal y política en las capitales europeas mientras Washington se repliega y se endurece la oposición interna en la segunda economía de la Unión? CEAFE señala que sostener financieramente a Kiev sin abrir en paralelo una negociación paneuropea con Moscú y Kiev deja a Europa financiando una guerra de desgaste sin salida política; cualquier acuerdo duradero deberá abordar tanto las garantías de seguridad europeas como la realidad de un conflicto que no se resuelve solo con transferencias mensuales. Sin embargo, con la Casa Blanca distanciada de las garantías de seguridad europeas y Kiev preparándose para un pulso prolongado, los socios de la UE siguen encadenando desembolsos de emergencia que mantienen el frente a flote sin alterar el estancamiento estratégico. Bruselas puede cubrir sobre el papel el presupuesto de defensa ucraniano de 2026, pero será la cohesión política en Europa Occidental la que decida si esos pagos siguen siendo viables en 2027.</p>
+<p class="sources"><a href="https://x.com/i/status/2134655616454988001">X</a> · <a href="https://x.com/i/status/2134674940892938725">X</a> · <a href="https://x.com/i/status/2134679594045210787">X</a> · <a href="https://x.com/i/status/2134597891738284538">X</a></p>
+<h2 id="s2">Actualización: Japón aprueba su plan de rearme de 410.000 millones de dólares con respaldo de EE. UU. y Europa ante las protestas de China, Rusia y Corea del Norte</h2>
+<p>El Gobierno de la primera ministra Sanae Takaichi aprobó formalmente la revisión de los tres documentos básicos de seguridad nacional de Japón —la primera reforma desde 2022— con un programa de defensa de 66,3 billones de yenes (410.000 millones de dólares) para el periodo fiscal 2027-2031, un aumento del 54 % sobre el plan anterior de 43 billones que asciende a unos 90 billones de yenes (556.000 millones de dólares) al incluir otros gastos de seguridad. El Departamento de Estado estadounidense elogió el liderazgo de Takaichi, los ministros británicos Rosalie Winterton y Luke Pollard celebraron la convergencia entre la seguridad europea y la indopacífica, la embajadora alemana Petra Sigmund comparó el esfuerzo japonés con el rearme de Berlín y el ministro filipino de Defensa, Gilberto Teodoro Jr., anticipó una cooperación más intensa; en sentido contrario, China presentó una protesta diplomática formal mientras el medio estatal Global Times informaba de un inusual ejercicio aéreo chino con más de diez cazas furtivos J-20 en combate simulado entre aviones furtivos, la portavoz rusa María Zajárova advirtió de que Moscú ajustará su planificación militar, Corea del Norte amenazó con señalar nuevos objetivos en territorio japonés y Corea del Sur convocó a diplomáticos nipones por las islas Dokdo/Takeshima. ¿Convertirán los ministerios y la industria de defensa europeos su respaldo retórico al rearme japonés en coproducción real, o absorberán los grandes contratistas estadounidenses el grueso de los pedidos mientras Europa observa desde la barrera? Extrayendo lecciones explícitas de Ucrania para preparar a sus fuerzas armadas, su industria y su sociedad para conflictos prolongados, Tokio define el despliegue militar chino como su mayor reto estratégico junto con el acercamiento entre China, Rusia y Corea del Norte. Sin embargo, las protestas internas en Tokio —con decenas de miles de manifestantes frente al Parlamento contra el gasto militar récord— y la fricción territorial con Seúl muestran lo frágil que sigue siendo el consenso regional incluso entre aliados de Washington. El programa quinquenal japonés consolida en el Indopacífico un ciclo de rearme que los planificadores europeos ya no pueden separar de su propio debate industrial y de disuasión.</p>
+<p class="sources"><a href="https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object">Euronews</a> · <a href="https://x.com/i/status/2134641035045392410">X</a> · <a href="https://x.com/i/status/2134658343537090865">X</a> · <a href="https://x.com/i/status/2134653078481916257">X</a></p>
+<h2 id="s3">Kirguistán suspende a un bróker cripto sancionado por la UE en la primera prueba de la herramienta antielusión de Bruselas</h2>
+<p>La agencia kirguisa de licencias de criptomonedas anunció que suspenderá a partir del 8 de enero la licencia de Bit Uni Broker, una de las tres plataformas cripto de Kirguistán incluidas en el 22.º paquete de sanciones de la Unión Europea contra Rusia, adoptado el 17 de diciembre. Ese paquete activó por primera vez la herramienta europea antielusión contra todo el sector de activos digitales de un tercer país —prohibiendo a ciudadanos y empresas de la UE operar con plataformas cripto radicadas en Kirguistán y vetando transacciones con el gran banco comercial MBank— después de que Biskek desoyera repetidos avisos informales de Bruselas. ¿Podrá la Unión replicar esta inusual muestra de eficacia regulatoria en plazas de tránsito mucho mayores de Asia Central y el Golfo, donde entidades rusas siguen canalizando pagos sancionados? El comisionado presidencial ucraniano de sanciones, Vladislav Vlasiuk, celebró el paso atrás kirguís como una primera prueba real para comprobar si el veto sectorial europeo logra reducir el volumen de pagos a través de redes vinculadas a Rusia como A7. Sin embargo, suspender la licencia de un solo bróker «hasta que se aclaren todas las circunstancias» queda lejos de desmantelar el entramado de intermediarios transfronterizos que ha florecido entre Rusia y Asia Central desde 2022. El gesto de Biskek demuestra que el peso regulatorio común de los Veintisiete surte efecto cuando Bruselas actúa sobre un canal financiero entero, pero solo la vigilancia sostenida dirá si Kirguistán cede de verdad o simplemente gana tiempo.</p>
+<p class="sources"><a href="https://kyivindependent.com/kyrgyzstan-bows-to-eus-crypto-sanctions-pressure-ukraine-says/">Kyivindependent</a> · <a href="https://x.com/i/status/2134657984475156826">X</a></p>
+<h2 id="s4">El ministro francés Barrot y el israelí Lapid chocan en Jerusalén por los asentamientos y Palestina mientras Eisenkot prepara su cita con Trump entre protestas violentas</h2>
+<p>El ministro francés de Exteriores, Jean-Noël Barrot, y su homólogo israelí, Yair Lapid, exhibieron profundas discrepancias el domingo en una rueda de prensa conjunta en Jerusalén, donde Barrot condenó la «expansión desenfrenada de asentamientos» y la violencia de colonos extremistas en Cisjordania por socavar la solución de dos Estados, al tiempo que subrayó que responsabilizar colectivamente a los judíos por las acciones del Gobierno israelí constituye antisemitismo. Lapid replicó que el reconocimiento unilateral francés de un Estado palestino fue «un error», pero se desmarcó de los sectores ultraderechistas israelíes que tratan a París como un rival y destacó que ambos países coinciden en impedir que Irán obtenga un arma nuclear y en que la ayuda humanitaria llegue a los civiles de Gaza y no a Hamás. Paralelamente, el primer ministro israelí, Gadi Eisenkot, se reunió con el embajador saliente en Washington, Yechiel Leiter, para preparar su encuentro del martes con el presidente Donald Trump, condenó las protestas antigubernamentales de la derecha en Tel Aviv en las que resultaron heridos 43 policías —lo que llevó al ministro de Seguridad a acusar a Benjamín Netanyahu de incitar al odio contra la policía— e impulsó un marco de servicio militar y civil para los ultraortodoxos. ¿Qué capacidad real de influencia conserva París o cualquier capital europea sobre Gaza y Cisjordania cuando las decisiones de seguridad se negocian en Washington y la propia coalición israelí afronta un pulso callejero interno? Las capitales europeas quedan reducidas a declaraciones diplomáticas al margen de una agenda regional que se define entre Jerusalén y la Casa Blanca. Sin embargo, el esfuerzo deliberado de Lapid por mantener abiertos los puentes con Francia —y el intento de Eisenkot por sostener el centro antes de viajar a Washington— indica que el nuevo Ejecutivo israelí sigue valorando el respaldo diplomático europeo frente a Irán aunque rechace las condiciones europeas sobre Gaza. La visita de Barrot evitó la ruptura franco-israelí, pero será la reunión del martes en la Casa Blanca la que marque el verdadero rumbo de la siguiente fase.</p>
+<p class="sources"><a href="https://x.com/i/status/2134642456914481326">X</a> · <a href="https://x.com/i/status/2134652120611565958">X</a> · <a href="https://x.com/i/status/2134653567914950668">X</a> · <a href="https://x.com/i/status/2134646153710842101">X</a> · <a href="https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured">Theguardian</a> · <a href="https://x.com/i/status/2134700355640320129">X</a></p>
+<h2 id="s5">Actualización: Polonia iza su bandera en Damasco tras 14 años en la visita de Sikorski a Al-Sharaa mientras Irak y el Kurdistán pactan seguridad fronteriza</h2>
+<p>Polonia reabrió formalmente su embajada en Damasco e izó su bandera por primera vez en 14 años durante la visita del viceprimer ministro y titular de Exteriores, Radosław Sikorski, quien se reunió en la capital siria con el presidente Ahmed al-Sharaa para restablecer las relaciones a nivel de embajadores y abordar el apoyo polaco a la transición y reconstrucción del país. Al otro lado de la frontera, las autoridades federales iraquíes y el Gobierno Regional del Kurdistán acordaron coordinar la seguridad de sus fronteras internacionales. ¿Anticipa el regreso unilateral de Varsovia a Damasco una carrera diplomática entre capitales europeas por ganar posición en la Siria posbélica antes de que Bruselas acuerde un marco común de reconstrucción y sanciones? Sikorski enmarcó la reapertura en la normalización siria y sostuvo que no habrá paz duradera en Oriente Próximo dejando fuera a Siria, reflejando la presión creciente de varios Estados miembros para tratar directamente con Damasco sobre migración, estabilidad fronteriza y seguridad regional. Sin embargo, las tensiones milicianas en el Levante —visibles en la gran movilización de Hezbolá en Beirut y en la necesidad de que Bagdad y Erbil refuercen su coordinación fronteriza— recuerdan con qué rapidez la inestabilidad regional desborda las fronteras sirias. Reabrir una embajada sienta a Polonia en la mesa con Damasco, pero convertir esa presencia diplomática en estabilidad duradera en la vecindad sur exigirá peso europeo coordinado y no banderas nacionales dispersas.</p>
+<p class="sources"><a href="https://x.com/i/status/2134707703742079225">X</a> · <a href="https://x.com/i/status/2134685286051258371">X</a> · <a href="https://x.com/i/status/2134657574037225674">X</a> · <a href="https://x.com/i/status/2134661381060280592">X</a></p>
+<h2 id="s6">Rubio tilda a Cuba de «Estado fallido» bajo el bloqueo petrolero estadounidense mientras Díaz-Canel y La Habana ofrecen diálogo y Lula nombra canciller</h2>
+<p>El secretario de Estado estadounidense, Marco Rubio, calificó a Cuba de «Estado fallido» en declaraciones a Fox News difundidas el domingo y aseguró que la Administración Trump hará todo lo posible para acelerar el cambio político en la isla, aunque advirtió de que desmontar un régimen de casi 70 años será «un proceso, no un acontecimiento aislado», mientras <em>The Washington Post</em> recordaba el grave deterioro económico cubano desde el bloqueo petrolero impuesto por Washington en enero. En sentido más conciliador, el presidente cubano Miguel Díaz-Canel reiteró ante la Asamblea Nacional que Cuba no desea la confrontación con Estados Unidos y confirmó que este año ha habido comunicación directa con Washington, al tiempo que el representante permanente de Cuba ante la ONU, Ernesto Soberón Guzmán, aseguró el domingo que La Habana está dispuesta a dialogar en igualdad de condiciones; en paralelo, el presidente brasileño Luiz Inácio Lula da Silva confirmó a Audo Faleiro como próximo ministro de Exteriores de Brasil. ¿Qué exposición legal y económica afrontan las empresas españolas y europeas de turismo, transporte marítimo y comercio en el Caribe si Washington endurece las sanciones secundarias y la interdicción energética unilateral sin respaldo de Bruselas? Tras la captura del venezolano Nicolás Maduro en enero, la ofensiva diplomática y económica estadounidense en el hemisferio occidental obliga a los gobiernos latinoamericanos a recalibrar entre disuasión y acomodo, mientras voces en el Congreso estadounidense como el representante Thomas Massie advierten contra nuevas intervenciones militares sin autorización legislativa. Sin embargo, la oferta de diálogo de Díaz-Canel y de la misión cubana ante la ONU —sumada al hecho de que muchas compañías europeas ya han reducido su exposición desde enero— sugiere que La Habana percibe escaso margen en un choque abierto y busca una salida negociada. Que la presión de Rubio quede en asfixia económica o derive en una escalada mayor pondrá a prueba tanto los límites de la extraterritorialidad estadounidense como la cohesión diplomática latinoamericana bajo el nuevo canciller brasileño.</p>
+<p class="sources"><a href="https://x.com/i/status/2134702889649971697">X</a> · <a href="https://x.com/i/status/2134391195631534234">X</a> · <a href="https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says">Al Jazeera</a> · <a href="https://www.foxnews.com/media/rubio-calls-cuba-failed-state-says-trump-administration-push-accelerate-change">Foxnews</a> · <a href="https://x.com/i/status/2134695478361014355">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

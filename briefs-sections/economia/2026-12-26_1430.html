@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Saturday, 26 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Saturday, 26 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Trump plans to sign Export Control Modernization Act with 150-day ultimatum to allies on chip gear as China vows firm countermeasures</h2>
+<p>President Donald Trump stated on Christmas Eve that he will sign the Export Control Modernization Act passed unanimously by the US Congress, even after warning that the measure could trigger &ldquo;a full-scale trade war and worse&rdquo;, adding that he will use his discretionary authority to allow sales of chips that are no longer cutting-edge. The inclusion of the MATCH Act inside the package hands Washington a 150-day lever to press allies such as the Netherlands and Japan to align their restrictions on semiconductor lithography and machinery with US rules or face extraterritorial action, posing an immediate question for Europe: how much of ASML&rsquo;s industrial base — around a quarter of whose revenues come from China, with roughly half of that business, including servicing, potentially exposed according to Reuters — can be sacrificed before European sovereignty over its premier technology champion is hollowed out? Congressional backing hardened after reports that advanced US Nvidia chips continued reaching China, reinforced by research highlighted by CSIS indicating that eight Chinese open-weight artificial-intelligence models across six labs were initiated on US-made Nvidia Blackwell processors. The Dutch government has objected on sovereignty grounds and plans to push back alongside European Union partners, while on 25 December Chinese Foreign Ministry spokesperson Guo Jiakun called the bill a &ldquo;serious deviation from the common understanding reached by the two presidents&rdquo; and warned Beijing will respond with &ldquo;firm countermeasures&rdquo;, echoing a condemnation from China&rsquo;s Ministry of Commerce even after Washington and Beijing extended their trade truce until 10 July 2027 earlier this week. Without a common industrial, technological and defence base, Europe will remain dependent on decisions taken in Washington or Beijing. However, Trump&rsquo;s stated readiness to authorise sales of non-cutting-edge US chips while Congress tightens extraterritorial pressure on allied equipment makers threatens to leave European suppliers absorbing both the commercial hit and Chinese retaliation risk — including potential rare-earth curbs — while US tech firms retain selective market access. Unless Brussels and The Hague turn legal objections into a unified European trade-defence stance, the single most strategic asset of Europe&rsquo;s semiconductor industry will remain a bargaining chip in a bilateral Washington–Beijing standoff.</p>
+<p class="sources"><a href="https://x.com/i/status/2136521706336354342">X</a> · <a href="https://x.com/i/status/2136620512029909389">X</a> · <a href="https://x.com/i/status/2136552599239139375">X</a> · <a href="https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips">Euronews</a> · <a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261225_12086533.html">Fmprc</a></p>
+<p>Document: Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 25, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China — <a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261225_12086533.html">Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 25, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China</a></p>
+<p>Document: MATCH Act — <a href="https://www.govinfo.gov/app/details/BILLS-119hr8170ih">MATCH Act</a></p>
+<h2 id="s2">German industrial output heads for fifth straight annual drop as BDI warns of 15,000 monthly job losses and DGB demands curbs on Chinese dumping</h2>
+<p>Germany&rsquo;s industrial output is set to fall by 1.5% in 2026, marking a fifth consecutive year of contraction, Federation of German Industries (BDI) Managing Director Tanja Gönner warned news agency dpa on Saturday, noting that &ldquo;the situation is reaching its limit&rdquo; with factories running far below capacity and roughly 15,000 industrial jobs lost every month. The scale of this erosion — compounded by mounting closures among SME suppliers and outbound investment — confronts the European Union with a structural question: if its largest manufacturing economy cannot retain production lines that Gönner warns will not return once lost, the entire bloc&rsquo;s industrial chain faces permanent hollowing out. In a separate dpa interview published the same day, German Trade Union Confederation (DGB) Chair Yasmin Fahimi accused Chancellor Friedrich Merz&rsquo;s coalition of having &ldquo;no plan&rdquo; to protect the European single market from a wave of cheap, dumped Chinese imports or from Chinese acquisitions designed to absorb European technological know-how. Fahimi called for a coordinated push on investment and innovation across the EU single market and urged requiring major foreign investors to form joint ventures with European partners, rejecting social cuts and austerity as an answer to the industrial slump. However, although Gönner pointed to &ldquo;physical AI&rdquo; — combining artificial intelligence with sensors, robotics and German industrial data — as a viable route to new business models, turning that edge into factories on European soil requires cheaper energy, faster permitting and firm trade defence rather than fragmented national debates. Without an active European industrial strategy pairing single-market protection with capital mobilisation, Europe&rsquo;s manufacturing core will keep losing ground to US subsidies and Chinese scale.</p>
+<p class="sources"><a href="https://x.com/i/status/2136699785587364207">X</a> · <a href="https://x.com/i/status/2136706827337244694">X</a> · <a href="https://dpa-international.com/economics/urn:newsml:dpa.com:20090101:261226-930-200889/">Dpa International</a> · <a href="https://dpa-international.com/economics/urn:newsml:dpa.com:20090101:261226-930-200979/">Dpa International</a></p>
+<h2 id="s3">Euro falls 9.1% against the dollar in 2026 — its worst year since 2015 — weighed down by the &lsquo;AI dollar&rsquo; and yield gap</h2>
+<p>The euro has dropped 9.1% against the US dollar in 2026, sliding from above $1.20 in January to $1.0662 on 16 December — its lowest level since March 2025 — and trading around $1.0704 on 22 December, putting the single currency on track for its steepest annual decline since 2015 despite three interest-rate hikes by the European Central Bank this year. Currency weakness in the middle of ECB tightening exposes a deeper European vulnerability: when global capital chases stronger growth and returns in US technology assets, European households and firms pay more for dollar-denominated energy and commodities while European companies find less funding to scale at home. Behind the slide sits a widening macroeconomic and financial gap: the US economy grew at an annualised 4.3% in the third quarter — roughly a third of it driven by investment in computers, information-processing equipment and software — compared with 1.6% annualised in the eurozone, extending America&rsquo;s year-on-year growth lead to 15 consecutive quarters. With US two-year yields near 4.86% versus 3.09% for German equivalents, and the Federal Reserve signalling two further hikes in 2027 while the ECB appears done after raising its deposit rate to 2.75%, foreign investors now hold $24.8 trillion in US equities after adding $314 billion in net stock purchases and $341 billion in Treasuries during the first ten months of 2026. These figures show how the size of European states leaves them unable to compete alone against much larger global powers. However, a weaker euro offers limited relief to European exporters when US tariffs and sluggish external demand erode price competitiveness, while raising the risk of imported inflation if energy prices climb. Narrowing the &ldquo;AI dollar&rdquo; gap will depend less on interest rates than on Europe building deep capital markets capable of keeping its own savings invested in productive technology at home.</p>
+<p class="sources"><a href="https://x.com/i/status/2136696868910362652">X</a> · <a href="https://www.euronews.com/2026/12/26/the-ai-dollar-is-crushing-the-euro-could-parity-be-next-in-2027">Euronews</a></p>
+<h2 id="s4">China&rsquo;s Industry Ministry plans 2027 capacity controls in solar and lithium batteries while accelerating 6G and AI megaclusters</h2>
+<p>China&rsquo;s Ministry of Industry and Information Technology (MIIT) announced at its annual National Work Conference in Beijing on 25–26 December that it will impose production-capacity controls across the solar and lithium-battery sectors in 2027 to curb &ldquo;disorderly and irrational competition&rdquo;. For European clean-tech manufacturers battered by years of Chinese price-cutting, Beijing&rsquo;s pledge poses a practical test: whether state-directed consolidation will genuinely raise export prices and ease dumping, or simply concentrate Chinese market power in fewer, larger and even more cost-disciplined state champions. Alongside capacity management in mature green sectors, the MIIT&rsquo;s ten-point 2027 agenda redirects resources toward frontier infrastructure, committing to build ultra-scale intelligent computing clusters, accelerate 6G innovation, roll out smart factories under the &ldquo;AI plus manufacturing&rdquo; drive and use open tenders to scale humanoid robotics and embodied intelligence. The ministry also ordered faster settlement of overdue payments to enterprises and the launch of an initial batch of support centres for specialised manufacturing SMEs. However, even if curbing domestic price wars eventually stabilises global solar and battery margins, Beijing is simultaneously channelling state coordination into the next generation of industrial and telecommunications standards where European firms are fighting not to fall behind. Whether Europe responds with an upstream push of its own — rather than reacting only once overcapacity hits its borders — will define the bloc&rsquo;s clean-tech and telecoms resilience in 2027.</p>
+<p class="sources"><a href="https://x.com/i/status/2136686204733001927">X</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027">Bloomberg</a> · <a href="https://finance.biggo.com/news/c4ba87fe-4fc1-4ddc-bf1d-848e2b687f42">Biggo</a></p>
+<h2 id="s5">IRGC threatens US-linked AI centres in the Gulf as SoftBank pauses SB Energy IPO</h2>
+<p>Islamic Revolutionary Guard Corps spokesperson Hossein Mohebbi warned on 25 December that renewed US airstrikes in the new year would trigger retaliation against American artificial-intelligence investments in the Middle East, threatening to reduce them &ldquo;to ashes&rdquo;, while in a parallel financial setback SoftBank Group paused plans to take public its SB Energy subsidiary, which leads the $500 billion PORTS-Pike AI data-centre project in Ohio. Together, the security threat in the Gulf and the IPO pause in the United States expose two sides of the same vulnerability for European firms and governments increasingly dependent on non-European hyperscale compute and data layers: externally concentrated infrastructure combines direct geopolitical exposure with fragile, heavily leveraged financing. Prior IRGC target lists circulated in March named regional cloud facilities tied to Google, Microsoft and Oracle in Israel and the Gulf, alongside Meta, Apple and Emirati AI partner G42. On the financial side, SoftBank faces rising borrowing costs on the Ohio project — launched in March with US Commerce Secretary Howard Lutnick and Energy Secretary Chris Wright — where a crucial Nvidia credit backstop of up to $105 billion depends on SB Energy financing and completing power and data-centre infrastructure, prompting executives to explore alternative capacity in Malaysia. However, neither regional war threats nor financial friction are halting global hyperscaler expansion; instead, they are repricing where sovereign, reliable compute can safely sit. That reassessment gives Europe a narrow window to position stable, rule-of-law domestic infrastructure — provided member states first clear their power-grid bottlenecks.</p>
+<p class="sources"><a href="https://x.com/i/status/2136591595927470137">X</a> · <a href="https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake">Al Jazeera</a> · <a href="https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/">Japantimes</a></p>
+<h2 id="s6">Global banks face Q4 surge in AI-assisted cyberattacks as Fed warns autonomous agents could trigger deposit runs</h2>
+<p>Around 90% of AI-assisted cyberattacks recorded in 2026 were concentrated in the fourth quarter at volumes five to ten times normal levels, according to Financial Times reporting citing security firm Aviatrix, while Federal Reserve Governor Michael Barr warned that third-party autonomous AI agents with access to banking credentials could trigger rapid deposit runs. For European financial institutions — still digesting the payment-card breach at Italy&rsquo;s Nexi reported in the previous edition on 25 December — the sudden compression of vulnerability patching windows from 30 days to under 24 hours poses a direct operational-resilience challenge under the EU&rsquo;s DORA framework. Reported incidents include an attacker using Anthropic&rsquo;s Claude Code and testing tool Artex to penetrate up to nine South Korean banks and expose 68,000 records, a 12-day outage at Principal Financial and a two-day disruption at Standard Chartered. Major US banks describe their cybersecurity budgets as &ldquo;essentially unlimited&rdquo; at JPMorgan and are expanding staff — including 1,000 contractors at Bank of America — while Barr specifically flagged consumer-facing autonomous agents such as Meta&rsquo;s Muse and OpenAI&rsquo;s Dots as potential vectors for synchronised fund withdrawals. However, rushing emergency patches under 24-hour pressure has already triggered self-inflicted operational outages, including a one-day disruption at JPMorgan, showing that defensive automation can introduce fresh systemic fragility. European supervisors and banks will need real-time shared threat intelligence and strict authentication safeguards for AI agents before agentic banking scales across the single market.</p>
+<p class="sources"><a href="https://x.com/i/status/2136628068316053674">X</a> · <a href="https://dealroom.co/news/other-ncbx7a-hacking-has-been-democratised-banks-face-onslaught-of-ai-assisted-attack/">Dealroom</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

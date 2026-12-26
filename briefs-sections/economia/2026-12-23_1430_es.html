@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — miércoles, 23 de diciembre de 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">miércoles, 23 de diciembre de 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Actualización: China estudia vetar exportaciones de tierras raras frente a la ley estadounidense de chips de IA que amenaza a ASML y a los proveedores aliados</h2>
+<p>China estudia imponer nuevas restricciones de amplio alcance —incluida una posible prohibición de exportaciones y licencias sobre equipos extranjeros de fabricación de semiconductores que contengan minerales chinos— en represalia por la ley estadounidense de controles a los chips de inteligencia artificial (tramitada junto a la ley MATCH), aprobada por unanimidad en el Congreso para prohibir durante al menos 18 meses la venta a China de chips avanzados de IA y presionar a los aliados para que restrinjan sus equipos bajo amenaza de medidas unilaterales de Washington. Los fabricantes europeos de maquinaria de semiconductores —encabezados por la neerlandesa ASML, cuyas acciones cedieron un 2,5 % hasta 1.263 euros en Ámsterdam— quedan atrapados en una doble pinza: según JPMorgan y Bank of America, la presión estadounidense pone en riesgo entre el 10 % y el 15 % de los ingresos de ASML y hasta la mitad de su negocio de mantenimiento de equipos DUV ya instalados en China, mientras Pekín concentra el 91 % del refinado mundial de tierras raras y su suspensión temporal sobre controles extraterritoriales expira el 10 de enero. ¿Puede permitir la Unión Europea que Washington dicte a quién exporta su principal campeón industrial mientras Pekín responde con armas minerales? El ministro de Comercio japonés advirtió de que la norma estadounidense amenaza el derecho soberano de terceros países a decidir sus propios controles, y en el archivo de CEAFE la presión sobre ASML arranca al menos desde enero de 2024, cuando canceló envíos a China a petición de EE. UU., pasando por las quejas de Pekín en septiembre de 2024 y la resistencia neerlandesa de mayo de 2026. Sin embargo, el presidente Donald Trump evitó comprometerse a firmar la ley —respondió «ya veremos» y advirtió a The Wall Street Journal de que podría desatar una «grave guerra comercial»—, manteniendo a la industria europea en vilo entre el Congreso y la Casa Blanca. Hasta que Europa responda en bloque y blinde sus cadenas de suministro tecnológicas, sus empresas líderes seguirán expuestas al fuego cruzado entre las dos superpotencias.</p>
+<p class="sources"><a href="https://x.com/i/status/2135699522269413761">X</a> · <a href="https://x.com/i/status/2135681332705448173">X</a> · <a href="https://x.com/i/status/2135636544723542116">X</a> · <a href="https://x.com/i/status/2135624931413250167">X</a> · <a href="https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/">Forbes</a> · <a href="https://www.techtimes.com/articles/332876/20261222/asml-warns-match-act-could-weaken-china-servicing-keeps-30-duv-chip-tool-capacity-plan.htm">Techtimes</a> · <a href="https://x.com/i/status/1742010694671765659">X</a> · <a href="https://x.com/i/status/1832892714976714988">X</a> · <a href="https://x.com/i/status/2058658083702734962">X</a></p>
+<p>Documento: MATCH Act — <a href="https://www.govinfo.gov/app/details/BILLS-119hr8170ih">MATCH Act</a></p>
+<h2 id="s2">La canadiense Cohere cierra la combinación empresarial de 20.000 millones de dólares con la pionera alemana de IA soberana Aleph Alpha</h2>
+<p>La empresa canadiense de inteligencia artificial corporativa Cohere anunció el 23 de diciembre el cierre definitivo, tras obtener todas las autorizaciones regulatorias, de su combinación empresarial con la alemana Aleph Alpha, con sede en Heidelberg, una operación valorada en torno a 20.000 millones de dólares (17.340 millones de euros) desde su anuncio en abril de 2026. El acuerdo traslada el control societario principal de la gran apuesta alemana de IA soberana —respaldada por grupos europeos como Schwarz Group, que comprometió 500 millones de euros, Bosch y SAP— a una matriz extracomunitaria con sede en Toronto, abriendo serias dudas sobre si Europa es capaz de retener en manos propias la tecnología que despliegan sus administraciones públicas e industrias reguladas. Cohere obtiene cerca del 85 % de sus ingresos de despliegues privados para bancos, telecos y gobiernos, y presenta la fusión como el primer grupo transatlántico de IA soberana anclado en Canadá y Alemania; CEAFE señala que presentar un control accionarial extracomunitario como «soberano» confunde el alojamiento local de datos con una autonomía tecnológica real, especialmente cuando existen actores europeos con escala o balance como Mistral AI, SAP o Deutsche Telekom. Sin embargo, la permanencia de Schwarz Group como socio financiero y el compromiso de mantener los equipos de ingeniería en Alemania preservan a corto plazo la continuidad de los contratos públicos europeos. Actuar juntos no es un adorno político: es la única forma de alcanzar una escala que ya tienen otros.</p>
+<p class="sources"><a href="https://x.com/i/status/2135691890712297700">X</a> · <a href="https://x.com/i/status/2135691891089748385">X</a> · <a href="https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination">Cohere</a> · <a href="https://aimagazine.com/news/cohere-sovereign-ai-the-aleph-alpha-merger-us-20bn-value">Aimagazine</a></p>
+<h2 id="s3">La FCC de EE. UU. autoriza la venta de la filial de cables submarinos Sparkle de Telecom Italia al Tesoro italiano y a Retelit bajo compromisos de seguridad con Washington</h2>
+<p>La Comisión Federal de Comunicaciones de Estados Unidos (FCC) autorizó el 23 de diciembre el traspaso de las licencias de Sparkle —la filial de cables submarinos de Telecom Italia (TIM)— a Boost Bidco, el vehículo controlado por el Ministerio de Economía y Finanzas italiano (MEF) y por Retelit, participada por el fondo español de infraestructuras Asterion, despejando el último permiso regulatorio extranjero pendiente para cerrar la operación a comienzos de 2027. Aunque la venta mantiene una red crítica de conectividad del Mediterráneo y el Atlántico bajo capital público italiano y privado español, el proceso deja una pregunta incómoda para la soberanía digital europea: ¿por qué una operación entre socios comunitarios depende del visto bueno de un regulador estadounidense? La intervención de la FCC se deriva de las filiales norteamericanas de Sparkle, que opera rutas estratégicas entre Europa, Oriente Próximo, África y América. Sin embargo, la autorización quedó estrictamente condicionada al cumplimiento de un acuerdo vinculante de seguridad firmado el 25 de noviembre por Boost Bidco, Boost HoldCo y las sociedades del grupo Sparkle con las autoridades estadounidenses, lo que incorpora obligaciones permanentes de supervisión de Washington sobre un activo de propiedad europea. Incluso cuando Europa consigue conservar infraestructuras estratégicas en manos comunitarias, los cuellos de botella regulatorios transatlánticos siguen fijando sus condiciones.</p>
+<p class="sources"><a href="https://x.com/i/status/2135679067668062523">X</a> · <a href="https://www.teleborsa.it/News/2026/12/23/tim-via-libera-usa-alla-vendita-di-sparkle-a-mef-e-retelit-closing-possibile-gia-a-inizio-2027-59.html">Teleborsa</a></p>
+<h2 id="s4">La AIE advierte de un «nuevo mundo energético» por la guerra entre EE. UU. e Irán mientras las renovables alcanzan el 50,7 % en la UE y la inflación resiste en el 3,7 %</h2>
+<p>El director ejecutivo de la Agencia Internacional de la Energía (AIE), Fatih Birol, advirtió al Financial Times de que el choque de suministro provocado por la guerra entre Estados Unidos e Irán ha dado paso a un «nuevo mundo energético» que proyectará una «sombra larga y oscura» sobre los mercados, mientras el exenviado energético estadounidense Amos Hochstein señaló a Euronews el 23 de diciembre que Irán intentará retener su control sobre el estrecho de Ormuz «durante mucho tiempo» y que la vía solo permanece abierta gracias a un despliegue militar masivo de Estados Unidos. El coste de esa vulnerabilidad se refleja directamente en los precios y en la política monetaria europea: el dato adelantado de Eurostat situó la inflación de la eurozona en el 3,7 % interanual en noviembre (frente al 4,0 % de octubre), con la energía un 18,1 % más cara que hace un año y los alimentos frescos en el 5,1 %, y fuertes divergencias internas que van del 6,1 % en Lituania, el 6,0 % en Bulgaria, el 5,6 % en Italia y el 4,1 % en España al 2,7 % en Alemania y el 3,1 % en Francia, lo que lleva a Bloomberg a apuntar que el endurecimiento monetario del Banco Central Europeo podría no haber concluido tras la subida de tipos de la semana pasada. En el frente eléctrico, Eurostat publicó el 23 de diciembre que el 50,7 % de la electricidad generada en la UE en el tercer trimestre de 2026 procedió de energías renovables —encabezadas por la solar (44,2 %), la eólica (29,9 %) y la hidráulica (10,2 %), con Letonia en el 96,9 % y Dinamarca en el 96,2 % frente al 13,5 % de Malta y el 16,8 % de Eslovaquia—. Sin embargo, el retroceso puntual del crudo el 23 de diciembre tras las declaraciones de Trump descartando un ataque inmediato ofrece solo un alivio táctico mientras las reservas europeas de gas continúan en mínimos de varios años. La electrificación renovable atenúa la dependencia eléctrica, pero el precio del petróleo y del GNL del Golfo sigue marcando la inflación y el coste del dinero en Europa.</p>
+<p class="sources"><a href="https://x.com/i/status/2135669318339666311">X</a> · <a href="https://x.com/i/status/2135700174437851452">X</a> · <a href="https://x.com/i/status/2135681052157030601">X</a> · <a href="https://x.com/i/status/2135680592138174559">X</a> · <a href="https://x.com/i/status/2135677219066282056">X</a> · <a href="https://x.com/i/status/2135685612984274980">X</a> · <a href="https://x.com/i/status/2135662817361510643">X</a></p>
+<h2 id="s5">Actualización: Japón fija en 151,7 billones de yenes su borrador presupuestario récord para 2027 con una previsión de crecimiento del 1,4 %</h2>
+<p>La primera ministra japonesa, Sanae Takaichi, presentó el 23 de diciembre un borrador de presupuesto inicial récord de 151,7 billones de yenes (938.000 millones de dólares) para el año fiscal 2027 —casi 30 billones más que los 122,3 billones iniciales de 2026—, combinando un gasto en defensa que superará por primera vez los 10 billones de yenes con un recorte del impuesto al consumo sobre alimentos y una previsión oficial de crecimiento real del PIB del 1,4 % frente al 1,0 % estimado para 2026, informó Kyodo News. ¿Cómo responderán los mercados internacionales de deuda soberana cuando una gran economía del G7 expande sus cuentas ordinarias casi una cuarta parte en un solo ejercicio en pleno repunte energético global? El proyecto, cuya aprobación por el Consejo de Ministros está prevista para este viernes, integra en el presupuesto ordinario partidas antes tramitadas como suplementarios y proyecta ingresos fiscales cercanos a los 100 billones de yenes, además de recuperar más de 3 billones mediante la revisión de exenciones y fondos públicos ociosos. Sin embargo, Tokio aseguró que mantendrá las nuevas emisiones de bonos soberanos en torno a 39,5 billones de yenes —en línea con el ejercicio actual—, fiando el equilibrio fiscal a la pujanza recaudatoria. La acogida de los inversores a las cuentas japonesas servirá de referencia para unas capitales europeas sometidas a una tensión similar entre el rearme, el coste energético y la disciplina fiscal.</p>
+<p class="sources"><a href="https://x.com/i/status/2135640465160421429">X</a> · <a href="https://x.com/i/status/2135651946958848260">X</a> · <a href="https://x.com/i/status/2135668868374749340">X</a> · <a href="https://english.kyodonews.net/articles/-/95395">Kyodonews</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

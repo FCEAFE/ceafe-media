@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Friday, 25 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Friday, 25 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">US Treasury controls $12.26 billion in Venezuelan resource revenues through extraterritorial custody account</h2>
+<p>A Congressional Research Service report (CRS IN12767) published on 23 December documents that the Trump administration collected $12.26 billion in Venezuelan natural-resource export revenues between January and September 2026 through a US-administered Venezuela Custody Account held outside the country, following the capture and arrest of Nicolás Maduro in January. Based on a KPMG audit released by the State Department in November, proceeds were routed initially through Qatar National Bank before moving in late January to Citibank under US Treasury administration, with oil accounting for 98.7% of deposits and gold, minerals and fertilisers for the remaining 1.3%. Disbursements totalled $12.11 billion over the same period — 98.8% injected as US dollars through foreign-exchange operations with Venezuela&rsquo;s central and commercial banks and 1.1% paid to vendors and international bodies — each released only after a request from Caracas&rsquo;s acting government and case-by-case State Department approval, leaving $168.6 million in the account on 30 September ($50,000 still in Qatar) after $12.5 million in interest. How can an arrangement placing a sovereign state&rsquo;s primary export income under foreign executive control be squared with the so-called rules-based international order? The audit omits the criteria used by the State Department to approve or deny each disbursement, the commercial terms on which Venezuelan crude was sold, and how long Washington intends to keep the mechanism running, while US banks have flagged anti-money-laundering concerns and Executive Order 14373 shields the account from seizure by 2017 sovereign-default bondholders and expropriation claimants. CEAFE&rsquo;s archive tracks Venezuela across 455 posts since 4 November 2019, when it already highlighted Washington&rsquo;s double standard in pressing Europeans to curb trade while granting waivers to US oil majors in Venezuela; today CEAFE notes that the scheme confirms effective extraterritorial control over Caracas&rsquo;s core resources, exposing the uneven standard with which international organisations and European capitals judge Washington&rsquo;s conduct compared with that of rival powers. However, oversight pressure is building inside Washington itself, where lawmakers have requested records from banks and the New York Federal Reserve and are weighing a Government Accountability Office audit or legislation to condition or terminate the account. Whether Congress reins in the custody arrangement will test if any institutional check remains on unilateral resource trusteeship in the Western Hemisphere.</p>
+<p class="sources"><a href="https://www.congress.gov/crs-product/IN12767">Congress</a> · <a href="https://x.com/i/status/1191460280917778434">X</a></p>
+<p>Document: www.congress.gov — <a href="https://www.congress.gov/crs-product/IN12767">www.congress.gov</a></p>
+<h2 id="s2">Japan agrees to record $10.25 billion five-year US troop-hosting deal while diversifying oil and rare-earth supplies</h2>
+<p>Prime Minister Sanae Takaichi&rsquo;s Cabinet approved on 25 December a record ¥1.66 trillion ($10.25 billion) five-year host-nation support package for US forces in Japan covering fiscal years 2027 to 2031, an increase of more than 50% over the ¥1.1 trillion ($6.5 billion) agreed for the previous cycle. The commitment accompanies a record ¥151.66 trillion ($936 billion) general-account budget and a ¥14.1 trillion FY2026 supplementary package, alongside a $2.3 billion programme to extract rare earths at a remote Pacific island; Takaichi also announced that crude-oil diversification away from the Strait of Hormuz will cover nearly 100% of normal January demand without tapping national strategic reserves. Are European capitals prepared to match the speed with which Indo-Pacific allies are securing critical energy and mineral supply chains while Washington raises the price of its overseas military footprint? Japan&rsquo;s Ministry of Defence framed the strategic shift around &ldquo;the most severe and complex security environment since the end of WWII&rdquo;, while Beijing&rsquo;s Foreign Ministry accused Tokyo of whitewashing wartime history and paving the way for remilitarisation, even as Japan paired its fiscal surge with outreach to South Korea, upcoming Southeast Asia visits and defence-industry consultations in Türkiye. However, lifting host-nation payments to $10.25 billion deepens Tokyo&rsquo;s structural reliance on the US security umbrella at a moment when Washington is demanding ever higher financial contributions from its partners. Japan&rsquo;s fiscal mobilisation demonstrates how swiftly a frontline state can marshal resources when deterrence is at stake, yet it also underscores that paying for external protection is no substitute for sovereign capability.</p>
+<figure class="brief-figure">
+<img src="charts/bases_eeuu_en.png" alt="US global military presence" />
+<figcaption>US global military presence</figcaption>
+</figure>
+
+<p class="sources"><a href="https://x.com/i/status/2136394015410901251">X</a> · <a href="https://x.com/i/status/2136397804004430101">X</a> · <a href="https://x.com/i/status/2136408280075293086">X</a> · <a href="https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn">Al Jazeera</a> · <a href="https://x.com/i/status/2136388999426015432">X</a> · <a href="https://x.com/i/status/2136430498071412749">X</a></p>
+<h2 id="s3">Iran pitches a post-US Persian Gulf security order with China as Tehran ties Hormuz reopening to US halt</h2>
+<p>Iranian Foreign Minister Abbas Araghchi declared during a visit to Uzbekistan on 25 December that reopening the Strait of Hormuz depends on the United States halting its &ldquo;aggression&rdquo; and ending the war, urging Gulf states to join a &ldquo;new security order&rdquo;. In parallel, Iranian Parliament Speaker Mohammad Bagher Ghalibaf went further, asserting that the previous Persian Gulf security order &ldquo;has collapsed&rdquo;, that Tehran &ldquo;can no longer trust this America, this West and this culture&rdquo;, and that Iran will &ldquo;look toward the East&rdquo; and take &ldquo;significant steps with China&rdquo; and regional neighbours to build an alternative arrangement. What real leverage remains for the European Union — whose economies stay exposed to energy transit through a chokepoint handling roughly a fifth of global seaborne oil — while Washington, Tehran and Beijing contest the rules of the Gulf without a European voice at the table? CEAFE&rsquo;s archive tracks the Hormuz crisis across 321 posts since 16 February 2020, when Germany was still trying to revive an EU maritime mission in the strait without ever establishing an autonomous European deterrent. CEAFE notes that the conclusion is the same once again: either Europe acts as one, or each country is left in a supporting role. However, Beijing has shown little appetite so far for replacing the US Navy as the military guarantor of Persian Gulf shipping lanes, preferring commercial and energy leverage over direct armed entanglement. Until maritime security is restored on verifiable terms, Iranian diplomacy will continue using energy risk as a lever in great-power competition.</p>
+<p class="sources"><a href="https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz">Al Jazeera</a> · <a href="https://x.com/i/status/2136403482538131500">X</a> · <a href="https://x.com/i/status/2136429910197498170">X</a> · <a href="https://x.com/i/status/2136375988896366665">X</a> · <a href="https://x.com/i/status/1229154750580613125">X</a></p>
+<h2 id="s4">China condemns US threats of military force and blockade against Cuba</h2>
+<p>Chinese Foreign Ministry spokesperson Guo Jiakun urged Washington on 25 December to immediately halt threats of military force, its oil blockade and sanctions against Cuba, calling reported US consideration of armed action a serious violation of the UN Charter. Beijing&rsquo;s statement follows remarks by Donald Trump and Defense Secretary Pete Hegseth pointing to military options within weeks and the deployment of US Navy vessels off Cuba&rsquo;s northern coast. What credibility remains in Europe&rsquo;s defence of international law when Beijing casts itself as the formal defender of the UN Charter in the Caribbean while the European Union stays silent over US military coercion in its historic Ibero-American sphere? Through its messaging on Havana — paired with diplomatic backing for other states facing extraterritorial US pressure — Beijing aims to widen its political standing across the Global South by portraying American foreign policy as arbitrary and destabilising. However, Cuba&rsquo;s deepening economic and energy crisis leaves Havana with few tangible options beyond rhetorical backing from Beijing, which has offered no military guarantee against the United States. The diplomatic clash over the island confirms that major powers now compete just as fiercely to define the legal narrative of every regional crisis.</p>
+<p class="sources"><a href="https://x.com/i/status/2136392209402667475">X</a> · <a href="https://x.com/i/status/2136368299889815765">X</a></p>
+<h2 id="s5">Eastern Libya&rsquo;s Khalifa Haftar hands army command to son Saddam in dynastic transfer rejected by Tripoli</h2>
+<p>Eastern Libyan military commander Khalifa Haftar handed control of the Libyan National Army (LNA) to his son, Saddam Haftar, on 25 December, a dynastic transfer swiftly rejected by the Tripoli-based parliament. The succession move in Benghazi raises immediate doubts over whether UN-backed efforts to unify Libya&rsquo;s rival institutions can survive the consolidation of hereditary military rule in the east. For the European Union, a permanently fractured Libya directly complicates migration management in the central Mediterranean, North African energy transit and efforts to curb Russian and external military entrenchment along Europe&rsquo;s southern flank. CEAFE&rsquo;s archive tracks Haftar&rsquo;s moves since 19 January 2020, when his forces shut down Libyan oil output and exposed the inability of European capitals — split by competing national interests between Tripoli and Benghazi — to forge a common Mediterranean policy. However, neither the Tripoli parliament&rsquo;s formal rejection nor international diplomatic resolutions carry the enforcement capacity on the ground to reverse facts established by armed factions in the east. Without a genuinely collective European Mediterranean strategy, Brussels will remain reactive to power transitions dictated by local strongmen and their outside patrons.</p>
+<p class="sources"><a href="https://x.com/i/status/2136401781634826372">X</a> · <a href="https://x.com/i/status/2136403741800612124">X</a> · <a href="https://x.com/i/status/2136382719248502962">X</a> · <a href="https://x.com/i/status/1219033032499384320">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

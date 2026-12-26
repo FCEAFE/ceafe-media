@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Friday, 25 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Friday, 25 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Turkey set to begin transferring its Russian S-400 systems to Indonesia in the coming hours</h2>
+<p>Turkey is preparing to begin physically transferring its Russian-made S-400 air-defence systems to Indonesia in the coming hours, sources told Reuters exclusively on 24–25 December, in a decisive update to earlier reports that Ankara was moving to divest the batteries. Will parting with the S-400 batteries allow Ankara to exit US CAATSA sanctions and return to the F-35 fighter programme — where Foreign Military Sales require State Department approval and Congressional notification — and how will Moscow react to the re-export of its flagship air-defence system to Southeast Asia? CEAFE&rsquo;s archive tracks this standoff across 86 posts since October 2019, when Washington formally expelled Turkey from the F-35 programme over the S-400 purchase and CEAFE noted that the European Union had no voice in a strategic bargain unfolding in its immediate neighbourhood. While Jakarta seeks to diversify its high-altitude air defence with non-Western suppliers, Ankara&rsquo;s move again highlights the weight of bilateral US leverage along NATO&rsquo;s southern flank. However, removing the batteries from Turkish soil does not automatically resolve deeper divergences between Ankara, Washington and European allies over defence-industrial autonomy, nor does it guarantee swift US export licences for new deliveries. Whether the transfer quickly unlocks Turkey&rsquo;s return to Western combat-air programmes will test how transactional security diplomacy around the Mediterranean has become.</p>
+<p class="sources"><a href="https://x.com/i/status/2136313501572374610">X</a> · <a href="https://www.reuters.com/world/asia-pacific/turkey-set-transfer-russian-s-400-missile-systems-indonesia-sources-say-2026-12-24/">Reuters</a> · <a href="https://x.com/i/status/2136291413264670729">X</a> · <a href="https://x.com/i/status/1183349099887841280">X</a> · <a href="https://x.com/i/status/1189073796210348033">X</a></p>
+<h2 id="s2">Trump claims &lsquo;total control&rsquo; over Greenland and having &lsquo;taken over Venezuela&rsquo; while threatening Cuba and claiming Antarctica</h2>
+<p>At a Christmas Eve event on 24 December, US President Donald Trump claimed that the United States exercises &ldquo;total control&rdquo; over Greenland — &ldquo;call it ownership if you want&rdquo; — asserted that Washington has &ldquo;taken over Venezuela&rdquo; while earning &ldquo;billions and billions of dollars&rdquo;, and warned that Cuba is in a &ldquo;very weakened state&rdquo; and &ldquo;can&rsquo;t have anything that&rsquo;s even potentially offensive&rdquo;. What does this openly unilateral language mean for Europeans when the White House speaks of the sovereign territory of an EU and NATO member state, Denmark, as though it were a US possession? CEAFE&rsquo;s archive documents US pressure over Greenland across 418 posts since November 2019, when it already warned that Washington&rsquo;s interest could mean backing the island&rsquo;s separation from Denmark and the EU, in contrast to the EU–Greenland–Denmark Joint Declaration signed in September 2026. Trump also extended his territorial rhetoric to the South Pole, saying that &ldquo;a lot of countries would like to claim Antarctica, but we have it and we&rsquo;re going to keep it for a long time, hopefully forever&rdquo;, while contrasting Russia&rsquo;s roughly 45 icebreakers with America&rsquo;s single vessel as Washington pairs Secretary of State Marco Rubio&rsquo;s contacts with Havana with the first US sanction against a private Cuban company. However, declarations of control neither alter the legal force of the Antarctic Treaty nor Danish sovereignty over Greenland, even as they erode trust among allies that still rely on Washington for core security guarantees. No member state, on its own, has the scale of the powers it hopes to sit beside at the same table.</p>
+<p class="sources"><a href="https://x.com/i/status/2136267241381318859">X</a> · <a href="https://x.com/i/status/2136267281399226726">X</a> · <a href="https://x.com/i/status/2136091195285676185">X</a> · <a href="https://x.com/i/status/1191019343112486914">X</a> · <a href="https://x.com/i/status/2097071593641939136">X</a></p>
+<h2 id="s3">Update: Trump confirms he will sign the China AI-chip export-control bill as Beijing weighs rare-earth curbs</h2>
+<p>President Donald Trump confirmed on 24 December that he will sign the bipartisan Export Controls Modernization Act — passed unanimously by Congress, including a 331–0 vote in the House of Representatives — tightening curbs on Chinese access to advanced artificial-intelligence chips, while signalling selective enforcement from the White House by saying he wants to protect elite chips while still selling other semiconductors worldwide. Does Washington&rsquo;s attempt to shield frontier silicon without forfeiting global revenue expose Europe&rsquo;s vulnerability, given that Beijing has already vowed &ldquo;resolute countermeasures&rdquo;, is weighing rare-earth export restrictions reaching even foreign chipmaking equipment, and issued through China&rsquo;s Commerce Ministry its 2026 Report on US WTO Compliance? CEAFE&rsquo;s archive tracks this asymmetry across 47 posts on rare earths since December 2019, when the Pentagon began stockpiling strategic magnets as China supplied roughly 80% of US demand and a May 2020 post highlighted Beijing&rsquo;s use of these minerals as geopolitical leverage. According to the South China Morning Post, Trump downplayed retaliation risks by citing his &ldquo;good relationship&rdquo; with Beijing even as both powers sharpen reciprocal tools in semiconductors and critical minerals. However, unlike China — which answers US controls with real leverage over raw materials and trade challenges — European governments and suppliers continue absorbing Washington&rsquo;s extraterritorial curbs without deploying comparable reciprocal instruments. How selectively the White House enforces the new statute, and whether Beijing triggers a rare-earth ban, will shape industrial supply chains entering 2027.</p>
+<p class="sources"><a href="https://x.com/i/status/2136238007480893520">X</a> · <a href="https://x.com/i/status/2136254351349842024">X</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits">SCMP</a> · <a href="https://x.com/i/status/2136182695218876758">X</a> · <a href="https://x.com/i/status/2136291660480790650">X</a> · <a href="https://x.com/i/status/1208011598008397825">X</a> · <a href="https://x.com/i/status/1260916565685555200">X</a></p>
+<h2 id="s4">Russia warns Lithuania of a decisive response to any restriction on transit to Kaliningrad</h2>
+<p>Russian Foreign Ministry spokeswoman Maria Zakharova warned Lithuania that any restriction on communications between regions of the Russian Federation is &ldquo;absolutely unacceptable&rdquo; and will be treated as a &ldquo;deliberate hostile action&rdquo;. To what extent is Moscow leaning on the Suwałki corridor — the narrowest land link between the Baltic states and the rest of the European Union and NATO — to deter European capitals from tightening sanctions while Western attention is split between Ukraine and the Middle East? Shortly afterwards, Kaliningrad Governor Alexei Besprozvannykh told TASS (Russian state media) that the response to any threat or attempted seizure would be &ldquo;immediate&rdquo; and &ldquo;not to the liking of European countries&rdquo;. CEAFE&rsquo;s archive tracks this corridor&rsquo;s fragility across 52 posts on Kaliningrad since May 2020, including the June 2022 standoff when Lithuania enforced EU sanctions on rail transit of goods to the exclave and Russia&rsquo;s January 2024 electronic-warfare tests that disrupted GPS signals across nearly half of Poland and the Suwałki corridor. However, Vilnius has approved no new road or rail transit blockade in recent days, pointing to pre-emptive Russian deterrence rather than a reaction to an immediate shift on the ground. Keeping the Baltic flank stable will require firm European cohesion and credible home-grown deterrence that leaves frontline states insulated from bilateral intimidation.</p>
+<p class="sources"><a href="https://x.com/i/status/2136307193880440908">X</a> · <a href="https://t.me/tassagency_en/102357">TASS</a> · <a href="https://x.com/i/status/1538162299164319748">X</a> · <a href="https://x.com/i/status/1748246180335620381">X</a></p>
+<h2 id="s5">Trump imposes a 100% tariff on anthracite coal imports and orders a review of white-collar offshoring</h2>
+<p>US President Donald Trump announced on 25 December that he had signed documents imposing a 100% tariff on anthracite coal imports — arguing it will make domestic mines thrive and provide &ldquo;additional national security&rdquo; — alongside a presidential memorandum ordering a review of the offshoring of skilled white-collar jobs outside the United States. How far can Washington stretch the national-security label to erect barriers over both commodities and digital services while deepening its energy footprint in Europe? In parallel, US Ambassador to Belgium Bill White hailed more than $45 billion in US liquefied natural gas shipments to Europe passing through Belgian ports, while India&rsquo;s tech trade body Nasscom urged the White House to weigh the mutual benefits of global digital-services operations. However, while US LNG cargoes fill an immediate gap left by the exit from Russian gas, Washington&rsquo;s routine resort to national-security tariffs shows that heavy energy and trade reliance on a single external supplier carries a steep strategic cost. Cutting European exposure to imported fossil fuels and strengthening domestic industrial resilience remain an urgent practical priority for the Union.</p>
+<p class="sources"><a href="https://truthsocial.com/@realDonaldTrump/117844033745177599">Truthsocial</a> · <a href="https://x.com/i/status/2136215404653548022">X</a> · <a href="https://x.com/i/status/2136250581752881550">X</a> · <a href="https://x.com/i/status/2136205359735820644">X</a> · <a href="https://x.com/i/status/2136164260166173089">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

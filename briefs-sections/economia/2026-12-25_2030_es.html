@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — viernes, 25 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">viernes, 25 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">EE. UU. proyecta ventas de GNL a Europa por 45.000 millones de dólares en 13 años a través de la terminal belga de Fluxys en Zeebrugge</h2>
+<p>El embajador de Estados Unidos en Bélgica, Bill White, declaró al <em>Financial Times</em> y publicó en X —en un mensaje redifundido el 25 de diciembre por CEAFE— que Washington proyecta de forma conservadora ventas de gas natural licuado (GNL) estadounidense a Europa por 45.000 millones de dólares en 13 años a través de la terminal belga de Fluxys en Zeebrugge, instando a Bélgica a abrir una licitación pública para sustituir el contrato de la rusa Novatek PJSC. ¿Supone sustituir el gas ruso por contratos a largo plazo de GNL estadounidense en una de las principales puertas de regasificación europeas un paso hacia la autonomía energética, o el cambio de una dependencia exterior por otra bajo presión comercial de Washington? La ofensiva llega días antes de que entre en vigor el 1 de enero de 2027 el veto comunitario al GNL ruso —que representa alrededor del 17 % de las necesidades europeas de gas—, mientras las reservas subterráneas de la UE han descendido este invierno a su nivel más bajo desde 2012 según la EIA y la industria europea ya paga un gas natural varias veces más caro que el estadounidense (63,0 €/MWh en la UE-27 en 2024 frente a 13,8 €/MWh en EE. UU. en 2023 según datos de Eurostat y la EIA). White vinculó además los flujos de Zeebrugge al compromiso comercial de la UE de adquirir 750.000 millones de dólares en energía estadounidense; el archivo de CEAFE sigue el dossier del GNL europeo en 87 publicaciones desde el 5 de noviembre de 2020. Sin embargo, con el corte del suministro ruso a la vuelta de la esquina y unos inventarios invernales bajos, Bélgica y Bruselas disponen de escaso margen inmediato para prescindir del GNL estadounidense sin tensar aún más los precios industriales. El diseño de la licitación de Zeebrugge —diversificando entre EE. UU., Catar, Noruega y el norte de África— determinará cuánto poder de fijación de precios conserva Europa la próxima década.</p>
+<p class="sources"><a href="https://x.com/i/status/2136447732927885362">X</a> · <a href="https://x.com/i/status/2136373733870780672">X</a> · <a href="https://www.energyconnects.com/news/gas-lng/2026/december/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/">Energyconnects</a> · <a href="https://x.com/i/status/1324445059064991747">X</a></p>
+<h2 id="s2">Un ciberataque contra la italiana Nexi roba datos de tarjetas de pago en 42.000 transacciones</h2>
+<p>El grupo italiano de pagos Nexi confirmó el 25 de diciembre que unos atacantes lograron acceso no autorizado a uno de sus sistemas —detectado el 10 de diciembre y divulgado inicialmente el 21 de diciembre— y sustrajeron datos de tarjetas de pago, incluidos números de tarjeta, códigos CVV en un número limitado de casos y datos de contacto en una proporción aún menor. ¿Están blindando los grandes procesadores europeos de pagos digitales sus infraestructuras críticas al ritmo que exige la creciente ofensiva cibernética contra servicios financieros y de transporte europeos? Con sede en Milán, Nexi precisó que la brecha afectó a unas 42.000 transacciones —el 0,0001 % de los cerca de 42.000 millones de operaciones anuales que procesa—, notificó el incidente a la autoridad italiana de protección de datos y a las redes de tarjetas, y subrayó que la autenticación reforzada mediante aplicaciones móviles y biometría impide autorizar pagos protegidos solo con los datos robados. Sin embargo, aunque el alcance reducido y las exigencias europeas de autenticación reforzada bajo PSD2 han contenido pérdidas sistémicas, el intervalo de once días entre la detección y la primera comunicación pública atraerá el escrutinio regulatorio en Roma y Bruselas. Consolidar redes de pago europeas resilientes y transparentes es una condición indispensable para construir una alternativa soberana creíble frente a los esquemas estadounidenses de tarjetas.</p>
+<p class="sources"><a href="https://x.com/i/status/2136509811843911991">X</a> · <a href="https://en.ilsole24ore.com/art/nexi-has-detected-unauthorised-access-to-one-of-our-systems-AJO0GvwC">Il Sole 24 Ore</a></p>
+<h2 id="s3">China consolida el tercer puesto tras EE. UU. y Alemania en el Índice de Potencia Manufacturera 2026 como único país del «top 4» que avanza</h2>
+<p>China conservó el tercer puesto mundial en 2025 por detrás de Estados Unidos y Alemania —tras adelantar a Japón en 2024— y fue el único país entre los cuatro primeros que mejoró su puntuación, según el Informe del Índice de Desarrollo de Potencia Manufacturera de China 2026 presentado el 25 de diciembre en Pekín por la Academia China de Ingeniería y recogido por el medio estatal chino <em>Global Times</em> (redifundido por CEAFE). ¿Cuánto tiempo podrán defender sus márgenes los campeones industriales alemanes y franceses frente a la escala china respaldada por política industrial estatal si Europa sigue compitiendo de forma fragmentada? El índice, que evalúa a nueve economías (China, EE. UU., Alemania, Japón, Reino Unido, Francia, Corea del Sur, India y Brasil), sitúa a China en primer lugar por escala y le atribuye liderazgo global en siete sectores, entre ellos equipos TIC, buques de alta tecnología, material ferroviario avanzado, vehículos de nueva energía y equipos eléctricos. CEAFE señala que mientras los europeos sigamos midiendo nuestro peso país por país, la comparación con Estados Unidos o China estará perdida de antemano. Sin embargo, incluso descontando el sesgo de un estudio elaborado por instituciones estatales chinas, Europa mantiene cuellos de botella de alto valor añadido en litografía ultravioleta extrema, máquina-herramienta de precisión y software industrial. Proteger esa ventaja exigirá energía competitiva y un mercado de capitales europeo con escala real, no solo aranceles defensivos parciales.</p>
+<p class="sources"><a href="https://www.globaltimes.cn/page/202612/1376890.shtml">Global Times</a> · <a href="https://x.com/i/status/2136447814100254787">X</a></p>
+<h2 id="s4">Rusia pone en marcha nuevas unidades de refino para aliviar la escasez interna de combustible mientras sus importaciones marítimas repuntan un 13 %</h2>
+<p>El Gobierno ruso anunció el 25 de diciembre, tras una reunión presidida por el viceprimer ministro Alexander Novak con petroleras y autoridades regionales, la entrada en servicio de nuevas unidades de refino para elevar el procesamiento de crudo y estabilizar el suministro interior de carburantes. ¿Cómo afecta al equilibrio global de destilados medios —en un mercado donde la Unión Europea sigue siendo importadora neta de diésel— que el antiguo mayor exportador mundial de diésel marítimo tenga que recurrir a mayores compras exteriores por el desgaste de sus refinerías? Datos del sector y de LSEG citados por Reuters apuntan a que las importaciones marítimas rusas de carburantes de automoción crecerán un 13 % mensual en diciembre hasta unas 440.000 toneladas métricas, después de que varias regiones impusieran restricciones minoristas y mientras la menor actividad de refino empuja la extracción anual de crudo ruso hacia su mínimo en 17 años. Sin embargo, la menor demanda invernal en transporte y agricultura ha mitigado las colas en gasolineras registradas durante el verano. Incluso con unidades reparadas volviendo a operar, la merma estructural del refino ruso erosiona los ingresos fiscales del Kremlin y estrecha la oferta mundial de diésel.</p>
+<p class="sources"><a href="https://live.euronext.com/en/financial-news/russian-government-says-new-equipment-oil-plants-will-boost-fuel-supply">Euronext</a></p>
+<h2 id="s5">China saca de fábrica una tuneladora de roca dura de 13,23 metros con su primer rodamiento principal nacional de 7,6 metros</h2>
+<p>La mayor tuneladora abierta de roca dura de fabricación nacional china, con un diámetro de excavación de 13,23 metros, salió de fábrica en Changshu (provincia de Jiangsu), según informó el 25 de diciembre la cuenta estatal china @ChinaScience. ¿Hasta qué punto amenaza este salto en ingeniería mecánica pesada un nicho donde fabricantes europeos de tuneladoras y rodamientos han mantenido durante décadas una primacía tecnológica casi indiscutida? Equipada con el primer rodamiento principal de roca dura de 7,6 metros desarrollado en China —con una vida útil nominal superior a 15.000 horas—, la máquina elimina un cuello de botella extranjero que históricamente cubrían especialistas europeos como la alemana Herrenknecht y fabricantes de rodamientos como SKF y Schaeffler, reforzando la competitividad china en licitaciones internacionales de ferrocarril, energía hidroeléctrica e infraestructuras subterráneas. Sin embargo, acreditar una vida útil nominal en planta dista aún de desplazar a los líderes europeos en geologías alpinas o túneles profundos complejos, donde décadas de fiabilidad sobre el terreno y servicio de ciclo de vida sostienen la preferencia de los operadores. Para los exportadores europeos de bienes de equipo, el hito confirma que la sustitución china de importaciones apunta a la mecánica de precisión con el mismo empuje que a los semiconductores.</p>
+<p class="sources"><a href="https://x.com/i/status/2136431767917916375">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

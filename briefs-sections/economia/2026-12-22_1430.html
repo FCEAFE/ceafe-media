@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Tuesday, 22 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Tuesday, 22 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: China vows &lsquo;resolute countermeasures&rsquo; over US MATCH Act as European chip stocks fall and ASML warns of deeper shortages</h2>
+<p>A Chinese Commerce Ministry (MOFCOM) spokesperson warned on Tuesday that Beijing will take &ldquo;resolute countermeasures&rdquo; if the United States enacts the 2026 Export Control Modernization Act and the extraterritorial provisions of the MATCH Act — passed 331–0 by the US House of Representatives on Monday — while the European Union formally expressed its &ldquo;regret&rdquo;, Japan&rsquo;s trade minister warned the bill &ldquo;could undermine other nations&rsquo; right to decide their own export controls&rdquo; and European Parliament trade committee (INTA) chair Bernd Lange declared Washington had crossed a &ldquo;red line&rdquo; because European sovereignty &ldquo;is not negotiable&rdquo;. How can European semiconductor-equipment makers sustain their investments and global market share if Washington uses unilateral legislative threats to compel the Netherlands and Japan to mirror its export curbs? The twin warnings from Beijing and Brussels hit markets immediately: Dutch lithography champion ASML — which warned the restrictions could worsen chip shortages and accelerate China&rsquo;s drive to build domestic machines — along with ASM International and BE Semiconductor Industries led losses at the European open, while Samsung Electronics, SK Hynix and Hanmi Semiconductor weighed on Asian equities and Nvidia, Lam Research, Micron and AMD traded lower ahead of Wall Street&rsquo;s open. Since CEAFE began tracking ASML&rsquo;s strategic role in November 2021, US pressure on European lithography has intensified alongside a structural innovation gap: according to the European Commission&rsquo;s 2025 R&amp;D Scoreboard, the EU&rsquo;s share of global corporate R&amp;D has fallen from 23.2% in 2015 to 16.8% in 2025 while China&rsquo;s more than doubled from 7.5% to 16.3%, with no European firm among the top ten drivers of global R&amp;D growth. CEAFE notes: without a common industrial, technological and defence base, Europe will remain dependent on decisions taken in Washington or Beijing.</p>
+<figure class="brief-figure">
+<img src="charts/rd2000_spec_en.png" alt="Top 2,000 corporate R&amp;D investors: US, China and EU-27" />
+<figcaption>Top 2,000 corporate R&amp;D investors: US, China and EU-27</figcaption>
+</figure>
+
+<p>However, Reuters reported on Tuesday that ASML will maintain its long-term expansion plans despite the MATCH Act, signalling confidence that structural demand for advanced lithography will outlast Washington&rsquo;s legislative cycle. Whether European capitals back Lange&rsquo;s rhetoric with industrial funding and legal pushback will determine if Europe sets its own rules or ends up enforcing US technology policy.</p>
+<p class="sources"><a href="https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html">CNBC</a> · <a href="https://www.chinadailyhk.com/hk/article/644658">Chinadailyhk</a> · <a href="https://x.com/i/status/2135334730354573722">X</a> · <a href="https://x.com/i/status/2135306602496545111">X</a> · <a href="https://x.com/i/status/2135337058017435831">X</a> · <a href="https://x.com/i/status/2135311744067043747">X</a> · <a href="https://x.com/i/status/2135327018195550315">X</a> · <a href="https://x.com/i/status/1460353764779610113">X</a></p>
+<p>Document: MATCH Act — <a href="https://www.govinfo.gov/app/details/BILLS-119hr8170ih">MATCH Act</a></p>
+<h2 id="s2">Germany&rsquo;s SAP enters exclusive talks to acquire French AI business-planning firm Pigment</h2>
+<p>German enterprise-software group SAP SE and Paris-based Pigment announced on 22 December that they have entered exclusive negotiations for SAP to acquire Pigment, an AI-native business-planning platform, in a transaction expected to close in the first half of 2027 subject to works-council consultation and regulatory approvals, with financial terms undisclosed. Can intra-European consolidation at scale stem the steady flow of European AI startups onto Silicon Valley balance sheets, underscored by Nvidia&rsquo;s $12.93 billion acquisition of Hugging Face? SAP chief executive Christian Klein said combining Pigment&rsquo;s Graphite compute engine — capable of running thousands of concurrent AI agents across finance, supply chain, procurement and human resources — with SAP Business Data Cloud and Joule will accelerate autonomous enterprise planning while preserving open connectivity alongside SAP Analytics Cloud in one of the few software segments where a European champion retains global scale. However, with closing pushed to the first half of 2027, the deal must clear French labour consultations and competition review while US hyperscalers continue pouring tens of billions of dollars into rival agentic-AI suites. Executing the integration swiftly will test whether Europe&rsquo;s largest software group can turn domestic AI acquisitions into lasting continental competitiveness.</p>
+<p class="sources"><a href="https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/">SAP</a></p>
+<h2 id="s3">Intel secures Chinese commitments for over 2 million Crescent Island AI chips as Nvidia halts shipments</h2>
+<p>Intel has secured purchase commitments in China for more than 2 million of its upcoming Crescent Island AI chips from technology giants including ByteDance, Alibaba and Tencent, Reuters reported exclusively on Tuesday. Priced at an estimated $8,000 to $11,000 per unit, the commitments total $16 billion to $22 billion — two to three times the $7.3 billion revenue Intel&rsquo;s data-centre and AI division posted in the third quarter — after Nvidia halted Chinese shipments of its export-compliant RTX Pro 5500 this month despite holding over 3 million orders from the same three Chinese companies. If a single export-adapted chip immediately attracts up to $22 billion in Chinese demand, how coherent is Washington&rsquo;s chokehold strategy when its own suppliers race to fill every regulatory gap while European silicon designers remain on the sidelines? Adding to pressure on Nvidia, a Chinese regulator opened an inquiry on Tuesday into a local fintech over how it disclosed an Nvidia chip purchase, while the South China Morning Post reported an internal letter from Jensen Huang stressing US national security, and Intel executives targeted Q2 2027 for mass production of Crescent Island. However, Reuters sources differed on whether the commitments are binding and Intel has told customers it can supply 500,000 to 1 million units a year, stretching delivery of 2 million chips across two to four years even before any further tightening under the MATCH Act. Intel&rsquo;s commercial lifeline will hinge as much on White House licensing tolerance as on its own manufacturing execution.</p>
+<p class="sources"><a href="https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/">Stockanalysis</a> · <a href="https://x.com/i/status/2135267661546189101">X</a> · <a href="https://x.com/i/status/2135279202492432528">X</a> · <a href="https://x.com/i/status/2135262016491385027">X</a></p>
+<p>Document: MATCH Act — <a href="https://www.govinfo.gov/app/details/BILLS-119hr8170ih">MATCH Act</a></p>
+<h2 id="s4">Citigroup agrees to sell frozen Russian shares in Lukoil and Rostelecom after OFAC clearance</h2>
+<p>Citigroup confirmed an agreement to sell Russian equities underlying cancelled depositary-receipt programmes — including shares in sanctioned oil major Lukoil, steelmaker Magnitogorsk Iron and Steel Works (MMK), Rostelecom and Sistema — to an unidentified, non-sanctioned buyer after securing government approvals including clearance from the US Treasury&rsquo;s Office of Foreign Assets Control (OFAC), Reuters and TASS reported Tuesday. Why are US depositary banks able to clean up their balance sheets and channel blocked Russian shares into structured private deals while European banks and Brussels remain mired in a legal impasse over immobilised Russian assets? Citigroup follows BNY on 3 December and JPMorgan earlier this year in offloading Russian equity positions frozen since 2022, after Reuters reported in November that a consortium led by US billionaire Todd Boehly agreed to acquire Lukoil&rsquo;s international assets in exchange for $10 billion in frozen Lukoil shares held by foreign investors and US depositary banks. However, Citigroup declined to confirm whether its sale is linked to the Boehly consortium or to disclose the buyer or price, keeping the ultimate beneficiaries opaque. For European regulators, the pace of OFAC-licensed exits raises an uncomfortable question over whether the EU&rsquo;s sanctions architecture protects European institutions or simply shifts restructuring opportunities to Wall Street.</p>
+<p class="sources"><a href="https://x.com/i/status/2135256536809177160">X</a> · <a href="https://x.com/i/status/2135260270113198280">X</a> · <a href="https://x.com/i/status/2135274624971657241">X</a></p>
+<h2 id="s5">IEA warns on Chinese solar dominance as EU gas storage hits lowest level since 2012 and Middle East risks lift crude</h2>
+<p>The International Energy Agency (IEA) warned on Tuesday that diversifying renewable-energy supply chains is vital as China retains global dominance in solar-module manufacturing, on the same day the US Energy Information Administration (EIA) noted that EU natural gas storage has fallen to its lowest seasonal level since 2012 and crude prices firmed on Middle East maritime risks after an unidentified projectile struck a tanker near Saudi Arabia&rsquo;s Jazan oil terminal. Can the European Union insulate itself from Gulf and Red Sea fossil-fuel shocks by accelerating renewables if solar manufacturing remains heavily concentrated in China? With most Gulf equity markets trading lower and Brent hovering near $90 amid Goldman Sachs warnings that elevated shipping costs will persist as long as regional tensions remain unresolved, higher freight, insurance and energy bills are once again squeezing industrial margins across net-importing Europe. However, major Wall Street banks including Goldman Sachs and Bank of America still project a potential global supply surplus that could pull Brent toward $80 a barrel in 2027, capping immediate upside. Until Europe rebuilds domestic clean-tech manufacturing and stabilises its supply lanes, its energy security will remain caught between Middle East chokepoints and Asian factory concentration.</p>
+<p class="sources"><a href="https://www.eia.gov/todayinenergy/detail.php?id=68645">EIA</a> · <a href="https://www.zawya.com/en/business/oil-prices-choppy-as-market-assesses-middle-east-attacks-and-supply-expectations-3086377">Zawya</a> · <a href="https://x.com/i/status/2135332034818015641">X</a> · <a href="https://x.com/i/status/2135325747732451580">X</a> · <a href="https://x.com/i/status/2135299310430409134">X</a></p>
+<p>Document: www.eia.gov — <a href="https://www.eia.gov/todayinenergy/detail.php?id=68645">www.eia.gov</a></p>
+<h2 id="s6">UK Q3 GDP revised down to 0.6% as ECB&rsquo;s Kazaks warns of possible rate hikes and Berlin urges EU deregulation</h2>
+<p>The UK Office for National Statistics (ONS) revised third-quarter British GDP growth down by a tenth of a percentage point on Tuesday to 0.6%, with real household disposable income per head flat at 0.0% and the saving ratio dipping to 7.9%, while ECB Governing Council member Martins Kazaks warned Bloomberg that the central bank may have to raise interest rates again if inflation risks persist. If the ECB and Nordic central banks — with Sweden&rsquo;s Riksbank minutes also flagging a possible 2027 hike and the Bank of Japan&rsquo;s core inflation gauge posting its steepest rise in three years — tighten financing again, how will capital-intensive European industry fund the AI, power-grid and defence investments needed to close its competitiveness gap? In a Euronews interview on Tuesday, German Economy Minister Katherina Reiche acknowledged that Germany&rsquo;s macroeconomic data are weak and the country is &ldquo;a bit out of training&rdquo;, urging Brussels to cut red tape while backing industrial AI, defence startups and rethinking nuclear power. However, UK public borrowing fell below forecasts in November to £8.7 billion thanks to lower debt-interest costs, and Reiche insisted that Germany&rsquo;s 1.6 million businesses remain fundamentally sound rather than a restructuring case. Turning that corporate resilience into higher productivity will require genuine deregulation in Brussels rather than monetary leniency from Frankfurt.</p>
+<p class="sources"><a href="https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026">UK Government</a> · <a href="https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons">Theguardian</a> · <a href="https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister">Euronews</a> · <a href="https://x.com/i/status/2135263079579394261">X</a> · <a href="https://x.com/i/status/2135306924048494777">X</a> · <a href="https://x.com/i/status/2135254773490192675">X</a></p>
+<p>Document: GDP quarterly national accounts, UK — <a href="https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026">GDP quarterly national accounts, UK</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

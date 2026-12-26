@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Thursday, 24 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Thursday, 24 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Turkey begins transferring its Russian S-400 systems to clear US sanctions relief and return to the F-35 programme</h2>
+<p>Turkey&rsquo;s Ministry of National Defence announced on 24 December that it has begun the process of transferring ownership of its Russian-made S-400 air-defence systems, aiming to unlock in parallel the lifting of US CAATSA sanctions, the removal of legal barriers to buying F-35 fighter jets and talks to build warships required by the United States in Turkish shipyards. What does it mean for Europe&rsquo;s defence industrial base when a pivotal NATO ally on the eastern Mediterranean resolves a seven-year rift with Washington by re-anchoring its air force and naval cooperation in US platforms such as the F-35 rather than European systems? The step follows remarks by US President Donald Trump at the G20 summit in Florida stating that the F-35 and F-16 packages requested by Ankara were &ldquo;ready to go&rdquo; once Turkey divested the S-400, as well as the 1 December meeting in Washington between Turkish Defence Minister Yaşar Güler and US Defense Secretary Pete Hegseth. The CEAFE archive has tracked this dispute across 85 posts since October 2019, when Turkey was formally expelled from the F-35 programme over the S-400 purchase and the threat of US sanctions prompted Serbia weeks later to abandon plans for the same system. However, Ankara has previously acknowledged that it needs Moscow&rsquo;s consent to resell or transfer Russian-origin equipment, and is pursuing its own regional agenda in parallel, including a preliminary financing deal with Iraq for the Development Road corridor linking the Gulf to Europe, with construction slated to begin in early 2027. If Europe wants to sit as an equal, it has to pool what is today fragmented.</p>
+<p class="sources"><a href="https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems">Al Jazeera</a> · <a href="https://x.com/i/status/2136029222112018859">X</a> · <a href="https://x.com/i/status/2136046491030425829">X</a> · <a href="https://x.com/i/status/1183349099887841280">X</a> · <a href="https://x.com/i/status/1194387218892234752">X</a></p>
+<h2 id="s2">Russia summons former UK defence secretary Ben Wallace to a military court and attacks the EU&rsquo;s 22nd sanctions package and Military Schengen</h2>
+<p>A military court in Moscow summoned former British defence secretary Ben Wallace on 24 December over alleged &ldquo;assistance to terrorism&rdquo;, while Russian Foreign Ministry spokesperson Maria Zakharova pointed to the European Union&rsquo;s 22nd sanctions package and the EU-NATO &ldquo;Military Schengen&rdquo; mobility corridor as proof that Europe has no intention of normalising relations with Russia. As Moscow steps up legal and diplomatic pressure on European officials and the bloc&rsquo;s defence-mobility architecture, can the European Union afford to keep absorbing the economic and security costs of the eastern war without an independent voice in the political settlement that will define the continent&rsquo;s future? CEAFE notes that a durable European settlement requires a pan-European negotiation involving Moscow, Kyiv and European capitals that addresses mutual security concerns alongside Ukrainian sovereignty, rather than relying solely on successive sanctions rounds while Washington steers bilateral talks. The Kremlin&rsquo;s rhetoric coincides with disputes over the Christmas truce in Ukraine and Russian objections to faster allied troop movement toward Europe&rsquo;s eastern flank. However, technical and humanitarian channels between Moscow and Kyiv remain functional, as shown by Thursday&rsquo;s exchange of fallen soldiers&rsquo; remains, demonstrating that operational diplomacy has not vanished despite harsh public messaging. Breaking out of reactive escalation will require Brussels to pair autonomous deterrence with a diplomatic initiative of its own.</p>
+<p class="sources"><a href="https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court">Theguardian</a> · <a href="https://x.com/i/status/2136065602481504527">X</a> · <a href="https://x.com/i/status/2136016494521892912">X</a></p>
+<h2 id="s3">The EU moves to rebuild ties with Israel under Eisenkot as Baghdad misses its deadline to disarm Iran-aligned militias</h2>
+<p>The European Union has begun diplomatic outreach to restore institutional relations with Israel in anticipation of a political shift under Prime Minister Gadi Eisenkot — whose Foreign Minister, Yair Lapid, also met his French counterpart — just as the International Institute for Strategic Studies (IISS) warned on 24 December that Baghdad missed its September 2026 deadline to disarm Iran-aligned armed groups or bring them under state command. How much real leverage can European diplomacy exercise in the Middle East when Brussels seeks to mend ties with Jerusalem while the regional security balance from Iraq to the Gulf continues to be shaped by Washington, Tehran and non-state militias? Europe&rsquo;s outreach coincides with US President Donald Trump ruling out immediate military action against Iran and signalling he does not plan to extend US military funding for Israel beyond 2028, adding fresh uncertainty to Levantine deterrence. In Iraq, armed factions operating outside effective state command keep regional energy corridors and installations exposed to disruption with direct spillover onto European supplies. However, the bilateral talks between the French and Israeli foreign ministers and the institutional opening in Brussels show that European capitals are trying to re-establish political engagement before 2027&rsquo;s regional alignments harden. Restoring European relevance in the eastern Mediterranean will require backing diplomacy with coherent security and energy priorities.</p>
+<p class="sources"><a href="https://x.com/i/status/2136050524109590967">X</a> · <a href="https://x.com/i/status/2136013263007543487">X</a> · <a href="https://x.com/i/status/2136025718718972204">X</a></p>
+<h2 id="s4">An EUISS report charts an 83% collapse in Russian arms transfers to Africa as China expands across 34 states</h2>
+<p>The European Union Institute for Security Studies (EUISS) published data on 24 December showing that five suppliers — Russia, France, Germany, China and the United States — accounted for 80% of arms transfers to Africa between 2016 and 2025, with Russian deliveries plunging 83% between 2018–2021 and 2022–2025 as China expanded its footprint to 34 African states plus the African Union and Turkey supplied armed drones to nine sub-Saharan countries. Why is Europe losing strategic ground in its own southern neighbourhood at the exact moment Russia&rsquo;s war economy has left a historic opening in African defence markets? CEAFE notes that joint financing and joint procurement by the EU or groups of member states of sovereign European systems not only strengthens European security and builds industry, jobs and technology, but also equips Europe to compete at scale as a global security provider rather than merely an economic actor. While Beijing and Ankara pair rapid deliveries with flexible sovereign financing to cement political and military influence across Africa, Europe&rsquo;s fragmented national defence industries face higher unit costs and slower production runs. However, France and Germany remain among the top five suppliers of higher-end platforms in Africa, in a market where Egypt alone absorbed 43% of continental imports between 2016 and 2025. Regaining strategic traction across the southern flank will depend on turning European engineering strength into scalable industrial output and competitive export financing.</p>
+<p class="sources"><a href="https://x.com/i/status/2136045104095772846">X</a></p>
+<h2 id="s5">Washington sanctions a privately owned Cuban firm for the first time as London restores South Africa to the 2027 G20</h2>
+<p>The United States imposed its first-ever sanction on a privately owned Cuban company on 24 December, extending economic pressure beyond the state apparatus toward the island&rsquo;s nascent private sector as Washington weighs further coercive options against Havana, while Britain&rsquo;s Foreign Office confirmed that South Africa will resume full participation when the United Kingdom assumes the 2027 G20 presidency. How much space remains for the multilateral rules on which Europe&rsquo;s economy depends when Washington sharpens unilateral leverage in its hemisphere and third countries begin testing long-standing diplomatic and territorial equilibria? In South America, Argentine President Javier Milei invoked &ldquo;the geopolitical realignment being carried out by Trump, with Marco Rubio at the helm&rdquo; and &ldquo;a weakening of Britain&rdquo; to propose a China–Hong Kong-style handover timetable for the Falkland Islands, while in Asia Japanese Prime Minister Sanae Takaichi opened talks with Washington to set deadlines for the delayed return of US military base land on Okinawa. China&rsquo;s Foreign Ministry welcomed South Africa&rsquo;s return to the G20 under the British presidency, and the United Nations urged states to ratify its global cybercrime treaty. However, London&rsquo;s decision to bring Pretoria back to the 2027 G20 table shows that major multilateral forums still retain room for diplomatic repair rather than total fragmentation. For Europe, entering the 2027 summit cycle with real weight will require speaking with one institutional voice instead of reacting to bilateral faits accomplis.</p>
+<p class="sources"><a href="https://x.com/i/status/2136000635204165648">X</a> · <a href="https://x.com/i/status/2136057310715813961">X</a> · <a href="https://x.com/i/status/2136036294383812993">X</a> · <a href="https://x.com/i/status/2136042996965728484">X</a> · <a href="https://x.com/i/status/2136064640258056660">X</a> · <a href="https://news.un.org/en/story/2026/12/1169069">UN News</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

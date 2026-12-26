@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — miércoles, 23 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">miércoles, 23 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Actualización: Trump se inclina por vetar la ley estadounidense de restricciones a chips tras la amenaza china sobre tierras raras</h2>
+<p>El presidente estadounidense, Donald Trump, señaló este miércoles que se inclina por vetar el proyecto de ley del Congreso que restringe el acceso de China a semiconductores de inteligencia artificial y equipos avanzados de litografía, horas después de que Pekín estudiara endurecer los controles de exportación sobre tierras raras en represalia. El brusco giro plantea la duda de si Washington está dispuesto a canjear controles legislativos de exportación por un alivio táctico en minerales críticos, dejando a sus socios europeos sin certeza sobre qué restricciones estadounidenses seguirán en pie. Como recogió la edición anterior, la norma amenaza el servicio técnico de empresas europeas como la neerlandesa ASML; Bruselas ha solicitado consultas con Washington por el alcance extraterritorial de la ley, mientras la agencia estatal china Xinhua instó a la Unión Europea a aplicar esa misma oposición a los controles de exportación evitando restringir bienes industriales chinos. El archivo de CEAFE documenta esta vulnerabilidad desde el 20 de diciembre de 2019, cuando el Pentágono empezó a acumular imanes de tierras raras al depender en cerca de un 80 % de China y aprobó legislación en mayo de 2020 para reducir esa exposición. Sin embargo, incluso si un veto presidencial evitara una congelación inmediata de tierras raras, el episodio confirma que Washington y Pekín negocian los cuellos de botella en semiconductores y minerales estratégicos de forma bilateral sin consultar a las capitales europeas. La conclusión se repite: o Europa actúa unida, o cada país queda relegado a un papel secundario.</p>
+<p class="sources"><a href="https://x.com/i/status/2135783258407235668">X</a> · <a href="https://x.com/i/status/2135729318466822406">X</a> · <a href="https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips">Theguardian</a> · <a href="https://x.com/i/status/2135764405551845661">X</a> · <a href="https://x.com/i/status/2135764156544622931">X</a> · <a href="https://x.com/i/status/1208011598008397825">X</a> · <a href="https://x.com/i/status/1262440073582325761">X</a></p>
+<h2 id="s2">Australia prevé un fuerte sobrecoste en su flota de submarinos nucleares AUKUS</h2>
+<p>El Gobierno australiano prevé ahora un encarecimiento acusado en el desarrollo de su flota de submarinos de propulsión nuclear bajo el pacto AUKUS con Estados Unidos y el Reino Unido, según informó Bloomberg. El desvío presupuestario reabre la pregunta de hasta qué punto un país de tamaño medio puede asumir en solitario los costes industriales, financieros y políticos de un programa naval estratégico diseñado y controlado desde Washington. CEAFE sigue el expediente desde el anuncio de AUKUS el 15 de septiembre de 2021, cuando Camberra canceló el contrato de submarinos con Francia —episodio que el embajador francés calificó en noviembre de 2021 de «engaño intencionado»— y pasó a depender de la hoja de ruta industrial estadounidense y británica, con pagos millonarios comprometidos desde diciembre de 2023. Sin embargo, mientras los sobrecostes ponen a prueba la sostenibilidad fiscal del pacto en el Indo-Pacífico, la Unión Europea cuenta con el tamaño económico, la base industrial naval y la tecnología necesarios para financiar y adquirir conjuntamente sus propias capacidades estratégicas, como demostró en el ámbito espacial con Galileo o en el transporte aéreo con el A400M y el A330 MRTT. La factura australiana recuerda que la dependencia exterior en programas de defensa críticos acaba trasladando el riesgo presupuestario y estratégico al comprador.</p>
+<p class="sources"><a href="https://x.com/i/status/2135725804885524795">X</a> · <a href="https://x.com/i/status/1438280227638108163">X</a> · <a href="https://x.com/i/status/1456022844060708878">X</a> · <a href="https://x.com/i/status/1730917785675428218">X</a></p>
+<h2 id="s3">Alemania insta a TikTok a negociar una propiedad europea mientras Portugal activa su alerta cibernética y la UE avisa contra «caballos de Troya»</h2>
+<p>Un ministro alemán instó este miércoles a TikTok a abrir negociaciones para dotarse de una estructura de propiedad europea, en una jornada marcada por el aviso de la comisaria europea de Ampliación, Marta Kos, de que la Unión debe protegerse frente a «caballos de Troya» internos que erosionen sus decisiones comunes. La iniciativa coincide con la activación en Portugal de la oficina de crisis cibernética ante el repunte de ataques impulsados por inteligencia artificial, con la recomendación del Gobierno canadiense a los clientes bancarios de mantener efectivo tras más de quinientas brechas de seguridad comunicadas este año y con la orden judicial de detención en Grecia contra el excolaborador del primer ministro Grigoris Dimitriadis por negarse a declarar en el juicio por escuchas telefónicas. ¿Están actuando los Estados miembros con la cohesión suficiente para mantener las plataformas digitales, las redes críticas y las instituciones bajo una supervisión europea resiliente? CEAFE señala que las alertas nacionales aisladas y las iniciativas bilaterales con plataformas extranjeras no pueden sustituir a normas vinculantes comunes sobre propiedad estratégica, gobernanza digital y ciberdefensa colectiva. Sin embargo, la convergencia de preocupaciones en Berlín, Lisboa y Bruselas ofrece una base política concreta para reforzar los estándares europeos de seguridad digital y control de infraestructuras sensibles. Transformar esa preocupación compartida en reglas europeas exigibles marcará el grado real de soberanía tecnológica de la Unión.</p>
+<p class="sources"><a href="https://x.com/i/status/2135763635095883808">X</a> · <a href="https://x.com/i/status/2135729191668560359">X</a> · <a href="https://x.com/i/status/2135742268090863625">X</a> · <a href="https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash">SCMP</a> · <a href="https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention">Theguardian</a></p>
+<h2 id="s4">Actualización: Trump acusa a Netanyahu de socavar al Gobierno de Eisenkot mientras se ahonda la grieta entre Washington y Jerusalén</h2>
+<p>Donald Trump acusó al exprimer ministro israelí Benjamín Netanyahu de socavar al nuevo Ejecutivo de Israel encabezado por Gadi Eisenkot, días después de haber planteado poner fin a la ayuda militar anual estadounidense de 3.800 millones de dólares a Israel, como informó la edición anterior, mientras Eisenkot advertía de una respuesta contundente ante cualquier ataque no convencional iraní. El cruce de declaraciones suscita dudas sobre la estabilidad de la coordinación política entre Washington y Jerusalén en plena crisis regional, al tiempo que el Reino Unido acusó formalmente a Irán de detener de forma arbitraria a una pareja británica, Nepal recibió los cuerpos de cuatro cascos azules muertos en un ataque israelí, el ministro italiano de Defensa, Guido Crosetto, mantuvo reuniones en Beirut con el presidente libanés y la radiotelevisión pública española RTVE anunció su segundo boicot consecutivo a Eurovisión por la participación israelí. Sin embargo, frente a la capacidad de Washington, Teherán y Jerusalén para alterar el equilibrio diplomático y energético de toda la región, los Gobiernos europeos siguen actuando por separado y sin peso propio en las decisiones que condicionan su seguridad y sus rutas de suministro. Articular una posición exterior europea coherente resulta imprescindible para dejar de absorber pasivamente los choques de Oriente Próximo.</p>
+<p class="sources"><a href="https://x.com/i/status/2135796387568853285">X</a> · <a href="https://x.com/i/status/2135729234391769102">X</a> · <a href="https://x.com/i/status/2135729307800498497">X</a> · <a href="https://x.com/i/status/2135787555077403022">X</a> · <a href="https://x.com/i/status/2135777475586122113">X</a> · <a href="https://x.com/i/status/2135790517292044557">X</a> · <a href="https://x.com/i/status/2135782492393070899">X</a></p>
+<h2 id="s5">China estrecha su cooperación de seguridad con Bielorrusia, culmina la primera temporada de la ruta ártica y completa su misión espacial tripulada con Pakistán</h2>
+<p>China se comprometió a reforzar sus lazos de seguridad con Bielorrusia y presentó a astronautas chinos y pakistaníes tras culminar su primera misión espacial tripulada conjunta, al tiempo que el Ministerio de Exteriores chino destacó el cierre de la primera temporada regular de la ruta marítima China-Europa Arctic Express con ocho travesías en 44 días. En América Latina, la policía federal brasileña desarticuló una red sospechosa de preparar ataques antes de la toma de posesión del presidente Luiz Inácio Lula da Silva el 5 de enero, mientras Lula designó a su exjefe de gabinete como ministro de Minas y Energía para impulsar la estrategia brasileña de minerales críticos; en África, Etiopía reclamó 22.500 millones de dólares a Egipto por la supuesta obstrucción de casi dos docenas de proyectos hídricos e hidroeléctricos y Naciones Unidas cifró en 380.000 los desplazados por la escalada de combates en Darfur, Kordofán y el Nilo Azul, en Sudán. ¿A qué velocidad están tejiendo las potencias no occidentales redes propias de seguridad, espacio, corredores marítimos y materias primas mientras los focos regionales tensionan el multilateralismo? Sin embargo, el despliegue chino desde Minsk e Islamabad hasta el Ártico afronta también fricciones políticas, límites económicos y una vigilancia creciente de las capitales occidentales que compiten por minerales latinoamericanos y alianzas africanas. Mantener presencia diplomática, comercial y tecnológica en el Ártico, Sudamérica y el Cuerno de África exigirá a Europa actuar con visión continental y no como veintisiete agendas desconectadas.</p>
+<p class="sources"><a href="https://x.com/i/status/2135747294171443467">X</a> · <a href="https://x.com/i/status/2135768040600170658">X</a> · <a href="https://x.com/i/status/2135730376492617967">X</a> · <a href="https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing">SCMP</a> · <a href="https://x.com/i/status/2135795334110449735">X</a> · <a href="https://x.com/i/status/2135739466161488323">X</a> · <a href="https://news.un.org/feed/view/en/story/2026/12/1169061">UN News</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

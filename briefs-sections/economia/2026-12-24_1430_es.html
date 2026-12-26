@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — jueves, 24 de diciembre de 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">jueves, 24 de diciembre de 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Cohere y la alemana Aleph Alpha cierran su combinación empresarial y trasladan a Toronto el control del referente alemán de IA soberana</h2>
+<p>La desarrolladora canadiense de inteligencia artificial empresarial Cohere, con sede en Toronto, y la alemana Aleph Alpha, radicada en Heidelberg, cerraron formalmente el 23 de diciembre su combinación empresarial tras recibir todas las autorizaciones regulatorias, integrando al referente alemán de IA soberana en un grupo único que operará globalmente bajo la marca Cohere con una valoración de mercado cercana a los 20.000 millones de dólares (17.340 millones de euros). ¿Qué soberanía tecnológica real queda cuando un proyecto emblemático alemán de inteligencia artificial, impulsado con respaldo institucional e industrial europeo, traslada su sede matriz, su propiedad intelectual y su gobernanza corporativa fuera de la Unión Europea? CEAFE señala que la soberanía europea no depende solo de las armas o del hardware, sino también de la capa crítica de software, inteligencia artificial y control de datos; ceder la dirección societaria y la jurisdicción de modelos estratégicos a matrices extracomunitarias reproduce la vulnerabilidad europea frente a proveedores exteriores. Ambas compañías presentaron la operación como el nacimiento de un «campeón transatlántico de IA soberana» anclado en Canadá y Alemania para atender a administraciones públicas y sectores regulados sin depender de los hiperescaladores estadounidenses. Sin embargo, la alianza conserva en Alemania el centro de desarrollo europeo y ofrece a las administraciones y empresas reguladas una alternativa fuera de la jurisdicción estadounidense, aunque siga sin estar bajo control societario de la UE. La UE en su conjunto sí puede compararse; cada capital por separado, no. Esa es la diferencia que importa.</p>
+<p class="sources"><a href="https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination">Cohere</a> · <a href="https://x.com/i/status/2135708815471546652">X</a></p>
+<h2 id="s2">EE. UU. prevé vender 45.000 millones de dólares en GNL a Europa en trece años al entrar en vigor el veto comunitario al gas ruso</h2>
+<p>Estados Unidos prevé vender alrededor de 45.000 millones de dólares en gas natural licuado (GNL) a compradores europeos durante los próximos trece años al entrar en vigor el 1 de enero de 2027 la prohibición de la Unión Europea a las importaciones de GNL ruso, según publicó el Financial Times y recogieron Bloomberg y Reuters. ¿Puede Europa hablar de seguridad energética real cuando entra en el invierno con sus reservas subterráneas comunitarias de gas en el nivel más bajo desde 2012, según datos de la Administración de Información Energética de EE. UU. (EIA), y consolida una dependencia plurianual de un único proveedor extracomunitario? Sustituir el gas ruso por cargamentos procedentes del golfo de México ha cubierto el suministro físico desde 2022, pero los contratos a largo plazo denominados en dólares exponen a la industria europea a los costes de licuefacción transatlántica y a la presión comercial de Washington; CEAFE señala que, aunque la UE negoció como UE sus compromisos comerciales con Estados Unidos, los dirigentes europeos actuales no hicieron valer el peso real del bloque, y el sobrecoste recae sobre los ciudadanos europeos en forma de inflación, menor competitividad industrial e impuestos. El archivo de CEAFE sigue el pulso entre el gas ruso y el GNL estadounidense desde octubre de 2019 a lo largo de 347 publicaciones. Sin embargo, la red europea de regasificación permite ya recibir cargamentos de múltiples orígenes —desde Argelia y Noruega hasta Catar o el Mediterráneo oriental— si los Estados miembros combinan contratos diversificados con generación firme y nuclear propia. Cambiar la dependencia de Moscú por el predominio comercial de Washington prolonga la vulnerabilidad estructural de la industria europea.</p>
+<p class="sources"><a href="https://x.com/i/status/2136013200533455266">X</a> · <a href="https://x.com/i/status/2136036688677806568">X</a> · <a href="https://x.com/i/status/2135992385800638940">X</a> · <a href="https://theedgemalaysia.com/node/830966">The Edge Malaysia</a> · <a href="https://www.eia.gov/todayinenergy/detail.php?id=68645">EIA</a> · <a href="https://x.com/i/status/1188210083282505731">X</a></p>
+<p>Documento: www.eia.gov — <a href="https://www.eia.gov/todayinenergy/detail.php?id=68645">www.eia.gov</a></p>
+<h2 id="s3">China multa con 518,55 millones de yuanes a dos filiales de capital japonés por exportar galio sin autorización</h2>
+<p>El Ministerio de Comercio de China (MOFCOM) impuso sanciones administrativas por un total de 518,55 millones de yuanes (unos 77,32 millones de dólares) a dos empresas con inversión japonesa radicadas en China —Shin-Etsu (Changting) Technology Co Ltd (alrededor de 445 millones de yuanes) y Ganzhou Santoku Rare Earth Industries Co Ltd (73,55 millones de yuanes)— tras concluir las investigaciones abiertas en junio y julio de 2026 que ambas eludieron los controles chinos a la exportación enviando grandes cantidades de galio metálico al exterior sin autorización, confiscando además sus ganancias ilícitas. ¿Demuestran estas multas millonarias contra plantas de capital extranjero radicadas en China que los controles de Pekín sobre minerales críticos operan ya como una palanca activa de presión geopolítica y jurídica? El galio resulta indispensable para semiconductores compuestos, radares militares, amplificadores de telecomunicaciones y electrónica de potencia, y China concentra la inmensa mayoría del refino primario mundial; el archivo de CEAFE advierte sobre la exposición europea al galio en 20 publicaciones desde septiembre de 2020 —cuando la Comisión Europea recordaba los yacimientos europeos sin explotar— y julio de 2023, al activarse los controles chinos que golpearon a la industria de defensa occidental. Sin embargo, el MOFCOM aseguró a través de los medios estatales Global Times y China Daily que las sanciones responden a infracciones individuales y no afectarán al comercio normal entre China y Japón. Mientras la Unión Europea no escale capacidad propia de refino, reciclaje y abastecimiento aliado fuera de China, las cadenas europeas de chips y defensa seguirán expuestas a la discrecionalidad administrativa de Pekín.</p>
+<p class="sources"><a href="https://x.com/i/status/2136046545334096049">X</a> · <a href="https://x.com/i/status/2136016534539751726">X</a> · <a href="https://www.globaltimes.cn/page/202612/1376762.shtml">Global Times</a> · <a href="https://english.kyodonews.net/articles/-/95417">Kyodonews</a> · <a href="https://apnews.com/article/china-japan-companies-fines-export-minerals-export-8fa1e64f36344bad9ff340311be7bb66">AP</a> · <a href="https://x.com/i/status/1301930544222138368">X</a> · <a href="https://x.com/i/status/1676259565195739142">X</a></p>
+<h2 id="s4">Altria y Japan Tobacco rozan la compra de la británica Imperial Brands por 30.000 millones de libras</h2>
+<p>El consejo de administración del grupo británico del FTSE 100 Imperial Brands comunicó su disposición unánime a recomendar la oferta final conjunta de compra por 30.000 millones de libras (unos 38.000 millones de dólares) presentada por la estadounidense Altria Group y la japonesa Japan Tobacco, tras haber rechazado propuestas anteriores de 36.400 y 38.000 millones de dólares. ¿Pone de relieve esta operación —junto al acuerdo del banco estadounidense Goldman Sachs para adquirir el 81,5 % de la plataforma surcoreana de navegación y datos de movilidad con IA Tmap Mobility por unos 448,9 millones de dólares— la asimetría persistente de los mercados globales de capital, donde consorcios extracomunitarios disponen de músculo financiero para excluir de bolsa a grandes cotizadas europeas? La probable salida de Imperial Brands del principal índice londinense refleja el prolongado descuento de valoración que arrastran las plazas bursátiles europeas frente a Wall Street, donde las recompras de acciones alcanzaron en 2026 un récord de 1,2 billones de dólares según el Financial Times, atrayendo capital institucional y convirtiendo a grupos europeos en objetivos recurrentes de adquisición. Sin embargo, el grupo franco-italiano de óptica EssilorLuxottica anunció el 24 de diciembre un acuerdo para adquirir la canadiense New Look Vision Group, sumando cerca de 380 millones de euros en ingresos anuales y casi 500 establecimientos en Norteamérica, lo que demuestra que los campeones europeos con escala y balance sólido conservan capacidad para comprar fuera del continente. Frenar el vaciamiento bursátil europeo exige profundizar la unión de los mercados de capitales y crear fondos paneuropeos con escala real, sin fiarlo todo a excepciones corporativas aisladas.</p>
+<p class="sources"><a href="https://x.com/i/status/2136007483692871809">X</a> · <a href="https://x.com/i/status/2136000933305766118">X</a> · <a href="https://x.com/i/status/2136005222358991140">X</a> · <a href="https://x.com/i/status/2136016560531583214">X</a> · <a href="https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store">Euronews</a> · <a href="https://x.com/i/status/2136018807697158303">X</a></p>
+<h2 id="s5">Actualización: Pekín amenaza con represalias decididas por la ley estadounidense de chips de IA mientras corteja a las multinacionales europeas</h2>
+<p>El portavoz del Ministerio de Exteriores chino, Guo Jiakun, advirtió el 24 de diciembre de que la ley aprobada por el Congreso de Estados Unidos sobre controles a la exportación de chips de inteligencia artificial —la Export Controls Modernization Act of 2026 (ECMA)— vulnera los acuerdos bilaterales y que Pekín «tomará sin duda represalias decididas» si Washington la aplica, una posición respaldada ese mismo día por el Consejo Chino para la Promoción del Comercio Internacional (CCPIT). Al mismo tiempo, el Ministerio de Comercio chino (MOFCOM) confirmó la prórroga de seis meses de la tregua comercial con Estados Unidos del 10 de enero al 10 de julio de 2027, y su portavoz Huang Ling detalló una mesa redonda celebrada con más de veinte cámaras y multinacionales europeas —entre ellas Sanofi, Nokia, Infineon y Carlsberg— en la que presentó a China como un socio de «beneficio mutuo» para la industria europea. ¿Despliega Pekín una estrategia deliberada de palo y zanahoria que combina amenazas contra los controles extraterritoriales de Washington con gestos comerciales selectivos dirigidos a los ejecutivos europeos? Los medios estatales chinos Xinhua y Global Times amplificaron ambos mensajes en paralelo, mientras las compañías industriales europeas afrontan al mismo tiempo las exigencias de cumplimiento de Washington en semiconductores y la disposición china a usar las licencias de materias primas como herramienta de presión. Sin embargo, las bolsas internacionales y las divisas emergentes reaccionaron con alivio a la prórroga arancelaria de seis meses, ofreciendo a los exportadores un respiro temporal hasta mediados de 2027. Preservar el acceso comercial europeo sin quedar atrapado entre la extraterritorialidad estadounidense y la coerción regulatoria china exigirá instrumentos comunes de reciprocidad en Bruselas.</p>
+<p class="sources"><a href="https://x.com/i/status/2136014243904233815">X</a> · <a href="https://x.com/i/status/2136048067061432803">X</a> · <a href="https://x.com/i/status/2136047740627177929">X</a> · <a href="https://x.com/i/status/2136039183466832309">X</a> · <a href="https://x.com/i/status/2136006396965499202">X</a> · <a href="https://www.globaltimes.cn/page/202612/1376829.shtml">Global Times</a></p>
+<h2 id="s6">La nueva ley agraria de EE. UU. respalda el uso genérico de «parmesano», «feta» y «gorgonzola» en el exterior y choca con las denominaciones europeas</h2>
+<p>El presidente estadounidense, Donald Trump, firmó el 23 de diciembre en Mar-a-Lago una ley agraria quinquenal de cerca de 1.400 páginas que consagra una lista estatutaria de nombres genéricos de quesos —entre ellos «parmesano», «feta» y «gorgonzola»— en la política de promoción de exportaciones agroalimentarias de Estados Unidos, chocando frontalmente con las Indicaciones Geográficas (IG) protegidas de la Unión Europea. ¿Podrá Bruselas defender un sector agroalimentario protegido al que la Comisión Europea atribuye ventas anuales cercanas a 75.000 millones de euros cuando Washington respalda por ley a sus exportadores para disputar esas denominaciones en terceros mercados? El portavoz de la Comisión Europea, Olof Gill, respondió que la protección de las Indicaciones Geográficas figura en los acuerdos comerciales recientes de la UE y que los socios signatarios, incluido México, siguen jurídicamente obligados a respetarla. Sin embargo, el respaldo legislativo estadounidense añade presión comercial y diplomática sobre los países latinoamericanos e indopacíficos que negocian de forma simultánea con Bruselas y con Washington, poniendo a prueba la vigencia práctica de esas cláusulas. Proteger las exportaciones europeas de mayor valor añadido requerirá hacer cumplir con firmeza los tratados vigentes y no dar por garantizada la disciplina multilateral.</p>
+<p class="sources"><a href="https://x.com/i/status/2136021096595882362">X</a> · <a href="https://www.politico.eu/article/trumps-christmas-gift-to-europe-parmesan-in-a-can-cheese-geographical-indicators-us-farm-bill/">Politico</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

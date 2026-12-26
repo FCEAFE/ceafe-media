@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Monday, 21 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Monday, 21 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">US Ambassador presses Belgium&rsquo;s caretaker government to authorize purchase of 11 additional F-35 fighters</h2>
+<p>United States Ambassador to Belgium Bill White wrote on Monday to the Belgian Prime Minister and Deputy Prime Ministers urging them to authorize the purchase of 11 additional Lockheed Martin F-35 fighter-bombers as previously committed, warning of consequences if the project is delayed. How much real room does a European caretaker cabinet have to weigh the continent&rsquo;s industrial base when Washington applies direct diplomatic pressure to lock in an American arms order? The purchase, which received a favourable opinion earlier this month from the Belgian Chamber&rsquo;s military procurement committee under the Air Combat Multirole programme, has been stalled by the resignation of Bart De Wever&rsquo;s federal government. The episode extends a pattern documented in the CEAFE archive since November 2019, when analysts already flagged the F-35&rsquo;s understated lifecycle costs and the way buying it binds European air forces to Washington&rsquo;s upgrade schedules and political authorisation. However, barely days after Brussels&rsquo; latest &ldquo;Made in Europe&rdquo; defence rhetoric, European capitals continue to accept a double standard in which the United States shields its domestic industry with strict Buy American rules while Europe leaves its procurement doors open to major non-EU orders under bilateral pressure. Belgium&rsquo;s caretaker government now faces a stark choice between bowing to US defence-industrial demands during a domestic political transition and upholding the industrial autonomy the Union claims to pursue.</p>
+<p class="sources"><a href="https://www.bloomberg.com/news/articles/2026-12-21/us-presses-belgium-to-approve-lockheed-martin-f-35-jet-purchase">Bloomberg</a> · <a href="https://www.rtbf.be/article/l-ambassadeur-des-etats-unis-exhorte-la-belgique-a-commander-les-11-f-35-supplementaires-11833308">Rtbf</a> · <a href="https://x.com/i/status/1192325737363263488">X</a></p>
+<h2 id="s2">Russia challenges Europeans to &ldquo;put their pride aside&rdquo; and join Moscow talks as Kaliningrad nuclear consultations wrap up</h2>
+<p>Russian Deputy Foreign Minister Sergey Ryabkov told Russian state news agency TASS on Monday that Moscow is determined to continue trilateral talks on Ukraine and invited European governments to &ldquo;put their pride aside, come to Moscow and explain what they want to bring to the negotiating process&rdquo;, adding that Russia has so far heard nothing from them other than variations on calls to inflict a strategic defeat on Russia. How much longer can Europe afford to sit outside negotiations that will determine the security architecture of its own continent? Hours earlier, Rosatom chief executive Alexey Likhachev and International Atomic Energy Agency (IAEA) Director General Rafael Grossi concluded technical consultations in Kaliningrad on the Zaporizhzhia Nuclear Power Plant, reaching a common understanding that existing safety measures are sufficient. CEAFE notes that anchoring European policy to a military &ldquo;strategic defeat&rdquo; of a nuclear-armed power lacks practical grounding, and that durable peace in Europe requires pragmatic diplomatic channels combining deterrence with negotiation. However, while Washington, Moscow and Global South capitals keep working channels open and technical bodies maintain nuclear-safety dialogue, EU capitals remain absorbed in internal debates over institutional gestures. Refusing to talk to a neighbour does not alter Europe&rsquo;s geography; it only ensures that others write the terms of the continent&rsquo;s future security.</p>
+<p class="sources"><a href="https://t.me/tassagency_en/102020">TASS</a> · <a href="https://t.me/tassagency_en/102019">TASS</a> · <a href="https://x.com/i/status/2134968913788289376">X</a></p>
+<h2 id="s3">France&rsquo;s Barrot enters Gaza with aid convoy as Washington bypasses Congress on $7 billion Israel arms package</h2>
+<p>French Foreign Minister Jean-Noël Barrot briefly entered the Gaza Strip on Monday—becoming the first foreign minister to visit the territory since October 2023—to escort a seven-truck humanitarian convoy carrying tents, with roughly 90 tonnes of French aid and ambulances slated to follow, declaring that Gaza&rsquo;s gate &ldquo;must never close again&rdquo; to humanitarian relief, journalists or diplomats. Can European humanitarian diplomacy shift the balance in the Middle East when the United States bypasses its own Congress to rush massive offensive munitions? In parallel, President Emmanuel Macron visited roughly 700 French UNIFIL peacekeepers in Lebanon—where Judge Tarek Bitar issued arrest warrants for former army commander Jean Kahwaji and three other senior ex-officers over the 2020 Beirut port blast—while Democratic lawmakers in Washington condemned the Trump administration&rsquo;s decision to override congressional holds and advance a $7.8 billion foreign arms package across four countries, including $6 billion to $7 billion in offensive weapons and a reported 40,000 2,000-pound bombs for Israel. In Jerusalem, newly installed Prime Minister Gadi Eisenkot spoke with Egyptian President Abdel Fattah al-Sisi ahead of his first foreign trip to meet Donald Trump, while Foreign Minister Yair Lapid hosted Cypriot Foreign Minister Constantinos Kombos. However, Paris&rsquo;s visible presence in Gaza and southern Lebanon contrasts sharply with the European Union&rsquo;s strategic inability to shape the hard-power decisions taken in Washington and Jerusalem. As long as Europeans confine themselves to funding relief and deploying peacekeepers without unified diplomatic leverage, others will set the red lines of the Levant.</p>
+<p class="sources"><a href="https://x.com/i/status/2134924149109760259">X</a> · <a href="https://x.com/i/status/2134935126702452795">X</a> · <a href="https://x.com/i/status/2134967118563057957">X</a> · <a href="https://x.com/i/status/2134967159637913735">X</a> · <a href="https://x.com/i/status/2134967883948015849">X</a> · <a href="https://x.com/i/status/2134980445615894973">X</a> · <a href="https://www.bbc.co.uk/news/articles/cqy7r713k6m4o">BBC</a></p>
+<h2 id="s4">Canada presses Germany to drop opposition to EU &ldquo;associate member&rdquo; status as European Parliament pushes Australia pact</h2>
+<p>Canadian Ambassador to the European Union Jonathan Wilkinson urged Berlin to drop Chancellor Friedrich Merz&rsquo;s opposition to granting Canada the EU&rsquo;s first &ldquo;associate member&rdquo; status, a designation proposed in September by Commission President Ursula von der Leyen that Merz had floated for Ukraine. If member states cannot even agree on the diplomatic label for their closest democratic partner outside the continent, how swiftly can Brussels build the strategic alliances it says it needs to diversify away from both Washington and Beijing? In parallel, the European Parliament called for an elevated trade agreement and a Security and Defence Partnership with Australia to strengthen critical supply chains, Greece&rsquo;s Foreign Ministry welcomed US congressional passage of the Eastern Mediterranean Gateway Act, and the autumn Eurobarometer showed 85% of Spaniards—six points above the 79% EU average—support a common security and defence policy. However, broad public backing for a more cohesive Europe continues to run up against bilateral vetoes and decision-making paralysis among capitals reluctant to pool national prerogatives. Turning external partnerships into real strategic autonomy will require Brussels to overcome the very fragmentation now on display between Ottawa and Berlin.</p>
+<p class="sources"><a href="https://clashreport.com/world/articles/canada-asks-germany-to-drop-opposition-to-eu-associate-membership-twd5rgk35ua">Clashreport</a> · <a href="https://x.com/i/status/2134952019572175137">X</a> · <a href="https://x.com/i/status/2134946013760639115">X</a> · <a href="https://x.com/i/status/2134979447925170594">X</a></p>
+<h2 id="s5">UK launches sovereign military AI infrastructure with Ukraine amid political shake-up in Kyiv</h2>
+<p>The United Kingdom Ministry of Defence partnered with British technology firm Valarian through its Rapid AI Delivery Taskforce (TF RAID) to build sovereign artificial-intelligence infrastructure enabling London, Kyiv and allies to store and share sensitive military data while retaining national control over classified information. Can bilateral defence-technology partnerships compensate for the growing institutional strain inside Ukraine as the war enters another winter of heavy Russian aerial strikes? In Kyiv, former commander-in-chief Valerii Zaluzhnyi is preparing his return amid worsening relations with President Volodymyr Zelensky after rejecting a joint political project, Veterans Affairs Minister Vitalii Kim announced he is joining the Armed Forces amid calls for his resignation, and the National Bank of Ukraine named Dmytro Oliinyk acting governor following his predecessor&rsquo;s abrupt departure over tensions with the presidency; on the ground, Zelensky chaired an emergency call over surging Russian drone and glide-bomb strikes on Zaporizhzhia. However, neither bilateral AI platforms nor tactical battlefield management alter the strategic stalemate or give European capitals decisive leverage over how the conflict ends. Internal friction inside Kyiv&rsquo;s leadership now adds an increasingly consequential domestic variable to a war with no clear diplomatic horizon.</p>
+<p class="sources"><a href="https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine">UK Government</a> · <a href="https://x.com/i/status/2134952486968459724">X</a> · <a href="https://x.com/i/status/2134940707697611177">X</a> · <a href="https://x.com/i/status/2134981372028608950">X</a></p>
+<p>Document: UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine — <a href="https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine">UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine</a></p>
+<h2 id="s6">China&rsquo;s aircraft carrier Liaoning ends record two-month deployment as Seoul denies talks with Washington on US troop cuts</h2>
+<p>China&rsquo;s aircraft carrier Liaoning returned to its Qingdao home port after completing a record two-month combat-oriented deployment without a port call across the South China Sea, the Sulu Sea and the western Pacific, according to Chinese military media, as the Alibaba-owned South China Morning Post noted speculation over a mystery Chinese vertical-landing stealth fighter. How can any single European power measure its naval reach or deterrence on the Indo-Pacific board when the United States and China field carrier strike groups at oceanic scale? In parallel, South Korea stated on Monday that it has held no talks with Washington on US troop withdrawals or reductions following Donald Trump&rsquo;s trade and burden-sharing ultimatum, while Taiwan received its first two-seat Lockheed Martin F-16D Block 70 fighter alongside two single-seat F-16Cs at Chihhang Air Base, bringing deliveries to 11 of the 66 aircraft ordered from the United States. However, even close US allies such as Seoul and Taipei simultaneously face Washington&rsquo;s transactional pressure over military costs and multi-year industrial delivery backlogs, with 55 Taiwanese fighters still awaiting handover. CEAFE notes that the EU as a whole can bear comparison; each capital on its own cannot. That is the difference that matters.</p>
+<figure class="brief-figure">
+<img src="charts/portaaviones_en.png" alt="US military air power against Poland's entire air force" />
+<figcaption>US military air power against Poland's entire air force</figcaption>
+</figure>
+
+<p class="sources"><a href="https://x.com/i/status/2134948423656939954">X</a> · <a href="https://www.scmp.com/news/china/military/article/3378872/mystery-chinese-jet-fuels-speculation-over-vertical-landing-stealth-fighter">SCMP</a> · <a href="https://x.com/i/status/2134899223875240291">X</a> · <a href="https://x.com/i/status/2134928375953444996">X</a> · <a href="https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869859">Taipeitimes</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

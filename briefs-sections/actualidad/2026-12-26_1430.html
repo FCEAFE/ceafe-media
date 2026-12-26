@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Saturday, 26 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Saturday, 26 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: US warship off Cuba, exile approaches and Chinese warnings fuel fears of military action</h2>
+<p>The US Navy expeditionary sea base USS Hershel &ldquo;Woody&rdquo; Williams, equipped with military helicopters, was photographed off Cuba&rsquo;s northern coast on Christmas Eve as up to 19 US Air Force KC-135R and KC-46A aerial refuelling tankers repositioned from West Coast bases to Florida and the Federal Aviation Administration (FAA) diverted South Florida flights near the island citing unspecified &ldquo;special operations&rdquo;, escalating the standoff after Cuba&rsquo;s nationwide weapons deployment and White House strike deliberations reported in the previous edition. Does this naval and air buildup mark the prelude to direct intervention in Havana or a pressure campaign designed to fracture Cuba&rsquo;s leadership from within? According to The Washington Post, several figures inside the Cuban government have approached US authorities to explore going into exile, while US intelligence estimates Havana may have acquired drones from Iran and Russia capable of threatening US facilities in the region; The Wall Street Journal separately reported that US Ambassador Mike Hammer has taken a central role in pushing political change as President Donald Trump weighs options ranging from tighter economic pressure to potential military strikes within the next two weeks. In response, Cuba&rsquo;s UN Ambassador Ernesto Soberón Guzmán insisted no one in Havana is considering surrender and doubted a US landing in 2027, while Beijing urged Washington to stop threatening Cuba. However, outgoing Republican Senator Bill Cassidy warned that a pre-emptive strike requires congressional authorisation absent an imminent threat and criticised the Administration for making no effort to show that Cuba poses a grave national security danger; CEAFE notes that unilateral US military pressure in the Western Hemisphere deepens transatlantic unease over the erosion of predictable international rules. Whether Washington opts for fresh sanctions or force will test both Havana&rsquo;s internal cohesion and the readiness of Latin American and European partners to distance themselves from coercive regime change.</p>
+<p class="sources"><a href="https://x.com/i/status/2136696026710843672">X</a> · <a href="https://x.com/i/status/2136780615932621068">X</a> · <a href="https://x.com/i/status/2136522426972254268">X</a> · <a href="https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far">Al Jazeera</a></p>
+<h2 id="s2">Update: Finland scrambles jets over suspected Russian airspace violation off Porvoo as Spain and Poland warn of a NATO-wide test</h2>
+<p>Finland&rsquo;s Ministry of Defence reported that F/A-18 Hornet fighter jets scrambled on Christmas afternoon over a suspected airspace violation by a Russian military aircraft off Porvoo in the Gulf of Finland, barely 48 hours after Helsinki shot down an object over central Finland that President Alexander Stubb identified as most likely a Russian Kh-101 cruise missile carrying explosives, as covered in the previous edition. Is Moscow testing the response capacity of NATO&rsquo;s northern flank through grey-zone incursions, or are spillover incidents from the war in Ukraine outstripping existing de-escalation channels? Polish Defence Minister Władysław Kosiniak-Kamysz warned that a Russian missile over Finland is &ldquo;a signal for all of NATO&rdquo; because aerial threats do not stop at national borders, while Spain&rsquo;s Foreign Ministry expressed full solidarity with Finland, demanded that Russia cease reckless behaviour in Europe and reaffirmed Madrid&rsquo;s commitment to allied security on the Eastern Flank. Nordic media reports also indicated that Russian air traffic control had alerted Finnish counterparts to an approaching object during the earlier missile incident, underscoring the thin line between technical malfunction and deliberate escalation. However, allied expressions of solidarity cannot substitute for permanently integrated European air-defence sensors and interceptors or reliable crisis-communication channels capable of preventing an accidental clash with a nuclear-armed neighbour. Until European capitals back diplomatic condemnations with shared air-surveillance assets and credible channels with Moscow, every border incursion will carry disproportionate strategic risk.</p>
+<p class="sources"><a href="https://x.com/i/status/2136775358729126222">X</a> · <a href="https://x.com/i/status/2136684680820769066">X</a> · <a href="https://x.com/i/status/2136691733215711327">X</a> · <a href="https://x.com/i/status/2136682180227084497">X</a></p>
+<h2 id="s3">Update: Sudan calls RSF attacks from Ethiopia a &lsquo;declaration of war&rsquo; as UN Security Council sets emergency session and Macron calls Abiy Ahmed</h2>
+<p>Sudanese Foreign Minister Mohieddin Salem denounced on Saturday what Khartoum called &ldquo;brutal Ethiopian aggression&rdquo; through the paramilitary Rapid Support Forces (RSF) as a &ldquo;declaration of war&rdquo;, as the UN Security Council scheduled an emergency session for Monday at Sudan&rsquo;s request — following the appeal reported in the previous edition — and French President Emmanuel Macron spoke by phone with Ethiopian Prime Minister Abiy Ahmed. Could fighting along the Gedaref and Blue Nile border turn Sudan&rsquo;s devastating civil war into an open inter-state conflict across the Horn of Africa? The Sudanese army said it repelled RSF fighters crossing from Ethiopian territory into eastern Gedaref state, forcing the closure of the Gallabat border crossing, as UN figures record more than 378,000 people displaced in Blue Nile in 2026 — nearly 259,000 between 15 October and 12 December. Ethiopia&rsquo;s Foreign Ministry categorically rejected attributing RSF operations to Addis Ababa and called the border tension alarming; Macron said Abiy Ahmed assured him Ethiopia is neither a party to the conflict nor wishes to become one, and urged all external actors to end direct or proxy funding and military support to the belligerents. However, regional mediation has repeatedly stalled because outside sponsors continue supplying weapons and funds at minimal diplomatic cost, leaving European capitals in a reactive posture beside vital Red Sea shipping lanes. Monday&rsquo;s Security Council meeting will test whether major powers are prepared to restrain external patrons or settle for another unheeded appeal on the ground.</p>
+<p class="sources"><a href="https://x.com/i/status/2136790527085297669">X</a> · <a href="https://x.com/i/status/2136712102563688512">X</a> · <a href="https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of">Al Jazeera</a></p>
+<h2 id="s4">NATO proposes defence procurement treaty to Japan as Tokyo raises US troop-hosting payments by 57% and boosts F-35A spending</h2>
+<p>NATO has proposed a new defence-equipment procurement treaty to Japan aimed at easing Japanese military exports to allied states, Nikkei reported, alongside the Tokyo Cabinet&rsquo;s approval of a record ¥151.7 trillion budget for fiscal 2027 — up 24% year on year — and its agreement under US pressure to raise host-nation support for US troops by 57% to a record ¥1.66 trillion over five years. Does this NATO–Japan industrial outreach signal deeper cross-regional defence integration, or does it in practice reinforce the dominance of US platforms across both theatres? Budget breakdowns cited by analysts put confirmed development costs for the GCAP fighter programme — pursued by the non-EU United Kingdom, EU member state Italy and Japan — at roughly $37.95 billion (¥6.1 trillion), while Japan&rsquo;s budget allocation for US-made Lockheed Martin F-35A fighter jets jumps 43.7% year on year. A graphic reminder that the market and the politics of a single European state do not equal those of a global power. However, Tokyo&rsquo;s steep rise in US troop-hosting payments and American F-35A purchases highlights how heavily Indo-Pacific allies remain constrained by US authorisations, platforms and financial demands even as they expand ties with NATO partners. For European Union planners, a formal NATO–Japan procurement framework will only deliver industrial returns if Brussels clearly defines how non-EU partners — including the United Kingdom — fit alongside its own EU manufacturing priorities.</p>
+<p class="sources"><a href="https://x.com/i/status/2136721115070202312">X</a> · <a href="https://x.com/i/status/2136669295555776631">X</a> · <a href="https://x.com/i/status/2136791635677921506">X</a> · <a href="https://x.com/i/status/2136761713441538231">X</a></p>
+<h2 id="s5">Transatlantic friction flares over Greenland and NATO as &lsquo;Pax Silica&rsquo; architect announces State Department exit</h2>
+<p>US Under Secretary of State for Economic Affairs Jacob Helberg announced he will step down on 5 January after leading the creation of the 26-nation &ldquo;Pax Silica&rdquo; artificial-intelligence and technology alliance, just as fresh transatlantic friction surfaced in Washington over NATO and Greenland. Does the departure of one of the main architects of US economic diplomacy point to an even more transactional phase in technology and security ties with European allies? On Capitol Hill, Democratic Senator Chris Coons challenged Defense Secretary Pete Hegseth over President Donald Trump&rsquo;s dismissal of NATO allies&rsquo; contributions in Afghanistan, while Chinese commentator Victor Gao told Europeans that &ldquo;it is not China which threatens to take over Greenland, and by force if it is necessary&rdquo;, a line Beijing is increasingly deploying to widen fissures between Washington and EU capitals. However, the convergence of coercive rhetoric from Washington and diplomatic opportunism from Beijing underscores that European cohesion cannot rest on American forbearance or tactical Chinese assurances. Navigating between both superpowers will require a calm, united European Union backed by its own capabilities in technology, energy and defence.</p>
+<p class="sources"><a href="https://x.com/i/status/2136565585735737439">X</a> · <a href="https://x.com/i/status/2136770458888351986">X</a> · <a href="https://x.com/i/status/2136770939073527836">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

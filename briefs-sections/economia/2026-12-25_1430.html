@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Friday, 25 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Friday, 25 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Expanding &lsquo;Buy American&rsquo;: US Department of Energy proposes barring or conditioning foreign equipment in the US power grid</h2>
+<p>The US Department of Energy (DOE), through its Office of Cybersecurity, Energy Security, and Emergency Response (CESER), published a Notice of Proposed Rulemaking on 23 December (<em>10 CFR Part 964</em>, scheduled for <em>Federal Register</em> publication on 29 December) to implement the 26 August 2026 Executive Order declaring a national emergency in the US bulk-power system. The proposed rule establishes procedures to designate &ldquo;Covered Foreign Entities&rdquo; and review transactions initiated after 26 August involving foreign-produced bulk-power electric equipment — as well as associated articles governing protection, control, configuration, remote access or updating — with authority to prohibit deals or authorise them by licence subject to mitigation. How long will the European Union accept the double standard in national preference whereby Washington closes its energy grid, defence and industrial markets on national-security grounds while European markets remain open without equivalent reciprocity? The draft explicitly ties securing the high-voltage grid to military installations, advanced manufacturing and artificial-intelligence computing, extending US industrial closure from semiconductors into the physical power infrastructure underpinning energy and compute; CEAFE&rsquo;s archive tracks this expansion of &ldquo;Buy American&rdquo; across 55 posts since 6 November 2019, when it already highlighted the contrast between statutory US protectionism and unilateral European openness. However, the DOE stresses that the draft imposes no immediate bans and does not require removing equipment acquired or installed before 26 August 2026, opening a 60-day comment period alongside a public webinar on 27 January 2027. The real impact on European makers of transformers, inverters and grid-control systems will depend on which jurisdictions and firms are designated in the final rule.</p>
+<p class="sources"><a href="https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric">Energy</a> · <a href="https://www.energy.gov/documents/securingtheusbulk-powersystempdf">Energy</a> · <a href="https://x.com/i/status/1192218223892213760">X</a> · <a href="https://x.com/i/status/1455865057427001354">X</a></p>
+<p>Document: Energy Department Implements President Trump’s Executive Order to Protect America&rsquo;s Electric Grid from Foreign Threats — <a href="https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric">Energy Department Implements President Trump’s Executive Order to Protect America&rsquo;s Electric Grid from Foreign Threats</a></p>
+<p>Document: www.energy.gov — <a href="https://www.energy.gov/documents/securingtheusbulk-powersystempdf">www.energy.gov</a></p>
+<h2 id="s2">Update: Beijing warns of &lsquo;resolute countermeasures&rsquo; via MOFCOM and MFA as Trump moves to sign AI chip export-control bill</h2>
+<p>China&rsquo;s Ministry of Commerce (MOFCOM) and Foreign Ministry formally warned Washington on 25 December that Beijing will take &ldquo;resolute countermeasures&rdquo; if Donald Trump signs the Export Controls Modernization Act of 2026 (ECMA) passed by Congress on 21 December. In a detailed statement on X, MOFCOM&rsquo;s spokesperson singled out the Act&rsquo;s incorporation of the MATCH Act, the AI OVERWATCH Act and the Chip Security Act, accusing the United States of using &ldquo;long-arm jurisdiction, sanctions and coercion to force other countries to align with its unilateral control measures&rdquo;, while Foreign Ministry spokesperson Guo Jiakun and the Chinese Embassy in Washington urged an end to &ldquo;politicizing and weaponizing economic, trade and technological issues&rdquo;. The explicit naming of the MATCH Act poses a direct question to European capitals and technology firms: how much regulatory sovereignty remains in Brussels when US statute is designed to compel third-country alignment under threat of secondary sanctions? Core European suppliers of lithography, optics and speciality chemicals — from ASML to Zeiss — already bear the compliance burden of overlapping US rules, and Beijing&rsquo;s threat of retaliation exposes those same firms to critical-mineral curbs and lost Chinese market access despite the bilateral US–China tariff truce running until 10 July 2027. However, claims by Chinese state media <em>People&rsquo;s Daily</em> and <em>China Daily</em> that US curbs will simply accelerate Chinese self-reliance gloss over the short-term drag on domestic AI compute capacity and the steep cost of replicating advanced lithography. Whether Europe preserves an independent export-control posture will depend on Brussels setting clear red lines before Washington&rsquo;s alignment clauses take effect.</p>
+<p class="sources"><a href="https://x.com/i/status/2136398881776898061">X</a> · <a href="https://x.com/i/status/2136368299889815765">X</a> · <a href="https://x.com/i/status/2136416673263718408">X</a> · <a href="https://x.com/i/status/2136371470947230179">X</a> · <a href="https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406">Channelnewsasia</a></p>
+<p>Document: MATCH Act — <a href="https://www.govinfo.gov/app/details/BILLS-119hr8170ih">MATCH Act</a></p>
+<h2 id="s3">Advanced Nvidia Jetson Orin and Thor chips reportedly found in Iranian drones targeting US forces</h2>
+<p>US intelligence agencies inspecting intercepted Iranian drones used in attacks against American forces in the Middle East have found commercially marketed Nvidia Jetson Orin (2022) and Jetson Thor (2025) artificial-intelligence edge-computing modules, according to a <em>New York Times</em> report picked up by Al Jazeera and <em>The Times of Israel</em> on 25 December. Defence officials cited by the paper traced the modules to intermediary networks routing commercial hardware through Malaysia, Southeast Asia and China this year despite the US trade embargo on Iran in force since 1995; some airframes, modelled on Russia&rsquo;s Molniya family, used the onboard chips for video processing and autonomous guidance without cloud connectivity. Can export bans on dual-use commercial silicon ever truly hold once components pass through third-country resellers? For European electronics distributors, industrial-automation firms and customs authorities, the disclosure foreshadows tighter extraterritorial audits, heavier end-user checks and greater exposure to secondary US enforcement just as the Chip Security Act reaches Trump&rsquo;s desk and criminal charges in the Nvidia/Megaspeed smuggling probe are scheduled for 28 December; CEAFE&rsquo;s archive tracks Nvidia&rsquo;s strategic role across 190 posts since 20 December 2019, when the Orin chip was first unveiled. However, Al Jazeera noted it could not independently verify the <em>New York Times</em> account, Tehran has issued no official comment, and Jetson modules are widely sold civilian edge-computing products. The episode shows how rapidly commercial AI silicon has blurred the boundary between civilian trade and defence supply chains.</p>
+<p class="sources"><a href="https://x.com/i/status/2136383852230652388">X</a> · <a href="https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases">Al Jazeera</a> · <a href="https://www.timesofisrael.com/nvidia-chips-found-in-iranian-drones-used-to-attack-us-troops-in-middle-east-nyt/">Timesofisrael</a> · <a href="https://x.com/i/status/1207822264135299073">X</a></p>
+<h2 id="s4">MOFCOM defends China&rsquo;s countervailing duties on EU dairy after Brussels launches WTO dispute</h2>
+<p>China&rsquo;s Ministry of Commerce (MOFCOM) responded on 25 December to the European Union&rsquo;s 21 December request for World Trade Organization (WTO) dispute consultations over Chinese countervailing duties on certain EU dairy products. The head of MOFCOM&rsquo;s Department of Treaty and Law confirmed receipt of the Geneva request, insisted the duties were lawfully imposed upon domestic industry applications, and asserted that China has &ldquo;consistently exercised prudence and restraint&rdquo; and will defend its &ldquo;legitimate rights and interests&rdquo; in follow-up proceedings. How much practical protection does a Geneva dispute offer European agri-food exporters when bilateral trade retaliation moves far faster than multilateral litigation whose appellate body remains impaired? European dairy producers — alongside pork and spirits exporters — have shouldered the cost of Beijing&rsquo;s targeted retaliation since Brussels levied duties on Chinese battery electric vehicles, a front CEAFE&rsquo;s archive has tracked since 12 February 2026 when Chinese duties of up to 11.7% on EU dairy were announced. CEAFE notes that an invitation to an international table does not change the proportions: size does matter here, and it is measured in capacity. However, formal WTO consultations open a mandatory 60-day bilateral negotiating window that both sides have occasionally used to reach managed price undertakings. Early 2027 will show whether Brussels and Beijing treat Geneva as a bridge to compromise or a prelude to deeper trade decoupling.</p>
+<p class="sources"><a href="https://x.com/i/status/2136398970197045710">X</a> · <a href="https://x.com/i/status/2022077031194955906">X</a> · <a href="https://x.com/i/status/2135702502482100342">X</a></p>
+<h2 id="s5">China&rsquo;s Finance Ministry pledges faster, larger fiscal spending in 2027 to shore up growth and resolve hidden local debt</h2>
+<p>China&rsquo;s Ministry of Finance pledged on 25 December, following a two-day national fiscal work conference in Beijing, to expand public spending and &ldquo;reasonably accelerate the disbursement of funding&rdquo; in 2027 to support economic growth. The commitment follows data showing that less than 79% of China&rsquo;s planned 2026 annual expenditure had been disbursed by November — the slowest pace since the Covid-19 pandemic — contributing to an investment slump; the ministry promised funding for the &ldquo;Six Networks&rdquo; infrastructure programme, household consumption, private investment, employment, childcare subsidies and pensions, while vowing to &ldquo;resolutely&rdquo; resolve hidden local government debt ahead of a mid-2027 deadline for local government financing vehicles (LGFVs). Will Beijing&rsquo;s 2027 fiscal expansion genuinely lift domestic demand for European goods, or will faster disbursements flow once again into state-backed infrastructure and industrial overcapacity spilling into the EU market? In a nod to private business sentiment, Friday&rsquo;s readout dropped harsh 2026 language on &ldquo;regulating tax incentives and fiscal subsidies&rdquo; amid property-sector drag and mounting US tariff and technology pressure. However, pairing faster fiscal expansion with a hard mid-2027 deadline to wind down hidden LGFV debt leaves local authorities squeezed between growth targets and balance-sheet repair. First-quarter 2027 execution will reveal whether stimulus reaches households or stalls again in municipal debt workouts.</p>
+<p class="sources"><a href="https://x.com/i/status/2136409165333680434">X</a> · <a href="https://x.com/i/status/2136368876606652534">X</a> · <a href="https://www.zawya.com/en/world/china-plans-to-boost-spending-next-year-to-prop-up-economy-3229357">Zawya</a> · <a href="https://theedgemalaysia.com/node/831037">The Edge Malaysia</a></p>
+<h2 id="s6">Volkswagen exports first China-developed electric vehicle to Vietnam</h2>
+<p>SAIC Volkswagen launched its China-developed ID. ERA 9X extended-range electric SUV (EREV) in Vietnam on 25 December, marking the German group&rsquo;s first export of a China-developed new-energy vehicle and the first foreign-brand EREV offered in the Vietnamese market, CnEVPost and Chinese state media Xinhua Sci-Tech reported. The model — launched in China in April 2026 at a domestic guide price of 309,800 to 359,800 yuan ($46,240 entry) and passing 10,000 deliveries by late June — is also Volkswagen&rsquo;s first smart-connected vehicle in Southeast Asia supporting continuous over-the-air software updates and anchors Wolfsburg&rsquo;s &ldquo;in China, for the world&rdquo; export strategy. When Europe&rsquo;s largest automaker relies on Chinese joint-venture engineering, Chinese software architectures and Chinese factories to compete in third-country markets, what is left of Europe&rsquo;s automotive R&amp;D and export-manufacturing core? CEAFE&rsquo;s archive tracks Volkswagen&rsquo;s restructuring across 31 posts since January 2022, documenting how high EU energy and regulatory costs push European groups into Chinese battery and software ecosystems even as Brussels levies tariffs to shield domestic plants. However, using China as an export hub for competitively priced, software-rich EREVs helps Volkswagen defend market share and cash flow in Asia through a demanding industrial transition. Coming quarters will show whether that strategy stabilises Wolfsburg&rsquo;s finances or accelerates the technological hollowing-out of Europe&rsquo;s car sector.</p>
+<p class="sources"><a href="https://x.com/i/status/2136392454383497485">X</a> · <a href="https://cnevpost.com/2026/12/25/vw-exports-china-developed-id-era-9x-vietnam/">Cnevpost</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Monday, 21 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Monday, 21 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: Belgium freezes €4 billion US F-35 order as EU postpones &ldquo;Made in Europe&rdquo; industrial rules to 2027</h2>
+<p>Belgian Foreign Minister Maxime Prévot announced on Monday that Belgium&rsquo;s caretaker government has postponed a decision on purchasing 11 additional Lockheed Martin F-35 fighter jets, worth an estimated €4 billion, despite a letter from US Ambassador Bill White warning that any delay could drive up costs, slip delivery schedules and undermine NATO readiness. Can European capitals build a sovereign industrial base when Washington applies bilateral diplomatic pressure to a caretaker cabinet on the very day EU member states fail to agree on their own industrial rules? Prévot responded that it is just as legitimate for the US envoy to defend American commercial interests as it is for Belgium, following Prime Minister Bart De Wever&rsquo;s resignation earlier this month, to take its own decisions in full sovereignty. Brussels&rsquo;s entanglement with the F-35 spans years — Belgium&rsquo;s first aircraft rolled out in Fort Worth in December 2023 and arrived in-country in October 2025 — yet the paralysis now extends across the bloc: on the same day, EU governments failed to agree on a negotiating mandate for the &ldquo;Made in Europe&rdquo; industrial rules and vehicle carbon standards, deferring talks into 2027, while Turkish President Recep Tayyip Erdoğan warned Brussels that it cannot seek Ankara&rsquo;s security backing while excluding Türkiye from economic-security schemes, even as he praised Donald Trump&rsquo;s &ldquo;very positive&rdquo; stance on F-35 talks. However, the US Ambassador to NATO used the same Monday to press for an integrated transatlantic defence industrial base, showing how Washington coordinates its commercial push while Europe remains fragmented. CEAFE notes: here is another example of why Europeans need to act together.</p>
+<p class="sources"><a href="https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse/">Politico</a> · <a href="https://x.com/i/status/2135061140321223154">X</a> · <a href="https://x.com/i/status/2135060263111917934">X</a> · <a href="https://x.com/i/status/2135053528209170741">X</a> · <a href="https://x.com/i/status/2135042625329614881">X</a> · <a href="https://x.com/i/status/1733947557980614949">X</a> · <a href="https://x.com/i/status/1978159336221237558">X</a></p>
+<h2 id="s2">European Commission &ldquo;deeply concerned&rdquo; over US intelligence linking Russia&rsquo;s GRU to Serbia blast as death toll rises to 17</h2>
+<p>The European Commission said on Monday it is &ldquo;deeply concerned&rdquo; by US intelligence reports alleging that Russia&rsquo;s military intelligence service, the GRU, was behind the 12 December explosions at Serbia&rsquo;s Prva Iskra explosives plant in Barič, near Belgrade, where the death toll rose to 17 on Monday after a critically injured patient died at Zemun Clinical Hospital Center, alongside more than 1,600 injured. How capable are European institutions and national governments of protecting rapidly expanding ammunition supply chains when incident attribution remains fragmented and ageing plants face intense production pressure? Commission spokesperson Olof Gill confirmed that European investigators and Eurojust prosecutors are deploying to Serbia to support the probe, while Russian Economy Minister Maxim Reshetnikov rejected allegations of Moscow&rsquo;s involvement and offered to join the inquiry; in parallel, EU Defence Commissioner Andrius Kubilius met Lithuania&rsquo;s prosecutor general to examine legal tools to classify attacks on infrastructure and defence firms as terrorism, and Czech Prime Minister Andrej Babiš dismissed national cyber agency (NÚKIB) director Lukáš Kintr following a serious 10 December hack of the Interior Ministry. However, Serbia&rsquo;s Military Security Agency (VBA) indicated that its initial findings show no evidence of sabotage in Barič, a reminder that industrial safety standards inside Europe&rsquo;s expanded munitions base require as much scrutiny as external hybrid threats. CEAFE notes that strengthening European counterintelligence and plant protection must go hand in hand with a realistic, negotiated European security architecture that prevents uncontrolled escalation with a nuclear-armed neighbour.</p>
+<p class="sources"><a href="https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/">Politico</a> · <a href="https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts">Theguardian</a> · <a href="https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe">Al Jazeera</a> · <a href="https://x.com/i/status/2135014309952426029">X</a> · <a href="https://www.politico.eu/article/czech-government-fires-cyber-chief-following-interior-ministry-hack/">Politico</a> · <a href="https://t.me/tassagency_en/102037">TASS</a></p>
+<h2 id="s3">Greenland&rsquo;s prime minister reveals contingency plans for possible US abduction during 2026 annexation crisis</h2>
+<p>Greenland Prime Minister Jens-Frederik Nielsen revealed on Monday that at the height of the diplomatic dispute with Washington earlier in 2026, Greenlandic authorities prepared for every contingency, including the possibility that US forces could capture or abduct him following the January capture of Venezuelan leader Nicolás Maduro. What remains of allied trust when an autonomous territory of an EU and NATO member state feels compelled to draw up protocols against the forcible removal of its own head of government by its chief military partner? Nielsen described the contingency planning as &ldquo;completely macabre&rdquo; and said he hoped it would look absurd in ten years, underscoring how deeply Washington&rsquo;s annexation rhetoric shook Denmark and the Arctic. The backdrop is longstanding: since November 2019 CEAFE has warned that US interest in Greenland could aim at detaching the territory from Denmark and the European orbit, a trajectory marked by the reopening of the US consulate in Nuuk in 2020 and the signing of the EU–Greenland–Denmark Joint Declaration on 7 September 2026. However, diplomatic declarations fall short unless Europe backs Arctic sovereignty with concrete economic presence, infrastructure and its own deterrent weight. Nielsen&rsquo;s disclosure turns European strategic autonomy into a matter of political survival against pressure that no longer comes solely from declared adversaries.</p>
+<p class="sources"><a href="https://www.politico.eu/article/greenland-jens-frederik-nielsen-donald-trump-kidnap/">Politico</a> · <a href="https://x.com/i/status/2135040135678844959">X</a> · <a href="https://x.com/i/status/1191019343112486914">X</a> · <a href="https://x.com/i/status/2097071593641939136">X</a></p>
+<h2 id="s4">Update: Trump blasts Democrats over NDAA standoff and claims US is &ldquo;about to win the war with Iran&rdquo;</h2>
+<p>President Donald Trump attacked Congressional Democrats in two Truth Social posts on Monday for blocking the $1.15 trillion annual National Defense Authorization Act (NDAA), claiming the United States is &ldquo;about to win the war with Iran&rdquo; and accusing Democrats of handing Tehran a &ldquo;Hope Certificate&rdquo; that will cost time and lives. How much room remains for Middle East de-escalation when Washington&rsquo;s legislative deadlock, Israel&rsquo;s internal political rift and Iranian retaliation against Gulf states are all reinforcing one another? As Kuwait and Pakistan condemned the Houthi missile strike on Saudi Arabia&rsquo;s Jazan Port and tanker attacks in the Strait of Hormuz kept pushing oil prices higher, former Israeli prime minister Benjamin Netanyahu publicly attacked Prime Minister Gadi Eisenkot and Defence Minister Avigdor Lieberman for cancelling a massive strike on Iran he said he had ordered twelve days earlier, just ahead of Eisenkot&rsquo;s Florida meeting with Trump; meanwhile, Israel&rsquo;s Defence Ministry took delivery of 3,700 tonnes of military equipment and raised protection for Public Security Minister Yair Golan over concrete assassination threats. However, political doubts inside Washington are also sharpening, with incoming Senate Foreign Relations Committee chair Chris Coons pledging an immediate review of the US war with Iran. Europe, meanwhile, watches without a decisive seat at the table as a regional confrontation sends shockwaves directly through European energy prices and maritime lanes.</p>
+<p class="sources"><a href="https://truthsocial.com/@realDonaldTrump/117825248937495045">Truthsocial</a> · <a href="https://truthsocial.com/@realDonaldTrump/117824778784050448">Truthsocial</a> · <a href="https://x.com/i/status/2135030670451700031">X</a> · <a href="https://x.com/i/status/2135070313398604079">X</a> · <a href="https://x.com/i/status/2135069632415281597">X</a> · <a href="https://x.com/i/status/2135058815855009861">X</a></p>
+<h2 id="s5">Macron visits southern Lebanon&rsquo;s Deir Kifa base as Lebanese judiciary moves against former leaders</h2>
+<p>French President Emmanuel Macron visited the Deir Kifa military base in southern Lebanon on Monday as Foreign Minister Jean-Noël Barrot wrapped up a diplomatic tour of Israel and the Palestinian territories that made him the first European foreign minister to enter Gaza since the war began. Can France&rsquo;s bilateral diplomatic activism in the Levant translate into durable European leverage when decisions on the ground remain driven by Israeli security priorities and Washington&rsquo;s backing? Barrot delivered humanitarian aid and held talks with Israeli ministers Yair Lapid and Yair Golan as well as his Turkish and German counterparts, while in Beirut the judiciary investigating the 2020 port explosion issued an arrest warrant for former prime minister Hassan Diab and opened legal proceedings against former president Michel Aoun. However, diplomatic visibility by a single member state can neither stabilise Lebanon nor ease Gaza&rsquo;s winter humanitarian emergency without a unified European political track backed by verifiable economic and security commitments. Paris&rsquo;s presence in Beirut and Gaza nonetheless keeps a European diplomatic channel open in a region from which most Western capitals have stepped back.</p>
+<p class="sources"><a href="https://x.com/i/status/2135016185523798053">X</a> · <a href="https://x.com/i/status/2135003524828143888">X</a> · <a href="https://x.com/i/status/2135058145705623791">X</a> · <a href="https://x.com/i/status/2135032410593239526">X</a> · <a href="https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast">SCMP</a></p>
+<h2 id="s6">US miner Critical Metals agrees to acquire Ukrainian titanium producer Velta for resale to Western aerospace platform</h2>
+<p>US-based Critical Metals Corp. announced an agreement on Monday to acquire 100% of Ukrainian titanium producer Velta Holding — operator of the Byrzulivske and Likarivske sites in Kirovohrad Oblast — in a share swap worth roughly 7.8 million shares plus a $13 million interest-free loan, alongside a non-binding letter of intent to resell the asset for $31.5 million in cash and a 33% stake to a private Western aerospace and defence supply-chain platform. As American capital moves early to lock up strategic raw materials vital to aviation and armaments, where is the equivalent European industrial instrument to secure Ukraine&rsquo;s critical minerals? Titanium is irreplaceable in airframes, jet engines and defence systems, sectors where European industry relies heavily on external suppliers and where upstream control shapes industrial competitiveness for decades. However, while the European Union absorbs the bulk of the financial and stabilisation burden on its eastern border, US investors are positioning themselves first to control the mineral assets that will feed post-war aerospace manufacturing. Without a coordinated European critical-minerals fund, Europe risks financing Ukraine&rsquo;s recovery while ceding upstream supply chains to non-European capital.</p>
+<p class="sources"><a href="https://kyivindependent.com/us-miner-strikes-deal-to-buy-ukrainian-titanium-producer-velta/">Kyivindependent</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

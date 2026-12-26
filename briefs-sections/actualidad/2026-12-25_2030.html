@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Friday, 25 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Friday, 25 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">US diplomatic strategy for Poland sets countering &lsquo;EU overreach&rsquo; as a core objective</h2>
+<p>An official US Department of State document — the 12-page <em>Integrated Country Strategy: U.S. Mission to Poland</em>, approved on 7 August 2026 and publicly released — explicitly sets countering &ldquo;EU overreach&rdquo; among Washington&rsquo;s core diplomatic objectives in Warsaw, including ensuring Poland leads opposition to EU regulations that harm US business interests (such as the DSA, CSDDD and the upcoming EU Defense Procurement Directive), locking in further US arms sales and sustainment after more than $60 billion already committed, and securing Polish backing for US global priorities. As Polish General Grzegorz Grodzki (<code>@genGrodzkiGrzeg</code>, retired brigadier general and former commander of Poland&rsquo;s 6th Airborne Brigade) points out in his public analysis of the document, these goals are &ldquo;clear proof that Washington treats Poland not merely as an ally requiring protection, but also as an instrument for executing its own strategy&rdquo;; in a follow-up post on 24 December, he warned that &ldquo;from the start the elites sold themselves thinking they were buying an ally, while unilaterally putting us into debt.&rdquo; CEAFE&rsquo;s archive tracks Poland&rsquo;s positioning across 878 posts since 8 October 2019, combining massive US defence procurement with only occasional European milestones such as Spain and Poland&rsquo;s €4.5 billion joint purchase of seven Airbus A330 MRTT tankers in December 2026. CEAFE notes that this is not about diminishing Poland, but about measuring its real weight against those already operating at a continental or global scale. For CEAFE, the message is clear: by serving United States interests and defending those of US industry — above all the American defence industry — Poland does not contribute to the European integration project, but seeks to undermine it. If Warsaw does not wish to support European companies and chooses to legislate in favour of US firms, perhaps Poland should consider leaving the European Union: #Polexit. Either contribute or leave.</p>
+<figure class="brief-figure">
+<img src="charts/polonia_en.png" alt="Poland at the G20: its real weight against the US, China and the EU" />
+<figcaption>Poland at the G20: its real weight against the US, China and the EU</figcaption>
+</figure>
+
+<p class="sources"><a href="https://x.com/genGrodzkiGrzeg/status/2135769480424804514">@genGrodzkiGrzeg</a> · <a href="https://x.com/genGrodzkiGrzeg/status/2136150245717225518">@genGrodzkiGrzeg</a></p>
+<h2 id="s2">Update: Finland summons Russian ambassador and displays suspected Kh-101 debris as EU and NATO pledge eastern flank reinforcement</h2>
+<p>Finland summoned the Russian ambassador in Helsinki on 25 December to demand explanations for what it called a &ldquo;serious and exceptional&rdquo; violation of its airspace two days earlier, after President Alexander Stubb confirmed that the unmanned object shot down by Finnish forces was &ldquo;highly likely a Russian Kh-101 cruise missile&rdquo; carrying explosives. Can a single stray cruise missile over EU skies test the credibility of Europe&rsquo;s integrated air defence before common assets are even fielded? Unverified specialist reports said a Finnish F/A-18 Hornet intercepted the missile with an AMRAAM over Pyhäjärvi after it penetrated 200 to 300 kilometres into Finnish territory, marking the first time since the Second World War that Helsinki fired on a hostile target in its airspace. European Commission President Ursula von der Leyen condemned the incursion as reckless and unacceptable and pledged to strengthen European skies through Eastern Flank Watch and the European Air Shield alongside a European Security Strategy early next year, while European Council President António Costa, the Nordic-Baltic Eight (NB8) leaders in a joint statement, Poland, Germany, the United Kingdom and Canadian Prime Minister Mark Carney — who pointed to more than 2,000 Canadian troops in Latvia — rallied behind Helsinki. However, while Stubb stressed there is so far no indication that the violation was deliberate, CEAFE notes that such spillovers from the war in Ukraine underline the urgency of autonomous European defence capabilities and a durable pan-European security architecture rather than reactive statements of solidarity. The forthcoming European Security Strategy will be judged by how fast member states field shared European sensors and interceptors along the eastern border.</p>
+<p class="sources"><a href="https://x.com/i/status/2136438820421718074">X</a> · <a href="https://x.com/i/status/2136436653518459350">X</a> · <a href="https://www.presidentti.fi/joint-statement-by-the-leaders-of-the-nordic-baltic-eight/">Presidentti</a> · <a href="https://x.com/i/status/2136488721369219320">X</a> · <a href="https://x.com/i/status/2136505193587937633">X</a> · <a href="https://x.com/i/status/2136447412008882530">X</a></p>
+<h2 id="s3">Reports of Turkish Russian-made S-400 shipment to Indonesia revive F-35 debate amid Jakarta denial</h2>
+<p>Turkish broadcaster CNN Türk and Reuters, citing sources familiar with the process, reported on 24–25 December that Turkey had begun loading components of its Russian-made S-400 air-defence systems onto a ship bound for Indonesia ahead of the New Year, a move seen in Ankara and Washington as the decisive step to unlock Turkey&rsquo;s return to the US F-35 fighter programme. Would an S-400 exit reshape the air balance across the Eastern Mediterranean and NATO&rsquo;s southern flank, or have leaks run ahead of an unconfirmed deal? Turkish reports said initial modules were trucked to a port for a sea transit of up to 45 days; CEAFE&rsquo;s archive has tracked this dispute since 13 October 2019 — when Turkey was removed from the F-35 programme over the S-400 purchase and CEAFE noted on 29 October 2019 that bargaining among Washington, Moscow and Ankara unfolded in Europe&rsquo;s neighbourhood without an EU voice for lack of a common European defence. Separately, Turkish opposition lawmaker Namık Tan warned President Recep Tayyip Erdoğan against the economic cost of antagonising India through deepening military alignment with Pakistan, while Erdoğan spoke by phone with UN Secretary-General António Guterres on Gaza and Sudan. However, Indonesia&rsquo;s Defence Ministry publicly denied receiving S-400 systems on 25 December, leaving both the real destination of Ankara&rsquo;s Russian batteries and any timetable for lifting US CAATSA sanctions unconfirmed. Until Ankara and a confirmed buyer formalise a transfer, Turkey&rsquo;s return to the F-35 remains a diplomatic trial balloon.</p>
+<p class="sources"><a href="https://www.reuters.com/world/asia-pacific/turkey-set-transfer-russian-s-400-missile-systems-indonesia-sources-say-2026-12-24/">Reuters</a> · <a href="https://www.cnnturk.com/video/turkiye/s-400ler-yilbasindan-once-gidiyor-endonezyaya-sevkiyatin-tum-detaylari-cnn-turkte-3513294">Cnnturk</a> · <a href="https://www.cnnindonesia.com/nasional/20261225192229-20-1442989/duduk-perkara-s-400-disebut-akan-dikirim-turki-ke-ri-dibantah-kemhan">Cnnindonesia</a> · <a href="https://x.com/i/status/1183349099887841280">X</a> · <a href="https://x.com/i/status/1189073796210348033">X</a></p>
+<h2 id="s4">Kuwait condemns drone attacks launched from Iraq as a violation of sovereignty and UNSC Resolution 2817</h2>
+<p>Kuwait&rsquo;s Foreign Ministry condemned drone attacks launched from Iraqi territory the previous night on 25 December as a flagrant violation of its sovereignty and UN Security Council Resolution 2817, signalling a further regional spillover of the US–Iran standoff. Can Gulf states contain militia escalation across their borders when the core military decisions are being taken outside the region? In Baghdad, Iraqi Prime Minister Al-Zaidi pledged to end uncontrolled weapons within six months and sever ties with armed factions, reflecting mounting diplomatic pressure on Iraq&rsquo;s government. In parallel, Israeli Prime Minister Gadi Eisenkot announced a joint Israel–US strategic forum on long-term war objectives against Iran, while Iranian Foreign Minister Abbas Araghchi denounced the US military presence across the Middle East, Central Asia and the Caucasus, the Islamic Revolutionary Guard Corps warned Washington of &ldquo;high costs&rdquo; for any ground deployment, and Tehran designated the Royal Australian Navy a &ldquo;terrorist organisation&rdquo;. However, despite Europe&rsquo;s direct exposure to crude, LNG and commercial shipping between Hormuz and Bab el-Mandeb, European capitals have no seat in the new US–Israeli forum and no unified diplomatic initiative in the Gulf. With armed factions active from southern Iraq to Yemen, Europe enters 2027 as a bystander paying the immediate energy bill of an escalating regional conflict.</p>
+<p class="sources"><a href="https://x.com/i/status/2136495832530579831">X</a> · <a href="https://x.com/i/status/2136512338962354615">X</a> · <a href="https://x.com/i/status/2136454474289791330">X</a> · <a href="https://x.com/i/status/2136511053240406503">X</a> · <a href="https://x.com/i/status/2136488387376992703">X</a> · <a href="https://x.com/i/status/2136453480285929739">X</a></p>
+<h2 id="s5">Update: Sudan requests urgent UN Security Council meeting over alleged Ethiopian military intervention</h2>
+<p>Sudan formally requested an urgent UN Security Council meeting on 25 December to address what Khartoum termed an &ldquo;Ethiopian military intervention&rdquo; and a violation of its sovereignty, after the Sudanese army accused Rapid Support Forces (RSF) fighters of crossing from Ethiopian territory to attack the border state of Gadarif. Does this diplomatic escalation in New York signal that Sudan&rsquo;s civil war is sliding into an open interstate clash in the Horn of Africa? In a letter carried by state news agency SUNA, Sudan&rsquo;s UN envoy Al-Harith Idriss affirmed Khartoum&rsquo;s right to self-defence just a day after Ethiopian Prime Minister Abiy Ahmed promised Saudi Crown Prince Mohammed bin Salman in a phone call to prevent attacks on Sudan from Ethiopian soil; drone strikes also spread into Blue Nile state. CEAFE&rsquo;s archive has followed external competition in Sudan since 15 July 2020 — tracking US sanctions on Russian networks in Sudan and Moscow&rsquo;s 8 December 2020 deal for a Red Sea naval logistics base. However, with the Security Council deadlocked over African crises and external arms flows intact to both sides, Khartoum&rsquo;s move is more likely to internationalise mutual accusations than to halt cross-border raids. For the European Union, a widening Sudan–Ethiopia confrontation threatens renewed migration pressure and deeper instability along the strategic Red Sea corridor.</p>
+<p class="sources"><a href="https://www.aa.com.tr/en/africa/sudan-calls-for-urgent-un-security-council-meeting-over-alleged-ethiopian-military-intervention-/4170866">Anadolu</a> · <a href="https://x.com/i/status/2136454607597621655">X</a> · <a href="https://x.com/i/status/2136444363920019611">X</a> · <a href="https://x.com/i/status/1283524918152433665">X</a> · <a href="https://x.com/i/status/1336390887673372674">X</a></p>
+<h2 id="s6">Ousted Bangladeshi PM Sheikh Hasina sets 28 December return from exile in India</h2>
+<p>Bangladesh tightened border and internal security on 25 December after the Awami League announced that ousted former Prime Minister Sheikh Hasina plans to return from exile in India on Monday 28 December via the Benapole land crossing, despite an in-absentia death sentence for crimes against humanity. Will Hasina&rsquo;s announced return trigger a fresh political crisis in Dhaka and strain ties with New Delhi just as Bangladesh deepens defence cooperation with China? Hasina fled to India in 2024 following mass protests, and her announcement comes immediately after Dhaka signed a $2.3 billion contract with China&rsquo;s AVIC/CATIC for 20 J-10CE fighter jets, underscoring the strategic rebalancing underway in the Bay of Bengal. However, with Bangladeshi security forces on high alert and active court rulings hanging over her, it remains uncertain whether New Delhi will actually facilitate the crossing or whether Dhaka authorities will move to arrest her at the border. Monday will test both Bangladesh&rsquo;s fragile political transition and India&rsquo;s regional leverage against China&rsquo;s growing diplomatic and industrial footprint.</p>
+<p class="sources"><a href="https://x.com/i/status/2136517347980513641">X</a> · <a href="https://x.com/i/status/2136513216456847638">X</a> · <a href="https://x.com/i/status/2136472045407830522">X</a> · <a href="https://x.com/i/status/2136514632408076561">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

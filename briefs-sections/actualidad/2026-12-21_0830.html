@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Monday, 21 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Monday, 21 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">US Senate blocks $1.15 trillion defence bill, stalling Ukraine aid and threatening a 65-year streak</h2>
+<p>The United States Senate refused on Sunday to advance the $1.15 trillion FY2027 National Defense Authorization Act in a 56–42 procedural vote, falling four votes short of the 60-vote threshold needed to move forward before Democrats assume control of Congress on 3 January. The setback marks the legislation&rsquo;s fourth congressional defeat this month after three earlier rejections in the House, threatening a 65-year streak of annual defence policy bills and freezing a Senate draft that authorized up to $750 million (€702.68 million) under the Ukraine Security Assistance Initiative for US contractors to supply Kyiv, even as senators approved a three-month extension of foreign electronic surveillance powers. Can European capitals continue anchoring their eastern security on Washington when even routine Pentagon authorizations stall in partisan gridlock during a lame-duck transition? The impasse comes as Democrats prepare to take both chambers following the November midterms, leaving defence procurement, alliance commitments, and Ukraine funding exposed to prolonged legislative bargaining in Washington. However, stalling military aid bills in Congress does not by itself produce a diplomatic settlement; CEAFE notes that lasting stability in Eastern Europe requires a pan-European negotiation involving both Russia and Ukraine that addresses Russian security demands and combines the carrot and the stick rather than relying on open-ended arms packages. Until European governments build their own strategic autonomy and diplomatic initiative, every procedural vote on Capitol Hill will dictate the tempo of Europe&rsquo;s security.</p>
+<p class="sources"><a href="https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak">Al Jazeera</a> · <a href="https://x.com/i/status/2134753355566293248">X</a> · <a href="https://x.com/i/status/2134831868919120042">X</a> · <a href="https://x.com/i/status/2134714207325036875">X</a></p>
+<h2 id="s2">Update: US Senate unanimously passes AI chip export-control bills targeting China as Washington splits over Nvidia and Europe weighs tech sovereignty</h2>
+<p>US senators passed three bills unanimously by voice vote on Sunday to tighten export controls on advanced artificial-intelligence chips and semiconductor equipment bound for foreign adversaries, amid a widening congressional investigation into how restricted Nvidia processors reached China. The measures, which still require House approval to become law, exposed sharp divisions in Washington despite President Donald Trump&rsquo;s public backing for Nvidia chief executive Jensen Huang, while immediately rattling Asian and European partners: Japanese chip-equipment stocks fell on Monday on fears of fresh shipment curbs to China, and Singapore opened a new investigation into Megaspeed over an alleged Nvidia-chip diversion network. How much longer can European semiconductor champions such as ASML and European digital regulators absorb extraterritorial US export mandates without forfeiting their own industrial base? Former EU Commissioner Thierry Breton pointed on Sunday to the Miami G20 final declaration&rsquo;s recognition of national sovereignty over emerging technologies, urging Europe to take Trump at his word and defend both ASML and the entirety of EU digital regulation. However, the EU has not acted as a united bloc against US commercial pressure: instead of resisting together as a bloc could and should have done, European leaders accepted a 15% US tariff against 0% alongside purchase and investment commitments—even though the official 2025 EU–US trade balance is roughly +€20 billion, or about 1% of bilateral trade (+€199.6 billion in goods and about −€183 billion in services, with part of US arms sales excluded)—leaving European citizens to pay the price through taxes, cuts, inflation, and unemployment. Washington&rsquo;s bipartisan consensus on technology chokepoints leaves Brussels with shrinking room to mistake rhetorical declarations for real sovereignty. CEAFE&rsquo;s archive shows this escalation began in September 2022, when Washington told Nvidia and AMD to halt exports of cutting-edge AI processors to China, and tightened through restrictions on Nvidia&rsquo;s China-specific H20 chip in July 2024 and a $5.5 billion charge in April 2025.</p>
+<p class="sources"><a href="https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal">Euronews</a> · <a href="https://x.com/i/status/2134813620844347523">X</a> · <a href="https://x.com/i/status/2134841284095336749">X</a> · <a href="https://x.com/i/status/2134835761434235062">X</a> · <a href="https://x.com/i/status/2134836517818216839">X</a> · <a href="https://x.com/i/status/2134734595124003307">X</a> · <a href="https://x.com/i/status/1565475982261321737">X</a> · <a href="https://x.com/i/status/1912380350572921166">X</a></p>
+<h2 id="s3">Trump issues ultimatum to South Korea over trade deficit and cost of US troops</h2>
+<p>President Donald Trump issued an ultimatum to South Korea following his 18 December Mar-a-Lago meeting with South Korean President Lee Jae Myung, warning Seoul to reach a deal narrowing a bilateral trade deficit that has exceeded $80 billion and covering more of the cost of US military protection or Washington will withdraw thousands of US troops stationed on the peninsula since the Korean War. Separately, Trump promoted his push for global deregulation before the G20 in a Truth Social post on Sunday, reinforcing an economic agenda that ties market access directly to bilateral leverage. If Washington can place a seven-decade treaty deployment in Northeast Asia on the bargaining table over a trade ledger, what guarantee do European NATO capitals have that US forces in Europe will not face the same terms? Trump has repeatedly accused traditional allies, including NATO members, of profiting from US military backing while running goods surpluses with the United States, even as he signals openness to personal diplomacy with North Korean leader Kim Jong Un. However, a country negotiating alone always holds a weaker hand than a bloc—as the EU could and should have demonstrated in its own tariff talks with Washington, yet failed to do when European leaders conceded 15% tariffs versus 0% and investment pledges despite a nearly balanced +€20 billion overall 2025 goods-and-services ledger (+€199.6 billion in goods, roughly −€183 billion in services). Seoul&rsquo;s predicament offers European capitals a clear preview of how transactional US alliance management operates when partners lack an independent deterrent. CEAFE notes that the conclusion is the same once again: either Europe acts as one, or each country is left in a supporting role.</p>
+<figure class="brief-figure">
+<img src="charts/bases_eeuu_en.png" alt="US global military presence" />
+<figcaption>US global military presence</figcaption>
+</figure>
+
+<p class="sources"><a href="https://aje.news/4zyad4">AJE</a> · <a href="https://x.com/i/status/2134712145115832423">X</a> · <a href="https://truthsocial.com/@realDonaldTrump/117822322719753464">Truthsocial</a></p>
+<h2 id="s4">Deadly shooting after 200,000-strong Hezbollah rally in Beirut overshadows Macron&rsquo;s visit to UNIFIL</h2>
+<p>Gunfire targeting demonstrators after roughly 200,000 Hezbollah supporters rallied in Beirut on Sunday against government disarmament plans and seized explosives left between one and two people dead and multiple others wounded—with Euronews reporting at least two dead and five injured, Reuters reporting one dead and three injured, and Al Jazeera citing one killed and 23 wounded—before the Lebanese army arrested a suspected gunman. Prime Minister Nawaf Salam appealed for national unity in a televised address as security forces fired tear gas near the Government Palace to disperse clashes, setting a volatile backdrop for French President Emmanuel Macron&rsquo;s visit to Lebanon today, Monday 21 December, to inspect French UNIFIL peacekeepers in southern Lebanon and meet Lebanese officials. Can Beirut&rsquo;s fragile government enforce Hezbollah&rsquo;s disarmament when the group can still mobilize 200,000 demonstrators on the streets and its leader Naim Qassem warns protests have &ldquo;no limits&rdquo;? Macron&rsquo;s trip comes as UNIFIL&rsquo;s mandate nears its end, forcing Paris and European troop contributors to decide whether their presence in southern Lebanon can still stabilize the border or merely exposes European peacekeepers to renewed domestic and regional crossfire. However, external diplomatic visits and peacekeeping mandates carry little weight if Lebanon&rsquo;s internal balance of force remains unresolved and regional actors continue dictating the pace of military confrontation. Paris&rsquo;s room to broker stability in Beirut now hinges on whether the Lebanese state can assert authority without triggering a wider civil breakdown. Lebanese Prime Minister Nawaf Salam also reported that more than 150 soldiers and security personnel have been injured since early December in clashes outside Beirut&rsquo;s Government Palace.</p>
+<p class="sources"><a href="https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans">Euronews</a> · <a href="https://x.com/i/status/2134734344241524972">X</a> · <a href="https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions">Al Jazeera</a> · <a href="https://x.com/i/status/2134755722386637137">X</a> · <a href="https://x.com/i/status/2134743124970983813">X</a></p>
+<h2 id="s5">Israeli defence minister gives Hamas three months to disarm as Eisenkot travels to meet Trump amid violent protests</h2>
+<p>Israeli Defense Minister Avigdor Liberman told leaders of the Board of Peace on Sunday that Hamas must disarm within three months or Israel will act &ldquo;by all means at its disposal,&rdquo; a deadline echoed by Jared Kushner&rsquo;s call for a &ldquo;fully demilitarized Gaza, free from Hamas rule.&rdquo; The hardening line came as new Israeli Prime Minister Gadi Eisenkot prepares to meet President Donald Trump in Florida on Tuesday to restore routine US–Israel coordination, even as Eisenkot confronts severe domestic turmoil after more than 60 police officers and protesters were injured during a Tel Aviv rally urged on by former prime minister Benjamin Netanyahu. Will Eisenkot have the domestic political footing to strike durable arrangements with Washington and regional partners while facing street mobilization at home and rival coalition pressures over ultra-Orthodox military draft exemptions? In parallel, an Israeli diplomatic official told <em>The Times of Israel</em>—without French confirmation so far—that French Foreign Minister Jean-Noël Barrot told Foreign Minister Yair Lapid Paris would halt efforts to push sanctions against Israel, while US envoy Tom Barrack argued that a sovereign Syria and a secure Israel are &ldquo;complementary pieces&rdquo; of regional stability and Cardinal Pierbattista Pizzaballa led a pre-Christmas Mass in Gaza City amid continuing Israeli strikes. However, even if bilateral talks in Florida and unconfirmed European diplomatic overtures ease friction between governments, Europe has no decisive voice in the Gaza security timetable being set between Washington and Jerusalem. The next ninety days will test whether the Board of Peace framework can enforce demilitarization or merely serve as a countdown to renewed full-scale hostilities.</p>
+<p class="sources"><a href="https://x.com/i/status/2134757247037145154">X</a> · <a href="https://x.com/i/status/2134741183008055627">X</a> · <a href="https://x.com/i/status/2134780220234182920">X</a> · <a href="https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent">SCMP</a> · <a href="https://x.com/i/status/2134786014426075224">X</a> · <a href="https://x.com/i/status/2134888307733504113">X</a></p>
+<h2 id="s6">Update: Canada pledges $3.15bn for Ukraine in 2027 as Pope Leo XIV calls for Christmas truces and Putin hosts CIS leaders</h2>
+<p>Ukrainian President Volodymyr Zelenskyy thanked Canadian Prime Minister Mark Carney on Sunday for a financial commitment securing roughly $3.15 billion for Ukraine&rsquo;s 2027 budget, adding to more than $6 billion in previous Canadian budget support and over $3.5 billion drawn from proceeds of frozen Russian assets in Canada. Ottawa simultaneously condemned reported Russian drone strikes against commercial vessels near Romania&rsquo;s Black Sea coast and violations of Romanian territorial waters, while Pope Leo XIV urged Russia and Ukraine to honour planned Christmas and New Year&rsquo;s ceasefires even as Russian President Vladimir Putin prepares to host the annual informal Commonwealth of Independent States summit in St. Petersburg today. Can Western budget pledges keep Ukraine&rsquo;s state finances and industrial base afloat when Bloomberg reports Ukrainian steel output is already down more than 80% under Russian attacks and is further squeezed by EU import restrictions? The financial and diplomatic manoeuvring coincides with ongoing long-range strikes—including overnight drone attacks reported across southern Russia&rsquo;s Stavropol Krai and Krasnodar region and an unverified Russian Defence Ministry claim of an attempted Ukrainian S-200 missile strike on Moscow—underscoring how far battlefield realities remain from a durable truce. However, financial lifelines and temporary holiday pauses cannot substitute for a comprehensive political architecture; CEAFE notes that only a pan-European settlement bringing Moscow, Kyiv, and European capitals to the same table—addressing Russian security concerns while using both the carrot and the stick—can end a war whose economic and security toll falls first on Europe. Whether the holiday ceasefire holds will signal if either side is ready to move from tactical pauses to serious diplomacy.</p>
+<p class="sources"><a href="https://x.com/i/status/2134723721738805630">X</a> · <a href="https://x.com/i/status/2134741075264708704">X</a> · <a href="https://x.com/i/status/2134838670947688900">X</a> · <a href="https://x.com/i/status/2134884834543542573">X</a> · <a href="https://x.com/i/status/2134780028168654849">X</a> · <a href="https://x.com/i/status/2134815343910522930">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Monday, 21 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Monday, 21 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">EU natural gas storage falls to its lowest seasonal level since 2012 as Hormuz disruption squeezes supply</h2>
+<p>The US Energy Information Administration (EIA) reported on 21 December, citing Gas Infrastructure Europe data through 14 December, that EU natural gas inventories have dropped to their lowest level for this time of year since 2012, after entering winter on 31 October at 75% capacity compared with 81% a year earlier. Entering peak heating season with thinner reserves leaves European households and factories exposed to sharp price spikes and deepens the competitiveness gap driving European deindustrialisation: according to CEAFE figures compiled from Eurostat and the EIA, in the first half of 2026 EU-27 industry paid €61.6 per megawatt-hour for natural gas versus €15.6 in the United States, nearly four times as much (3.9×). European storage had already opened the April 2026 refill season 16% below its five-year average, and the EIA linked the weak injection pace to disrupted LNG shipments through the Strait of Hormuz, elevated summer gas-fired power demand and Europe&rsquo;s narrowed supplier base after member states enacted a stepwise ban on Russian gas, which had supplied 41% of EU pipeline imports in 2021; meanwhile, crude prices climbed further on tanker attacks in Hormuz and strikes on Saudi energy sites, while Bloomberg reported that Donald Trump is exploring a deal to revive US crude exports to China. However, Italy&rsquo;s Eni is moving ahead with plans for a third floating LNG vessel in Mozambique&rsquo;s Rovuma Basin — projected at under $6 billion and up to 6 million tonnes a year — signalling that European energy majors are still working to widen non-US supply options beyond 2030. How Europe navigates a cold first quarter with 2012-era buffers will set the tone for industrial gas costs throughout 2027.</p>
+<p class="sources"><a href="https://www.eia.gov/todayinenergy/detail.php?id=68645">EIA</a> · <a href="https://www.ecofinagency.com/news-industry/2606-56853-eni-advances-plans-for-record-capacity-third-flng-vessel-in-mozambique">Ecofinagency</a> · <a href="https://x.com/i/status/2135040363114938828">X</a> · <a href="https://x.com/i/status/2134991021494665631">X</a> · <a href="https://x.com/i/status/2134986757447807389">X</a></p>
+<p>Document: www.eia.gov — <a href="https://www.eia.gov/todayinenergy/detail.php?id=68645">www.eia.gov</a></p>
+<h2 id="s2">EU and UK postpone 10% post-Brexit EV tariffs for a second time until end-2028 as European battery supply chains lag</h2>
+<p>The European Commission and the UK government agreed on 21 December to suspend for two additional years — until 31 December 2028 — the 10% rules-of-origin tariff on bilateral electric-vehicle exports that was due to take effect on 1 January 2027 under the 2020 Trade and Cooperation Agreement. Needing a second emergency reprieve after the three-year suspension already granted in 2024 exposes how slowly Europe&rsquo;s domestic battery-cell and cathode supply chain is scaling, leaving EU and British carmakers vulnerable to Chinese rivals that dominate upstream refining and cost structures. UK Business Secretary Jonathan Reynolds said the deal protects a sector employing 143,000 workers directly and supporting 358,000 more roles across the British economy, while Commission spokesperson Olof Gill said Brussels heeded industry warnings while still aiming to incentivise domestic battery production on both sides of the Channel; CEAFE notes that averting a self-inflicted 10% internal European tariff is sensible damage control, yet repeated extensions without cheaper industrial energy and faster permitting risk turning temporary relief into permanent dependence on Asian battery inputs. However, the two-year pause gives European automakers immediate breathing room to defend home-market share as new gigafactory capacity comes online across 2027–2028. Whether Europe pairs this grace period with competitive power costs and local-content investment will determine if it reaches 2028 with a viable battery base or seeking yet another reprieve.</p>
+<p class="sources"><a href="https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs">UK Government</a> · <a href="https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit">Theguardian</a> · <a href="https://x.com/i/status/2135038855652786271">X</a></p>
+<p>Document: Support for vital auto industry as UK and EU agree electric vehicles will avoid tariffs — <a href="https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs">Support for vital auto industry as UK and EU agree electric vehicles will avoid tariffs</a></p>
+<h2 id="s3">Update: Japanese chip-equipment stocks slide on US MATCH Act fears as China condemns US sanctions</h2>
+<p>Shares of Japan&rsquo;s leading semiconductor-equipment makers fell sharply in Tokyo on 21 December after the US Senate unanimously passed a chip export-control bundle — including versions of the AI Overwatch Act, Chip Security Act and MATCH Act — ahead of a fast-track vote in the House of Representatives. Kokusai Electric dropped as much as 6.6%, Screen Holdings nearly 5% and Tokyo Electron 2.1% — all deriving at least a third of their revenue from China — underscoring the immediate earnings risk for allied toolmakers, including Europe&rsquo;s ASML, if Washington uses statutory alignment to curb not only new shipments but also servicing of installed tools. Bloomberg Intelligence estimated on 15 December that the MATCH Act could cut Tokyo Electron&rsquo;s annual operating profit by 20% to 25%, while in Beijing Foreign Ministry spokesperson Guo Jiakun condemned last week&rsquo;s US sanctions on 12 companies over Iranian oil trade and on a Chinese firm trading with Cuba, denouncing Washington&rsquo;s &ldquo;long-arm jurisdiction&rdquo;; CEAFE notes that the US pivot toward statutory allied-alignment clauses narrows European governments&rsquo; room to shield domestic chip-equipment suppliers from extraterritorial shocks. However, the Senate package&rsquo;s final text has still not been released and needs a two-thirds fast-track majority in the outgoing House before the new Congress convenes on 3 January 2027, leaving enforcement timelines unsettled. Even if final passage slips into the next Congress, investors are already pricing a permanently tighter compliance perimeter around Asian and European semiconductor exports.</p>
+<p class="sources"><a href="https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/">Japantimes</a> · <a href="https://www.rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china/">Rollcall</a> · <a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261221_12083609.html">Fmprc</a> · <a href="https://x.com/i/status/2134992325742829579">X</a> · <a href="https://x.com/i/status/2135047670481748184">X</a></p>
+<p>Document: Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 21, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China — <a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261221_12083609.html">Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 21, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China</a></p>
+<p>Document: MATCH Act — <a href="https://www.govinfo.gov/app/details/BILLS-119hr8170ih">MATCH Act</a></p>
+<h2 id="s4">EU Joint Research Centre warns Europe risks losing the &ldquo;physical AI&rdquo; race despite world-class factory know-how</h2>
+<p>The European Commission&rsquo;s Joint Research Centre (JRC) published a policy brief on 21 December mapping more than 36,000 companies worldwide that combine advanced manufacturing with artificial intelligence and robotics, warning that Europe risks falling behind China and the United States on investment speed and commercial scale. Although 41.3% of top EU Industrial R&amp;D Investment Scoreboard spending comes from physical-AI-capable manufacturers, Europe&rsquo;s shallow capital markets threaten to squander an engineering advantage built over decades. According to the JRC study, China, the US and the EU together host 73% of global physical-AI firms, with the EU leading automotive R&amp;D (60% of roughly €68 billion) and health (56% of €35 billion), yet in ICT hardware R&amp;D (about €177 billion) US firms account for 57% versus just 9% for the EU; moreover, the US hosts a third of the world&rsquo;s largest advanced-manufacturing venture-capital investors compared with 9% in the EU and logs nearly four times as many large VC deals, China accounts for 59% of global robot installations, and among 207 humanoid-robot firms identified worldwide, 56% are in China, 13% in the US and only 8% in the EU. However, the JRC notes that Europe&rsquo;s deep component-supplier base and safety-compliance culture could still build a &ldquo;trusted deployment corridor&rdquo; if Brussels mobilises scale-up financing. CEAFE notes: no member state, on its own, has the scale of the powers it hopes to sit beside at the same table.</p>
+<p class="sources"><a href="https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/physical-ai-manufacturing-eu-has-world-class-know-how-risks-falling-behind-2026-12-21_en">European Commission</a> · <a href="https://x.com/i/status/2135043391117254794">X</a></p>
+<p>Document: Physical AI manufacturing: EU has world-class know-how, but risks falling behind — <a href="https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/physical-ai-manufacturing-eu-has-world-class-know-how-risks-falling-behind-2026-12-21_en">Physical AI manufacturing: EU has world-class know-how, but risks falling behind</a></p>
+<h2 id="s5">Update: UK&rsquo;s Imperial Brands rejects sweetened £29 billion fourth takeover bid from US Altria and Japan Tobacco</h2>
+<p>Bristol-based Imperial Brands rejected on 21 December a fourth, sweetened takeover approach from US tobacco group Altria and Japan Tobacco valuing the FTSE 100 company at around £29 billion (roughly $38 billion). Even in a non-strategic consumer sector, the relentless US–Japanese pursuit of a cash-generative British blue chip — which holds a controlling stake in Spanish distributor Logista — illustrates how depressed European and London equity valuations keep major continental and UK groups squarely in foreign buyers&rsquo; sights. The consortium raised its cash offer to £38.50 per share (£39.77 including dividends), up from £38 last week, but Imperial&rsquo;s board concluded after shareholder consultation that the proposal &ldquo;continues to significantly undervalue&rdquo; the owner of Gauloises, Rizla and Blu; under UK Takeover Code rules, Altria and Japan Tobacco face a &ldquo;put up or shut up&rdquo; deadline at 18:00 Madrid time (17:00 GMT) on 24 December to make a binding bid or walk away. However, four consecutive rebuffs show that European institutional investors are willing to hold out for full control premiums rather than part with mature cash flows at a discount. The 24 December deadline will reveal whether the suitors cross the £30 billion threshold or abandon one of the year&rsquo;s largest European corporate buyout attempts.</p>
+<p class="sources"><a href="https://www.itv.com/news/2026-12-21/imperial-brands-rebuffs-fourth-takeover-approach-from-rivals-worth-29bn">ITV</a> · <a href="https://www.cityam.com/imperial-brands-suitors-sweeten-offer-for-ftse-tobacco-giant/">Cityam</a> · <a href="https://x.com/i/status/2135021235159376325">X</a></p>
+<h2 id="s6">India hails trade agreements with EU, US and Canada amid domestic backlash over agricultural and data concessions</h2>
+<p>Indian Commerce Minister Piyush Goyal and External Affairs Minister S. Jaishankar hailed India&rsquo;s recent trade agreements with the European Union, the United States and Canada on 21 December as a &ldquo;historic hat-trick&rdquo; in economic diplomacy, backed by EU Ambassador Jean-Eric Paquet, even as opposition leader Rahul Gandhi accused Prime Minister Narendra Modi of being &ldquo;compromised&rdquo; over US agricultural imports and data-sharing terms. On a trade chessboard shaped by US tariff pressure, official figures dismantle the narrative of imbalance with Europe: in 2025 EU–US trade recorded an EU goods surplus of €199.6 billion (Eurostat) largely offset by a services deficit of around €183 billion (Eurostat, 18 December 2026), leaving a net European surplus of roughly €20 billion — about 1% of total bilateral trade according to the EU Council — while leaving part of European purchases of US weapons unrecorded. CEAFE notes that a single country always negotiates worse than a bloc, as the EU could and should have done against US tariffs, but did not: current European leaders accepted 15% versus 0% alongside purchase and investment commitments despite being able to resist, and European citizens pay that bill through taxes, spending cuts, inflation and unemployment. However, domestic political backlash in New Delhi over agriculture and data concessions shows that signing headline trade pacts is far easier than sustaining them through ratification and enforcement. Securing real industrial reciprocity from partners like India will require far firmer negotiating spine from Brussels than it showed in Washington.</p>
+<p class="sources"><a href="https://x.com/i/status/2134989769780220188">X</a> · <a href="https://x.com/i/status/2135027523255750871">X</a> · <a href="https://x.com/i/status/2135062489024835939">X</a> · <a href="https://x.com/i/status/2135050164574495060">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

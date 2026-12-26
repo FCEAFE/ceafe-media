@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Wednesday, 23 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Wednesday, 23 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: Trump leans toward vetoing US chip-curb bill after China&rsquo;s rare-earth warning</h2>
+<p>US President Donald Trump signalled on Wednesday that he is leaning toward vetoing a congressional bill restricting China&rsquo;s access to artificial intelligence semiconductors and advanced chipmaking equipment, hours after Beijing was reported to be weighing broader rare-earth export curbs in retaliation. The abrupt reversal raises the question of whether Washington is prepared to trade legislative export controls for short-term tactical relief on critical minerals, leaving European partners uncertain which American restrictions will actually endure. As reported in the previous edition, the draft legislation threatens servicing revenues for European suppliers such as the Netherlands&rsquo; ASML; Brussels has requested consultations with Washington over the bill&rsquo;s extraterritorial reach, while Chinese state news agency Xinhua urged the European Union to apply the same opposition to export curbs by refraining from restricting Chinese industrial goods. CEAFE&rsquo;s archive has tracked this vulnerability since 20 December 2019, when the Pentagon began stockpiling rare-earth magnets as China supplied roughly 80% of US demand, followed by May 2020 US legislation to curb that dependence. However, even if a presidential veto averts an immediate rare-earth freeze, the episode confirms that Washington and Beijing treat semiconductor and critical-mineral chokepoints as bilateral bargaining chips without consulting European capitals. The conclusion is the same once again: either Europe acts as one, or each country is left in a supporting role.</p>
+<p class="sources"><a href="https://x.com/i/status/2135783258407235668">X</a> · <a href="https://x.com/i/status/2135729318466822406">X</a> · <a href="https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips">Theguardian</a> · <a href="https://x.com/i/status/2135764405551845661">X</a> · <a href="https://x.com/i/status/2135764156544622931">X</a> · <a href="https://x.com/i/status/1208011598008397825">X</a> · <a href="https://x.com/i/status/1262440073582325761">X</a></p>
+<h2 id="s2">Australia expects a dramatic cost surge for its AUKUS nuclear-powered submarine fleet</h2>
+<p>Australia now expects the cost of developing its nuclear-powered submarine fleet under the AUKUS pact with the United States and the United Kingdom to increase dramatically, Bloomberg reported. The budget overrun reopens the question of how far a medium-sized state can shoulder alone the industrial, fiscal and political risks of a strategic naval programme designed and controlled from Washington. CEAFE has followed the file since AUKUS was announced on 15 September 2021, when Canberra cancelled its submarine contract with France — a move the French ambassador called &ldquo;intentional deceit&rdquo; in November 2021 — and tied its undersea fleet to US and British industrial timelines, committing substantial payments from December 2023 onward. However, while escalating costs test the pact&rsquo;s fiscal sustainability in the Indo-Pacific, the European Union possesses the economic scale, naval industrial base and technology to finance and procure its own strategic capabilities jointly, as it has shown in space with Galileo and in strategic airlift and refuelling with the A400M and A330 MRTT. Australia&rsquo;s mounting bill is a sobering reminder that external dependence in critical defence programmes ultimately leaves the buyer absorbing both cost and strategic exposure.</p>
+<p class="sources"><a href="https://x.com/i/status/2135725804885524795">X</a> · <a href="https://x.com/i/status/1438280227638108163">X</a> · <a href="https://x.com/i/status/1456022844060708878">X</a> · <a href="https://x.com/i/status/1730917785675428218">X</a></p>
+<h2 id="s3">Germany urges TikTok to negotiate European ownership as Portugal activates its cyber alert and the EU warns against &lsquo;Trojan horses&rsquo;</h2>
+<p>A German minister urged TikTok on Wednesday to enter negotiations on a European ownership structure, on the same day EU Enlargement Commissioner Marta Kos warned that the Union must protect itself against internal &ldquo;Trojan horses&rdquo; undermining joint decisions. The push coincided with Portugal placing its cyber crisis office on alert amid surging AI-driven attacks, Canada advising bank customers to hold cash after more than 500 publicly disclosed breaches this year, and a Greek court ordering the detention of former prime-ministerial aide Grigoris Dimitriadis for refusing to testify in the country&rsquo;s wiretapping trial. Are member states acting with sufficient cohesion to keep digital platforms, critical networks and public institutions under resilient European oversight? CEAFE notes that isolated national alerts and bilateral talks with foreign platforms cannot substitute for binding European rules on strategic ownership, platform governance and collective cyber defence. However, converging concerns in Berlin, Lisbon and Brussels offer a concrete political foundation to tighten European standards on digital security and sensitive infrastructure. Turning that shared concern into enforceable common rules will define the real depth of the Union&rsquo;s technological sovereignty.</p>
+<p class="sources"><a href="https://x.com/i/status/2135763635095883808">X</a> · <a href="https://x.com/i/status/2135729191668560359">X</a> · <a href="https://x.com/i/status/2135742268090863625">X</a> · <a href="https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash">SCMP</a> · <a href="https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention">Theguardian</a></p>
+<h2 id="s4">Update: Trump accuses Netanyahu of undermining Eisenkot&rsquo;s government as the US–Israel political rift widens</h2>
+<p>Donald Trump accused former Israeli prime minister Benjamin Netanyahu of undermining Israel&rsquo;s new government under Prime Minister Gadi Eisenkot, days after discussing plans to end $3.8 billion in annual US military aid to Israel, as reported in the previous edition, while Eisenkot warned of a major response to any non-conventional Iranian attack. The public friction casts doubt on the stability of political coordination between Washington and Jerusalem amid an acute regional crisis, as Britain formally accused Iran of arbitrarily detaining a British couple, Nepal received the bodies of four UN peacekeepers killed in an Israeli strike, Italian Defence Minister Guido Crosetto held talks with Lebanon&rsquo;s president in Beirut, and Spanish public broadcaster RTVE announced a second consecutive Eurovision boycott over Israel&rsquo;s participation. However, while Washington, Tehran and Jerusalem directly shape the region&rsquo;s diplomatic and energy balance, European governments continue to act separately and without decisive leverage over developments that govern their security and supply routes. Articulating a coherent European foreign policy remains essential if Europe is to stop passively absorbing Middle Eastern shocks.</p>
+<p class="sources"><a href="https://x.com/i/status/2135796387568853285">X</a> · <a href="https://x.com/i/status/2135729234391769102">X</a> · <a href="https://x.com/i/status/2135729307800498497">X</a> · <a href="https://x.com/i/status/2135787555077403022">X</a> · <a href="https://x.com/i/status/2135777475586122113">X</a> · <a href="https://x.com/i/status/2135790517292044557">X</a> · <a href="https://x.com/i/status/2135782492393070899">X</a></p>
+<h2 id="s5">China deepens security ties with Belarus, completes first Arctic Express season and showcases joint crewed space mission with Pakistan</h2>
+<p>China pledged stronger security ties with Belarus and showcased Chinese and Pakistani astronauts after their first joint crewed space mission, while China&rsquo;s Foreign Ministry highlighted the completion of the China–Europe Arctic Express maritime corridor&rsquo;s first regular operating season with eight voyages in 44 days. In Latin America, Brazilian federal police dismantled a network allegedly plotting attacks ahead of President Luiz Inácio Lula da Silva&rsquo;s 5 January inauguration, as Lula named his former chief of staff as mines and energy minister to drive Brazil&rsquo;s critical-minerals strategy; in Africa, Ethiopia demanded $22.5 billion in compensation from Egypt over the alleged obstruction of nearly two dozen water and hydropower projects, and the United Nations warned that 380,000 people have been displaced by escalating fighting in Sudan&rsquo;s Darfur, Kordofan and Blue Nile regions. How rapidly are non-Western powers knitting together independent security, space, maritime-corridor and raw-material networks while regional flashpoints strain multilateral diplomacy? However, Beijing&rsquo;s expanding footprint from Minsk and Islamabad to the Arctic still faces political friction, economic constraints and intensifying scrutiny from Western capitals competing for Latin American minerals and African partnerships. Sustaining diplomatic, commercial and technological weight across the Arctic, South America and the Horn of Africa will require Europe to act with continental vision rather than twenty-seven disconnected agendas.</p>
+<p class="sources"><a href="https://x.com/i/status/2135747294171443467">X</a> · <a href="https://x.com/i/status/2135768040600170658">X</a> · <a href="https://x.com/i/status/2135730376492617967">X</a> · <a href="https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing">SCMP</a> · <a href="https://x.com/i/status/2135795334110449735">X</a> · <a href="https://x.com/i/status/2135739466161488323">X</a> · <a href="https://news.un.org/feed/view/en/story/2026/12/1169061">UN News</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

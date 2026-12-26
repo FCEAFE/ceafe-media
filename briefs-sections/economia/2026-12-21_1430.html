@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Monday, 21 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Monday, 21 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: China warns US against a &ldquo;silicon curtain&rdquo; as AI chip bills threaten ASML and Washington adds 51 entries to its Entity List</h2>
+<p>China&rsquo;s Foreign Ministry spokesperson Guo Jiakun stated on 21 December that Beijing firmly opposes the United States overstretching national security, abusing export controls and imposing illicit sanctions, urging Washington to stop politicising and weaponising trade after the US Senate unanimously passed three bills tightening restrictions on advanced AI chips and semiconductor manufacturing equipment. The legislation, expected to reach a House of Representatives vote on Monday, would give Congress direct oversight over advanced chip exports and impose mandatory location-tracking rules on hardware makers, while the Bureau of Industry and Security (BIS) brought into effect on 18 December—detailed on Monday by Export Compliance Daily—a final rule adding 51 entries, including four individuals, to the US Entity List across twelve jurisdictions including France, China, Singapore, Malaysia, Japan, South Korea, Taiwan and the UAE over chip-diversion risks. Why do strategic European champions such as Dutch lithography leader ASML continue to absorb extraterritorial curbs dictated from Washington without the European Union securing safeguards or reciprocity? As documented in the CEAFE archive since January 2023 and September 2024—when China accounted for roughly 14.7% of ASML&rsquo;s global turnover—whoever controls the technology architecture decides what it sells, to whom and on what terms, using that dependence as leverage over third parties including the EU, while Singapore&rsquo;s government admitted on Monday that the Nvidia chip-diversion controversy has damaged its reputation and confirmed a legal basis to act against Megaspeed International. However, European and Asian equity markets took the Senate vote in stride on Monday morning, betting that final House wording and phased compliance timelines will delay the sharpest revenue hit. Unless Brussels negotiates a coordinated industrial safeguard for its semiconductor equipment base before statutory US locks take effect, Europe will once again lose export markets without gaining genuine technological sovereignty at home.</p>
+<p class="sources"><a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261221_12083609.html">Fmprc</a> · <a href="https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal">Al Jazeera</a> · <a href="https://exportcompliancedaily.com/article/2026/12/21/bis-adds-51-entries-to-entity-list-including-for-chip-diversion-poor-enduse-checks-2612180054">Exportcompliancedaily</a> · <a href="https://x.com/i/status/2134974858006077796">X</a> · <a href="https://x.com/i/status/2134925609297928338">X</a> · <a href="https://x.com/i/status/1616523243812175872">X</a> · <a href="https://x.com/i/status/1832892714976714988">X</a></p>
+<p>Document: Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 21, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China — <a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261221_12083609.html">Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 21, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China</a></p>
+<h2 id="s2">Brent climbs above $90 on Hormuz and Jazan strikes as Russian crude output falls to a 23-year low</h2>
+<p>Brent crude climbed above $90 a barrel on Monday—extending last week&rsquo;s 6% rally and leaving the benchmark 49% higher in 2026, on track for its steepest annual gain since 2021—following Houthi strikes on Saudi Arabia&rsquo;s Red Sea port of Jazan and wider maritime attacks off Iraq and around the Strait of Hormuz. At the same time, Bloomberg reported that sustained Ukrainian strikes on Russian refineries have forced Moscow to cut crude oil production to a 23-year low, coinciding with peak winter demand across Europe and acute energy shortages inside Iran itself, where President Masoud Pezeshkian formally appointed Hamid Bovard as oil minister on the same day authorities ordered their third nationwide government office shutdown this month. How much cushion remains for European industry and households when two simultaneous supply shocks hit a continent still dependent on fossil imports far costlier than American energy? CEAFE notes that this twin squeeze directly challenges baseline forecasts of a 2027 global oil glut from the International Energy Agency and Wall Street banks, underscoring that European energy dependence goes far beyond merely swapping suppliers and risks reigniting inflation. However, Middle Eastern producers have so far kept physical export flows close to pre-war levels and US West Texas Intermediate held nearer $81 a barrel as traders weighed softer global demand. If maritime insurance premia and refinery outages persist into the first quarter of 2027, Europe&rsquo;s disinflation path will face renewed headwinds just as growth needs relief.</p>
+<p class="sources"><a href="https://www.energyconnects.com/news/oil/2026/december/oil-extends-climb-as-vessels-and-saudi-port-targeted-in-mideast/">Energyconnects</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low">Bloomberg</a> · <a href="https://x.com/i/status/2134945233561387203">X</a> · <a href="https://x.com/i/status/2134973922978210055">X</a> · <a href="https://x.com/i/status/2134967132790145353">X</a></p>
+<h2 id="s3">Deutsche Telekom and Bavaria bid for an EU AI Gigafactory as founding chief of Norway&rsquo;s sovereign wealth fund urges cutting US exposure</h2>
+<p>Deutsche Telekom and the German federal state of Bavaria&rsquo;s &ldquo;Blue Swan&rdquo; initiative signed a Memorandum of Understanding on 21 December to apply for European Union funding to build a sovereign AI Gigafactory on the former Conn Barracks site near Schweinfurt, aiming to bring an initial phase online in 2027 for next-generation model training and industrial AI. Can isolated regional projects close Europe&rsquo;s supercomputing gap and stem deindustrialisation when an EY survey reported by Bloomberg on Monday warns that European corporate financial distress is spreading from commercial real estate into core manufacturing? The debate over where Europe&rsquo;s long-term savings should be anchored gained a prominent voice on Monday when Knut N. Kjær, founding chief executive of Norway&rsquo;s $2.2 trillion sovereign wealth fund (Norges Bank Investment Management), urged Oslo to sharply cut its roughly 53% allocation to US assets and redeploy capital toward Europe and the Global South, warning that the world is moving toward a transactional order in which trade and financial infrastructure are weaponised—a dynamic &ldquo;particularly visible in the US&rdquo;. However, Deutsche Telekom and Bavaria have not yet disclosed total project costs or technical capacity for Schweinfurt, and Europe&rsquo;s unfinished capital markets union still limits the pool of investable European tech assets compared with Wall Street. CEAFE notes that the lag is not inevitable: it is the result of acting separately on a board that is already continental or global.</p>
+<figure class="brief-figure">
+<img src="charts/top500_en.png" alt="Supercomputing: the TOP500, November 2026" />
+<figcaption>Supercomputing: the TOP500, November 2026</figcaption>
+</figure>
+
+<p class="sources"><a href="https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/deutsche-telekom-und-freistaat-bayern-beschliessen-naechsten-schritt-fuer-souveraene-ki-infrastruktur">Telekom</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-21/deutsche-telekom-to-bid-for-eu-support-for-bavarian-data-center">Bloomberg</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-21/europe-s-corporate-pain-shifts-to-real-economy-ey-survey-shows">Bloomberg</a> · <a href="https://theedgemalaysia.com/node/830540">The Edge Malaysia</a> · <a href="https://x.com/i/status/2134952783891640417">X</a> · <a href="https://x.com/i/status/2134923339260919885">X</a></p>
+<h2 id="s4">Eurostat reports EU renewables reached 26.6% in 2025, half the pace needed for 2030, as 2024 EU GDP is confirmed at €18 trillion</h2>
+<p>Eurostat reported on 21 December that renewable sources accounted for 26.6% of the European Union&rsquo;s gross final energy consumption in 2025, up 1.4 percentage points from 2024 yet still 15.9 percentage points below the bloc&rsquo;s binding 42.5% target for 2030. Closing that gap will require deployment to accelerate to an average of 3.2 percentage points per year between 2026 and 2030—more than double last year&rsquo;s pace—exposing wide national divergences between Sweden (67.4%), Finland (54.1%) and Latvia (48.2%) on one side and Belgium (14.9%) and Slovakia (16.9%) on the other. How will Europe sustain its manufacturing base if energy targets fall behind while power bills continue to penalise factories? In a companion release on 21 December, Eurostat confirmed that EU gross domestic product reached €18 trillion in 2024, with manufacturing generating the single largest share of gross value added at €2.6 trillion (14% of GDP) and wages accounting for €7 trillion (38% of GDP). However, steady headline gains in renewable share mask grid bottlenecks and generation curtailment that keep wholesale electricity prices elevated whenever fossil shocks hit the Middle East or Russia. Without rapid investment in grids, storage and affordable baseload power, the 2030 target risks becoming an added competitiveness drag on Europe&rsquo;s €2.6 trillion industrial core.</p>
+<p class="sources"><a href="https://link.europa.eu/6QnjFn">Europa</a> · <a href="https://link.europa.eu/KfFXNb">Europa</a> · <a href="https://www.poppress.de/en/renewables-reach-26-6-of-eu-final-energy-use-in-2025-50542/">Poppress</a> · <a href="https://x.com/i/status/2134952023657271674">X</a> · <a href="https://x.com/i/status/2134952024961896571">X</a></p>
+<p>Document: 26.6% of the EU’s used energy in 2025 from renewables News articles — <a href="https://link.europa.eu/6QnjFn">26.6% of the EU’s used energy in 2025 from renewables News articles</a></p>
+<p>Document: EU had €18 trillion GDP in 2024: where did it go? News articles — <a href="https://link.europa.eu/KfFXNb">EU had €18 trillion GDP in 2024: where did it go? News articles</a></p>
+<h2 id="s5">Altria and Japan Tobacco raise bid for Imperial Brands to £29 billion, eyeing sale of 20% stake in Spain&rsquo;s Logista</h2>
+<p>US tobacco group Altria and Japan Tobacco submitted a fourth, sweetened takeover offer on Monday valuing UK FTSE 100 company Imperial Brands at roughly £29 billion ($37 billion to $38 billion), escalating a hostile campaign after three earlier approaches were rejected. For Spain and continental Europe, the most sensitive element is Altria&rsquo;s indication that it would seek to sell roughly 20% of Imperial Brands&rsquo; indirect stake in Spanish distribution and logistics group Logista, raising immediate questions over how a US-Japanese carve-up would reshape ownership of one of Iberia&rsquo;s largest logistics networks. How long will discounted European equity valuations leave cash-generative companies—and the infrastructure stakes attached to them—easy prey for outside buyers? CEAFE notes that while tobacco itself is neither a strategic technology nor a defence sector, the spillover into Logista&rsquo;s shareholding shows how cross-border buyouts of London-listed conglomerates routinely trigger secondary restructurings across EU distribution assets. However, Imperial Brands&rsquo; board has not yet endorsed the fourth proposal, and any joint Altria–Japan Tobacco transaction would face lengthy antitrust scrutiny across the UK, the EU and the United States. The outcome will offer a late-2026 gauge of how aggressively US buyers are willing to pursue undervalued European cash flows.</p>
+<p class="sources"><a href="https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco">Theguardian</a> · <a href="https://www.wsj.com/business/altria-japan-tobacco-raise-imperial-brands-bid-to-roughly-37-billion-d76f156f">WSJ</a> · <a href="https://live.euronext.com/en/financial-news/altria-japan-tobacco-submit-sweetened-38-billion-bid-imperial-brands">Euronext</a> · <a href="https://x.com/i/status/2134959648146919871">X</a></p>
+<h2 id="s6">China condemns extraterritorial US sanctions against companies trading with Cuba</h2>
+<p>China&rsquo;s Foreign Ministry spokesperson Guo Jiakun condemned Washington&rsquo;s latest sanctions targeting companies that trade with Cuba—including a Chinese firm—on 21 December, accusing the United States of abusing &ldquo;long-arm jurisdiction&rdquo; to interfere in normal bilateral commerce and pledging measures to protect Chinese entities&rsquo; rights. Why does Europe almost silently accept the same US secondary-sanctions architecture that has for decades forced European banks, shipping firms and exporters to abandon lawful business for fear of losing dollar-clearing access? Beijing&rsquo;s protest comes amid escalating threats and pressure from the Trump administration against Havana and once again spotlights Washington&rsquo;s use of financial and legal hegemony as a tool of coercion over third countries. CEAFE notes that extraterritorial sanctions work precisely because the dollar and US clearing channels still lack an equivalent European counterweight, leaving EU companies exposed to penalties imposed unilaterally from Washington. However, unlike European capitals, Beijing responds systematically by announcing legal countermeasures and expanding alternative trade and settlement channels outside the US circuit. Until the European Union builds an operational financial infrastructure and an effective blocking statute, its companies will remain de facto subject to Washington&rsquo;s foreign-policy decrees.</p>
+<p class="sources"><a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261221_12083609.html">Fmprc</a> · <a href="https://x.com/i/status/2134943703261401326">X</a> · <a href="https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump">Theguardian</a></p>
+<p>Document: Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 21, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China — <a href="https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261221_12083609.html">Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 21, 2026_Ministry of Foreign Affairs of the People&rsquo;s Republic of China</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

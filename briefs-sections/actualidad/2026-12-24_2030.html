@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Thursday, 24 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Thursday, 24 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">China weighs a sweeping ban on rare-earth exports in retaliation for the US AI-chip law</h2>
+<p>Beijing is weighing a sweeping ban on rare-earth exports as a potential countermeasure to the US Congress&rsquo;s Export Controls Modernization Act of 2026, which tightens restrictions on advanced artificial-intelligence chips, Reuters reported on 24 December, the same day Chinese officials reiterated that Beijing will take &ldquo;resolute countermeasures&rdquo; if Washington enforces the legislation. How much room for manoeuvre is left to European industry when Beijing answers US extraterritorial laws by deploying direct leverage over critical minerals and dual-use inputs, while European capitals continue aligning with Washington&rsquo;s export curbs without exercising reciprocal leverage of their own? CEAFE&rsquo;s archive tracks this vulnerability across 85 posts since December 2019, when the Pentagon began stockpiling rare-earth magnets as China accounted for roughly 80% of US supply and Congress moved in May 2020 to curb mineral dependence on Beijing. In parallel, Chinese Defence Minister Adm. Dong Jun hosted Saudi Defence Minister Khalid bin Salman in Beijing to deepen military cooperation on the tenth anniversary of their strategic partnership, and Singapore filed criminal charges against cloud firm Megaspeed in an Nvidia chip-smuggling case. However, the fact that Washington and Beijing also confirmed today a six-month extension of their bilateral trade truce until 10 July 2027, following what the South China Morning Post described as &ldquo;very difficult&rdquo; Miami talks, shows that neither power wants an uncontrolled macroeconomic rupture while both harden strategic supply chains. The contrast in scale makes clear that national strategies, however ambitious, are not enough against competitors of a different order of magnitude.</p>
+<p class="sources"><a href="https://x.com/i/status/2136069429280506039">X</a> · <a href="https://x.com/i/status/2136084486886736088">X</a> · <a href="https://x.com/i/status/2136141088503009507">X</a> · <a href="https://x.com/i/status/2136116859921727754">X</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled">SCMP</a> · <a href="https://x.com/i/status/1208011598008397825">X</a> · <a href="https://x.com/i/status/1262440073582325761">X</a></p>
+<h2 id="s2">US Congress leaves Washington without passing the annual defence bill (NDAA) for the first time in 65 years</h2>
+<p>The United States Congress adjourned for Christmas without passing the annual National Defense Authorization Act (NDAA) for fiscal year 2027, breaking an uninterrupted 65-year streak, Aviation Week reported on 24 December. Outgoing House Armed Services Committee Chairman Mike Rogers urged lawmakers to return to Washington after Christmas to resolve an escalating legislative standoff over overall defence spending levels and munitions funding. How reliably can European governments that have committed billions to US military purchases — from F-35 fighter jets to missiles and ammunition — plan their procurement and readiness when even the Pentagon&rsquo;s core annual authorisation bill falls prey to partisan gridlock in Washington? The congressional impasse coincided with fresh unilateral executive moves from the White House, from heightened pressure on Havana — where Defense Secretary Pete Hegseth said Washington is &ldquo;refining&rdquo; multiple options regarding Cuba after sanctioning a privately owned Cuban firm for the first time — to a presidential fact sheet targeting corporate offshoring of white-collar jobs. However, major US defence primes typically weather legislative delays through continuing authorities and deep order backlogs, leaving smaller European tier-two suppliers more exposed to cash-flow pauses and contracting delays. Whether lawmakers reconvene promptly after Christmas will test Washington&rsquo;s ability to sustain predictable multi-year commitments in 2027.</p>
+<p class="sources"><a href="https://x.com/i/status/2136137192372142552">X</a> · <a href="https://x.com/i/status/2136100589742264469">X</a> · <a href="https://ndaa.ai/updates/2026-12-22">Ndaa</a> · <a href="https://x.com/i/status/2136092974337429723">X</a> · <a href="https://x.com/i/status/2136153697025437810">X</a></p>
+<h2 id="s3">Eisenkot calls for quiet strategy at Mossad as Lieberman seeks charges against Netanyahu and Shin Bet accuses Iran of stoking protests</h2>
+<p>Israeli Prime Minister Gadi Eisenkot held security consultations at Mossad headquarters on 24 December with Director Roman Gofman, Deputy Prime Minister Yoram Cohen and Defence Minister Avigdor Lieberman ahead of a security cabinet briefing on his talks with US President Donald Trump, urging division heads to pursue a &ldquo;clear and feasible strategy, quietly and responsibly&rdquo; judged by deeds rather than words. On the same day, Lieberman announced he will seek criminal proceedings against former Prime Minister Benjamin Netanyahu over an alleged &ldquo;last-minute&rdquo; order to strike Iran shortly before leaving office, while Netanyahu rallied right-wing protesters for Saturday night in Tel Aviv and internal security agency Shin Bet accused Tehran of covertly inciting violence inside Israel by exploiting ongoing demonstrations. To what extent could such acute domestic polarisation undercut the new Israeli government&rsquo;s effort to rebuild ties with the European Union through Foreign Minister Yair Lapid&rsquo;s outreach? Across the surrounding theatre, a taxi explosion in Damascus&rsquo;s Al Mazzeh district killed three people and injured seven according to Syria&rsquo;s Health Ministry, an Israeli drone strike wounded six Palestinians in Gaza City, and French President Emmanuel Macron met Palestinian President Mahmoud Abbas to discuss humanitarian access and West Bank settlements. However, Hezbollah suspended its weeks-long street protests in Lebanon for two days over Christmas after demonstrations reached Christian-majority suburbs of Beirut for the first time, providing a brief domestic reprieve on the northern front. How Eisenkot balances Mossad&rsquo;s operational agenda against fierce legal and political confrontation with Netanyahu will shape whether Israel&rsquo;s nascent thaw with Brussels holds into 2027.</p>
+<p class="sources"><a href="https://x.com/i/status/2136152069706858697">X</a> · <a href="https://x.com/i/status/2136152086307836374">X</a> · <a href="https://x.com/i/status/2136102345737912529">X</a> · <a href="https://x.com/i/status/2136142252451787215">X</a> · <a href="https://x.com/i/status/2136133588194087181">X</a> · <a href="https://x.com/i/status/2136118240828924138">X</a> · <a href="https://x.com/i/status/2136119596067205527">X</a> · <a href="https://x.com/i/status/2136126022869221728">X</a></p>
+<h2 id="s4">Dutch court halts sales of Meta&rsquo;s smart glasses as France confirms an Interior Ministry cyberattack and the UK bans drones over 155 bases</h2>
+<p>A Dutch court ordered US technology giant Meta on 24 December to immediately halt sales of its camera-equipped smart glasses over unacceptable privacy risks, on the same day France&rsquo;s Interior Ministry confirmed a cyberattack on its HESPERIS mobile-management system that exposed administrative emails alongside separate breaches affecting mutual insurer MGEN and BNP Paribas Factor. How much genuine digital sovereignty and internal security does Europe retain when US tech platforms seek to deploy mass data-capture hardware across European markets while state networks and financial institutions face repeated intrusions? Across the Channel, Britain banned unauthorised drone flights over 155 military facilities following security threats that triggered evacuations and lockdowns, while Paris brought forward the dates of its two-round presidential election after right-wing parties protested holding the runoff the day after May Day rallies. However, the Dutch judicial ban on Meta&rsquo;s smart glasses and Britain&rsquo;s sweeping counter-drone perimeter demonstrate that European courts and ministries still possess effective tools to enforce hard sovereignty rules when political will aligns. Turning those national reflexes into a coherent EU-wide cybersecurity and technological-protection doctrine will be a defining test for the Union in 2027.</p>
+<p class="sources"><a href="https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears">Al Jazeera</a> · <a href="https://x.com/i/status/2136089390489190632">X</a> · <a href="https://x.com/i/status/2136069576026976486">X</a> · <a href="https://x.com/i/status/2136110921416118644">X</a></p>
+<h2 id="s5">Armenia expects autumn referendums on its constitution and European Union membership</h2>
+<p>Armenian Prime Minister Nikol Pashinyan said on 24 December that he expects referendums on constitutional reform and European Union membership to be held in the autumn, asserting that &ldquo;the European Union needs Armenia&rsquo;s membership just as much as Armenia needs membership in the European Union.&rdquo; Is the European Union ready to absorb new enlargement demands in the South Caucasus without first resolving its internal governance reforms, common financing and autonomous defence capacity to back partners seeking closer alignment? Yerevan&rsquo;s timetable unfolds in a neighbourhood under intense strategic pressure, where Moscow contests every EU institutional advance in the post-Soviet space — underscored today by Russian Foreign Ministry spokesperson Maria Zakharova attacking Moldova&rsquo;s new defence contract and the EU–NATO &ldquo;Military Schengen&rdquo; corridor — even as European diplomacy seeks to sustain influence beyond its immediate borders. However, Pashinyan&rsquo;s explicit pledge to put Armenia&rsquo;s European path to a popular vote confirms that, despite its internal divisions, the Union retains strong institutional pull across its eastern periphery. How Brussels responds to Yerevan&rsquo;s expectations without diluting its own cohesion will test the credibility of European enlargement over the coming term.</p>
+<p class="sources"><a href="https://x.com/i/status/2136101064298336468">X</a> · <a href="https://x.com/i/status/2136093390030639582">X</a> · <a href="https://x.com/i/status/2136086361778139538">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

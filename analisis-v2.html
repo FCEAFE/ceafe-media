@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CEAFE — Publicaciones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <style>
+    /* CEAFE ANÁLISIS v2 (20 Dec 2026): matches temas-v2.html, notas-v2.html & home-v2.html */
+    html, body { margin: 0; background: #fff; }
+    #ceafe-analisis {
+      --blue: #003399; --blue-dk: #002266; --blue-lt: #e8eef9;
+      --silver: #999999; --ink: #14181f; --muted: #5b6472; --slate: #6D7B8D; --rule: #d9dde3; --wash: #f4f6f9; --paper: #fff;
+      --font-head: Montserrat, Cabin, "Source Sans Pro", Karla, Arial, Helvetica, sans-serif;
+      --font-body: "Source Sans Pro", "Source Sans 3", Montserrat, Cabin, Karla, Arial, Helvetica, sans-serif;
+      --font-serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+      box-sizing: border-box;
+      width: min(94vw, 1440px);
+      margin: 0 auto;
+      padding: 0 0 40px;
+      color: var(--ink); background: var(--paper);
+      font-family: var(--font-body); font-size: 16px; line-height: 1.45; text-align: left; min-width: 0;
+    }
+    #ceafe-analisis[data-embed="1"] { width: 100%; max-width: 1440px; }
+    #ceafe-analisis *, #ceafe-analisis *::before, #ceafe-analisis *::after { box-sizing: border-box; }
+    #ceafe-analisis a { color: var(--blue); text-decoration: none; }
+    #ceafe-analisis a:hover { text-decoration: underline; }
+    #ceafe-analisis button { font-family: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+    #ceafe-analisis button:focus-visible, #ceafe-analisis a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    #ceafe-analisis img { max-width: 100%; height: auto; display: block; }
+    #ceafe-analisis h1, #ceafe-analisis h2, #ceafe-analisis h3 { margin: 0; text-transform: none; }
+    #ceafe-analisis h2, #ceafe-analisis h3 { font-family: var(--font-head) !important; color: var(--ink) !important; font-weight: 700 !important; }
+
+    /* Masthead: only when opened standalone (inside IONOS the site header is already shown) */
+    #ceafe-analisis .cmw-mast { display: none; }
+    #ceafe-analisis[data-standalone="1"] .cmw-mast { display: block; border-bottom: 4px solid var(--blue); background: #fff; }
+    #ceafe-analisis .cmw-mast-row { display: flex; align-items: center; gap: 18px; padding: 18px 0 14px; }
+    #ceafe-analisis .cmw-mast-logo { width: 78px; height: 78px; flex: none; }
+    #ceafe-analisis .cmw-mast-name { font-family: var(--font-head); font-weight: 800; font-size: clamp(34px, 5vw, 56px); letter-spacing: .04em; line-height: 1; color: var(--blue); margin: 0; }
+    #ceafe-analisis .cmw-mast-tag { font-family: var(--font-serif); font-style: italic; font-size: clamp(14px, 1.6vw, 19px); color: var(--muted); margin: 6px 0 0; }
+    #ceafe-analisis .cmw-mast-nav { display: flex; gap: 4px; flex-wrap: wrap; border-top: 1px solid var(--rule); }
+    #ceafe-analisis .cmw-mast-nav a { font-family: var(--font-head); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); padding: 11px 16px; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+    #ceafe-analisis .cmw-mast-nav a:hover { text-decoration: none; color: var(--blue); border-bottom-color: var(--silver); }
+    #ceafe-analisis .cmw-mast-nav a[aria-current="page"] { color: var(--blue); border-bottom-color: var(--blue); }
+
+    /* Page head */
+    #ceafe-analisis .cn-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 28px; flex-wrap: wrap; padding: 22px 0 6px; }
+    #ceafe-analisis .cn-title { font-family: var(--font-serif) !important; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 700; color: var(--ink); margin: 0; }
+    #ceafe-analisis .cn-head-right { display: flex; align-items: center; gap: 18px; margin-left: auto; }
+    #ceafe-analisis .cn-lang { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; background: var(--wash); }
+    #ceafe-analisis .cn-lang button { padding: 5px 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--muted); text-align: center; }
+    #ceafe-analisis .cn-lang button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+    #ceafe-analisis .cn-lede { margin: 0 0 16px; color: var(--muted); font-size: 15.5px; max-width: 86ch; }
+
+    /* Quick subsection navigation pills */
+    #ceafe-analisis .ca-jump { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 0 22px; margin: 0 0 24px; border-bottom: 1px solid var(--rule); }
+    #ceafe-analisis .ca-jump a {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 8px 14px; background: var(--wash); border: 1px solid var(--rule);
+      border-left: 4px solid var(--blue); color: var(--ink) !important;
+      font-family: var(--font-head); font-weight: 700; font-size: 13px; letter-spacing: .02em;
+      transition: background .15s, border-color .15s, transform .15s;
+    }
+    #ceafe-analisis .ca-jump a:hover { background: #fff; border-color: var(--blue); color: var(--blue) !important; text-decoration: none; transform: translateY(-1px); }
+    #ceafe-analisis .ca-jump .ca-pill-count { font-size: 11.5px; font-weight: 700; color: var(--blue); background: var(--blue-lt); padding: 1px 7px; border-radius: 999px; }
+
+    /* Section boxes (matching temas-v2.html & notas-v2.html) */
+    #ceafe-analisis .cn-box { display: flex; flex-direction: column; min-width: 0; border-top: 5px solid var(--blue); padding-top: 12px; margin-bottom: 38px; scroll-margin-top: 18px; }
+    #ceafe-analisis .cn-box:last-child { margin-bottom: 0; }
+    #ceafe-analisis .cn-box-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--blue); }
+    #ceafe-analisis .cn-box h2 { font-size: 22px !important; line-height: 1.25 !important; font-weight: 800 !important; letter-spacing: .02em; color: var(--blue) !important; margin: 0 !important; }
+    #ceafe-analisis .cn-stamp { font-family: var(--font-head); font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap; margin: 0; text-transform: uppercase; letter-spacing: .04em; }
+    #ceafe-analisis .ca-sec-desc { margin: 0 0 18px; font-size: 15px; color: var(--muted); max-width: 90ch; }
+
+    /* Featured Charts Archive cards (matching home-v2.html .cmw-cotw) */
+    #ceafe-analisis .ca-h2-sub { font-weight: 400; font-size: 0.82em; }
+    #ceafe-analisis .cmw-cotw-date { margin: 4px 0 10px; font-size: 14px; color: #5A6578; }
+    #ceafe-analisis .ca-charts-list { display: flex; flex-direction: column; gap: 28px; }
+    #ceafe-analisis .cmw-cotw-card { padding: 18px 0 22px; border-bottom: 1px solid var(--rule); }
+    #ceafe-analisis .cmw-cotw-card:first-child { padding-top: 4px; }
+    #ceafe-analisis .cmw-cotw-card:last-child { border-bottom: 0; padding-bottom: 4px; }
+    #ceafe-analisis .cmw-cotw-head { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; }
+    #ceafe-analisis .cmw-cotw-kicker { font-family: var(--font-head) !important; font-weight: 800 !important; font-size: 13px !important; letter-spacing: .06em; text-transform: uppercase !important; color: var(--blue) !important; background: var(--blue-lt); padding: 4px 10px; }
+    #ceafe-analisis .cmw-cotw-week { font-family: var(--font-head); font-weight: 600; font-size: 12.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+    #ceafe-analisis .cmw-cotw-grid { display: grid; grid-template-columns: minmax(0, 1.52fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+    @media (max-width: 920px) { #ceafe-analisis .cmw-cotw-grid { grid-template-columns: 1fr; gap: 18px; } }
+    #ceafe-analisis .cmw-cotw-media { position: relative; background: #fff; border: 1px solid var(--rule); padding: 8px; transition: border-color .15s, box-shadow .15s; }
+    #ceafe-analisis .cmw-cotw-media:hover { border-color: var(--blue); box-shadow: 0 4px 16px rgba(0, 51, 153, .08); }
+    #ceafe-analisis .cmw-cotw-zoom-btn { display: block; width: 100%; text-align: left; position: relative; }
+    #ceafe-analisis .cmw-cotw-img { width: 100%; height: auto; display: block; }
+    #ceafe-analisis .cmw-cotw-zoom-pill { position: absolute; right: 10px; top: 10px; background: rgba(20, 24, 31, .82); color: #fff; font-family: var(--font-head); font-weight: 600; font-size: 11px; letter-spacing: .03em; padding: 5px 9px; border-radius: 2px; pointer-events: none; }
+    #ceafe-analisis .cmw-cotw-body { display: flex; flex-direction: column; gap: 12px; }
+    #ceafe-analisis .cmw-cotw-title { font-family: var(--font-head) !important; font-weight: 800 !important; font-size: clamp(19px, 2vw, 23px) !important; line-height: 1.24; color: var(--ink) !important; margin: 0; }
+    #ceafe-analisis .cmw-cotw-summary { margin: 0; font-size: 15.5px; line-height: 1.54; color: var(--ink); }
+    #ceafe-analisis .cmw-cotw-bullets { margin: 2px 0 0; padding: 12px 0 0; list-style: none; display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--rule); }
+    #ceafe-analisis .cmw-cotw-bullets li { position: relative; padding-left: 14px; font-size: 14px; line-height: 1.44; color: #2b323d; }
+    #ceafe-analisis .cmw-cotw-bullets li::before { content: ""; position: absolute; left: 0; top: 7px; width: 6px; height: 6px; background: var(--blue); border-radius: 1px; }
+    #ceafe-analisis .cmw-cotw-source { margin: 2px 0 0; font-size: 12px; line-height: 1.42; color: var(--muted); }
+    #ceafe-analisis .cmw-cotw-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 4px; }
+    #ceafe-analisis .cmw-cotw-cta { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; background: var(--blue); color: #fff !important; font-family: var(--font-head); font-weight: 700; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none !important; transition: background .15s; }
+    #ceafe-analisis .cmw-cotw-cta:hover { background: var(--blue-dk); text-decoration: none !important; }
+
+    /* Lightbox modal */
+    #ceafe-analisis .cmw-cotw-modal { position: fixed; inset: 0; z-index: 9999; background: rgba(14, 18, 26, .84); display: flex; align-items: center; justify-content: center; padding: 20px; }
+    #ceafe-analisis .cmw-cotw-modal[hidden] { display: none !important; }
+    #ceafe-analisis .cmw-cotw-modal-box { position: relative; max-width: min(96vw, 1280px); max-height: 92vh; background: #fff; padding: 14px; box-shadow: 0 20px 60px rgba(0, 0, 0, .4); display: flex; flex-direction: column; gap: 10px; }
+    #ceafe-analisis .cmw-cotw-modal-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    #ceafe-analisis .cmw-cotw-modal-open { font-family: var(--font-head); font-weight: 700; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--blue); }
+    #ceafe-analisis .cmw-cotw-modal-close { font-family: var(--font-head); font-weight: 700; font-size: 13px; padding: 6px 11px; border: 1px solid var(--rule); background: var(--wash); color: var(--ink); }
+    #ceafe-analisis .cmw-cotw-modal-close:hover { border-color: var(--blue); color: var(--blue); }
+    #ceafe-analisis .cmw-cotw-modal-img { max-width: 100%; max-height: calc(92vh - 76px); width: auto; height: auto; object-fit: contain; margin: 0 auto; }
+
+    /* Coming soon card for Análisis CEAFE */
+    #ceafe-analisis .ca-coming {
+      padding: 18px 20px; background: var(--wash); border: 1px solid var(--rule); border-left: 4px solid var(--blue);
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    }
+    #ceafe-analisis .ca-coming p { margin: 0; font-size: 15.5px; color: var(--ink); }
+    #ceafe-analisis .ca-badge {
+      font-family: var(--font-head); font-weight: 700; font-size: 12px; letter-spacing: .05em; text-transform: uppercase;
+      color: var(--blue); background: var(--blue-lt); padding: 5px 11px; border-radius: 2px; white-space: nowrap;
+    }
+
+    /* Historical Archive 2007–2011 */
+    #ceafe-analisis .ca-arch-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; }
+    @media (max-width: 820px) { #ceafe-analisis .ca-arch-grid { grid-template-columns: 1fr; } }
+    #ceafe-analisis .ca-arch-item {
+      padding: 16px 18px; background: #fff; border: 1px solid var(--rule); border-top: 3px solid var(--rule);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+      transition: border-color .15s, box-shadow .15s;
+    }
+    #ceafe-analisis .ca-arch-item:hover { border-top-color: var(--blue); box-shadow: 0 3px 12px rgba(0, 51, 153, .06); }
+    #ceafe-analisis .ca-arch-item h3 { font-size: 16.5px !important; line-height: 1.3; margin: 0 0 6px !important; color: var(--ink) !important; }
+    #ceafe-analisis .ca-arch-item p { margin: 0; font-size: 14.5px; line-height: 1.48; color: var(--muted); }
+    #ceafe-analisis .ca-arch-pdf { font-family: var(--font-head); font-weight: 700; font-size: 12.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--blue); display: inline-flex; align-items: center; gap: 4px; margin-top: 4px; }
+
+    #ceafe-analisis .cn-muted { color: var(--muted); font-size: 15px; }
+    #ceafe-analisis .cn-error { color: #8b1e24; font-size: 15px; }
+
+    /* Standalone footer (matching temas-v2.html) */
+    #ceafe-analisis-footer { display: none; }
+    body.ceafe-standalone #ceafe-analisis-footer { display: block; border-top: 1px solid #d9dde3; background: #f4f6f9; color: #5b6472; font-family: Montserrat, Arial, sans-serif; font-size: 12.5px; }
+    #ceafe-analisis-footer .cf-in { width: min(94vw, 1440px); margin: 0 auto; padding: 18px 0; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+    #ceafe-analisis-footer a { color: #003399; text-decoration: none; }
+    #ceafe-analisis-footer a:hover { text-decoration: underline; }
+    #ceafe-analisis-footer .cf-right { display: flex; gap: 18px; }
+    /* Featured Videos section (owner-approved 23 Dec 2026) */
+    #ceafe-analisis .ca-videos-list { display: flex; flex-direction: column; gap: 28px; }
+    #ceafe-analisis .cmw-fv-card { padding: 18px 0 22px; border-bottom: 1px solid var(--rule); }
+    #ceafe-analisis .cmw-fv-card:first-child { padding-top: 4px; }
+    #ceafe-analisis .cmw-fv-card:last-child { border-bottom: 0; padding-bottom: 4px; }
+    #ceafe-analisis .cmw-fv-grid { display: grid; grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+    @media (max-width: 960px) { #ceafe-analisis .cmw-fv-grid { grid-template-columns: 1fr; gap: 18px; } }
+    #ceafe-analisis .cmw-fv-media { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #0d1526; border: 1px solid var(--rule); overflow: hidden; }
+    #ceafe-analisis .cmw-fv-media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+    #ceafe-analisis .cmw-fv-placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 24px; text-align: center; color: #e8eef9; background: linear-gradient(135deg, #002266 0%, #0d1526 100%); }
+    #ceafe-analisis .cmw-fv-placeholder a { color: #fff; font-family: var(--font-head); font-weight: 700; font-size: 13px; text-decoration: underline; }
+    #ceafe-analisis .cmw-fv-body { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+    #ceafe-analisis .cmw-fv-title { font-family: var(--font-head) !important; font-weight: 800 !important; font-size: clamp(19px, 2vw, 23px) !important; line-height: 1.24; color: var(--ink) !important; margin: 0; }
+    #ceafe-analisis .cmw-fv-date { margin: -2px 0 4px; font-size: 14px; color: #5A6578; text-align: left; text-indent: 0; }
+    #ceafe-analisis .cmw-fv-summary { display: flex; flex-direction: column; gap: 9px; }
+    #ceafe-analisis .cmw-fv-summary p { margin: 0; font-size: 15px; line-height: 1.56; color: var(--ink); }
+
+    /* justify-20261223 */
+    #ceafe-analisis .cmw-cotw-summary,
+    #ceafe-analisis .cmw-fv-summary p,
+    #ceafe-analisis .ca-arch-item p,
+    #ceafe-analisis .ca-sec-desc,
+    #ceafe-analisis [data-i18n="analysisDesc"] { text-align: justify; text-justify: inter-word; -webkit-hyphens: auto; hyphens: auto; text-indent: 1.5em; }
+    #ceafe-analisis .cmw-cotw-date,
+    #ceafe-analisis .cmw-cotw-source,
+    #ceafe-analisis .cmw-fv-date { text-align: left; text-indent: 0; }
+
+    /* Compact viewer with navigation (owner-approved 26 Dec 2026): Gráficos, Vídeos, and Análisis once it has articles */
+    #ceafe-analisis .ca-viewer { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+    #ceafe-analisis .ca-viewer:focus { outline: none; }
+    #ceafe-analisis .ca-viewer:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+    #ceafe-analisis .ca-viewer-bar { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
+    #ceafe-analisis .ca-viewer-nav {
+      width: 44px; height: 44px; flex: none; display: inline-flex; align-items: center; justify-content: center;
+      border: 1px solid var(--rule); background: var(--wash); color: var(--blue) !important;
+      font-family: var(--font-head); font-weight: 700; font-size: 28px; line-height: 1; text-align: center; padding: 0 0 4px;
+      transition: background .15s, border-color .15s;
+    }
+    #ceafe-analisis .ca-viewer-nav:hover:not(:disabled) { background: #fff; border-color: var(--blue); }
+    #ceafe-analisis .ca-viewer-nav:disabled { opacity: .35; cursor: default; }
+    #ceafe-analisis .ca-viewer-count { font-family: var(--font-head); font-weight: 700; font-size: 14px; letter-spacing: .04em; color: var(--ink); min-width: 58px; text-align: center; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    #ceafe-analisis .ca-viewer-stage { min-width: 0; }
+    #ceafe-analisis .ca-viewer-stage > [data-viewer-item][hidden] { display: none !important; }
+    #ceafe-analisis .ca-viewer-stage > .cmw-cotw-card,
+    #ceafe-analisis .ca-viewer-stage > .cmw-fv-card { padding-top: 4px; padding-bottom: 4px; border-bottom: 0; }
+    #ceafe-analisis .ca-viewer-strip {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px;
+      padding-top: 12px; border-top: 1px solid var(--rule); min-width: 0;
+    }
+    #ceafe-analisis .ca-viewer-li { display: flex; min-width: 0; }
+    #ceafe-analisis .ca-viewer-li > .ca-viewer-chip { width: 100%; }
+    #ceafe-analisis .ca-viewer-chip {
+      display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 8px 10px 9px;
+      background: #fff; border: 1px solid var(--rule); border-top: 3px solid var(--rule);
+      text-align: left; transition: border-color .15s, background .15s;
+    }
+    #ceafe-analisis .ca-viewer-chip:hover { border-color: var(--blue); }
+    #ceafe-analisis .ca-viewer-chip[aria-current="true"] { border-color: var(--blue); border-top-color: var(--blue); background: var(--blue-lt); }
+    #ceafe-analisis .ca-viewer-chip-date { font-family: var(--font-head); font-weight: 600; font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+    #ceafe-analisis .ca-viewer-chip[aria-current="true"] .ca-viewer-chip-date { color: var(--blue); }
+    #ceafe-analisis .ca-viewer-chip-title {
+      font-family: var(--font-head); font-weight: 700; font-size: 12.5px; line-height: 1.32; color: var(--ink);
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere;
+    }
+    #ceafe-analisis .ca-viewer-chip[aria-current="true"] .ca-viewer-chip-title { color: var(--blue); }
+    @media (max-width: 700px) {
+      #ceafe-analisis .ca-viewer-bar { justify-content: center; }
+      #ceafe-analisis .ca-viewer-strip {
+        display: flex; grid-template-columns: none; overflow-x: auto; overflow-y: hidden;
+        -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; padding-bottom: 6px; max-width: 100%;
+      }
+      #ceafe-analisis .ca-viewer-li { flex: 0 0 68%; max-width: 260px; scroll-snap-align: start; }
+    }
+
+    /* Overflow guard (26 Dec 2026): grid/flex children may always shrink below their content width; media never exceed their column;
+       long words/URLs wrap instead of pushing past the right edge. Chart images keep their natural aspect ratio (no max-height / fixed aspect-ratio),
+       top-aligned, so taller regenerated PNGs (e.g. 4:3 gaps chart) grow downwards without cropping or distortion. */
+    #ceafe-analisis .ca-charts-list, #ceafe-analisis .ca-videos-list, #ceafe-analisis .ca-analysis-list,
+    #ceafe-analisis .ca-viewer-stage, #ceafe-analisis .cmw-cotw-card, #ceafe-analisis .cmw-fv-card,
+    #ceafe-analisis .cmw-cotw-grid, #ceafe-analisis .cmw-fv-grid { min-width: 0; max-width: 100%; }
+    #ceafe-analisis .cmw-cotw-grid, #ceafe-analisis .cmw-fv-grid { align-items: start; }
+    #ceafe-analisis .cmw-cotw-grid > *, #ceafe-analisis .cmw-fv-grid > *,
+    #ceafe-analisis .cmw-cotw-media, #ceafe-analisis .cmw-cotw-body,
+    #ceafe-analisis .cmw-fv-media, #ceafe-analisis .cmw-fv-body { min-width: 0; max-width: 100%; }
+    #ceafe-analisis .cmw-cotw-zoom-btn, #ceafe-analisis .cmw-cotw-img { max-width: 100%; }
+    #ceafe-analisis .cmw-cotw-img { width: 100%; height: auto; display: block; object-fit: contain; }
+    #ceafe-analisis .cmw-cotw-body, #ceafe-analisis .cmw-fv-body,
+    #ceafe-analisis .cmw-cotw-title, #ceafe-analisis .cmw-fv-title,
+    #ceafe-analisis .cmw-cotw-summary, #ceafe-analisis .cmw-fv-summary p,
+    #ceafe-analisis .cmw-cotw-bullets li, #ceafe-analisis .cmw-cotw-source,
+    #ceafe-analisis .ca-arch-item, #ceafe-analisis .ca-arch-item p, #ceafe-analisis .ca-arch-item h3 { overflow-wrap: break-word; }
+    #ceafe-analisis .cmw-cotw-cta { max-width: 100%; white-space: normal; }
+</style>
+</head>
+<body>
+<div id="ceafe-analisis" data-lang="es">
+  <header class="cmw-mast">
+    <div class="cmw-mast-row">
+      <img class="cmw-mast-logo" src="https://fceafe.github.io/ceafe-media/home-v2/logo.jpg" alt="CEAFE" onerror="this.style.display='none'">
+      <div>
+        <p class="cmw-mast-name">CEAFE</p>
+        <p class="cmw-mast-tag" data-i18n="tagline">Centro de Estudios y Análisis sobre el Futuro de Europa</p>
+      </div>
+    </div>
+    <nav class="cmw-mast-nav" aria-label="CEAFE">
+      <a href="https://www.ceafe.eu/" data-nav="home" data-i18n="navHome">Inicio</a>
+      <a href="https://www.ceafe.eu/page-2" data-nav="notes" data-i18n="navNotes">Vídeos y Notas diarias</a>
+      <a href="https://www.ceafe.eu/temas" data-nav="topics" data-i18n="navTopics">Temas</a>
+      <a href="https://www.ceafe.eu/analisis" data-nav="analysis" aria-current="page" data-i18n="navAnalysis">Publicaciones</a>
+      <a href="https://www.ceafe.eu/yearbook" data-nav="pubs" data-i18n="navPubs">Mercados y Capital</a>
+      <a href="https://www.ceafe.eu/page-1" data-nav="about" data-i18n="navAbout">Quiénes somos</a>
+    </nav>
+  </header>
+
+  <div class="cn-head">
+    <h1 class="cn-title" data-i18n="title">Publicaciones</h1>
+    <div class="cn-head-right">
+      <div class="cn-lang" role="group" aria-label="Idioma" data-i18n-aria="langGroup">
+        <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="ca-jump" aria-label="Secciones de Publicaciones" data-i18n-aria="jumpLabel">
+    <a href="#analisis-ceafe" data-i18n="analysisHeading">Análisis</a>
+    <a href="#graficos"><span data-i18n="chartsHeading">Gráficos</span> <span class="ca-pill-count" data-charts-count>1</span></a>
+    <a href="#videos"><span data-i18n="videosHeading">Vídeos destacados</span> <span class="ca-pill-count" data-videos-count>1</span></a>
+    <a href="#archivo-2007-2011"><span data-i18n="archiveHeading">Archivo · 1ª etapa (2007–2011)</span> <span class="ca-pill-count">9</span></a>
+  </nav>
+
+  <section id="analisis-ceafe" class="cn-box" aria-labelledby="ca-analysis-h2">
+    <div class="cn-box-head">
+      <h2 id="ca-analysis-h2" data-i18n="analysisHeading">Análisis CEAFE</h2>
+      <span class="cn-stamp" data-i18n="comingSoon">Próximamente</span>
+    </div>
+    <div class="ca-coming">
+      <p data-i18n="analysisDesc">Artículos breves que profundizan en temas concretos.</p>
+      <span class="ca-badge" data-i18n="comingSoon">Próximamente</span>
+    </div>
+    <!-- Análisis articles (none yet): add <article class="ca-analysis-card" data-date="…" data-date-en="…"> with an <h3> title here and the compact viewer activates automatically. -->
+    <div class="ca-analysis-list" data-analysis-list hidden></div>
+  </section>
+
+  <span id="charts" aria-hidden="true"></span>
+  <section id="graficos" class="cn-box" aria-labelledby="ca-charts-h2">
+    <div class="cn-box-head">
+      <h2 id="ca-charts-h2"><span data-i18n="chartsHeadingBold">Gráficos:</span><span class="ca-h2-sub" data-i18n="chartsHeadingSub"> una imagen vale más que mil palabras</span></h2>
+      <span class="cn-stamp" data-charts-stamp></span>
+    </div>
+    <div class="ca-charts-list" data-charts-list>
+      <p class="cn-muted" data-i18n="loading">Cargando gráficos…</p>
+    </div>
+  </section>
+
+  <section id="videos" class="cn-box" aria-labelledby="ca-videos-h2">
+    <div class="cn-box-head">
+      <h2 id="ca-videos-h2" data-i18n="videosHeading">Vídeos destacados</h2>
+      <span class="cn-stamp" data-videos-stamp></span>
+    </div>
+    <div class="ca-videos-list" data-videos-list>
+      <p class="cn-muted" data-i18n="videosLoading">Cargando vídeos…</p>
+    </div>
+  </section>
+
+  <section id="archivo-2007-2011" class="cn-box" aria-labelledby="ca-archive-h2">
+    <div class="cn-box-head">
+      <h2 id="ca-archive-h2" data-i18n="archiveHeading">Archivo · 1ª etapa (2007–2011)</h2>
+      <span class="cn-stamp">2007–2011</span>
+    </div>
+    <div class="ca-arch-grid" data-archive-list></div>
+  </section>
+
+  <div id="ceafe-chart-modal" class="cmw-cotw-modal" data-chart-modal hidden role="dialog" aria-modal="true" aria-label="Gráfico ampliado">
+    <div class="cmw-cotw-modal-box">
+      <div class="cmw-cotw-modal-bar">
+        <a class="cmw-cotw-modal-open" data-modal-open href="#" target="_blank" rel="noopener noreferrer">Abrir imagen en nueva pestaña ↗</a>
+        <button type="button" class="cmw-cotw-modal-close" data-modal-close>✕ Cerrar</button>
+      </div>
+      <img class="cmw-cotw-modal-img" data-modal-img src="" alt="">
+    </div>
+  </div>
+</div>
+
+<footer id="ceafe-analisis-footer">
+  <div class="cf-in">
+    <span class="cf-copy">&copy; <span id="ceafe-analisis-year">2026</span> Fundación CEAFE</span>
+    <div class="cf-right">
+      <a id="ceafe-analisis-priv" href="https://www.ceafe.eu/privacy4ace34bb">Privacidad</a>
+      <a href="mailto:info@ceafe.eu">info@ceafe.eu</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var PAGES_BASE = "https://fceafe.github.io/ceafe-media/";
+  var ARCHIVE_URL = PAGES_BASE + "charts_archive.json";
+  var VIDEOS_URL = PAGES_BASE + "featured_videos.json";
+  var CONFIG = { DEFAULT_LANG: "es", LANG_STORAGE_KEY: "ceafe-lang", URL_LANG: "" };
+
+  try {
+    var params = new URLSearchParams(window.location.search);
+    if (params.get("lang")) CONFIG.URL_LANG = params.get("lang").toLowerCase();
+    if (params.get("charts")) ARCHIVE_URL = params.get("charts");
+    if (params.get("videos")) VIDEOS_URL = params.get("videos");
+    if (CONFIG.URL_LANG === "en" || CONFIG.URL_LANG === "es") {
+      var tg = document.querySelector("#ceafe-analisis .cn-lang");
+      if (tg) tg.style.display = "none";
+    }
+  } catch (e) {}
+
+  var I18N = {
+    es: {
+      title: "Publicaciones",
+      tagline: "Centro de Estudios y Análisis sobre el Futuro de Europa",
+      navHome: "Inicio", navNotes: "Vídeos y Notas diarias", navTopics: "Temas", navAnalysis: "Publicaciones", navPubs: "Mercados y Capital", navAbout: "Quiénes somos",
+      lede: "Publicaciones de fondo, gráficos y vídeos destacados de Fundación CEAFE, organizados por secciones.",
+      chartsHeading: "Gráficos",
+      chartsHeadingBold: "Gráficos:",
+      chartsHeadingSub: " una imagen vale más que mil palabras",
+      chartsDesc: "Archivo acumulativo de los gráficos destacados de CEAFE, ordenados del más reciente al más antiguo, con datos verificados y enlaces a sus dossiers temáticos.",
+      chartSing: "gráfico", chartPlur: "gráficos",
+      videosHeading: "Vídeos destacados",
+      videoSing: "vídeo destacado", videoPlur: "vídeos destacados",
+      videosLoading: "Cargando vídeos…",
+      videosError: "No se pudieron cargar los vídeos en este momento.",
+      videosEmpty: "Todavía no hay vídeos destacados publicados.",
+      analysisHeading: "Análisis",
+      analysisDesc: "Artículos breves que profundizan en temas concretos.",
+      comingSoon: "Próximamente",
+      archiveHeading: "Archivo · 1ª etapa (2007–2011)",
+      loading: "Cargando gráficos…",
+      error: "No se pudieron cargar los gráficos en este momento.",
+      empty: "Todavía no hay gráficos publicados.",
+      zoomHint: "Ampliar gráfico",
+      openTab: "Abrir imagen en nueva pestaña ↗",
+      closeModal: "✕ Cerrar",
+      modalLabel: "Gráfico ampliado",
+      pdfLabel: "PDF »",
+      langGroup: "Idioma", jumpLabel: "Secciones de Publicaciones",
+      viewerPrev: "Anterior", viewerNext: "Siguiente",
+      viewerCharts: "Visor de gráficos", viewerVideos: "Visor de vídeos destacados", viewerAnalysis: "Visor de análisis",
+      stripCharts: "Lista de gráficos", stripVideos: "Lista de vídeos destacados", stripAnalysis: "Lista de análisis",
+      posOf: "{n} de {total}"
+    },
+    en: {
+      title: "Publications",
+      tagline: "Centre for Studies and Analysis on the Future of Europe",
+      navHome: "Home", navNotes: "Daily Videos & Notes", navTopics: "Topics", navAnalysis: "Publications", navPubs: "Markets & Capital", navAbout: "About us",
+      lede: "In-depth publications, featured charts and featured videos of Fundación CEAFE, organized by sections.",
+      chartsHeading: "Charts",
+      chartsHeadingBold: "Charts:",
+      chartsHeadingSub: " a picture is worth a thousand words",
+      chartsDesc: "Cumulative archive of CEAFE's featured charts, newest first, with verified figures and links to their topic dossiers.",
+      chartSing: "chart", chartPlur: "charts",
+      videosHeading: "Featured Videos",
+      videoSing: "featured video", videoPlur: "featured videos",
+      videosLoading: "Loading videos…",
+      videosError: "Videos could not be loaded right now.",
+      videosEmpty: "No featured videos published yet.",
+      analysisHeading: "Analysis",
+      analysisDesc: "Short in-depth pieces on specific topics.",
+      comingSoon: "Coming soon",
+      archiveHeading: "Archive · First period (2007–2011)",
+      loading: "Loading charts…",
+      error: "Charts could not be loaded right now.",
+      empty: "No charts published yet.",
+      zoomHint: "Zoom chart",
+      openTab: "Open image in new tab ↗",
+      closeModal: "✕ Close",
+      modalLabel: "Enlarged chart",
+      pdfLabel: "PDF »",
+      langGroup: "Language", jumpLabel: "Publications sections",
+      viewerPrev: "Previous", viewerNext: "Next",
+      viewerCharts: "Charts viewer", viewerVideos: "Featured videos viewer", viewerAnalysis: "Analysis viewer",
+      stripCharts: "List of charts", stripVideos: "List of featured videos", stripAnalysis: "List of analysis articles",
+      posOf: "{n} of {total}"
+    }
+  };
+
+  var ARCHIVE_2007_2011 = [
+  {
+    "title_es": "Proyecto Investigación Relaciones UE-OTAN",
+    "desc_es": "CEAFE analiza la relación entre los actores de la seguridad atlántica, OTAN y UE, realiza propuestas para mejorarla y trata la verdadera cuestión de fondo: la autonomía de la defensa europea, perseguida por los países europeos integracionistas y opuesta por Estados Unidos.",
+    "title_en": "Research project: EU–NATO relations",
+    "desc_en": "CEAFE analyses the relationship between the actors of Atlantic security, NATO and the EU, puts forward proposals to improve it, and addresses the real underlying issue: the autonomy of European defence, pursued by the integrationist European countries and opposed by the United States.",
+    "href": "https://drive.google.com/file/d/10u40MLH0v7sd0PuJ8YL2L6x6kXHc2hD1/view?usp=drive_link"
+  },
+  {
+    "title_es": "Entrevista a D. Jordi Marsal, Adjunto civil al Director del Centro Superior de Estudios de la Defensa Nacional (CESEDEN)",
+    "desc_es": "Profundizamos junto a Jordi Marsal en las consecuencias de la crisis económica en nuestra política de Defensa, en los retos que debe enfrentar España y en la evolución tanto de la UE (PSDC) como de la OTAN.",
+    "title_en": "Interview with Jordi Marsal, Civilian Deputy to the Director of the Centro Superior de Estudios de la Defensa Nacional (CESEDEN)",
+    "desc_en": "Together with Jordi Marsal, we examine the consequences of the economic crisis for Spain's defence policy, the challenges Spain must face, and developments in both the EU (CSDP) and NATO.",
+    "href": "https://drive.google.com/open?id=1_nr0ZA3WYg0-7-kTOlMbKMCfYSktVbN6"
+  },
+  {
+    "title_es": "Entrevista a Frederick Price, Agregado de Defensa de la Embajada del Reino Unido",
+    "desc_es": "El Capitán Price nos habla de las importantes decisiones que el nuevo Gobierno británico ha tomado respecto a su política de Defensa.",
+    "title_en": "Interview with Frederick Price, Defence Attaché at the Embassy of the United Kingdom",
+    "desc_en": "Captain Price discusses the important decisions the new British Government has taken on its defence policy.",
+    "href": "https://drive.google.com/open?id=1kDFPsDMqg5pvnCNXVYX690F4XDq2giDF"
+  },
+  {
+    "title_es": "Entrevista a Olivier Debray, Agregado de Defensa de la Embajada de Francia",
+    "desc_es": "El capitán Debray expone las líneas de la política de defensa de uno de los principales actores europeos: Tratado franco-británico, nuevo concepto estratégico de la OTAN, desarrollo de la PSDC...",
+    "title_en": "Interview with Olivier Debray, Defence Attaché at the Embassy of France",
+    "desc_en": "Captain Debray sets out the defence-policy lines of one of Europe's principal actors: the Franco-British treaty, NATO's new Strategic Concept, the development of the CSDP...",
+    "href": "https://drive.google.com/open?id=17MZIl_qY9BC4glhQl-Ujkm0ZBa7I7GWi"
+  },
+  {
+    "title_es": "Entrevista al Col. D. Arturo Alfonso Meiriño, Subdirector General de RRII DGAM",
+    "desc_es": "El Coronel Alfonso Meiriño, representante español para las cuestiones de armamento en la OTAN y la EDA, habla sobre las principales cuestiones de actualidad relativas a las capacidades militares españolas: cooperación europea y atlántica, industria de defensa, crisis económica...",
+    "title_en": "Interview with Col. Arturo Alfonso Meiriño, Deputy Director-General for International Relations, DGAM",
+    "desc_en": "Colonel Alfonso Meiriño, Spain's representative on armaments matters at NATO and the EDA, discusses the main current issues relating to Spanish military capabilities: European and Atlantic cooperation, the defence industry, the economic crisis...",
+    "href": "https://drive.google.com/open?id=1Z6XlDTQFNfQ6FEfXznG3D7XAy2exi_PC"
+  },
+  {
+    "title_es": "II Jornada de Defensa Europea",
+    "desc_es": "Acceda a los contenidos de la II Jornada de Defensa Europea organizada por CEAFE los días 18 y 19 de junio de 2009 (76 págs.)",
+    "title_en": "2nd European Defence Conference",
+    "desc_en": "Access the proceedings of the 2nd European Defence Conference organised by CEAFE on 18 and 19 June 2009 (76 pp.).",
+    "href": "https://drive.google.com/open?id=1yhKCwtnttOursdZKL21wB6XetAou0Xl0"
+  },
+  {
+    "title_es": "Presidencia española UE y Defensa europea",
+    "desc_es": "La Presidencia española estrena las novedades introducidas por el Tratado de Lisboa, que supone y posibilita un enorme avance de la PESD. España debe jugar un papel importante durante este semestre propiciando la adopción de decisiones estratégicas.",
+    "title_en": "The Spanish Presidency of the EU and European defence",
+    "desc_en": "The Spanish Presidency inaugurates the innovations introduced by the Treaty of Lisbon, which represents and makes possible a major advance in the ESDP. Spain should play an important role during this six-month term by encouraging the adoption of strategic decisions.",
+    "href": "https://drive.google.com/open?id=1smI2C3HZs7pT7_4o2Tceby8SSJ0ezfz3"
+  },
+  {
+    "title_es": "I Jornada de Defensa europea",
+    "desc_es": "Se celebró la I Jornada CEAFE sobre Defensa Europea, en la que se debatió sobre la evolución y futuro de su arquitectura institucional: OTAN, UE y sus relaciones. Las principales ideas se recogen en este documento",
+    "title_en": "1st European Defence Conference",
+    "desc_en": "The 1st CEAFE Conference on European Defence was held, at which the evolution and future of its institutional architecture — NATO, the EU and their relations — were debated. The main ideas are set out in this document.",
+    "href": "https://drive.google.com/open?id=1gYzK1zUbltoCMeuks69G4j2F5Eea21DS"
+  },
+  {
+    "title_es": "Presentación CEAFE",
+    "desc_es": "Se presentó la Fundación CEAFE con una Conferencia sobre el Futuro de Europa y la necesidad de la Unión Europea. Conocer la realidad del mundo actual no deja dudas de que no hay alternativa a la opción europea, a la integración de los europeos en la UE.",
+    "title_en": "Presentation of CEAFE",
+    "desc_en": "The CEAFE Foundation was presented with a Conference on the Future of Europe and the need for the European Union. An understanding of the reality of today's world leaves no doubt that there is no alternative to the European option: the integration of Europeans in the EU.",
+    "href": "https://drive.google.com/open?id=1ljxGhmWsUsNSYiZmagbtYYs8Pg2Y_yQQ"
+  }
+];
+
+  var root = document.getElementById("ceafe-analisis");
+  var state = { uiLang: "es", chartsData: null };
+
+  function $(sel, scope) { return (scope || root).querySelector(sel); }
+  function $all(sel, scope) { return Array.prototype.slice.call((scope || root).querySelectorAll(sel)); }
+  function t(k) { return (I18N[state.uiLang] && I18N[state.uiLang][k]) || I18N.es[k] || k; }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function pick(obj, lang) {
+    if (!obj) return "";
+    if (typeof obj === "string") return obj;
+    return obj[lang] || obj.es || obj.en || "";
+  }
+  function absUrl(u) {
+    u = String(u || "").trim();
+    if (!u) return "";
+    if (/^(https?:)?\/\//i.test(u) || /^data:/i.test(u)) return u;
+    return PAGES_BASE + u.replace(/^\.?\//, "");
+  }
+
+  function preferredLang() {
+    if (CONFIG.URL_LANG === "en" || CONFIG.URL_LANG === "es") return CONFIG.URL_LANG;
+    try {
+      var saved = localStorage.getItem(CONFIG.LANG_STORAGE_KEY);
+      if (saved === "en" || saved === "es") return saved;
+    } catch (e) {}
+    return CONFIG.DEFAULT_LANG;
+  }
+
+  var standalone = false;
+  try { standalone = window.self === window.top; } catch (e) { standalone = false; }
+  if (root && standalone) root.setAttribute("data-standalone", "1");
+  if (root && !standalone) root.setAttribute("data-embed", "1");
+  if (standalone) {
+    document.body.classList.add("ceafe-standalone");
+    var yEl = document.getElementById("ceafe-analisis-year");
+    if (yEl) yEl.textContent = String(new Date().getFullYear());
+  }
+
+  function postHeight() {
+    if (standalone || !root) return;
+    var h = Math.max(400, Math.ceil(root.getBoundingClientRect().height + 8));
+    try { window.parent.postMessage({ type: "ceafe-analisis-height", height: h }, "*"); } catch (e) {}
+  }
+  function bumpHeight() {
+    postHeight();
+    [60, 250, 750, 1800].forEach(function (ms) { setTimeout(postHeight, ms); });
+  }
+
+  function applyNav() {
+    var en = state.uiLang === "en";
+    var base = en ? "https://www.ceafe.eu/en-gb" : "https://www.ceafe.eu";
+    var map = {
+      home: base + "/",
+      notes: base + "/page-2",
+      topics: base + "/temas",
+      analysis: base + "/analisis",
+      pubs: base + "/yearbook",
+      about: base + "/page-1"
+    };
+    $all("[data-nav]").forEach(function (a) { a.href = map[a.getAttribute("data-nav")]; });
+    var priv = document.getElementById("ceafe-analisis-priv");
+    if (priv) {
+      priv.textContent = en ? "Privacy" : "Privacidad";
+      priv.setAttribute("href", en ? "https://www.ceafe.eu/en-gb/privacy4ace34bb" : "https://www.ceafe.eu/privacy4ace34bb");
+    }
+  }
+
+  /* Modal lightbox */
+  var modal = $("[data-chart-modal]");
+  var modalImg = $("[data-modal-img]");
+  var modalOpen = $("[data-modal-open]");
+  var modalClose = $("[data-modal-close]");
+
+  function openModal(src, alt) {
+    if (!modal || !modalImg || !src) return;
+    modalImg.src = src;
+    modalImg.alt = alt || "";
+    if (modalOpen) {
+      modalOpen.href = src;
+      modalOpen.textContent = t("openTab");
+    }
+    if (modalClose) modalClose.textContent = t("closeModal");
+    modal.setAttribute("aria-label", t("modalLabel"));
+    modal.hidden = false;
+    if (modalClose) modalClose.focus();
+  }
+  function closeModal() {
+    if (modal) modal.hidden = true;
+  }
+  if (modalClose) modalClose.addEventListener("click", closeModal);
+  if (modal) {
+    modal.addEventListener("click", function (ev) { if (ev.target === modal) closeModal(); });
+  }
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && modal && !modal.hidden) closeModal();
+  });
+
+  function fmtChartDate(d, lang) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ""); if (!m) return "";
+    var es = ["ene.","feb.","mar.","abr.","may.","jun.","jul.","ago.","sep.","oct.","nov.","dic."];
+    var en = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    var day = parseInt(m[3], 10), mi = parseInt(m[2], 10) - 1;
+    return lang === "en" ? day + " " + en[mi] + " " + m[1] : day + " " + es[mi] + " " + m[1];
+  }
+
+  /* ---- Compact viewer (carousel) shared by Gráficos, Vídeos and Análisis ---- */
+  var viewerPos = {};   /* remembers the active index per viewer across re-renders / language switches */
+  var viewerKeys = {};  /* remembers item ids to reset to the newest item when the list changes */
+
+  function posText(n, total) {
+    return t("posOf").replace("{n}", String(n)).replace("{total}", String(total));
+  }
+
+  function stopMedia(itemEl) {
+    $all("iframe", itemEl).forEach(function (f) {
+      var src = f.getAttribute("src") || "";
+      if (src && src !== "about:blank") {
+        f.setAttribute("data-fv-src", src);
+        f.setAttribute("src", "about:blank");
+      }
+    });
+    $all("video, audio", itemEl).forEach(function (m) { try { m.pause(); } catch (e) {} });
+  }
+  function resumeMedia(itemEl) {
+    $all("iframe[data-fv-src]", itemEl).forEach(function (f) {
+      f.setAttribute("src", f.getAttribute("data-fv-src"));
+      f.removeAttribute("data-fv-src");
+    });
+  }
+
+  /* listEl: container holding the items (direct children matching itemSel).
+     opts: { key, itemSel, labelKey, stripKey, meta(itemEl) -> {title, date} } */
+  function buildViewer(listEl, opts) {
+    var items = Array.prototype.slice.call(listEl.children).filter(function (el) { return el.matches(opts.itemSel); });
+    if (!items.length) return null;
+    var key = opts.key;
+    var ids = items.map(function (el, i) { return el.id || String(i); }).join("|");
+    if (viewerKeys[key] !== ids) { viewerPos[key] = 0; viewerKeys[key] = ids; }
+    var idx = Math.min(Math.max(0, viewerPos[key] || 0), items.length - 1);
+    var many = items.length > 1;
+
+    var viewer = document.createElement("div");
+    viewer.className = "ca-viewer";
+    viewer.setAttribute("data-viewer", key);
+    viewer.setAttribute("role", "region");
+    viewer.setAttribute("aria-roledescription", state.uiLang === "en" ? "carousel" : "carrusel");
+    viewer.setAttribute("aria-label", t(opts.labelKey));
+    viewer.setAttribute("tabindex", "0");
+
+    var bar = document.createElement("div");
+    bar.className = "ca-viewer-bar";
+    bar.innerHTML =
+      '<button type="button" class="ca-viewer-nav ca-viewer-prev" data-viewer-prev aria-label="' + esc(t("viewerPrev")) + '"><span aria-hidden="true">‹</span></button>' +
+      '<span class="ca-viewer-count" data-viewer-count aria-live="polite" aria-atomic="true"></span>' +
+      '<button type="button" class="ca-viewer-nav ca-viewer-next" data-viewer-next aria-label="' + esc(t("viewerNext")) + '"><span aria-hidden="true">›</span></button>';
+
+    var stage = document.createElement("div");
+    stage.className = "ca-viewer-stage";
+    stage.setAttribute("data-viewer-stage", "");
+
+    var strip = document.createElement("div");
+    strip.className = "ca-viewer-strip";
+    strip.setAttribute("role", "list");
+    strip.setAttribute("aria-label", t(opts.stripKey));
+
+    items.forEach(function (el, i) {
+      el.setAttribute("data-viewer-item", String(i));
+      el.setAttribute("role", "group");
+      el.setAttribute("aria-roledescription", state.uiLang === "en" ? "slide" : "elemento");
+      el.setAttribute("aria-label", posText(i + 1, items.length));
+      stage.appendChild(el);
+      var meta = opts.meta ? opts.meta(el) : {};
+      var li = document.createElement("div");
+      li.setAttribute("role", "listitem");
+      li.className = "ca-viewer-li";
+      li.innerHTML = '<button type="button" class="ca-viewer-chip" data-viewer-goto="' + i + '">' +
+        (meta.date ? '<span class="ca-viewer-chip-date">' + esc(meta.date) + "</span>" : "") +
+        '<span class="ca-viewer-chip-title">' + esc(meta.title || "") + "</span></button>";
+      strip.appendChild(li);
+    });
+
+    viewer.appendChild(bar);
+    viewer.appendChild(stage);
+    viewer.appendChild(strip);
+    listEl.innerHTML = "";
+    listEl.appendChild(viewer);
+
+    var prevBtn = $("[data-viewer-prev]", viewer);
+    var nextBtn = $("[data-viewer-next]", viewer);
+    var countEl = $("[data-viewer-count]", viewer);
+    var chips = $all("[data-viewer-goto]", viewer);
+
+    function show(n, focusChip) {
+      n = Math.min(Math.max(0, n), items.length - 1);
+      items.forEach(function (el, i) {
+        if (i === n) {
+          if (el.hidden) { el.hidden = false; resumeMedia(el); }
+          el.removeAttribute("aria-hidden");
+        } else {
+          if (!el.hidden) stopMedia(el);
+          el.hidden = true;
+          el.setAttribute("aria-hidden", "true");
+        }
+      });
+      idx = n;
+      viewerPos[key] = n;
+      countEl.textContent = (n + 1) + " / " + items.length;
+      prevBtn.disabled = !many || n === 0;
+      nextBtn.disabled = !many || n === items.length - 1;
+      chips.forEach(function (c, i) {
+        if (i === n) c.setAttribute("aria-current", "true"); else c.removeAttribute("aria-current");
+      });
+      if (focusChip && chips[n]) chips[n].focus({ preventScroll: true });
+      var active = chips[n];
+      if (active && strip.scrollWidth > strip.clientWidth + 2) {
+        var left = active.offsetLeft - strip.offsetLeft;
+        if (left < strip.scrollLeft || left + active.offsetWidth > strip.scrollLeft + strip.clientWidth) {
+          strip.scrollLeft = Math.max(0, left - 8);
+        }
+      }
+      bumpHeight();
+    }
+
+    prevBtn.addEventListener("click", function () { show(idx - 1); });
+    nextBtn.addEventListener("click", function () { show(idx + 1); });
+    chips.forEach(function (c) {
+      c.addEventListener("click", function () { show(parseInt(c.getAttribute("data-viewer-goto"), 10) || 0); });
+    });
+    viewer.addEventListener("keydown", function (ev) {
+      if (modal && !modal.hidden) return;
+      if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
+      var tag = (ev.target && ev.target.tagName) || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      if (ev.key === "ArrowLeft") { ev.preventDefault(); show(idx - 1); }
+      else if (ev.key === "ArrowRight") { ev.preventDefault(); show(idx + 1); }
+      else if (ev.key === "Home" && ev.target !== viewer && tag === "BUTTON" && ev.target.hasAttribute("data-viewer-goto")) { ev.preventDefault(); show(0, true); }
+      else if (ev.key === "End" && tag === "BUTTON" && ev.target.hasAttribute("data-viewer-goto")) { ev.preventDefault(); show(items.length - 1, true); }
+    });
+
+    show(idx);
+    return viewer;
+  }
+
+  function chartMeta(el) {
+    var ti = $(".cmw-cotw-title", el), d = $(".cmw-cotw-date", el);
+    return { title: ti ? ti.textContent : "", date: d ? d.textContent : "" };
+  }
+  function videoMeta(el) {
+    var ti = $(".cmw-fv-title", el), d = $(".cmw-fv-date", el);
+    return { title: ti ? ti.textContent : "", date: d ? d.textContent : "" };
+  }
+  function analysisMeta(el) {
+    var ti = $("h3", el) || $(".ca-analysis-title", el);
+    var d = el.getAttribute(state.uiLang === "en" ? "data-date-en" : "data-date") || el.getAttribute("data-date") || "";
+    var dEl = $(".ca-analysis-date, time", el);
+    if (!d && dEl) d = dEl.textContent;
+    return { title: ti ? ti.textContent : "", date: d };
+  }
+
+  /* Análisis: stays «Próximamente» while empty; switches to the same compact viewer as soon as articles exist. */
+  function renderAnalysis() {
+    var listEl = $("[data-analysis-list]");
+    var coming = $("#analisis-ceafe .ca-coming");
+    if (!listEl) return;
+    /* Unwrap a viewer built on a previous render so the articles can be re-read (language switch). */
+    var prevStage = listEl.querySelector(":scope > .ca-viewer > [data-viewer-stage]");
+    if (prevStage) {
+      while (prevStage.firstChild) listEl.appendChild(prevStage.firstChild);
+      var prevViewer = listEl.querySelector(":scope > .ca-viewer");
+      if (prevViewer) listEl.removeChild(prevViewer);
+    }
+    var items = Array.prototype.slice.call(listEl.children).filter(function (el) { return el.matches("article, .ca-analysis-card"); });
+    if (!items.length) {
+      listEl.hidden = true;
+      if (coming) coming.hidden = false;
+      return;
+    }
+    listEl.hidden = false;
+    if (coming) coming.hidden = true;
+    buildViewer(listEl, { key: "analysis", itemSel: "article, .ca-analysis-card", labelKey: "viewerAnalysis", stripKey: "stripAnalysis", meta: analysisMeta });
+  }
+
+  function renderCharts() {
+    var listEl = $("[data-charts-list]");
+    var countEl = $("[data-charts-count]");
+    var stampEl = $("[data-charts-stamp]");
+    if (!listEl) return;
+
+    if (!state.chartsData) {
+      listEl.innerHTML = '<p class="cn-muted">' + esc(t("loading")) + "</p>";
+      return;
+    }
+    var charts = Array.isArray(state.chartsData.charts) ? state.chartsData.charts : [];
+    var lang = state.uiLang;
+    if (countEl) countEl.textContent = String(charts.length);
+    if (stampEl) stampEl.textContent = charts.length + " " + (charts.length === 1 ? t("chartSing") : t("chartPlur"));
+
+    if (!charts.length) {
+      listEl.innerHTML = '<p class="cn-muted">' + esc(t("empty")) + "</p>";
+      bumpHeight();
+      return;
+    }
+
+    var html = charts.map(function (item) {
+      var dateTxt = pick(item.date_label, lang) || fmtChartDate(item.published_date, lang);
+      var title = pick(item.title, lang);
+      var summary = pick(item.summary, lang);
+      var bullets = (item.takeaways && (item.takeaways[lang] || item.takeaways.es || item.takeaways.en)) || [];
+      var source = pick(item.source, lang);
+      var imgRel = pick(item.image, lang);
+      var imgSrc = absUrl(imgRel);
+      var imgAlt = pick(item.image_alt, lang) || title;
+      var zoomHint = pick(item.zoom_hint, lang) || t("zoomHint");
+      var topic = item.topic || {};
+      var ctaText = pick(topic.cta, lang);
+      var ctaHref = absUrl(lang === "en" ? (topic.href_en || topic.href_es) : (topic.href_es || topic.href_en));
+
+      var bulletsHtml = bullets.length
+        ? '<ul class="cmw-cotw-bullets">' + bullets.map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("") + "</ul>"
+        : "";
+      var ctaHtml = (ctaText && ctaHref)
+        ? '<div class="cmw-cotw-actions"><a class="cmw-cotw-cta" href="' + esc(ctaHref) + '" target="_blank" rel="noopener noreferrer">' + esc(ctaText) + "</a></div>"
+        : "";
+
+      return (
+        '<article class="cmw-cotw-card" id="chart-' + esc(item.id || "") + '">' +
+          '<div class="cmw-cotw-grid">' +
+            '<div class="cmw-cotw-media">' +
+              '<button type="button" class="cmw-cotw-zoom-btn" data-zoom-src="' + esc(imgSrc) + '" data-zoom-alt="' + esc(imgAlt) + '" aria-label="' + esc(zoomHint) + '">' +
+                '<img class="cmw-cotw-img" src="' + esc(imgSrc) + '" alt="' + esc(imgAlt) + '" loading="lazy" decoding="async">' +
+                '<span class="cmw-cotw-zoom-pill">' + esc(zoomHint) + "</span>" +
+              "</button>" +
+            "</div>" +
+            '<div class="cmw-cotw-body">' +
+              '<h3 class="cmw-cotw-title">' + esc(title) + "</h3>" +
+              (dateTxt ? '<p class="cmw-cotw-date">' + esc(dateTxt) + "</p>" : "") +
+              '<p class="cmw-cotw-summary">' + esc(summary) + "</p>" +
+              bulletsHtml +
+              (source ? '<p class="cmw-cotw-source">' + esc(source) + "</p>" : "") +
+              ctaHtml +
+            "</div>" +
+          "</div>" +
+        "</article>"
+      );
+    }).join("");
+
+    listEl.innerHTML = html;
+    buildViewer(listEl, { key: "charts", itemSel: ".cmw-cotw-card", labelKey: "viewerCharts", stripKey: "stripCharts", meta: chartMeta });
+    bumpHeight();
+  }
+
+  /* Zoom works on whichever chart is active (delegated, survives viewer navigation and re-renders). */
+  (function () {
+    var cl = $("[data-charts-list]");
+    if (!cl) return;
+    cl.addEventListener("click", function (ev) {
+      var btn = ev.target && ev.target.closest ? ev.target.closest("[data-zoom-src]") : null;
+      if (btn && cl.contains(btn)) openModal(btn.getAttribute("data-zoom-src"), btn.getAttribute("data-zoom-alt"));
+    });
+  })();
+
+  function renderVideos() {
+    var listEl = $("[data-videos-list]");
+    var countEl = $("[data-videos-count]");
+    var stampEl = $("[data-videos-stamp]");
+    if (!listEl) return;
+
+    if (!state.videosData) {
+      listEl.innerHTML = '<p class="cn-muted">' + esc(t("videosLoading")) + "</p>";
+      return;
+    }
+    var videos = Array.isArray(state.videosData.videos) ? state.videosData.videos : [];
+    var lang = state.uiLang;
+    if (countEl) countEl.textContent = String(videos.length);
+    if (stampEl) stampEl.textContent = videos.length + " " + (videos.length === 1 ? t("videoSing") : t("videoPlur"));
+
+    if (!videos.length) {
+      listEl.innerHTML = '<p class="cn-muted">' + esc(t("videosEmpty")) + "</p>";
+      bumpHeight();
+      return;
+    }
+
+    var html = videos.map(function (item) {
+      var title = pick(item.title, lang);
+      var dateTxt = pick(item.date_label, lang) || fmtChartDate(item.published_date, lang);
+      var ytId = pick(item.youtube_id, lang);
+      var paras = (item.summary_paragraphs && (item.summary_paragraphs[lang] || item.summary_paragraphs.es || item.summary_paragraphs.en)) || [];
+      if (!paras.length && item.summary) {
+        var s = pick(item.summary, lang);
+        if (s) paras = s.split(/\n\s*\n/).map(function (p) { return p.trim(); }).filter(Boolean);
+      }
+      var mediaHtml = ytId
+        ? '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?rel=0&' + (item.cc_load_policy === 1 ? 'cc_load_policy=1&cc_lang_pref=' + encodeURIComponent(lang) + '&hl=' + encodeURIComponent(lang) : 'cc_load_policy=0') + '" ' +
+          'title="' + esc(title) + '" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" ' +
+          'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>'
+        : '<div class="cmw-fv-placeholder"><p style="margin:0;font-weight:700">' +
+          esc(lang === "en" ? "Featured video available shortly on @CEAFE_eu" : "Vídeo destacado disponible en breve en @CEAFE_eu") +
+          '</p><a href="https://www.youtube.com/@CEAFE_eu" target="_blank" rel="noopener noreferrer">YouTube @CEAFE_eu ↗</a></div>';
+
+      return (
+        '<article class="cmw-fv-card" id="video-' + esc(item.id || "") + '">' +
+          '<div class="cmw-fv-grid">' +
+            '<div class="cmw-fv-media">' + mediaHtml + "</div>" +
+            '<div class="cmw-fv-body">' +
+              '<h3 class="cmw-fv-title">' + esc(title) + "</h3>" +
+              (dateTxt ? '<p class="cmw-fv-date">' + esc(dateTxt) + "</p>" : "") +
+              '<div class="cmw-fv-summary">' + paras.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</div>" +
+            "</div>" +
+          "</div>" +
+        "</article>"
+      );
+    }).join("");
+
+    listEl.innerHTML = html;
+    buildViewer(listEl, { key: "videos", itemSel: ".cmw-fv-card", labelKey: "viewerVideos", stripKey: "stripVideos", meta: videoMeta });
+    bumpHeight();
+  }
+
+  function renderArchive() {
+    var el = $("[data-archive-list]");
+    if (!el) return;
+    var en = state.uiLang === "en";
+    el.innerHTML = ARCHIVE_2007_2011.map(function (it) {
+      return (
+        '<article class="ca-arch-item">' +
+          "<div>" +
+            "<h3>" + esc(en ? it.title_en : it.title_es) + "</h3>" +
+            "<p>" + esc(en ? it.desc_en : it.desc_es) + "</p>" +
+          "</div>" +
+          '<div><a class="ca-arch-pdf" href="' + esc(it.href) + '" target="_blank" rel="noopener noreferrer">' + esc(t("pdfLabel")) + "</a></div>" +
+        "</article>"
+      );
+    }).join("");
+  }
+
+  function setLang(lang, persist) {
+    state.uiLang = lang === "en" ? "en" : "es";
+    if (persist !== false) { try { localStorage.setItem(CONFIG.LANG_STORAGE_KEY, state.uiLang); } catch (e) {} }
+    root.setAttribute("data-lang", state.uiLang);
+    root.lang = state.uiLang;
+    try { document.documentElement.lang = state.uiLang; } catch (e) {}
+    try { document.title = "CEAFE — " + t("title"); } catch (e) {}
+    $all("[data-set-lang]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-set-lang") === state.uiLang ? "true" : "false");
+    });
+    $all("[data-i18n]").forEach(function (el) { el.textContent = t(el.getAttribute("data-i18n")); });
+    $all("[data-i18n-aria]").forEach(function (el) { el.setAttribute("aria-label", t(el.getAttribute("data-i18n-aria"))); });
+    if (modal) modal.setAttribute("aria-label", t("modalLabel"));
+    applyNav();
+    renderAnalysis();
+    renderCharts();
+    renderVideos();
+    renderArchive();
+    bumpHeight();
+  }
+
+  $all("[data-set-lang]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      setLang(btn.getAttribute("data-set-lang"), true);
+    });
+  });
+
+  window.addEventListener("load", postHeight);
+  window.addEventListener("resize", postHeight);
+  if (window.ResizeObserver && root) { try { new ResizeObserver(postHeight).observe(root); } catch (e) {} }
+  document.addEventListener("load", function (ev) { if (ev.target && ev.target.tagName === "IMG") postHeight(); }, true);
+  try { if (document.fonts && document.fonts.ready) document.fonts.ready.then(postHeight); } catch (e) {}
+  setInterval(postHeight, 2000);
+
+  state.uiLang = preferredLang();
+  setLang(state.uiLang, false);
+
+  fetch(ARCHIVE_URL + (ARCHIVE_URL.indexOf("?") === -1 ? "?" : "&") + "v=" + Math.floor(Date.now() / 300000), { credentials: "omit", mode: "cors" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (data) {
+      state.chartsData = data;
+      renderCharts();
+    })
+    .catch(function () {
+      var listEl = $("[data-charts-list]");
+      if (listEl) listEl.innerHTML = '<p class="cn-error">' + esc(t("error")) + "</p>";
+      bumpHeight();
+    });
+
+  fetch(VIDEOS_URL + (VIDEOS_URL.indexOf("?") === -1 ? "?" : "&") + "v=" + Math.floor(Date.now() / 300000), { credentials: "omit", mode: "cors" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (data) {
+      state.videosData = data;
+      renderVideos();
+    })
+    .catch(function () {
+      var listEl = $("[data-videos-list]");
+      if (listEl) listEl.innerHTML = '<p class="cn-error">' + esc(t("videosError")) + "</p>";
+      bumpHeight();
+    });
+})();
+</script>
+</body>
+</html>

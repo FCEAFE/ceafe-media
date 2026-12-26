@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — domingo, 20 de diciembre de 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">domingo, 20 de diciembre de 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">El Departamento de Comercio de EE. UU. incluye en su lista negra a tres empresas de IA de Tokio, entre ellas Ubitus, respaldada por Nvidia, entre 47 entidades sospechosas de desviar chips</h2>
+<p>El Departamento de Comercio de Estados Unidos añadió el viernes 47 empresas y particulares a su lista de control de exportaciones, entre ellos tres compañías de inteligencia artificial de Tokio —Ubitus, Visual Technology y NHP Solution— y la filial indonesia de la singapurense Megaspeed International, lo que les veta de hecho la tecnología estadounidense por la sospecha de desvío de semiconductores avanzados y servidores de IA. Si Washington extiende sus listas negras a la infraestructura en la nube subvencionada de un aliado del G7, ¿qué protección real ofrecen las ayudas públicas europeas a los centros de datos que dependen de chips de Nvidia? Ubitus, fundada en 2012, recibió inversión de Nvidia en 2024 y una subvención del Ministerio de Economía japonés (METI) para un centro de datos en Maizuru con chips Blackwell, mientras Nvidia ya había comunicado el 15 de diciembre a sus clientes chinos la suspensión de varios modelos, incluso algunos cuya venta Washington permitía: quien controla la tecnología decide qué vende, a quién y en qué condiciones. Sin embargo, Washington no ha identificado el destino de los desvíos y su ofensiva deja margen a proyectos aliados con licencia que superen el examen de usuario final. Cuanto más lejos llegan los controles estadounidenses, más urgente resulta para Europa disponer de capacidad de cómputo propia.</p>
+<p class="sources"><a href="https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/">Japantimes</a> · <a href="https://www3.nhk.or.jp/nhkworld/news/20261220de94452/">OR</a> · <a href="https://x.com/i/status/2134605748961210795">X</a> · <a href="https://x.com/i/status/2134594407425015822">X</a></p>
+<h2 id="s2">Trump vincula la presencia de tropas de EE. UU. en Corea del Sur a recortar un déficit comercial de 81.700 millones de dólares</h2>
+<p>Donald Trump advirtió al presidente surcoreano, Lee Jae-myung, en Mar-a-Lago, de que retirará las tropas estadounidenses de Corea del Sur si Seúl no reduce su superávit comercial bilateral y asume una mayor carga financiera. Si Washington condiciona una alianza militar al saldo comercial de mercancías, ¿qué impide que use la misma palanca con Europa, cuyo comercio con Estados Unidos está casi equilibrado cuando se suman los servicios? Las cifras oficiales lo muestran: en 2025 la Unión registró un superávit de 199.600 millones de euros en bienes (Eurostat), compensado por un déficit de unos 183.000 millones en servicios (Eurostat, 18 de diciembre de 2026), lo que deja un superávit global de apenas unos 20.000 millones, en torno al 1 % del comercio bilateral según el Consejo de la UE; según la Oficina del Censo de EE. UU., el déficit estadounidense en bienes con Corea alcanzó 81.700 millones de dólares entre enero y octubre de 2026, un 73 % más, y Seúl esgrime la posible inversión de 133.000 millones de Samsung en Texas, los 44.000 millones de SK hynix, un compromiso previo de 350.000 millones y más compras de GNL y crudo estadounidenses. Sin embargo, la Asociación de Comercio Internacional de Corea advierte de que las fábricas de chips tardan años en mover las balanzas y amenazan con drenar tecnología y talento del país. La lección para Bruselas es que negociar por separado frente a Washington siempre pesa menos que hacerlo como bloque.</p>
+<p class="sources"><a href="https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced">Theguardian</a> · <a href="https://www.koreatimes.co.kr/business/companies/20261220/us-trade-pressure-puts-koreas-investment-plans-under-scrutiny">Koreatimes</a> · <a href="https://x.com/i/status/2134468747838579142">X</a> · <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260226-1">European Commission</a> · <a href="https://www.consilium.europa.eu/en/infographics/eu-us-trade/">Europa</a></p>
+<p>Documento: Trade in goods with the United States in 2025 News articles — <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260226-1">Trade in goods with the United States in 2025 News articles</a></p>
+<p>Documento: www.consilium.europa.eu — <a href="https://www.consilium.europa.eu/en/infographics/eu-us-trade/">www.consilium.europa.eu</a></p>
+<h2 id="s3">Pekín anuncia una política fiscal más proactiva para 2027 y una apreciación ordenada del yuan mientras Brasil y Egipto amplían su financiación en bonos panda</h2>
+<p>Han Wenxiu, subdirector ejecutivo de la Oficina de la Comisión Central de Asuntos Financieros y Económicos, anunció este domingo en Pekín que China aplicará en 2027 una política fiscal «más proactiva y eficaz», con déficit y gasto sostenidos, subidas moderadas de precios y una apreciación ordenada del yuan, según la televisión estatal CCTV y Bloomberg. ¿Bastará un renminbi algo más firme para frenar la oleada de exportaciones baratas que viene presionando a los fabricantes europeos, o servirá sobre todo para erosionar el peso del dólar y del euro en la deuda soberana? Han insistió en la eficiencia del gasto, el apoyo al empleo ante la disrupción de la IA y la resolución ordenada de la deuda local, mientras el diario estatal Global Times informó de que Brasil prevé emitir bonos en yuanes cada año y Egipto ha incorporado los bonos panda a su financiación de 2026/27. Sin embargo, la deuda local y la débil demanda de los hogares han hecho fracasar repetidamente los estímulos a la hora de absorber el exceso de capacidad industrial chino. Para Europa, la prueba de 2027 será si el impulso fiscal de Pekín compra más importaciones o subvenciona otra ola de productos a precio de saldo.</p>
+<p class="sources"><a href="https://www.bastillepost.com/global/article/6474460-china-to-implement-more-proactive-effective-fiscal-policy-in-2027-senior-official">Bastillepost</a> · <a href="https://x.com/i/status/2134524714483667310">X</a> · <a href="https://x.com/i/status/2134592006878024056">X</a></p>
+<h2 id="s4">Japón promete 3.500 millones de dólares en ayuda presupuestaria del Banco Mundial para Ucrania mientras el yen ronda los 162 por dólar tras la tercera subida de tipos del BOJ</h2>
+<p>Volodímir Zelenski confirmó que Japón aportará 3.500 millones de dólares adicionales de apoyo al presupuesto ucraniano de 2027 a través de mecanismos del Banco Mundial, tras el compromiso de la ministra de Finanzas, Satsuki Katayama, en una reunión telemática del G7 en la que también se advirtió contra el exceso de capacidad chino en vehículos eléctricos y acero. ¿Cuánto alivia esta financiación la carga que recae sobre los contribuyentes europeos para cubrir el creciente agujero presupuestario de Kiev en 2027? En Tokio, la tercera subida de tipos del Banco de Japón en 2026, su ritmo de endurecimiento más rápido desde 1989 y aprobada con dos votos en contra, dejó el yen en torno a 161,67 por dólar, mientras el gobernador Kazuo Ueda sopesa frenar el ritmo ante la inflación energética y un mayor déficit comercial. Sin embargo, un yen persistentemente débil abarata las exportaciones japonesas de maquinaria y automóviles frente a sus rivales europeos justo cuando la industria de la UE soporta costes energéticos elevados. El reparto de cargas del G7 con Ucrania dependerá también de que los bancos centrales estabilicen las divisas sin ahogar el crecimiento.</p>
+<p class="sources"><a href="https://english.kyodonews.net/articles/-/94912">Kyodonews</a> · <a href="https://x.com/i/status/2134596884182257698">X</a> · <a href="https://x.com/i/status/2134446406924406821">X</a> · <a href="https://x.com/i/status/2134397136301183165">X</a></p>
+<h2 id="s5">La china CATL abre su primera planta de celdas de baterías del Sudeste Asiático en Indonesia mientras el puerto de Chancay consolida el corredor mineral de Pekín en Perú</h2>
+<p>El gigante chino de baterías CATL ha inaugurado en Karawang (Java Occidental) su primera planta de celdas para vehículos eléctricos del Sudeste Asiático, en una empresa conjunta con la estatal Indonesia Battery Corporation y la minera Aneka Tambang, mientras el megapuerto chino de Chancay, en Perú, valorado en 1.300 millones de dólares, abre un corredor directo de la mina al puerto para minerales como la plata y el zinc. ¿Cómo asegurarán los fabricantes de automóviles europeos refino y celdas fuera de China cuando Pekín cierra a la vez el eslabón intermedio en Asia y la salida de minerales en Latinoamérica? La planta es la tercera fábrica de baterías de Indonesia, que usa sus reservas de níquel para atraer inversión, y el South China Morning Post señala que Chancay acorta los tiempos de envío y evita cuellos de botella en terceros países. Sin embargo, la dependencia indonesia del carbón, sus carencias de infraestructura y una demanda interna irregular pueden lastrar su competitividad, sobre todo ante las normas europeas de huella de carbono de las baterías. Sin permisos más ágiles, compras conjuntas e inversión en procesado propio, Europa verá cómo minerales y baterías se consolidan dentro de cadenas centradas en China.</p>
+<p class="sources"><a href="https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions">SCMP</a> · <a href="https://x.com/i/status/2134514909040009415">X</a> · <a href="https://x.com/i/status/2134410696221941803">X</a></p>
+<h2 id="s6">Francia despliega 70.000 policías ante las protestas por el coste de la vida mientras el Senado de EE. UU. rechaza al candidato de Trump a la FTC</h2>
+<p>Francia desplegó el sábado unos 70.000 policías en todo el país, prohibió las marchas en el centro de París y otras grandes ciudades y lanzó gases lacrimógenos contra sindicatos y estudiantes que mantienen desde hace semanas sus protestas por el coste de la vida —unos 73.000 manifestantes y cientos de detenidos, según Al Jazeera—, mientras el Senado de Estados Unidos rechazaba por 51 votos a 47 la candidatura de Christopher Mufarrige a la Comisión Federal de Comercio (FTC). ¿Con qué margen podrá París financiar defensa e industria sin agravar el malestar social en la segunda economía de la zona euro? En Washington, los republicanos Bill Cassidy, Susan Collins, Joni Ernst y Thom Tillis se unieron a los demócratas, prolongando un bloqueo en el regulador de la competencia que ya afecta a grandes revisiones de fusiones. Sin embargo, la participación en Francia fue visiblemente menor que en oleadas anteriores por las restricciones policiales, y las operaciones corporativas en EE. UU. siguen avanzando por vías judiciales y administrativas pese a la vacante. Fragilidad social a un lado del Atlántico y bloqueo regulador al otro marcarán la política fiscal y de competencia de 2027.</p>
+<p class="sources"><a href="https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence">France24</a> · <a href="https://x.com/i/status/2134408529079652769">X</a> · <a href="https://x.com/i/status/2134614811182801176">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

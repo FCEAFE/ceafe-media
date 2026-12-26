@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Saturday, 26 December 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Saturday, 26 December 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: Iraq declares nationwide maximum alert after Kataib Hezbollah threatens US Embassy in Baghdad as Araghchi urges restraint</h2>
+<p>Iraqi Prime Minister Ali al-Zaidi placed all of the country&rsquo;s military and security forces on maximum combat alert on Saturday after the Iran-backed militia Kataib Hezbollah warned residents near the US Embassy in Baghdad to stay at least 250 metres away from 18:00 local time and threatened business associates of the prime minister. If militia pressure around the Green Zone coincides with airspace disruptions over Baghdad and a major fire at the Baiji oil refinery in Saladin province, how quickly could Iraqi crude shipments to European refineries be jeopardised in a crisis over which the European Union has no say? Iraq&rsquo;s Interior Minister ordered deployments across Baghdad and towards the Green Zone, the Counter-Terrorism Service vowed to strike with an &ldquo;iron fist&rdquo; against any threat, and Badr Organization leader Hadi al-Amiri cut short a visit to Iran to return to the capital; in parallel, Iranian Foreign Minister Abbas Araghchi telephoned Iraqi counterpart Fuad Hussein to call for peaceful resolution of internal differences as a high-level Iraqi delegation arrived in Tehran to discuss attacks on at least nine oil tankers off Basra between 15 and 23 December, causing estimated losses above $700 million. However, even though Iraq has ranked among Europe&rsquo;s main non-Russian crude suppliers since 2022, European capitals remain absent from the crisis channel between Baghdad, Tehran and Washington, as shown by the bilateral Araghchi-Hussein call with no parallel EU mediation. How firmly al-Zaidi holds the Green Zone perimeter over the coming hours will test whether the Iraqi state retains real capacity to deter militia coercion on its own soil.</p>
+<p class="sources"><a href="https://x.com/i/status/2136826899510841720">X</a> · <a href="https://x.com/i/status/2136828732723646892">X</a> · <a href="https://x.com/i/status/2136823547708256397">X</a> · <a href="https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy">Al Jazeera</a></p>
+<h2 id="s2">Update: Finland and Russia to meet over 23 December airspace intrusion as Polish jets intercept Russian Il-20 over the Baltic</h2>
+<p>Finnish and Russian border authorities will hold an in-person meeting early next week to clarify how an unidentified object entered Finnish airspace on 23 December before being shot down by an F/A-18 Hornet near Pihtipudas, Finnish public broadcaster Yle reported, while Poland&rsquo;s deputy prime minister announced on Saturday that Polish fighter jets intercepted a Russian Il-20 reconnaissance aircraft over the Baltic Sea without a violation of national airspace. When air incidents of differing nature unfold along NATO&rsquo;s northeastern flank within days, can European allies afford fragmented national radar pictures and scattered diplomatic reactions instead of an integrated continental air picture? Several European capitals — including Poland, Greece and Spain — alongside the US Embassy in Helsinki voiced solidarity with Finland following President Alexander Stubb&rsquo;s 25 December statement calling the object &ldquo;highly likely&rdquo; a Russian Kh-101 cruise missile with no indication of a deliberate act against Finland, while Russian ambassador Mikhail Ulyanov mocked Helsinki&rsquo;s decision to keep its border with Russia closed until late 2028. However, Finland&rsquo;s police investigation remains open as a serious offence with no published technical evidence closing the attribution, and early reporting by Finnish dailies Helsingin Sanomat and Iltalehti — citing official sources and picked up by Polish outlets WP.pl and RMF24 — alongside analysts on Swedish broadcaster SVT and former Finnish defence minister Antti Kaikkonen initially pointed to a stray Ukrainian drone or missile, a hypothesis neither confirmed nor publicly ruled out. Pairing a genuinely integrated European air defence shield with the discipline to wait for verified technical findings before treating any attribution as final is essential to prevent miscalculation along Europe&rsquo;s eastern border.</p>
+<p class="sources"><a href="https://x.com/i/status/2136839452680946111">X</a> · <a href="https://x.com/i/status/2136814457619689674">X</a> · <a href="https://x.com/i/status/2136859844116099510">X</a> · <a href="https://x.com/i/status/2136804234494423421">X</a> · <a href="https://x.com/i/status/2136837764893360452">X</a></p>
+<h2 id="s3">Serbia heads to decisive presidential election boycotted by Vučić&rsquo;s party after parliamentary defeat</h2>
+<p>More than six million Serbian voters head to the polls on Sunday in a decisive presidential election following October&rsquo;s parliamentary victory by the student-backed coalition, the Student List, which ended fourteen years of dominance by outgoing president Aleksandar Vučić&rsquo;s Serbian Progressive Party (SNS). Will a post-SNS presidency revive Serbia&rsquo;s stalled European Union accession path or plunge Belgrade into a protracted institutional crisis in the heart of the Western Balkans? The SNS is boycotting the vote, alleging &ldquo;revolutionary terror&rdquo; amid arrests and corruption probes targeting party figures, leaving Student List candidate Radomir Saicic as the clear frontrunner. Saicic himself cautioned against prematurely blaming Russia for the 12 December explosions at the Prva Iskra defence explosives plant in Barič that killed 20 people and injured more than 1,700: against a 19 December New York Times report citing anonymous intelligence officials pointing to Russia&rsquo;s GRU without public evidence, Serbia&rsquo;s Organized Crime Prosecutor Branko Stamenković has kept all hypotheses open, and regional outlet BIRN reported that a late-2025 safety inspection had already flagged improperly stored explosives posing an &ldquo;immediate explosion risk&rdquo;. However, even if Brussels welcomes the end of Vučić&rsquo;s illiberal monopoly, a boycotted ballot and deeply polarised institutions offer a fragile foundation for a rapid geopolitical pivot while Moscow and Beijing retain leverage in Belgrade. Sunday&rsquo;s turnout will provide the first concrete measure of the democratic mandate available to Serbia&rsquo;s next head of state.</p>
+<p class="sources"><a href="https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election">Al Jazeera</a> · <a href="https://x.com/i/status/2136797965096198171">X</a> · <a href="https://x.com/i/status/2136798891760599200">X</a> · <a href="https://n1info.rs/english/news/russia-seeks-role-in-baric-blast-probe-serbian-minister-calls-claims-of-russian-role-hybrid-warfare/">N1Info</a></p>
+<h2 id="s4">Boko Haram kills 56 Chadian soldiers in Lake Chad as Sudan-Ethiopia tensions alarm Europe ahead of UN session</h2>
+<p>A Boko Haram attack on a military position in the Lake Chad basin killed 56 Chadian soldiers and wounded 145 others, authorities in N&rsquo;Djamena reported on Saturday as President Mahamat Idriss Déby visited the wounded and stated that the assailants came from Niger and fled back across the border. How far can cross-border militancy and state fragility spread across the belt linking the Sahel to the Horn of Africa before spilling onto Europe&rsquo;s southern flank? Chad&rsquo;s armed forces claimed to have killed more than 200 jihadist fighters, including four commanders; further east, Norway&rsquo;s Foreign Ministry voiced deep concern over attacks attributed to the Rapid Support Forces along the Ethiopia-Sudan border as French President Emmanuel Macron spoke with Ethiopian Prime Minister Abiy Ahmed ahead of Monday&rsquo;s emergency UN Security Council session on Sudan, while the Democratic Republic of the Congo passed 7,000 deaths in its Ebola outbreak. However, following the withdrawal of European military missions from the Sahel, EU capitals now confront converging jihadist, armed-conflict and public-health crises with far fewer diplomatic and operational levers on the ground. Monday&rsquo;s Security Council meeting will test whether European members still carry enough weight to curb the regionalisation of Sudan&rsquo;s war.</p>
+<p class="sources"><a href="https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded">Euronews</a> · <a href="https://x.com/i/status/2136854831516004728">X</a> · <a href="https://x.com/i/status/2136817560385658971">X</a> · <a href="https://x.com/i/status/2136811789492916700">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>
