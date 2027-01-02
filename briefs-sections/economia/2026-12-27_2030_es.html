@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — domingo, 27 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">domingo, 27 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">La japonesa Sumitomo Mitsui se dispone a tomar el control del indio Yes Bank en una operación de unos 8.000 millones de dólares</h2>
+<p>Sumitomo Mitsui Financial Group (SMFG) prevé elevar su participación en el banco privado indio Yes Bank del 24,99 % a una mayoría del 51 % mediante una oferta pública por cerca del 26 % en manos de accionistas minoritarios, según fuentes de Reuters y Nikkei; Bloomberg informó el 27 de diciembre de que el grupo japonés suscribirá al menos 800.000 millones de yenes (4.900 millones de dólares) de una ampliación de capital prevista, y Nikkei sitúa la inversión total, incluida la participación actual, por encima de 1,3 billones de yenes (8.000 millones de dólares). ¿Puede un banco extranjero hacerse con el control mayoritario de una entidad india de importancia sistémica en menos de dos años? SMBC compró su primer 20 % en mayo de 2025 por 1.600 millones de dólares, y el nuevo paso superaría la operación de 5.000 millones de Fairfax sobre IDBI Bank como la mayor inversión transfronteriza en una entidad financiera india en 2026; Yes Bank comunicó a la bolsa que su consejo se reunirá el 30 de diciembre, y The Economic Times informó de planes para integrar en Yes Bank las operaciones de SMBC en la India. Las mayores participaciones extranjeras en uno de los mercados bancarios de más rápido crecimiento van así a parar a capital japonés y canadiense, mientras los bancos europeos siguen absorbidos por la consolidación en casa, como muestra la saga UniCredit–Commerzbank. Sin embargo, las empresas no han confirmado las condiciones y el consejo de Yes Bank aún no se ha reunido. Si la operación se cierra, Tokio tendrá una de las posiciones más fuertes de cualquier banco extranjero en el sistema crediticio indio.</p>
+<p class="sources"><a href="https://x.com/i/status/2137194374819651885">X</a> · <a href="https://x.com/i/status/2137228282789564636">X</a> · <a href="https://x.com/i/status/2137224970552131680">X</a> · <a href="https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html">Business Standard</a> · <a href="https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank">Nikkei</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank">Bloomberg</a></p>
+<h2 id="s2">China fija sanciones nacionales de hasta diez veces el beneficio ilícito por incumplir las cuotas de tierras raras</h2>
+<p><img alt="" src="https://pbs.twimg.com/media/HaifZVaasAAc6SO.jpg"></p>
+<p>El Ministerio de Industria y Tecnologías de la Información de China (MIIT) publicó unos baremos detallados de sanciones administrativas, en vigor de inmediato, para aplicar el reglamento de gestión de tierras raras de octubre de 2024, según Global Times y The Times of India: el incumplimiento de cuotas y la fundición o separación no autorizadas conllevan ahora el decomiso de productos y beneficios y multas de cinco a diez veces el beneficio ilícito, o de 1 a 5 millones de yuanes en el caso de las cuotas y de 2 a 5 millones por fundición no autorizada cuando no haya beneficio o este sea inferior a 500.000 yuanes, y en los casos graves la empresa puede perder su licencia. ¿Hará el seguimiento más estrecho de cada tonelada mediante el sistema chino de trazabilidad que las licencias de exportación de las que dependen los fabricantes europeos de imanes y motores sean aún más lentas y más políticas? Las normas recogen seis tipos de infracción, desde la compra, transformación y venta ilegales hasta no registrar la circulación de los productos u obstaculizar las inspecciones, y llegan días después de que el Departamento de Comercio de EE. UU. corrigiera su norma del Sistema de Prioridades y Asignaciones de Defensa sobre minerales críticos (Federal Register 2026-26073, 22 de diciembre): las dos grandes potencias refuerzan el control estatal sobre la misma cadena de suministro. Sin embargo, Pekín presenta los baremos como una medida de orden interno y no de exportación, y no modifican las cuotas de exportación en sí. Quien lleva el registro de la producción de tierras raras marca también el calendario de las industrias verde y de defensa europeas.</p>
+<p class="sources"><a href="https://x.com/i/status/2137179191795675359">X</a> · <a href="https://x.com/i/status/2137203331101589514">X</a> · <a href="https://www.globaltimes.cn/page/202612/1376800.shtml">Global Times</a> · <a href="https://www.federalregister.gov/d/2026-26073">Federalregister</a></p>
+<p>Documento: Federal Register :: DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction — <a href="https://www.federalregister.gov/d/2026-26073">Federal Register :: DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction</a></p>
+<h2 id="s3">Vodafone, Mistral AI y Springer Nature revelan incidentes de ciberseguridad durante la Navidad</h2>
+<p>Vodafone informó el 27 de diciembre de que un «tercero no autorizado accedió a información limitada de algunos clientes» en una brecha ocurrida el 22 de diciembre que afecta a menos de 25.000 de los cerca de 30 millones de clientes de la mayor red móvil del Reino Unido; la compañía desconectó los sistemas, avisó a los reguladores y aseguró que los servicios de comunicación no se vieron afectados. La francesa Mistral AI, por su parte, escribió el 24 de diciembre a los usuarios de su asistente Vibe para confirmar un acceso no autorizado a entornos temporales en la nube creados el 3 y 4 de noviembre, en los que podrían haber quedado expuestos código de GitHub vinculado, archivos subidos, historiales de sesión, contraseñas, claves de API y tokens. Si la principal empresa europea de inteligencia artificial tardó unos 50 días en avisar a sus usuarios y no ha dicho cuántos están afectados, ¿cómo pueden los clientes europeos valorar la seguridad de una alternativa «soberana»? The Guardian enumera una oleada de ataques contra empresas británicas en estas fiestas, de Sainsbury&rsquo;s, Ryanair, Wizz Air y Jet2 a Hargreaves Lansdown, con Eurostar atacada días antes de Navidad, y en el ámbito científico Nature, Springer Nature Link y la plataforma de envíos SNAPP están fuera de servicio desde el 24 de diciembre mientras Springer Nature investiga un incidente, lo que deja inaccesibles incluso algunos artículos en acceso abierto y paraliza la revisión por pares. Sin embargo, Mistral afirma que no se ha constatado una extracción efectiva de datos y que la información posterior al 4 de noviembre no está afectada, y Springer Nature dice no tener pruebas de que los datos de clientes se hayan visto comprometidos. La soberanía digital se mide tanto en la respuesta a los incidentes como en la cuota de mercado.</p>
+<p class="sources"><a href="https://x.com/i/status/2137234587164033258">X</a> · <a href="https://x.com/i/status/2137168351420096708">X</a> · <a href="https://x.com/i/status/2137164097787752744">X</a> · <a href="https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack">Theguardian</a> · <a href="https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/">Techcrunch</a> · <a href="https://www.iphonote.com/actu/391944/mistral-ai-vibe-intrusion-donnees">Iphonote</a> · <a href="https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline">Thenextweb</a></p>
+<h2 id="s4">El gobernador del Banco de Israel, Amir Yaron, dimite y alerta del coste de la guerra y de las presiones políticas</h2>
+<p>El gobernador del Banco de Israel, Amir Yaron, anunció el 27 de diciembre su dimisión tras ocho años en el cargo y permanecerá hasta finales de marzo de 2027 si es necesario para que el Gobierno del primer ministro Gadi Eisenkot nombre a un sucesor; en su carta alertó del creciente coste de la guerra y de las presiones políticas y subrayó la necesidad de preservar la independencia del banco central. ¿Quién dirigirá la política monetaria israelí en una economía de guerra si el próximo gobernador se elige bajo las mismas presiones que describe Yaron? Su mandato abarcó la COVID-19, el repunte de la inflación y la guerra actual, y Eisenkot habló con él tras el anuncio y le agradeció haber preservado la estabilidad económica y la independencia del banco, según The Jerusalem Post. Sin embargo, el largo relevo deja margen para una elección ordenada. Los inversores leerán el nombramiento como una prueba: un perfil técnico o uno político.</p>
+<p class="sources"><a href="https://x.com/i/status/2137189289511240124">X</a> · <a href="https://x.com/i/status/2137181467956384038">X</a> · <a href="https://x.com/i/status/2137172620676092290">X</a> · <a href="https://x.com/i/status/2137203324592300172">X</a> · <a href="https://www.jpost.com/israel-news/article-919494">Jpost</a></p>
+<h2 id="s5">China se encamina a una recaudación récord del IRPF tras su ofensiva contra los fideicomisos en el extranjero</h2>
+<p>Gavekal Dragonomics prevé que el impuesto sobre la renta de las personas físicas alcance en China 2 billones de yuanes (298.000 millones de dólares) en 2026, alrededor de un 25 % más que en 2025, según Clash Report, que cita al Financial Times; los datos oficiales del Ministerio de Finanzas muestran 1,797 billones de yuanes entre enero y noviembre, un 22,3 % más que un año antes, después de que Pekín impusiera el 24 de julio un impuesto del 20 % a los fideicomisos en el extranjero con un plazo de regularización sin sanciones hasta el 22 de octubre, y la recaudación de octubre se disparó casi un 90 %, hasta más de 296.000 millones de yuanes. ¿Está convirtiendo Pekín la inspección fiscal en una herramienta para repatriar la riqueza privada justo cuando pide a los hogares que consuman más? El FT informa de que más de 120.000 millones de yuanes (18.000 millones de dólares) procedieron solo en octubre de fideicomisos en el extranjero, y el 23 de diciembre las autoridades fiscales de Pekín instaron públicamente a la cofundadora de SOHO China, Zhang Xin, y a otras cuatro personas a declarar sus rentas de fideicomisos en el exterior. Sin embargo, la cifra de 2 billones es una previsión privada, no un dato oficial. Una mayor recaudación da a Pekín más margen fiscal para las subvenciones industriales con las que ya compiten los productores europeos.</p>
+<p class="sources"><a href="https://x.com/i/status/2137172955033444638">X</a> · <a href="https://clashreport.com/world/articles/china-heads-for-record-298b-income-tax-haul-after-crackdown-on-wealthy-mco9c0oo5l">Clashreport</a></p>
+<h2 id="s6">inclusionAI, de Ant Group, y otros desarrolladores chinos adoptan una licencia «No Claude» que excluye a Anthropic</h2>
+<p>inclusionAI, filial de Ant Group, aplicó una licencia «MIT + NO CLAUDE (MITNC-1.0)» a RefineICL-2, un modelo fundacional para datos tabulares creado el 22 de diciembre y uno de los 25 modelos que ha actualizado en Hugging Face desde el 20 de diciembre; la licencia excluye a Anthropic, sus filiales, su personal y sus rastreadores y procesos de entrenamiento automatizados, StartLux añadió una exclusión de Anthropic a StartLux-Prism v1.1 el 24 de diciembre y la plataforma de pódcast WavPub bloqueó los rastreadores de Claude, alegando que el 99,2 % de las peticiones de audio relacionadas con Claude procedían de centros de datos en la nube de EE. UU. ¿Se están convirtiendo las licencias de código abierto en un nuevo frente del conflicto tecnológico entre Estados Unidos y China? Los movimientos responden a las restricciones de Anthropic a los usuarios chinos y a las acusaciones chinas de doble rasero por parte de los rastreadores de IA estadounidenses, según el South China Morning Post y Shanghai Daily. Sin embargo, el alcance es todavía simbólico: RefineICL-2 no tenía ninguna descarga cuando se auditó el 26 de diciembre. Un panorama de licencias fragmentado obligaría aun así a los desarrolladores europeos a tomar partido sobre qué modelos pueden usar legalmente.</p>
+<p class="sources"><a href="https://x.com/i/status/2137187001975927038">X</a> · <a href="https://fourweekmba.com/ai-ant-group-model-mit-no-claude-licence/">Fourweekmba</a> · <a href="https://www.citynewsservice.cn/articles/shanghaidaily/news/chinese-tech-companies-block-anthropic-amid-growing-backlash-over-ai-double-standards-ekdqedbm">Citynewsservice</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

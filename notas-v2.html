@@ -1,0 +1,3262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CEAFE — Noticias y Vídeos diarios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <style>
+    /* CEAFE NOTAS v2 (preview, 14 Dec 2026): same look as home v2 — wide layout min(94vw,1440px), four section columns,
+       every note a small press article (real story image, headline, one-line summary, PDF link). */
+    html, body { margin: 0; background: #fff; }
+    #ceafe-notas {
+      --blue: #003399; --blue-dk: #002266; --blue-lt: #e8eef9;
+      --silver: #999999; --ink: #14181f; --muted: #5b6472; --slate: #6D7B8D; --rule: #d9dde3; --wash: #f4f6f9; --paper: #fff;
+      --font-head: Montserrat, Cabin, "Source Sans Pro", Karla, Arial, Helvetica, sans-serif;
+      --font-body: "Source Sans Pro", "Source Sans 3", Montserrat, Cabin, Karla, Arial, Helvetica, sans-serif;
+      --font-serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+      box-sizing: border-box;
+      width: min(94vw, 1440px);
+      margin: 0 auto;
+      padding: 0 0 36px;
+      color: var(--ink); background: var(--paper);
+      font-family: var(--font-body); font-size: 16px; line-height: 1.42; text-align: left; min-width: 0;
+    }
+    #ceafe-notas[data-embed="1"] { width: 100%; max-width: 1440px; }
+    #ceafe-notas *, #ceafe-notas *::before, #ceafe-notas *::after { box-sizing: border-box; }
+    #ceafe-notas a { color: var(--blue); text-decoration: none; }
+    #ceafe-notas a:hover { text-decoration: underline; }
+    #ceafe-notas button { font-family: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+    #ceafe-notas button:focus-visible, #ceafe-notas a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    #ceafe-notas img { max-width: 100%; height: auto; display: block; }
+    #ceafe-notas h1, #ceafe-notas h2, #ceafe-notas h3 { margin: 0; text-transform: none; }
+    #ceafe-notas h2, #ceafe-notas h3 { font-family: var(--font-head) !important; color: var(--ink) !important; font-weight: 700 !important; }
+
+    /* Masthead: only when opened on its own (inside IONOS the site header is already shown) */
+    #ceafe-notas .cmw-mast { display: none; }
+    #ceafe-notas[data-standalone="1"] .cmw-mast { display: block; border-bottom: 4px solid var(--blue); background: #fff; }
+    #ceafe-notas .cmw-mast-row { display: flex; align-items: center; gap: 18px; padding: 18px 0 14px; }
+    #ceafe-notas .cmw-mast-logo { width: 78px; height: 78px; flex: none; }
+    #ceafe-notas .cmw-mast-name { font-family: var(--font-head); font-weight: 800; font-size: clamp(34px, 5vw, 56px); letter-spacing: .04em; line-height: 1; color: var(--blue); margin: 0; }
+    #ceafe-notas .cmw-mast-tag { font-family: var(--font-serif); font-style: italic; font-size: clamp(14px, 1.6vw, 19px); color: var(--muted); margin: 6px 0 0; }
+    #ceafe-notas .cmw-mast-nav { display: flex; gap: 4px; flex-wrap: wrap; border-top: 1px solid var(--rule); }
+    #ceafe-notas .cmw-mast-nav a { font-family: var(--font-head); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); padding: 11px 16px; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+    #ceafe-notas .cmw-mast-nav a:hover { text-decoration: none; color: var(--blue); border-bottom-color: var(--silver); }
+    #ceafe-notas .cmw-mast-nav a[aria-current="page"] { color: var(--blue); border-bottom-color: var(--blue); }
+
+    /* Page head */
+    #ceafe-notas .cn-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 28px; flex-wrap: wrap; padding: 22px 0 6px; }
+    #ceafe-notas .cn-title { font-family: var(--font-serif) !important; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 700; color: var(--ink); margin: 0; }
+    #ceafe-notas .cn-head-right { display: flex; align-items: center; gap: 18px; margin-left: auto; }
+    #ceafe-notas .cn-archive-link { margin: 0; font-family: var(--font-head); font-size: 13px; font-weight: 600; letter-spacing: .03em; white-space: nowrap; }
+    #ceafe-notas .cn-lang { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; background: var(--wash); }
+    #ceafe-notas .cn-lang button { padding: 5px 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--muted); }
+    #ceafe-notas .cn-lang button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+    #ceafe-notas .cn-lede { margin: 0 0 16px; color: var(--muted); font-size: 15px; max-width: 80ch; }
+
+    /* Date chips (last 7 days) */
+    #ceafe-notas .cn-dates { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+    #ceafe-notas .cn-arrow { width: 32px; height: 32px; border-radius: 50%; background: #6D7B8D; color: #fff; font-size: 18px; line-height: 1; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    #ceafe-notas .cn-arrow:hover { background: #5a6a7a; }
+    #ceafe-notas .cn-arrow:disabled { background: #c5c9ce; color: #f3f3f3; cursor: default; }
+    #ceafe-notas .cn-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    #ceafe-notas .cn-chip { padding: 5px 12px; border: 1px solid var(--rule); border-radius: 999px; background: var(--wash); font-size: 13px; font-weight: 600; color: var(--muted); }
+    #ceafe-notas .cn-chip:hover { border-color: var(--blue); color: var(--blue); }
+    #ceafe-notas .cn-chip[aria-pressed="true"] { background: var(--blue); color: #fff; border-color: var(--blue); }
+
+    /* Edition bar */
+    #ceafe-notas .cn-edbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; margin: 0 0 18px; }
+    #ceafe-notas .ceafe-news-day { text-transform: uppercase !important; }
+    #ceafe-notas .ceafe-news-updated { text-transform: none !important; letter-spacing: normal; }
+    #ceafe-notas .cn-stamp:has(.ceafe-news-updated) { white-space: normal; text-align: right; }
+    #ceafe-notas .cn-box-head:has(.ceafe-news-updated) { flex-wrap: wrap; }
+    #ceafe-notas .cn-edlabel { font-family: var(--font-head); font-weight: 700; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); }
+    #ceafe-notas .cn-audio { display: flex; align-items: center; gap: 8px; flex: 1 1 16em; min-width: 0; }
+    #ceafe-notas .cn-audio-label { font-family: var(--font-head); font-weight: 700; font-size: 13px; color: var(--blue); white-space: nowrap; }
+    #ceafe-notas .cn-audio audio { height: 32px; flex: 1 1 220px; min-width: 160px; max-width: 380px; }
+    #ceafe-notas .cn-edchips { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    #ceafe-notas .cn-edchips .cn-edhint { font-size: 13px; color: var(--muted); margin-right: 2px; }
+
+    /* Four section columns: 4 at >=1280px, 2 below, 1 on mobile; generous gutters */
+    #ceafe-notas .cn-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px 40px; align-items: start; }
+    #ceafe-notas .cn-box { display: flex; flex-direction: column; min-width: 0; border-top: 5px solid var(--blue); padding-top: 10px; }
+    /* Section header (Defense News style, 15 Dec 2026): thick blue rule on top (on .cn-box), title in blue, sentence case,
+       ~20 px, followed by «→»; the title + arrow links to the section view. Thin blue rule under the title. */
+    #ceafe-notas .cn-box-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--blue); }
+    #ceafe-notas .cn-box h2 { font-size: 20px !important; line-height: 1.25 !important; font-weight: 700 !important; letter-spacing: 0; text-transform: none; color: var(--blue) !important; margin: 0 !important; }
+    #ceafe-notas .cn-box h2 a.cn-sec-link { color: var(--blue) !important; text-decoration: none; display: inline-flex; align-items: baseline; gap: 7px; cursor: pointer; }
+    #ceafe-notas .cn-box h2 a.cn-sec-link .cn-arrow-r { font-weight: 600; transition: transform .15s ease; display: inline-block; }
+    #ceafe-notas .cn-box h2 a.cn-sec-link:hover, #ceafe-notas .cn-box h2 a.cn-sec-link:focus-visible { text-decoration: underline; text-underline-offset: 3px; color: var(--blue-dk) !important; }
+    #ceafe-notas .cn-box h2 a.cn-sec-link:hover .cn-arrow-r { transform: translateX(3px); }
+    /* «Más» / «More»: centred solid button (Defense News «Load More» style) in CEAFE dark blue */
+    #ceafe-notas .cn-morewrap { display: flex; justify-content: center; margin: 18px 0 4px; }
+    #ceafe-notas button.cn-loadmore { display: inline-block; background: var(--blue) !important; color: #fff !important; font-family: var(--font-head) !important; font-size: 17px !important; font-weight: 700; line-height: 1.2; padding: 8px 18px; border-radius: 4px; border: 0; cursor: pointer; }
+    #ceafe-notas button.cn-loadmore:hover { background: var(--blue-dk) !important; }
+    #ceafe-notas button.cn-loadmore[disabled] { opacity: .65; cursor: default; }
+    #ceafe-notas .cn-older { margin-top: 4px; }
+    #ceafe-notas .cn-older-label { font-family: var(--font-head); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--slate); margin: 0 0 12px; padding: 10px 0 0; border-top: 1px solid var(--rule); }
+    #ceafe-notas .cn-older .cn-note:first-child .cn-note-h { font-size: 18px; }
+    /* Section view (?seccion=<slug>): one section, newest first, 2 columns of cards with the image on the left */
+    #ceafe-notas .cn-back { display: inline-block; font-family: var(--font-head); font-weight: 600; font-size: 14px; margin: 0 0 12px; }
+    #ceafe-notas .cn-secview .cn-box { border-top-width: 5px; }
+    #ceafe-notas .cn-secview .cn-box h2 { font-size: 26px !important; }
+    #ceafe-notas .cn-secgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 44px; align-items: start; }
+    #ceafe-notas .cn-secgrid .cn-edgroup { grid-column: 1 / -1; }
+    #ceafe-notas .cn-secgrid .cn-card { flex-direction: row; align-items: flex-start; gap: 16px; }
+    #ceafe-notas .cn-secgrid .cn-thumb { width: 220px; flex: none; aspect-ratio: 4 / 3; }
+    #ceafe-notas .cn-secgrid .cn-note:first-child .cn-note-h { font-size: 18px; }
+    #ceafe-notas .cn-secgrid .cn-note { height: calc(100% - 14px); }
+    @media (max-width: 999px) { #ceafe-notas .cn-secgrid .cn-thumb { width: 170px; } #ceafe-notas .cn-secgrid { gap: 0 28px; } }
+    @media (max-width: 759px) {
+      #ceafe-notas .cn-secgrid { grid-template-columns: minmax(0, 1fr); }
+      #ceafe-notas .cn-secgrid .cn-thumb { width: 116px; }
+      #ceafe-notas .cn-box h2 { font-size: 19px !important; }
+      #ceafe-notas .cn-secview .cn-box h2 { font-size: 23px !important; }
+      #ceafe-notas button.cn-loadmore { font-size: 16px !important; }
+    }
+    #ceafe-notas .cn-stamp { font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap; margin: 0; }
+
+    /* Every note = small press article. 4-column layout: image on top, then headline, one-line summary, PDF */
+    #ceafe-notas .cn-notes { display: flex; flex-direction: column; }
+    #ceafe-notas .cn-note { padding: 0 0 14px; margin: 0 0 14px; border-bottom: 1px solid var(--rule); }
+    #ceafe-notas .cn-note:last-child { border-bottom: 0; margin-bottom: 0; }
+    #ceafe-notas .cn-card { display: flex; flex-direction: column; gap: 9px; color: inherit; }
+    #ceafe-notas .cn-card:hover { text-decoration: none; }
+    #ceafe-notas .cn-card:hover .cn-note-h { color: var(--blue); }
+    #ceafe-notas .cn-thumb { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 25%; background: var(--wash); }
+    #ceafe-notas .cn-thumb.chart { object-fit: contain; background: #fff; border: 1px solid var(--rule); }
+    #ceafe-notas .cn-thumb.ph { display: flex; align-items: flex-end; justify-content: flex-start; background: #e9edf3; border-bottom: 3px solid #c9d3e3; color: #7b8798; font: 700 10px/1 var(--font-head); letter-spacing: .12em; padding: 8px; }
+    #ceafe-notas .cn-note-body { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+    #ceafe-notas .cn-note-h { font-family: var(--font-serif); font-size: 18px; line-height: 1.26; font-weight: 600; color: var(--ink); }
+    #ceafe-notas .cn-note:first-child .cn-note-h { font-size: 20px; line-height: 1.24; }
+    #ceafe-notas .cn-note-sum { font-size: 14px; line-height: 1.38; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    #ceafe-notas .cn-note-foot { display: flex; align-items: center; gap: 14px; margin-top: 2px; }
+    #ceafe-notas .cn-note-pdf { font-family: var(--font-head); font-size: 11px; letter-spacing: .08em; color: var(--blue); font-weight: 700; }
+    #ceafe-notas .cn-more-btn { font-family: var(--font-head) !important; font-weight: 600; font-size: 11.5px !important; letter-spacing: .03em; color: var(--slate) !important; }
+    #ceafe-notas .cn-more-btn:hover { color: var(--blue) !important; text-decoration: underline; }
+    #ceafe-notas .cn-detail { margin-top: 10px; padding: 10px 12px; background: var(--wash); border-left: 3px solid var(--blue); font-size: 14.5px; line-height: 1.45; }
+    #ceafe-notas .cn-detail p { margin: 0 0 8px; }
+    #ceafe-notas .cn-detail p:last-child { margin-bottom: 0; }
+    #ceafe-notas .cn-why, #ceafe-notas .cn-watch { margin: 8px 0 0; padding: 8px 10px; background: #fff; border-left: 3px solid var(--blue); font-size: 14px; color: var(--ink); }
+    #ceafe-notas .cn-watch { border-left-color: var(--silver); }
+    #ceafe-notas .cn-label { font-family: var(--font-head); font-weight: 700; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate); display: block; margin-bottom: 2px; }
+    #ceafe-notas .cn-muted { color: var(--muted); font-size: 14px; }
+    #ceafe-notas .cn-error { color: #8a1f1f; }
+
+    /* 2 columns (760–1279 px): wider columns, thumbnail on the left like the home cards */
+    @media (max-width: 1279px) {
+      #ceafe-notas .cn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 44px; }
+      #ceafe-notas .cn-card { flex-direction: row; align-items: flex-start; gap: 16px; }
+      #ceafe-notas .cn-thumb { width: 200px; flex: none; aspect-ratio: 4 / 3; }
+      #ceafe-notas .cn-note-h { font-size: 18px; }
+    }
+    @media (max-width: 999px) {
+      #ceafe-notas .cn-grid { gap: 28px 30px; }
+      #ceafe-notas .cn-thumb { width: 150px; }
+    }
+    /* 1 column (mobile) */
+    @media (max-width: 759px) {
+      #ceafe-notas { width: 100%; padding: 0 12px 28px; }
+      #ceafe-notas .cn-grid { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+      #ceafe-notas .cn-card { gap: 12px; }
+      #ceafe-notas .cn-thumb { width: 116px; }
+      #ceafe-notas .cn-note-h, #ceafe-notas .cn-note:first-child .cn-note-h { font-size: 16.5px; }
+      #ceafe-notas .cn-note-sum { font-size: 13.5px; -webkit-line-clamp: 2; }
+      #ceafe-notas .cn-head { padding-top: 14px; }
+      #ceafe-notas .cn-head-right { gap: 12px; }
+      #ceafe-notas .cn-archive-link { white-space: normal; }
+      /* date chips on one wrapping block, arrows beside them */
+      #ceafe-notas .cn-dates { flex-wrap: nowrap; align-items: flex-start; }
+      #ceafe-notas .cn-dates .cn-arrow { margin-top: 0; }
+      #ceafe-notas .cn-chips { flex: 1 1 auto; }
+      #ceafe-notas .cmw-mast-logo { width: 52px; height: 52px; }
+      #ceafe-notas .cmw-mast-row { gap: 12px; padding: 12px 0 10px; }
+      #ceafe-notas .cmw-mast-nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+      #ceafe-notas .cmw-mast-nav a { padding: 9px 9px; font-size: 11px; letter-spacing: .03em; white-space: nowrap; }
+    }
+    #ceafe-notas .cn-grid, #ceafe-notas .cn-box, #ceafe-notas .cn-note, #ceafe-notas .cn-edbar { min-width: 0; max-width: 100%; }
+    @media (prefers-reduced-motion: reduce) { #ceafe-notas * { transition: none !important; } }
+
+    /* standalone footer (same as home v2): copyright left, centre empty, Privacidad + email right */
+    #ceafe-notas-footer { display: none; background: #fff; border-top: 1px solid #d9dde3; font-family: Montserrat, Arial, sans-serif; }
+    body.ceafe-standalone #ceafe-notas-footer { display: block; }
+    #ceafe-notas-footer .cf-in { width: min(94vw, 1440px); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px 0; }
+    #ceafe-notas-footer .cf-copy { color: #5b6472; font-size: 13px; letter-spacing: .02em; }
+    #ceafe-notas-footer .cf-right { display: inline-flex; align-items: center; gap: 16px; margin-left: auto; }
+    #ceafe-notas-footer .cf-priv { color: #003399; font-size: 13px; font-weight: 600; text-decoration: none; }
+    #ceafe-notas-footer .cf-mail { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #6b7785; text-decoration: none; }
+    @media (max-width: 600px) { #ceafe-notas-footer .cf-in { gap: 12px; padding: 14px 0; } #ceafe-notas-footer .cf-copy { font-size: 12px; } }
+
+    /* Two sections «Vídeos» + «Notas» (24 Dec 2026), same section style as analisis-v2.html (Publicaciones) */
+    #ceafe-notas .cn-jump { display: flex; flex-wrap: wrap; gap: 10px; padding: 12px 0 18px; margin: 0 0 22px; border-bottom: 1px solid var(--rule); }
+    #ceafe-notas .cn-jump a {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 8px 14px; background: var(--wash); border: 1px solid var(--rule);
+      border-left: 4px solid var(--blue); color: var(--ink) !important;
+      font-family: var(--font-head); font-weight: 700; font-size: 13px; letter-spacing: .02em;
+      transition: background .15s, border-color .15s;
+    }
+    #ceafe-notas .cn-jump a:hover { background: #fff; border-color: var(--blue); color: var(--blue) !important; text-decoration: none; }
+    #ceafe-notas .cn-sec { display: flex; flex-direction: column; min-width: 0; border-top: 5px solid var(--blue); padding-top: 12px; margin-bottom: 38px; scroll-margin-top: 18px; }
+    #ceafe-notas .cn-sec:last-child { margin-bottom: 0; }
+    #ceafe-notas .cn-sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--blue); }
+    #ceafe-notas .cn-sec-head h2 { font-size: 22px !important; line-height: 1.25 !important; font-weight: 800 !important; letter-spacing: .02em; color: var(--blue) !important; margin: 0 !important; }
+    #ceafe-notas .cn-sec-stamp { font-family: var(--font-head); font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap; margin: 0; text-transform: uppercase; letter-spacing: .04em; }
+    #ceafe-notas .cv-bar { display: flex; align-items: center; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 20px; }
+    #ceafe-notas .cv-date-label { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-head); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--slate); }
+    #ceafe-notas .cv-date { font-family: var(--font-body); font-size: 14px; font-weight: 600; color: var(--ink); padding: 5px 10px; border: 1px solid var(--rule); border-radius: 999px; background: var(--wash); min-height: 32px; max-width: 100%; }
+    #ceafe-notas .cv-date:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    #ceafe-notas .cv-chips { margin-left: 8px; }
+    #ceafe-notas .cv-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 32px; align-items: start; }
+    /* 26 Dec 2026: a day with a single video uses the «Vídeo destacado / Featured Video» layout of home-v2.html / analisis-v2.html
+       (player 1.38fr on the left, title + edition/date + «Ver en YouTube» on the right; stacked at <= 960px). */
+    #ceafe-notas .cv-grid.is-single, #ceafe-notas .cv-grid[data-count="1"] { grid-template-columns: minmax(0, 1fr); max-width: none; }
+    #ceafe-notas .cv-grid.is-single .cv-card, #ceafe-notas .cv-grid[data-count="1"] .cv-card {
+      display: grid; grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 24px; row-gap: 10px; align-items: start;
+    }
+    #ceafe-notas .cv-grid.is-single .cv-media, #ceafe-notas .cv-grid[data-count="1"] .cv-media { grid-column: 1; grid-row: 1 / span 3; }
+    #ceafe-notas .cv-grid.is-single .cv-title, #ceafe-notas .cv-grid[data-count="1"] .cv-title {
+      grid-column: 2; grid-row: 1; font-family: var(--font-head); font-weight: 800; font-size: clamp(19px, 2vw, 23px); line-height: 1.24; color: var(--ink);
+    }
+    #ceafe-notas .cv-grid.is-single .cv-kicker, #ceafe-notas .cv-grid[data-count="1"] .cv-kicker {
+      grid-column: 2; grid-row: 2; margin: -2px 0 4px; font-weight: 600; font-size: 13.5px; letter-spacing: .02em; color: var(--muted);
+    }
+    #ceafe-notas .cv-grid.is-single .cv-foot, #ceafe-notas .cv-grid[data-count="1"] .cv-foot { grid-column: 2; grid-row: 3; margin-top: 6px; gap: 14px; }
+    /* Days with 2 videos: 2 balanced columns (3 videos keep the 3-column grid). */
+    #ceafe-notas .cv-grid[data-count="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #ceafe-notas .cv-grid > .cn-muted, #ceafe-notas .cv-grid > .cn-error { grid-column: 1 / -1; margin: 0; }
+    #ceafe-notas .cv-card { display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+    #ceafe-notas .cv-kicker { margin: 0; font-family: var(--font-head); font-weight: 700; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); }
+    #ceafe-notas .cv-media { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #0d1526; border: 1px solid var(--rule); overflow: hidden; }
+    #ceafe-notas .cv-media iframe, #ceafe-notas .cv-media video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+    #ceafe-notas .cv-title { margin: 0; font-family: var(--font-serif); font-size: 17px; line-height: 1.28; font-weight: 600; color: var(--ink); }
+    #ceafe-notas .cv-foot { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 13px; }
+    #ceafe-notas .cv-yt { font-family: var(--font-head); font-weight: 700; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; }
+    #ceafe-notas .cv-note { color: var(--muted); font-size: 12.5px; }
+    @media (max-width: 960px) {
+      #ceafe-notas .cv-grid.is-single .cv-card, #ceafe-notas .cv-grid[data-count="1"] .cv-card { display: flex; flex-direction: column; gap: 9px; }
+      #ceafe-notas .cv-grid.is-single .cv-media, #ceafe-notas .cv-grid[data-count="1"] .cv-media,
+      #ceafe-notas .cv-grid.is-single .cv-title, #ceafe-notas .cv-grid[data-count="1"] .cv-title,
+      #ceafe-notas .cv-grid.is-single .cv-kicker, #ceafe-notas .cv-grid[data-count="1"] .cv-kicker,
+      #ceafe-notas .cv-grid.is-single .cv-foot, #ceafe-notas .cv-grid[data-count="1"] .cv-foot { grid-column: auto; grid-row: auto; }
+      #ceafe-notas .cv-grid.is-single .cv-title, #ceafe-notas .cv-grid[data-count="1"] .cv-title { font-size: 20px; }
+      #ceafe-notas .cv-grid.is-single .cv-foot, #ceafe-notas .cv-grid[data-count="1"] .cv-foot { margin-top: 0; }
+    }
+    @media (max-width: 999px) {
+      #ceafe-notas .cv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 28px; }
+    }
+    @media (max-width: 759px) {
+      #ceafe-notas .cv-grid, #ceafe-notas .cv-grid[data-count="1"], #ceafe-notas .cv-grid[data-count="2"] { grid-template-columns: minmax(0, 1fr); max-width: none; gap: 26px; }
+      #ceafe-notas .cv-chips { margin-left: 0; flex-basis: 100%; }
+      #ceafe-notas .cn-sec-head h2 { font-size: 20px !important; }
+    }
+  /* justify-20261223 */.cn-note-sum{text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto;text-indent:1.5em}
+</style>
+<style id="ceafe-live-card-css">
+#ceafe-mw .ceafe-live-updated,#ceafe-notas .ceafe-live-updated{display:block;font-family:var(--font-head,sans-serif);font-size:14px;font-weight:700;line-height:1.4;color:#003399;margin:0 0 12px;text-align:left}
+#ceafe-mw .np-kicker.ceafe-live-kicker,#ceafe-notas .ceafe-live-kicker{color:#b00020}
+#ceafe-mw .cmw-note[data-live-pinned] .cmw-note-h{margin-bottom:12px}
+</style>
+</head>
+<body>
+<!-- 29 Dec 2026: inside the IONOS iframe the page must never show its own vertical scrollbar. When that scrollbar appeared, the content became 15 px narrower, the headline auto-fit changed line heights, the height posted to IONOS changed, the scrollbar disappeared again, and the page shook continuously. Standalone view keeps normal scrolling. -->
+<style id="ceafe-embed-no-inner-scrollbar">html.ceafe-embedded{overflow-y:hidden!important}</style>
+<script id="ceafe-embed-no-inner-scrollbar-js">(function(){var e=true;try{e=(window.top!==window.self);}catch(x){e=true;}if(e)document.documentElement.classList.add("ceafe-embedded");})();</script>
+<div id="ceafe-notas" data-lang="es">
+  <header class="cmw-mast" data-mast>
+    <div class="cmw-mast-row">
+      <svg class="cmw-mast-logo" viewBox="0 0 100 100" role="img" aria-label="CEAFE" fill="#003399"><polygon points="50.0,4.8 52.1,10.1 57.8,10.5 53.4,14.1 54.8,19.6 50.0,16.6 45.2,19.6 46.6,14.1 42.2,10.5 47.9,10.1"/><polygon points="68.5,9.8 70.6,15.0 76.3,15.4 71.9,19.1 73.3,24.6 68.5,21.6 63.7,24.6 65.1,19.1 60.7,15.4 66.4,15.0"/><polygon points="82.0,23.3 84.2,28.6 89.8,29.0 85.5,32.6 86.9,38.1 82.0,35.1 77.2,38.1 78.6,32.6 74.2,29.0 79.9,28.6"/><polygon points="87.0,41.8 89.1,47.1 94.8,47.5 90.4,51.1 91.8,56.6 87.0,53.6 82.2,56.6 83.6,51.1 79.2,47.5 84.9,47.1"/><polygon points="82.0,60.3 84.2,65.6 89.8,66.0 85.5,69.6 86.9,75.1 82.0,72.1 77.2,75.1 78.6,69.6 74.2,66.0 79.9,65.6"/><polygon points="68.5,73.8 70.6,79.1 76.3,79.5 71.9,83.2 73.3,88.7 68.5,85.6 63.7,88.7 65.1,83.2 60.7,79.5 66.4,79.1"/><polygon points="50.0,78.8 52.1,84.1 57.8,84.5 53.4,88.1 54.8,93.6 50.0,90.6 45.2,93.6 46.6,88.1 42.2,84.5 47.9,84.1"/><polygon points="31.5,73.8 33.6,79.1 39.3,79.5 34.9,83.2 36.3,88.7 31.5,85.6 26.7,88.7 28.1,83.2 23.7,79.5 29.4,79.1"/><polygon points="18.0,60.3 20.1,65.6 25.8,66.0 21.4,69.6 22.8,75.1 18.0,72.1 13.1,75.1 14.5,69.6 10.2,66.0 15.8,65.6"/><polygon points="13.0,41.8 15.1,47.1 20.8,47.5 16.4,51.1 17.8,56.6 13.0,53.6 8.2,56.6 9.6,51.1 5.2,47.5 10.9,47.1"/><polygon points="18.0,23.3 20.1,28.6 25.8,29.0 21.4,32.6 22.8,38.1 18.0,35.1 13.1,38.1 14.5,32.6 10.2,29.0 15.8,28.6"/><polygon points="31.5,9.8 33.6,15.0 39.3,15.4 34.9,19.1 36.3,24.6 31.5,21.6 26.7,24.6 28.1,19.1 23.7,15.4 29.4,15.0"/><text x="50" y="57" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-weight="800" font-size="17" fill="#6b7480" letter-spacing=".5">CEAFE</text></svg>
+      <div>
+        <p class="cmw-mast-name">CEAFE</p>
+        <p class="cmw-mast-tag" data-i18n="tagline">Centro de Estudios y Análisis sobre el Futuro de Europa</p>
+      </div>
+    </div>
+    <nav class="cmw-mast-nav" aria-label="CEAFE">
+      <a href="https://www.ceafe.eu/" data-nav="home" data-i18n="navHome">Inicio</a>
+      <a href="https://www.ceafe.eu/page-2" data-nav="notes" aria-current="page" data-i18n="navNotes">Noticias y Vídeos diarios</a>
+      <a href="https://www.ceafe.eu/analisis" data-nav="analysis" data-i18n="navAnalysis">Publicaciones</a>
+      <a href="https://www.ceafe.eu/yearbook" data-nav="pubs" data-i18n="navPubs">Mercados y Capital</a>
+      <a href="https://www.ceafe.eu/page-1" data-nav="about" data-i18n="navAbout">Quiénes somos</a>
+    </nav>
+  </header>
+
+  <div class="cn-head">
+    <h1 class="cn-title" data-i18n="title">Noticias y Vídeos diarios</h1>
+    <div class="cn-head-right">
+      <div class="cn-lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+  <nav class="cn-jump" aria-label="Secciones">
+    <a href="#videos" data-jump="videos" data-i18n="videosHeading">Vídeos</a>
+    <a href="#notas" data-jump="notas" data-i18n="notesHeading">Noticias</a>
+  </nav>
+
+  <section id="videos" class="cn-sec" aria-labelledby="cn-videos-h2">
+    <div class="cn-sec-head">
+      <h2 id="cn-videos-h2" data-i18n="videosHeading">Vídeos</h2>
+      <span class="cn-sec-stamp" data-videos-stamp></span>
+    </div>
+    <div class="cv-bar" data-video-bar>
+      <button type="button" class="cn-arrow" data-vstep="1" aria-label="Día anterior">&lsaquo;</button>
+      <label class="cv-date-label"><span data-i18n="videoDateLabel">Fecha</span>
+        <input type="date" class="cv-date" data-video-date aria-label="Fecha">
+      </label>
+      <button type="button" class="cn-arrow" data-vstep="-1" aria-label="Día más reciente">&rsaquo;</button>
+      <div class="cn-chips cv-chips" data-video-chips></div>
+    </div>
+    <div class="cv-grid" data-videos-grid aria-live="polite">
+      <p class="cn-muted" data-i18n="videosLoading">Cargando vídeos…</p>
+    </div>
+  </section>
+
+  <section id="notas" class="cn-sec" aria-labelledby="cn-notas-h2">
+    <div class="cn-sec-head">
+      <h2 id="cn-notas-h2" data-i18n="notesHeading">Noticias</h2>
+<nav class="cn-news-sections" data-news-sections aria-label="Secciones de Noticias"></nav>
+    </div>
+  <div class="cn-dates">
+    <button type="button" class="cn-arrow" data-daystep="-1" aria-label="Día más reciente" disabled>&lsaquo;</button>
+    <div class="cn-chips" data-chips></div>
+    <button type="button" class="cn-arrow" data-daystep="1" aria-label="Día anterior" disabled>&rsaquo;</button>
+  </div>
+  <div data-sections></div>
+  </section>
+</div>
+<script>
+(function () {
+  "use strict";
+  var CONFIG = {
+    MANIFEST_URL: "https://fceafe.github.io/ceafe-media/manifest.json",
+    LOGO_URL: "https://cdn.website-editor.net/f7c65aed80b742b0abbdff1644ff11b2/dms3rep/multi/Logo+CEAFE.jpg",
+    DEFAULT_LANG: "es",
+    LANG_STORAGE_KEY: "ceafe-lang"
+  };
+  try {
+    var params = new URLSearchParams(window.location.search);
+    if (params.get("manifest")) CONFIG.MANIFEST_URL = params.get("manifest");
+    if (params.get("lang")) CONFIG.URL_LANG = params.get("lang");
+    if (CONFIG.URL_LANG === "en" || CONFIG.URL_LANG === "es") {
+      var tg = document.querySelector("#ceafe-notas .cn-lang");   /* site-wide switch handles the language */
+      if (tg) tg.style.display = "none";
+    }
+    if (params.get("logo")) CONFIG.LOGO_URL = params.get("logo");
+  } catch (e) {}
+
+  var I18N = {
+    es: {
+      title: "Noticias y Vídeos diarios",
+      tagline: "Centro de Estudios y Análisis sobre el Futuro de Europa",
+      navHome: "Inicio", navNotes: "Noticias y Vídeos diarios", navAnalysis: "Publicaciones", navPubs: "Mercados y Capital", navAbout: "Quiénes somos",
+      lede: "Resumen diario en cuatro secciones: tres ediciones los días laborables (8:30, 14:30 y 20:30) y dos los fines de semana (14:30 y 20:30). Elija una fecha de los últimos siete días.",
+      edition: "Edición de las {t}",
+      noEdition: "Sin novedades de esta sección en esta edición.",
+      readMore: "Leer más",
+      readLess: "Leer menos",
+      otherEditions: "Ediciones del día:",
+      listen: "Escuchar",
+      moreBtn: "Más",
+      backAll: "← Todas las secciones",
+      loadingMore: "Cargando…",
+      openPdf: "Abrir PDF completo",
+      loading: "Cargando…",
+      loadError: "No se han podido cargar las noticias.",
+      noDay: "No hay noticias para esta fecha.",
+      why: "Por qué importa para Europa",
+      watch: "Qué vigilar",
+      newer: "Día más reciente",
+      older: "Día anterior",
+      videosHeading: "Vídeos", notesHeading: "Noticias",
+      videoDateLabel: "Fecha",
+      videosLoading: "Cargando vídeos…",
+      videosError: "No se han podido cargar los vídeos.",
+      noVideosDay: "No hay vídeos publicados para esta fecha.",
+      videoEdition: "Edición de las {t}",
+      watchOnYoutube: "Ver en YouTube",
+      otherLangVideo: "Versión en inglés",
+      videoSing: "vídeo", videoPlur: "vídeos",
+      months: ["ene","feb","mar","abr","may","jun","jul","ago","sept","oct","nov","dic"]
+    },
+    en: {
+      title: "Daily News & Videos",
+      tagline: "Centre for Studies and Analysis on the Future of Europe",
+      navHome: "Home", navNotes: "Daily News & Videos", navAnalysis: "Publications", navPubs: "Markets & Capital", navAbout: "About us",
+      lede: "A daily briefing in four sections: three editions on weekdays (08:30, 14:30 and 20:30) and two at weekends (14:30 and 20:30). Choose a date from the last seven days.",
+      edition: "{t} edition",
+      noEdition: "No new items in this section in this edition.",
+      readMore: "Read more",
+      readLess: "Show less",
+      otherEditions: "Editions of the day:",
+      listen: "Listen",
+      moreBtn: "More",
+      backAll: "← All sections",
+      loadingMore: "Loading…",
+      openPdf: "Open full PDF",
+      loading: "Loading…",
+      loadError: "The news could not be loaded.",
+      noDay: "There are no news items for this date.",
+      why: "Why it matters for Europe",
+      watch: "What to watch",
+      newer: "Newer day",
+      older: "Older day",
+      videosHeading: "Videos", notesHeading: "News",
+      videoDateLabel: "Date",
+      videosLoading: "Loading videos…",
+      videosError: "The videos could not be loaded.",
+      noVideosDay: "There are no published videos for this date.",
+      videoEdition: "{t} edition",
+      watchOnYoutube: "Watch on YouTube",
+      otherLangVideo: "Spanish version",
+      videoSing: "video", videoPlur: "videos",
+      months: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sept","Oct","Nov","Dec"]
+    }
+  };
+
+  var root, state;
+
+  function t(key) {
+    var lang = (state && state.uiLang) || "es";
+    return (I18N[lang] && I18N[lang][key]) || I18N.es[key] || key;
+  }
+  function $(sel, base) { return (base || root).querySelector(sel); }
+  function $all(sel, base) { return Array.prototype.slice.call((base || root).querySelectorAll(sel)); }
+  function esc(value) {
+    return String(value == null ? "" : value)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+  function formatDay(ymd, lang, short) {
+    if (!ymd) return "";
+    var parts = String(ymd).split("-");
+    if (parts.length !== 3) return ymd;
+    var months = (I18N[lang] || I18N.es).months;
+    var month = months[Number(parts[1]) - 1] || parts[1];
+    if (short) return Number(parts[2]) + " " + month;
+    return Number(parts[2]) + " " + month + " " + parts[0];
+  }
+  function preferredLang() {
+    if (CONFIG.URL_LANG === "en" || CONFIG.URL_LANG === "es") return CONFIG.URL_LANG;
+    try {
+      var saved = localStorage.getItem(CONFIG.LANG_STORAGE_KEY || "ceafe-lang");
+      if (saved === "en" || saved === "es") return saved;
+    } catch (e) {}
+    try {
+      var nav = (navigator.language || navigator.userLanguage || "").toLowerCase();
+      if (nav.indexOf("en") === 0) return "en";
+    } catch (e) {}
+    return CONFIG.DEFAULT_LANG === "en" ? "en" : "es";
+  }
+  function persistLang(lang) {
+    try { localStorage.setItem(CONFIG.LANG_STORAGE_KEY || "ceafe-lang", lang); } catch (e) {}
+  }
+  function sectionStore() {
+    return (state.manifest && (state.manifest.sections || state.manifest.briefs)) || {};
+  }
+  function sectionMeta() {
+    if (state.manifest && Array.isArray(state.manifest.section_list) && state.manifest.section_list.length) {
+      return state.manifest.section_list;
+    }
+    if (state.manifest && Array.isArray(state.manifest.lists) && state.manifest.lists.length) {
+      return state.manifest.lists;
+    }
+    return Object.keys(sectionStore()).map(function (id) {
+      return { id: id, slug: id, short_en: id, short_es: id, title_en: id, title_es: id };
+    });
+  }
+  function pad2(n) { return (n < 10 ? "0" : "") + n; }
+  function nowDate() { return new Date(); }
+
+  /* Civil time in Europe/Madrid (CET/CEST), same helper as the home widget. */
+  function madridCivil(ymd, hour, minute) {
+    var want = pad2(hour) + ":" + pad2(minute);
+    var offsets = ["+01:00", "+02:00"];
+    for (var i = 0; i < offsets.length; i++) {
+      var d = new Date(ymd + "T" + want + ":00" + offsets[i]);
+      if (isNaN(d.getTime())) continue;
+      var parts = {};
+      new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Europe/Madrid",
+        year: "numeric", month: "2-digit", day: "2-digit",
+        hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+      }).formatToParts(d).forEach(function (p) { parts[p.type] = p.value; });
+      if (parts.year + "-" + parts.month + "-" + parts.day === ymd &&
+          parts.hour + ":" + parts.minute === want) return d;
+    }
+    return new Date(ymd + "T" + want + ":00+01:00");
+  }
+
+  /* An edition goes public at publish_at, or at its edition time that day
+     in Europe/Madrid. Items already in the manifest with no time are treated
+     as public (the server already applied the embargo). */
+  function itemPublishAt(item) {
+    if (!item) return null;
+    if (item.publish_at) {
+      var d = new Date(item.publish_at);
+      if (!isNaN(d.getTime())) return d;
+    }
+    if (item.date) {
+      var hh, mm, got = false;
+      if (item.edition && String(item.edition).length === 4) {
+        hh = parseInt(String(item.edition).slice(0, 2), 10);
+        mm = parseInt(String(item.edition).slice(2), 10);
+        got = !isNaN(hh) && !isNaN(mm);
+      }
+      if (!got && item.time && String(item.time).indexOf(":") >= 0) {
+        var parts = String(item.time).split(":");
+        hh = parseInt(parts[0], 10);
+        mm = parseInt(parts[1], 10);
+        got = !isNaN(hh) && !isNaN(mm);
+      }
+      if (!got) return null;
+      return madridCivil(item.date, hh, mm);
+    }
+    return null;
+  }
+
+  function isItemReleased(item, now) {
+    var at = itemPublishAt(item);
+    if (!at) return true;
+    return at.getTime() <= (now || nowDate()).getTime();
+  }
+
+  /* Only dates that already have at least one released edition. A Sunday or
+     Monday morning with no 07:30/08:30 edition therefore keeps Saturday (or
+     Sunday evening) instead of an empty "today". */
+  function legacyAllDates() {
+    var now = nowDate();
+    var seen = {};
+    var dates = [];
+    function add(d) { if (d && !seen[d]) { seen[d] = true; dates.push(d); } }
+    var store = sectionStore();
+    Object.keys(store).forEach(function (slug) {
+      ["en", "es"].forEach(function (lang) {
+        (((store[slug] || {})[lang] || {}).items || []).forEach(function (item) {
+          if (item && item.date && isItemReleased(item, now)) add(item.date);
+        });
+      });
+    });
+    dates.sort();
+    dates.reverse();
+    return dates.slice(0, 7);
+  }
+  function currentDate() {
+    var dates = state.dates || [];
+    var idx = state.dayIndex || 0;
+    if (!dates.length) return "";
+    if (idx < 0) idx = 0;
+    if (idx > dates.length - 1) idx = dates.length - 1;
+    state.dayIndex = idx;
+    return dates[idx];
+  }
+  /* Items are sorted newest edition first; legacy single daily items have edition "". */
+  function sectionItem(slug, lang, date, edition) {
+    var block = sectionStore()[slug] || {};
+    var items = (block[lang] || {}).items || [];
+    var now = nowDate();
+    for (var i = 0; i < items.length; i++) {
+      if (!items[i] || items[i].date !== date) continue;
+      if (!isItemReleased(items[i], now)) continue;
+      if (edition === undefined || (items[i].edition || "") === edition) return items[i];
+    }
+    return null;
+  }
+  /* All published editions of a day, newest first: [{edition, time, audio}]. */
+  function editionsFor(date) {
+    var seen = {};
+    var out = [];
+    function add(ed, time, audio) {
+      ed = ed || "";
+      if (seen[ed]) {
+        if (audio && !seen[ed].audio) seen[ed].audio = audio;
+        return;
+      }
+      var rec = { edition: ed, time: time || "", audio: audio || null };
+      seen[ed] = rec;
+      out.push(rec);
+    }
+    var now = nowDate();
+    ((state.manifest && state.manifest.editions) || []).forEach(function (e) {
+      if (e && e.date === date && isItemReleased(e, now)) add(e.edition, e.time, e.audio);
+    });
+    var store = sectionStore();
+    Object.keys(store).forEach(function (slug) {
+      ["en", "es"].forEach(function (lang) {
+        (((store[slug] || {})[lang] || {}).items || []).forEach(function (item) {
+          if (item && item.date === date && isItemReleased(item, now)) add(item.edition, item.time, item.audio);
+        });
+      });
+    });
+    out.sort(function (a, b) {
+      var x = a.edition || "0000", y = b.edition || "0000";
+      return x < y ? 1 : x > y ? -1 : 0;
+    });
+    return out;
+  }
+  function storyPdfHref(item, art, index) {
+    if (art && art.pdf) return art.pdf;
+    var base = (item && item.pdf) || "";
+    if (!base) return "";
+    var id = (art && art.id) || ("s" + (index + 1));
+    var page = art && art.page;
+    var parts = [];
+    if (page) parts.push("page=" + page);
+    if (id) parts.push("nameddest=" + id);
+    return parts.length ? base.replace(/#.*$/, "") + "#" + parts.join("&") : base;
+  }
+  function paraHtml(text) {
+    return (text || "").split(/\n\n+/).map(function (p) {
+      return "<p>" + esc(p).replace(/\*\*([^*]+?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>") + "</p>";
+    }).join("");
+  }
+  function postHeight() {
+    try {
+      var h = Math.max(
+        document.documentElement.scrollHeight,
+        document.body ? document.body.scrollHeight : 0,
+        root ? root.scrollHeight : 0,
+        400
+      );
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({ type: "ceafe-notas-height", height: h }, "*");
+      }
+    } catch (e) {}
+  }
+  function setLang(lang, persist) {
+    state.uiLang = lang === "en" ? "en" : "es";
+    if (persist !== false) persistLang(state.uiLang);
+    root.setAttribute("data-lang", state.uiLang);
+    root.lang = state.uiLang;
+    try { document.documentElement.lang = state.uiLang; } catch (e) {}
+    try { document.title = "CEAFE — " + t("title"); } catch (e) {}
+    $all("[data-set-lang]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-set-lang") === state.uiLang ? "true" : "false");
+    });
+    $all("[data-i18n]").forEach(function (el) {
+      el.textContent = t(el.getAttribute("data-i18n"));
+    });
+    var newer = $('[data-daystep="-1"]');
+    var older = $('[data-daystep="1"]');
+    if (newer) newer.setAttribute("aria-label", t("newer"));
+    if (older) older.setAttribute("aria-label", t("older"));
+    render();
+  }
+  /* ---- Notas v2: images, one-line summaries, card rendering ---- */
+  var PAGES_BASE = "https://fceafe.github.io/ceafe-media/";
+  /* Built-in table for 14 Dec 2026 20:30 (same as home v2), used only if the manifest has no image. */
+  var STORY_MEDIA = {
+    "2026-12-14 2030": {"actualidad-1": {"image": "home-v2/img/actualidad-1.jpg"}, "actualidad-2": {"image": "home-v2/img/actualidad-2.jpg"}, "actualidad-3": {"image": "home-v2/img/actualidad-3.jpg"}, "actualidad-4": {"image": "home-v2/img/actualidad-4.jpg"}, "actualidad-5": {"image": "home-v2/img/actualidad-5.jpg"}, "actualidad-6": {"image": "home-v2/img/actualidad-6.jpg"}, "conflictos-1": {"image": "home-v2/img/conflictos-1.jpg"}, "conflictos-2": {"image": "home-v2/img/conflictos-2.jpg"}, "conflictos-3": {"image": "home-v2/img/conflictos-3.jpg"}, "conflictos-4": {"image": "home-v2/img/conflictos-4.jpg"}, "industria-defensa-1": {"image": "home-v2/img/industria-defensa-1.jpg"}, "industria-defensa-2": {"image": "home-v2/img/industria-defensa-2.jpg"}, "industria-defensa-3": {"image": "home-v2/img/industria-defensa-3.jpg"}, "industria-defensa-4": {"image": "home-v2/img/industria-defensa-4.jpg"}, "industria-defensa-5": {"image": "home-v2/img/industria-defensa-5.jpg"}, "industria-defensa-6": {"image": "home-v2/img/industria-defensa-6.jpg"}, "economia-1": {"image": "home-v2/img/economia-1.jpg"}, "economia-2": {"image": "home-v2/img/economia-2.jpg"}, "economia-3": {"image": "home-v2/img/economia-3.jpg", "chart": true}, "economia-4": {"image": "home-v2/img/economia-4.jpg"}, "economia-5": {"image": "home-v2/img/economia-5.jpg", "chart": true}}
+  };
+  var SEC_TILES = {
+    es: { "actualidad": "ACTUALIDAD", "conflictos": "CONFLICTOS", "industria-defensa": "INDUSTRIA", "economia": "ECONOM\u00cdA" },
+    en: { "actualidad": "WORLD", "conflictos": "CONFLICTS", "industria-defensa": "DEFENCE", "economia": "ECONOMY" }
+  };
+  function absUrl(u) {
+    u = String(u || "").trim();
+    if (!u) return "";
+    if (/^(https?:)?\/\//i.test(u) || /^data:/i.test(u)) return u;
+    return PAGES_BASE + u.replace(/^\.?\//, "");
+  }
+  /* Never use RT or Sputnik images. */
+  function bannedImage(u) { return /(^|\/\/|\.)rt\.com\/|sputnik/i.test(String(u || "")); }
+  function firstSentence(txt) {
+    txt = String(txt || "").replace(/\*\*([^*]+?)\*\*/g, "$1").replace(/\s+/g, " ").trim();
+    if (!txt) return "";
+    var m = txt.match(/^(.{20,}?[.!?])(\s|$)/);
+    var s = m ? m[1] : txt;
+    return s.length > 170 ? s.slice(0, 167).replace(/\s+\S*$/, "") + "\u2026" : s;
+  }
+  /* Image order (same as home v2): article.image from the manifest (+ article.chart only when the manifest
+     marks a genuine chart), the built-in 14 Dec 20:30 table, article.og_image, else a neutral section tile. */
+  function noteMedia(art, slug, k, item) {
+    var key = slug + "-" + (k + 1);
+    var mediaFor = STORY_MEDIA[(item.date || "") + " " + (item.edition || "")] || {};
+    var m = null;
+    if (art && art.image && !bannedImage(art.image)) m = { image: art.image, chart: art.chart === true };
+    else if (mediaFor[key]) m = { image: mediaFor[key].image, chart: mediaFor[key].chart === true };
+    else if (art && art.og_image && !bannedImage(art.og_image)) m = { image: art.og_image, chart: false };
+    if (m && art && art.chart === true) m.chart = true;
+    return m;
+  }
+  function applyNav() {
+    var en = state.uiLang === "en";
+    var base = en ? "https://www.ceafe.eu/en-gb" : "https://www.ceafe.eu";
+    var map = { home: en ? base + "/" : base + "/", notes: base + "/page-2", analysis: base + "/analisis", pubs: base + "/yearbook", about: base + "/page-1" };
+    $all("[data-nav]").forEach(function (a) { a.href = map[a.getAttribute("data-nav")]; });
+  }
+  function postHeight() {
+    try {
+      var node = root || document.getElementById("ceafe-notas");
+      var h = Math.ceil((node ? node.getBoundingClientRect().height : 0) + 4);
+      h = Math.max(h, 400);
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({ type: "ceafe-notas-height", height: h }, "*");
+      }
+    } catch (e) {}
+  }
+  function setLang(lang, persist) {
+    state.uiLang = lang === "en" ? "en" : "es";
+    if (persist !== false) persistLang(state.uiLang);
+    root.setAttribute("data-lang", state.uiLang);
+    root.lang = state.uiLang;
+    try { document.documentElement.lang = state.uiLang; } catch (e) {}
+    try { document.title = "CEAFE \u2014 " + t("title"); } catch (e) {}
+    $all("[data-set-lang]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-set-lang") === state.uiLang ? "true" : "false");
+    });
+    $all("[data-i18n]").forEach(function (el) {
+      el.textContent = t(el.getAttribute("data-i18n"));
+    });
+    var newer = $('[data-daystep="-1"]');
+    var older = $('[data-daystep="1"]');
+    if (newer) newer.setAttribute("aria-label", t("newer"));
+    if (older) older.setAttribute("aria-label", t("older"));
+    applyNav();
+    render();
+    renderVideos();
+  }
+  function renderNav() {
+    var dates = state.dates || [];
+    var idx = state.dayIndex || 0;
+    var lang = state.uiLang;
+    $all("[data-daystep]").forEach(function (btn) {
+      var step = Number(btn.getAttribute("data-daystep"));
+      btn.disabled = !dates.length || (step < 0 && idx <= 0) || (step > 0 && idx >= dates.length - 1);
+    });
+    $("[data-chips]").innerHTML = dates.map(function (d, i) {
+      return '<button type="button" class="cn-chip" data-day="' + i + '" aria-pressed="' +
+        (i === idx ? "true" : "false") + '">' + esc(formatDay(d, lang, true)) + "</button>";
+    }).join("");
+    $all("[data-day]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.dayIndex = Number(btn.getAttribute("data-day"));
+        state.edIndex = 0;
+        render();
+      });
+    });
+  }
+  /* ---- «Más» / section views (15 Dec 2026) ----
+     Older editions come from manifest.json (last days, with images) plus notas-history.json (all approved
+     editions back to the start of the archive, loaded lazily on the first «Más» click or section view). */
+  var HISTORY_URL = PAGES_BASE + "notas-history.json";
+  var SECTION_ALIASES = {
+    "actualidad": "actualidad", "world": "actualidad",
+    "conflictos": "conflictos", "conflicts": "conflictos",
+    "industria-defensa": "industria-defensa", "industria": "industria-defensa", "defence-industry": "industria-defensa", "defense-industry": "industria-defensa",
+    "economia": "economia", "economía": "economia", "economy": "economia"
+  };
+  function edKey(date, edition) { return (date || "") + " " + (edition || ""); }
+  function sectionParam() {
+    try {
+      var p = new URLSearchParams(window.location.search);
+      var v = (p.get("seccion") || p.get("section") || "").toLowerCase();
+      if (!v && window.location.hash) {
+        var h = window.location.hash.replace(/^#/, "");
+        var m = h.match(/(?:^|&)(?:seccion|section)=([^&]+)/);
+        if (m) v = decodeURIComponent(m[1]).toLowerCase();
+      }
+      return SECTION_ALIASES[v] || "";
+    } catch (e) { return ""; }
+  }
+  function viewUrl(slug) {
+    var p;
+    try { p = new URLSearchParams(window.location.search); } catch (e) { p = new URLSearchParams(); }
+    p.set("lang", state.uiLang);
+    if (slug) p.set("seccion", slug); else { p.delete("seccion"); p.delete("section"); }
+    return window.location.pathname + "?" + p.toString();
+  }
+  function sectionTitle(slug) {
+    var metas = sectionMeta();
+    for (var i = 0; i < metas.length; i++) {
+      var m = metas[i];
+      if ((m.id || m.slug) === slug) return state.uiLang === "en" ? (m.title_en || m.short_en || slug) : (m.title_es || m.short_es || slug);
+    }
+    return slug;
+  }
+  function loadHistory(cb) {
+    if (state.history || state.historyFailed) { cb(); return; }
+    if (state.historyWaiters) { state.historyWaiters.push(cb); return; }
+    state.historyWaiters = [cb];
+    var done = function () {
+      var w = state.historyWaiters || [];
+      state.historyWaiters = null;
+      w.forEach(function (f) { try { f(); } catch (e) {} });
+    };
+    fetch(HISTORY_URL + "?v=" + Math.floor(Date.now() / 600000), { credentials: "omit", mode: "cors" })
+      .then(function (res) { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); })
+      .then(function (h) { state.history = h || {}; done(); })
+      .catch(function () { state.historyFailed = true; done(); });
+  }
+  /* All editions of one section, newest first: [{key, date, edition, time, item, lang}].
+     Manifest items win over history items for the same edition. Unreleased editions are skipped. */
+  function sectionEditions(slug) {
+    var lang = state.uiLang;
+    var now = nowDate();
+    var map = {};
+    function add(src, preferLang, override) {
+      if (!src) return;
+      [preferLang, preferLang === "es" ? "en" : "es"].forEach(function (l, idx) {
+        var items = ((src[slug] || {})[l] || {}).items || [];
+        items.forEach(function (item) {
+          if (!item || !item.date || !isItemReleased(item, now)) return;
+          var k = edKey(item.date, item.edition);
+          if (map[k] && (!override || map[k].rank <= idx)) return;
+          if (map[k] && map[k].fromManifest && !override) return;
+          map[k] = { key: k, date: item.date, edition: item.edition || "", time: item.time || "", item: item, rank: idx, fromManifest: !!override };
+        });
+      });
+    }
+    add(state.history && state.history.sections, lang, false);
+    add(sectionStore(), lang, true);
+    var out = Object.keys(map).map(function (k) { return map[k]; });
+    out.sort(function (a, b) {
+      if (a.date !== b.date) return a.date < b.date ? 1 : -1;
+      var x = a.edition || "0000", y = b.edition || "0000";
+      return x < y ? 1 : x > y ? -1 : 0;
+    });
+    return out;
+  }
+  /* 29 Dec 2026: continuous news are ordered by their actual publication time (Europe/Madrid),
+     independently of the legacy edition that stores them. */
+  function newsMadrid(value) {
+    if (!value) return null;
+    var s = String(value);
+    var naive = /^(\d{4}-\d{2}-\d{2})[T ](\d{2}):(\d{2})(?::(\d{2})(?:\.\d+)?)?$/.exec(s);
+    var d = naive ? madridCivil(naive[1], +naive[2], +naive[3]) : new Date(s);
+    if (!d || isNaN(d.getTime())) return null;
+    if (naive && naive[4]) d = new Date(d.getTime() + (+naive[4]) * 1000);
+    var p = {};
+    new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/Madrid", year: "numeric", month: "2-digit", day: "2-digit",
+      hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+    }).formatToParts(d).forEach(function (x) { p[x.type] = x.value; });
+    return { ts: d.getTime(), date: p.year + "-" + p.month + "-" + p.day, time: p.hour + ":" + p.minute };
+  }
+  function continuousNewsTime(art) {
+    return art && art.continuous ? newsMadrid(art.published_at) : null;
+  }
+  function latestContinuousNews(items) {
+    var best = null;
+    (items || []).forEach(function (item) {
+      ((item && item.articles) || []).forEach(function (art) {
+        var t0 = continuousNewsTime(art);
+        if (t0 && (!best || t0.ts > best.ts)) best = t0;
+      });
+    });
+    return best;
+  }
+  function newsEffectiveTime(item, art) {
+    var c = continuousNewsTime(art);
+    if (c) return c.ts;
+    if (art && art.published_at) {
+      var own = newsMadrid(art.published_at);
+      if (own) return own.ts;
+    }
+    if (!item) return -Infinity;
+    if (item.date && item.edition && String(item.edition).length === 4) {
+      var ed = String(item.edition);
+      return madridCivil(item.date, +ed.slice(0, 2), +ed.slice(2)).getTime();
+    }
+    var at = itemPublishAt(item);
+    return at ? at.getTime() : -Infinity;
+  }
+  function chronologicalArticles(item, articles) {
+    if (!latestContinuousNews([item])) return articles;
+    return articles.map(function (art, i) { return { art: art, i: i, ts: newsEffectiveTime(item, art) }; })
+      .sort(function (a, b) {
+        if (a.ts !== b.ts) return b.ts > a.ts ? 1 : -1;
+        return a.i - b.i;
+      }).map(function (x) { return x.art; });
+  }
+  function newsUpdatedHtml(when, lang) {
+    var p = when.date.split("-");
+    var month = (I18N[lang] || I18N.es).months[Number(p[1]) - 1] || p[1];
+    var day = (Number(p[2]) + " " + month + " " + p[0]).toUpperCase();
+    return '<span class="ceafe-news-day">' + esc(day) + " &middot; </span>" +
+      '<span class="ceafe-news-updated">' + (lang === "en" ? "Updated at " : "Actualizadas a las ") + esc(when.time) + "</span>";
+  }
+
+  function notasEditionItems(date, ed) {
+    var out = [];
+    sectionMeta().forEach(function (meta) {
+      var slug = meta.id || meta.slug;
+      var item = sectionItem(slug, state.uiLang, date, ed.edition) ||
+        (state.uiLang === "es" ? sectionItem(slug, "en", date, ed.edition) : null);
+      if (item) out.push(item);
+    });
+    return out;
+  }
+
+  function itemArticles(item) {
+    return item.articles && item.articles.length
+      ? chronologicalArticles(item, item.articles)
+      : (item.headlines || []).map(function (h) { return { headline: h, summary: "", why: "", watch: "" }; });
+  }
+  function noteHtml(item, art, k, slug, uid) {
+    var lang = state.uiLang;
+    var pdfHref = storyPdfHref(item, art, k);
+    var href = (art && art.article) || pdfHref; /* article page per Nota (16 Dec 2026) */
+    var m = noteMedia(art, slug, k, item);
+    var tile = (SEC_TILES[lang] && SEC_TILES[lang][slug]) || (SEC_TILES[lang] || SEC_TILES.es).actualidad;
+    var thumb = m
+      ? '<img class="cn-thumb' + (m.chart ? " chart" : "") + '" src="' + esc(absUrl(m.image)) + '" alt="" loading="lazy" decoding="async" data-tile="' + esc(tile) + '">'
+      : '<span class="cn-thumb ph" aria-hidden="true">' + esc(tile) + "</span>";
+    var sum = art.card_summary || firstSentence(art.summary || "");
+    var headline = esc(art.headline || "");
+    var tag = href ? "a" : "div";
+    var card = "<" + tag + ' class="cn-card"' + (href ? ' href="' + esc(href) + '"' : "") + ">" +
+      thumb + '<span class="cn-note-body">' + (art && art.depth === "analysis" ? '<span class="ceafe-depth-label">' + (lang === "en" ? "Daily Note" : "Nota de Actualidad") + "</span>" : "") + '<span class="cn-note-h">' + headline + "</span>" +
+      (art && art.live ? '<span class="ceafe-live-updated">' + esc(art.live_updated_label || "") + "</span>" : "") +
+      "</span></" + tag + ">";
+    var full = paraHtml(art.summary || "");
+    var why = art.why ? '<div class="cn-why"><span class="cn-label">' + esc(t("why")) + "</span>" + esc(art.why) + "</div>" : "";
+    var watch = art.watch ? '<div class="cn-watch"><span class="cn-label">' + esc(t("watch")) + "</span>" + esc(art.watch) + "</div>" : "";
+    var detail = full + why + watch;
+    var did = "cn-d-" + uid + "-" + slug + "-" + k;
+    var foot = (href || detail)
+      ? '<div class="cn-note-foot">' + (!(art && art.article) && pdfHref ? '<a class="cn-note-pdf" href="' + esc(pdfHref) + '" target="_blank" rel="noopener noreferrer">PDF</a>' : "") /* 18 Dec 2026 18:58: no PDF label under cards that open an article page */ +
+        (detail ? '<button type="button" class="cn-more-btn" data-more="' + did + '" aria-expanded="false" aria-controls="' + did + '">' + esc(t("readMore")) + " \u25BE</button>" : "") + "</div>"
+      : "";
+    var newsTs = latestContinuousNews([item]) ? newsEffectiveTime(item, art) : -Infinity;
+    var leadHead = "";
+    if (isPinnedNews(art) && (art.live || art.live_pinned)) {
+      var liveTitle = String(art.headline || "").replace(/^(?:(?:live|directo|en directo|última hora|breaking news|breaking|urgente)\s*[:·–—-]\s*)+/ig, "");
+      leadHead = '<span class="ceafe-lead-block"><span class="ceafe-live-topic">' + esc(lang === "en" ? "US and Israel attack Iran" : "Estados Unidos e Israel atacan Irán") +
+        '</span><span class="ceafe-lead-section">' + esc(sectionTitle(slug)) + '</span></span><span class="cn-note-h"><span class="ceafe-live-prefix">' +
+        (lang === "en" ? "Live:" : "Directo:") + "</span> " + esc(liveTitle) + "</span>";
+    } else if (art && art.lead_header) {
+      var lh=art.lead_header;
+      var labels={exclusive:{es:"Exclusiva:",en:"Exclusive:"},breaking:{es:"Última hora:",en:"Breaking news:"}};
+      if(labels[lh.label]&&lh.topic){
+        leadHead='<span class="ceafe-lead-block"><span class="ceafe-live-topic">'+esc(lh.topic)+'</span><span class="ceafe-lead-section">'+esc(sectionTitle(slug))+
+          '</span></span><span class="cn-note-h"><span class="ceafe-live-prefix">'+esc(labels[lh.label][lang==="en"?"en":"es"])+"</span> "+esc(lh.headline||"")+"</span>";
+      }
+    }
+    if(leadHead) card=card.replace('<span class="cn-note-h">'+headline+"</span>",function(){return leadHead;});
+    var newsAttrs = ' data-news-section="' + esc(slug) + '"' + (leadHead ? ' data-lead-special="1"' : "") +
+      (isFinite(newsTs) ? ' data-news-time="' + newsTs + '"' : "") +
+      (continuousNewsTime(art) ? ' data-news-continuous="1"' : "") +
+      (art && art.depth === "analysis" ? ' data-depth="analysis"' : "");
+    return '<article class="cn-note"' + newsAttrs + '>' + card + foot +
+      (detail ? '<div class="cn-detail" id="' + did + '" hidden>' + detail + "</div>" : "") + "</article>";
+  }
+  function editionLabel(e) {
+    return formatDay(e.date, state.uiLang, true) + (e.time ? " \u00b7 " + e.time : "");
+  }
+  function batchHtml(e, slug, withLabel, groupClass) {
+    var arts = itemArticles(e.item);
+    var uid = (e.date + "-" + (e.edition || "x")).replace(/[^0-9a-z-]/gi, "");
+    var notes = arts.map(function (art, k) { return noteHtml(e.item, art, k, slug, uid); }).join("");
+    if (!notes) return "";
+    return (withLabel ? '<p class="cn-older-label' + (groupClass ? " " + groupClass : "") + '">' + (latestContinuousNews([e.item]) ? newsUpdatedHtml(latestContinuousNews([e.item]), state.uiLang) : esc(editionLabel(e))) + "</p>" : "") + notes;
+  }
+  function moreButtonHtml(slug) {
+    return '<div class="cn-morewrap"><button type="button" class="cn-loadmore" data-loadmore="' + esc(slug) + '">' +
+      esc(t("moreBtn")) + ' <span aria-hidden="true">\u2192</span></button></div>';
+  }
+  function bindNoteInteractions(scope) {
+    $all("[data-more]", scope).forEach(function (btn) {
+      if (btn.getAttribute("data-bound") === "1") return;
+      btn.setAttribute("data-bound", "1");
+      btn.addEventListener("click", function () {
+        var d = document.getElementById(btn.getAttribute("data-more"));
+        if (!d) return;
+        var open = d.hidden;
+        d.hidden = !open;
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        btn.textContent = t(open ? "readLess" : "readMore") + (open ? " \u25B4" : " \u25BE");
+        setTimeout(postHeight, 50);
+      });
+    });
+    $all("img.cn-thumb", scope).forEach(function (img) {
+      if (img.getAttribute("data-bound") === "1") return;
+      img.setAttribute("data-bound", "1");
+      img.addEventListener("error", function () {
+        var sp = document.createElement("span");
+        sp.className = "cn-thumb ph";
+        sp.setAttribute("aria-hidden", "true");
+        sp.textContent = img.getAttribute("data-tile") || "";
+        if (img.parentNode) img.parentNode.replaceChild(sp, img);
+        postHeight();
+      });
+      img.addEventListener("load", postHeight);
+    });
+  }
+  function bumpHeight() {
+    postHeight();
+    [60, 250, 800, 1800].forEach(function (ms) { setTimeout(postHeight, ms); });
+  }
+  /* Next older edition (of this section) after cursor key; returns index or -1. */
+  function nextOlderIndex(list, cursorKey) {
+    if (!list.length) return -1;
+    if (!cursorKey) return 0;
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].key === cursorKey) return i + 1 < list.length ? i + 1 : -1;
+    }
+    /* cursor edition not in this section's list: first edition older than the cursor */
+    var cd = cursorKey.split(" ")[0], ce = cursorKey.split(" ")[1] || "0000";
+    for (var j = 0; j < list.length; j++) {
+      var e = list[j], ee = e.edition || "0000";
+      if (e.date < cd || (e.date === cd && ee < ce)) return j;
+    }
+    return -1;
+  }
+  function updateMoreButton(slug, container) {
+    var st = state.more[slug];
+    var wrap = container.querySelector('[data-loadmore="' + slug + '"]');
+    wrap = wrap ? wrap.parentNode : null;
+    if (!wrap) return;
+    var list = sectionEditions(slug);
+    var nx = nextOlderIndex(list, st.cursor);
+    if (nx < 0 && (state.history || state.historyFailed)) wrap.hidden = true;
+    else wrap.hidden = false;
+  }
+  function bindMoreButtons(scope) {
+    $all("[data-loadmore]", scope).forEach(function (btn) {
+      if (btn.getAttribute("data-bound") === "1") return;
+      btn.setAttribute("data-bound", "1");
+      btn.addEventListener("click", function () {
+        var slug = btn.getAttribute("data-loadmore");
+        btn.disabled = true;
+        var label = btn.innerHTML;
+        btn.textContent = t("loadingMore");
+        loadHistory(function () {
+          btn.disabled = false;
+          btn.innerHTML = label;
+          appendOlder(slug);
+        });
+      });
+    });
+  }
+  function appendOlder(slug) {
+    var st = state.more[slug];
+    if (!st) return;
+    var list = sectionEditions(slug);
+    var nx = nextOlderIndex(list, st.cursor);
+    var target = document.querySelector('[data-older="' + slug + '"]');
+    if (nx >= 0 && target) {
+      var e = list[nx];
+      var html;
+      if (state.section) {
+        html = batchHtml(e, slug, true, "cn-edgroup");
+      } else {
+        html = batchHtml(e, slug, true, "");
+      }
+      if (html) target.insertAdjacentHTML("beforeend", html);
+      st.cursor = e.key;
+      bindNoteInteractions(target);
+    }
+    var holder = target ? target.parentNode : document;
+    updateMoreButton(slug, holder);
+    bumpHeight();
+  }
+  function openNewsSection(slug) {
+    slug=slug||"";
+    try { history.pushState({seccion:slug},"",viewUrl(slug)); } catch(e) {}
+    state.section=slug;
+    render();
+    var el=document.getElementById("notas");
+    if(el) scrollToSection(el);
+  }
+  window.ceafeOpenNewsSection=openNewsSection;
+  function bindSectionLinks(scope) {
+    $all("a[data-sec]",scope).forEach(function(a){
+      if(a.getAttribute("data-sec-bound")==="1")return;
+      a.setAttribute("data-sec-bound","1");
+      a.addEventListener("click",function(ev){
+        if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey||ev.button)return;
+        ev.preventDefault();
+        ev.stopPropagation();
+        openNewsSection(a.getAttribute("data-sec")||"");
+      });
+    });
+  }
+  function scrollTopView() {
+    var el=document.getElementById("notas");
+    if(el)scrollToSection(el);
+  }
+  /* 2 Jan 2027 (Félix): news by actual publication date; pinned Live lead,
+     featured stories across sections, and one initial story per lower section. */
+  var NEWS_ORDER = ["conflictos", "actualidad", "industria-defensa", "economia"];
+  function isPinnedNews(art) {
+    return !!(art && (art.live_pinned || art.id === "c-conflictos-20270102-urgente-eeuu-israel-nuevo-ataque-iran" ||
+      String(art.article || "").indexOf("/conflictos/breaking-news-united-states-and-israel-launch-new-joint-strikes-on-ira") >= 0));
+  }
+  function articleDay(item, art) {
+    if (art && art.published_at) {
+      var p = newsMadrid(art.published_at);
+      if (p) return p.date;
+    }
+    return item.date;
+  }
+  function newsActualDates() {
+    var seen = {}, now = nowDate(), store = sectionStore();
+    Object.keys(store).forEach(function (slug) {
+      [state.uiLang || "es"].forEach(function (l) {
+        var items = ((store[slug] || {})[l] || {}).items || [];
+        items.forEach(function (item) {
+          if (!item || !item.date || !isItemReleased(item, now)) return;
+          var arts = itemArticles(item);
+          if (!arts.length) seen[item.date] = true;
+          arts.forEach(function (art) {
+            var d = articleDay(item, art);
+            if (d) seen[d] = true;
+          });
+        });
+      });
+    });
+    return Object.keys(seen).sort().reverse().slice(0, 7);
+  }
+  function newsSectionSlugs() {
+    var out = NEWS_ORDER.slice();
+    sectionMeta().forEach(function (m) {
+      var s = m.id || m.slug;
+      if (s && out.indexOf(s) < 0) out.push(s);
+    });
+    return out.filter(function (s) { return !!sectionStore()[s] || !!(state.history && state.history.sections && state.history.sections[s]); });
+  }
+  function collectNews(slug) {
+    var out = [], seen = {};
+    sectionEditions(slug).forEach(function (e) {
+      itemArticles(e.item).forEach(function (art, k) {
+        var key = art.id || art.article || art.pdf && (art.pdf + "#" + (art.page || "") + "#" + (art.headline || "")) ||
+          (e.key + "#" + k + "#" + (art.headline || ""));
+        if (isPinnedNews(art)) key = "pinned-iran-live";
+        if (seen[key]) return;
+        seen[key] = true;
+        out.push({slug:slug, e:e, item:e.item, art:art, k:k, key:key,
+          day:articleDay(e.item, art), ts:newsEffectiveTime(e.item, art), order:out.length});
+      });
+    });
+    out.sort(compareNews);
+    return out;
+  }
+  function compareNews(a,b) {
+    if (a.ts !== b.ts) return b.ts > a.ts ? 1 : -1;
+    return a.order - b.order;
+  }
+  var newsUid = 0;
+  function newsCard(x) {
+    return noteHtml(x.item, x.art, x.k, x.slug, "news-" + (++newsUid));
+  }
+  function latestActualNews(entries) {
+    var best = null;
+    entries.forEach(function (x) {
+      [x.art.published_at, x.art.updated_at, x.art.live_updated].forEach(function (v) {
+        var p = v ? newsMadrid(v) : null;
+        if (p && (!best || p.ts > best.ts)) best = p;
+      });
+    });
+    return best;
+  }
+  function renderNewsNav() {
+    var nav = $("[data-news-sections]");
+    if (!nav) return;
+    var active = sectionParam();
+    nav.setAttribute("aria-label", state.uiLang === "en" ? "News sections" : "Secciones de Noticias");
+    nav.innerHTML = newsSectionSlugs().map(function (slug) {
+      return '<a href="' + esc(viewUrl(slug)) + '" data-sec="' + esc(slug) + '"' +
+        (active === slug ? ' aria-current="page"' : "") + ">" + esc(sectionTitle(slug)) + "</a>";
+    }).join("");
+    bindSectionLinks(nav);
+  }
+  function newsSectionBlock(slug, entries, filtered) {
+    var title = sectionTitle(slug);
+    var head = filtered
+      ? '<div class="cn-box-head"><h2>' + esc(title) + "</h2></div>"
+      : '<div class="cn-box-head"><h2><a class="cn-sec-link" href="' + esc(viewUrl(slug)) + '" data-sec="' + esc(slug) + '" title="' + esc(title) + '">' +
+        esc(title) + ' <span class="cn-arrow-r" aria-hidden="true">&#8594;</span></a></h2></div>';
+    state.more[slug] = {queue:entries, shown:Math.min(1,entries.length), filtered:!!filtered, date:currentDate()};
+    var body = entries.length ? newsCard(entries[0]) : '<p class="cn-muted">' + esc(t("noDay")) + "</p>";
+    return '<section class="cn-box" id="news-' + esc(slug) + '" data-slug="' + esc(slug) + '">' + head +
+      '<div class="cn-notes' + (filtered ? " cn-secgrid" : "") + '">' + body + "</div>" +
+      '<div class="cn-morewrap"><button type="button" class="cn-loadmore" data-news-more="' + esc(slug) + '">' +
+      esc(t("moreBtn")) + ' <span aria-hidden="true">&#8594;</span></button></div></section>';
+  }
+  function bindNewsMore(box) {
+    $all("[data-news-more]", box).forEach(function (btn) {
+      var slug = btn.getAttribute("data-news-more");
+      var st = state.more[slug];
+      function remaining(stateNow) {
+        return stateNow.queue.slice(stateNow.shown);
+      }
+      function refresh() {
+        var empty = st.shown >= st.queue.length;
+        btn.parentNode.hidden = empty && !!state.history;
+        if (empty && state.historyFailed) {
+          /* Keep retrying possible when the archive could not be loaded. */
+          btn.parentNode.hidden = false;
+        }
+      }
+      if (!st) return;
+      refresh();
+      btn.addEventListener("click", function () {
+        if (btn.disabled) return;
+        function reveal() {
+          if (!box.contains(btn) || state.more[slug] !== st) return;
+          if (state.history || st.queue.length <= st.shown) {
+            var known = {}, featured = st.featured || {};
+            st.queue.forEach(function (x) { known[x.key] = true; });
+            var extra = collectNews(slug).filter(function (x) {
+              return !known[x.key] && !featured[x.key];
+            });
+            if (st.historical) {
+              extra = extra.filter(function (x) { return x.day <= st.date; });
+              /* Keep the selected day's remaining stories before earlier days. */
+              var selected = extra.filter(function(x){return x.day === st.date;});
+              var earlier = extra.filter(function(x){return x.day < st.date;});
+              extra = selected.concat(earlier);
+            }
+            st.queue = st.queue.concat(extra);
+          }
+          var next = remaining(st).slice(0,5);
+          var target = btn.closest(".cn-box").querySelector(".cn-notes");
+          if (next.length) {
+            if (st.shown === 0) target.innerHTML = "";
+            target.insertAdjacentHTML("beforeend", next.map(newsCard).join(""));
+            st.shown += next.length;
+            bindNoteInteractions(target);
+          }
+          btn.disabled = false;
+          btn.innerHTML = esc(t("moreBtn")) + ' <span aria-hidden="true">&#8594;</span>';
+          refresh();
+          if (window.ceafeSeparateCardLinks) window.ceafeSeparateCardLinks();
+          bumpHeight();
+        }
+        if (st.queue.length - st.shown >= 5 || state.history) {
+          reveal();
+        } else {
+          btn.disabled = true;
+          btn.textContent = t("loadingMore");
+          if (state.historyFailed) state.historyFailed = false;
+          loadHistory(reveal);
+        }
+      });
+    });
+  }
+  function renderSectionView(box, slug) {
+    var list = collectNews(slug);
+    if (slug === "conflictos") {
+      var pi = list.findIndex(function(x){return isPinnedNews(x.art);});
+      if (pi > 0) list.unshift(list.splice(pi,1)[0]);
+    }
+    state.more = {};
+    var updated = latestActualNews(list);
+    var stamp = updated ? newsUpdatedHtml(updated,state.uiLang) :
+      (list.length ? esc(editionLabel(list[0].e)) : "");
+    box.innerHTML = '<div class="cn-secview" data-secview="' + esc(slug) + '">' +
+      '<a class="cn-back" href="' + esc(viewUrl("")) + '" data-sec="">' + esc(t("backAll")) + "</a>" +
+      '<div class="cn-edbar"><span class="cn-edlabel">' + stamp + "</span></div>" +
+      newsSectionBlock(slug,list,true) + "</div>";
+    state.more[slug].filtered = true;
+    var dates = root.querySelector(".cn-dates");
+    if (dates) dates.hidden = true;
+    bindNoteInteractions(box);
+    bindNewsMore(box);
+    bindSectionLinks(box);
+    renderNewsNav();
+    try { document.title = "CEAFE \u2014 " + sectionTitle(slug); } catch(e) {}
+    if (window.ceafeSeparateCardLinks) window.ceafeSeparateCardLinks();
+    bumpHeight();
+  }
+  function newsImportance(x) {
+    var a=x.art;
+    if (a.lead_label === "exclusive") return 3;
+    if (a.priority === "breaking" || a.breaking) return 3;
+    if (a.priority === "lead" || a.lead_label === "breaking") return 1.5;
+    if (a.pin_until && Date.parse(a.pin_until) > Date.now()) return 1.5;
+    return 0;
+  }
+  function render() {
+    if (!state.manifest) {
+      renderNewsNav();
+      return;
+    }
+    var previousDates = state.dates || [];
+    var selected = (state.dayIndex || 0) > 0 ? previousDates[state.dayIndex] : "";
+    state.dates = newsActualDates();
+    state.dayIndex = selected ? Math.max(0,state.dates.indexOf(selected)) : 0;
+    renderNav();
+    var box=$("[data-sections]"), lang=state.uiLang;
+    state.section=sectionParam();
+    if(state.section){
+      renderNewsNav();
+      if(!state.history && !state.historyFailed){
+        box.innerHTML='<p class="cn-muted">'+esc(t("loading"))+"</p>";
+        loadHistory(function(){render();});
+        return;
+      }
+      renderSectionView(box,state.section);
+      return;
+    }
+    var date=currentDate(), historical=state.dayIndex>0;
+    var dates=root.querySelector(".cn-dates");
+    if(dates) dates.hidden=false;
+    renderNewsNav();
+    var slugs=newsSectionSlugs(), all=[], groups={};
+    slugs.forEach(function(slug){
+      var list=collectNews(slug);
+      groups[slug]=list;
+      all=all.concat(list);
+    });
+    if(!date || !slugs.length){
+      box.innerHTML='<p class="cn-muted">'+esc(t("noDay"))+"</p>";
+      postHeight();
+      return;
+    }
+    all.sort(compareNews);
+    var candidates=all.filter(function(x){return !historical ? true : x.day===date;});
+    /* Latest view: the pinned Iran story remains the first story across days. */
+    var pinned=all.filter(function(x){return isPinnedNews(x.art);})[0] || null;
+    var lead=null;
+    if(pinned && (!historical || pinned.day===date)) lead=pinned;
+    var ranked=all.slice();
+    if(historical) ranked=candidates.slice();
+    else {
+      /* Prefer the current day's news; fall back to recent stories if needed. */
+      var recent=all.filter(function(x){return x.day===date;});
+      if(recent.length>=4) ranked=recent;
+    }
+    ranked=ranked.slice().sort(function(a,b){
+      function score(x){return (isFinite(x.ts)?x.ts:0)+newsImportance(x)*3*3600000;}
+      var d=score(b)-score(a);
+      return d || compareNews(a,b);
+    });
+    if(!lead) lead=ranked[0] || candidates[0] || all[0] || null;
+    var secondary=ranked.filter(function(x){return x!==lead;}).slice(0,3);
+    var featured={};
+    function mark(x){if(x) featured[x.key]=true;}
+    mark(lead); secondary.forEach(mark);
+
+    var updatedEntries=historical ? candidates : all;
+    var editionUpdated=latestActualNews(updatedEntries);
+    var label=editionUpdated ? newsUpdatedHtml(editionUpdated,lang) : esc(formatDay(date,lang,true));
+    state.more={};
+    var front='<div class="np-front" data-news-layout="20270102">';
+    if(lead){
+      front+='<div class="np-lead">'+newsCard(lead)+"</div>";
+    }
+    if(secondary.length){
+      front+='<div class="np-secondary">'+secondary.map(newsCard).join("")+"</div>";
+    }
+    var grid=slugs.map(function(slug){
+      var list=groups[slug].filter(function(x){
+        return !featured[x.key] && (!historical || x.day===date);
+      });
+      return newsSectionBlock(slug,list,false);
+    }).join("");
+    slugs.forEach(function(slug){
+      state.more[slug].featured=featured;
+      state.more[slug].historical=historical;
+    });
+    var audioUrl="";
+    if(date){
+      (editionsFor(date)||[]).some(function(e){
+        audioUrl=e.audio && (e.audio[lang]||e.audio.en||e.audio.es)||"";
+        return !!audioUrl;
+      });
+    }
+    var player=audioUrl ? '<div class="cn-audio"><span class="cn-audio-label">'+esc(t("listen"))+"</span>"+
+      '<audio controls preload="none" src="'+esc(audioUrl)+'"></audio></div>' : "";
+    box.innerHTML='<div class="cn-edbar"><span class="cn-edlabel">'+label+"</span>"+player+"</div>"+
+      front+'<div class="np-rest"><div class="cn-grid">'+grid+"</div></div></div>";
+    $(".np-lead",box) && $(".np-lead .cn-note",box) && $(".np-lead .cn-note",box).classList.add("np-lead-note");
+    $all(".np-secondary .cn-note",box).forEach(function(n){n.classList.add("np-sec-note");});
+    bindNoteInteractions(box);
+    bindNewsMore(box);
+    bindSectionLinks(box);
+    if(window.ceafeSeparateCardLinks) window.ceafeSeparateCardLinks();
+    bumpHeight();
+  }
+
+  function scheduleReleaseRefresh() {
+    if (state._publishTimer) {
+      clearTimeout(state._publishTimer);
+      state._publishTimer = null;
+    }
+    var now = nowDate().getTime();
+    var next = null;
+    function consider(item) {
+      var at = itemPublishAt(item);
+      if (!at) return;
+      var ts = at.getTime();
+      if (ts > now && (next === null || ts < next)) next = ts;
+    }
+    ((state.manifest && state.manifest.editions) || []).forEach(consider);
+    var store = sectionStore();
+    Object.keys(store).forEach(function (slug) {
+      ["en", "es"].forEach(function (lang) {
+        (((store[slug] || {})[lang] || {}).items || []).forEach(consider);
+      });
+    });
+    if (next === null) return;
+    var wait = Math.max(0, next - now + 750);
+    if (wait > 2147483647) wait = 2147483647;
+    state._publishTimer = setTimeout(function () {
+      state._publishTimer = null;
+      var keep = (state.dayIndex || 0) === 0 ? null : currentDate();
+      state.dates = newsActualDates();
+      if (keep) {
+        var idx = state.dates.indexOf(keep);
+        state.dayIndex = idx >= 0 ? idx : 0;
+      } else {
+        state.dayIndex = 0;
+        state.edIndex = 0;
+      }
+      render();
+      renderVideos();
+      scheduleReleaseRefresh();
+    }, wait);
+  }
+  window.addEventListener("popstate", function () { if (state && state.manifest) { state.section = sectionParam(); render(); } });
+  function stepDay(step) {
+    var dates = state.dates || [];
+    if (!dates.length) return;
+    var next = (state.dayIndex || 0) + step;
+    if (next < 0 || next >= dates.length) return;
+    state.dayIndex = next;
+    state.edIndex = 0;
+    render();
+  }
+
+  /* ---- Section 1 «Vídeos» / «Videos» (24 Dec 2026) ----
+     Daily edition videos (08:30, 14:30, 20:30) from manifest.json -> videos[] (same source as the home page
+     daily video): {date, edition, time, publish_at, es:{youtube_id, mp4, thumbnail, title}, en:{...}}.
+     Same release rule as home v2 (publish_at, else edition time in Europe/Madrid; legacy day videos at 21:00). */
+  function isYtId(id) { return typeof id === "string" && /^[A-Za-z0-9_-]{11}$/.test(id); }
+  function videoPublishAt(item) {
+    if (!item) return null;
+    if (item.publish_at) {
+      var d = new Date(item.publish_at);
+      if (!isNaN(d.getTime())) return d;
+    }
+    if (item.date) {
+      var hh = 21, mm = 0, got = false;
+      if (item.edition && String(item.edition).length === 4) {
+        hh = parseInt(String(item.edition).slice(0, 2), 10);
+        mm = parseInt(String(item.edition).slice(2), 10);
+        got = !isNaN(hh) && !isNaN(mm);
+      }
+      if (!got && item.time && String(item.time).indexOf(":") >= 0) {
+        var parts = String(item.time).split(":");
+        hh = parseInt(parts[0], 10);
+        mm = parseInt(parts[1], 10);
+        got = !isNaN(hh) && !isNaN(mm);
+      }
+      if (!got) { hh = 21; mm = 0; }
+      return madridCivil(item.date, hh, mm);
+    }
+    return null;
+  }
+  function hasVideoBlock(item, lang) {
+    var b = item && item[lang];
+    return !!(b && (isYtId(b.youtube_id) || b.mp4));
+  }
+  function videoEdKey(item) {
+    if (!item) return "0000";
+    if (item.edition) return String(item.edition);
+    if (item.time) return String(item.time).replace(":", "");
+    return "0000";
+  }
+  function releasedVideos() {
+    var now = nowDate(), seen = {}, list = [];
+    ((state.manifest && state.manifest.videos) || []).forEach(function (v) {
+      if (!v || !v.date) return;
+      var at = videoPublishAt(v);
+      if (at && at.getTime() > now.getTime()) return;
+      if (!hasVideoBlock(v, "en") && !hasVideoBlock(v, "es")) return;
+      var k = v.date + "_" + videoEdKey(v);
+      if (seen[k]) return;
+      seen[k] = true;
+      list.push(v);
+    });
+    return list;
+  }
+  function videoDates() {
+    var seen = {}, out = [];
+    releasedVideos().forEach(function (v) { if (!seen[v.date]) { seen[v.date] = true; out.push(v.date); } });
+    out.sort();
+    out.reverse();
+    return out;
+  }
+  function videosForDate(date) {
+    return releasedVideos().filter(function (v) { return v.date === date; }).sort(function (a, b) {
+      var x = videoEdKey(a), y = videoEdKey(b);
+      return x > y ? -1 : x < y ? 1 : 0;
+    });
+  }
+  function videoTimeLabel(v) {
+    if (v.time) return String(v.time);
+    var e = String(v.edition || "");
+    return e.length === 4 ? e.slice(0, 2) + ":" + e.slice(2) : "";
+  }
+  function videoCardHtml(v) {
+    var lang = state.uiLang;
+    var other = lang === "en" ? "es" : "en";
+    var use = hasVideoBlock(v, lang) ? lang : other;
+    var b = v[use] || {};
+    var time = videoTimeLabel(v);
+    var kicker = (time ? t("videoEdition").replace("{t}", time) + " \u00b7 " : "") + formatDay(v.date, lang);
+    var title = b.title || kicker;
+    var media;
+    if (isYtId(b.youtube_id)) {
+      var cc = use === "es" ? "es" : "en";
+      media = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.youtube_id) +
+        '?rel=0&cc_load_policy=1&cc_lang_pref=' + cc + '&hl=' + cc + '" title="' + esc(title) + '" loading="lazy"' +
+        ' referrerpolicy="strict-origin-when-cross-origin"' +
+        ' allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>';
+    } else if (b.mp4) {
+      media = '<video controls preload="metadata" playsinline' + (b.thumbnail ? ' poster="' + esc(b.thumbnail) + '"' : "") +
+        ' src="' + esc(b.mp4) + '"></video>';
+    } else {
+      media = "";
+    }
+    var yt = isYtId(b.youtube_id)
+      ? '<a class="cv-yt" href="https://www.youtube.com/watch?v=' + encodeURIComponent(b.youtube_id) + '" target="_blank" rel="noopener noreferrer">' +
+        esc(t("watchOnYoutube")) + " \u2197</a>"
+      : "";
+    var note = use !== lang ? '<span class="cv-note">' + esc(t("otherLangVideo")) + "</span>" : "";
+    return '<article class="cv-card" data-video-edition="' + esc(v.edition || "") + '" data-video-date="' + esc(v.date) + '" data-video-lang="' + esc(use) + '">' +
+      '<p class="cv-kicker">' + esc(kicker) + "</p>" +
+      '<div class="cv-media">' + media + "</div>" +
+      (b.title ? '<p class="cv-title">' + esc(b.title) + "</p>" : "") +
+      ((yt || note) ? '<div class="cv-foot">' + yt + note + "</div>" : "") +
+      "</article>";
+  }
+  function renderVideos() {
+    var grid = $("[data-videos-grid]");
+    if (!grid) return;
+    var lang = state.uiLang;
+    var stamp = $("[data-videos-stamp]");
+    if (state.manifestFailed) {
+      grid.removeAttribute("data-count");
+      grid.classList.remove("is-single");
+      grid.innerHTML = '<p class="cn-error">' + esc(t("videosError")) + "</p>";
+      return;
+    }
+    if (!state.manifest) return;
+    var dates = videoDates();
+    state.videoDates = dates;
+    if (!state.videoDate) state.videoDate = dates[0] || "";
+    var date = state.videoDate;
+    var idx = dates.indexOf(date);
+    var input = $("[data-video-date]");
+    if (input) {
+      input.value = date || "";
+      if (dates.length) { input.max = dates[0]; input.min = dates[dates.length - 1]; }
+      input.setAttribute("aria-label", t("videoDateLabel"));
+    }
+    var prev = $('[data-vstep="1"]'), next = $('[data-vstep="-1"]');
+    /* dates newest first: older = higher index */
+    if (prev) {
+      prev.setAttribute("aria-label", t("older"));
+      prev.disabled = !dates.length || (idx >= 0 ? idx >= dates.length - 1 : date <= dates[dates.length - 1]);
+    }
+    if (next) {
+      next.setAttribute("aria-label", t("newer"));
+      next.disabled = !dates.length || (idx >= 0 ? idx <= 0 : date >= dates[0]);
+    }
+    var chips = $("[data-video-chips]");
+    if (chips) {
+      chips.innerHTML = dates.map(function (d) {
+        return '<button type="button" class="cn-chip" data-video-day="' + esc(d) + '" aria-pressed="' + (d === date ? "true" : "false") + '">' +
+          esc(formatDay(d, lang, true)) + "</button>";
+      }).join("");
+    }
+    var list = date ? videosForDate(date) : [];
+    if (stamp) stamp.textContent = date ? formatDay(date, lang) + (list.length ? " \u00b7 " + list.length + " " + t(list.length === 1 ? "videoSing" : "videoPlur") : "") : "";
+    if (!list.length) {
+      grid.removeAttribute("data-count");
+      grid.classList.remove("is-single");
+      grid.innerHTML = '<p class="cn-muted">' + esc(t("noVideosDay")) + "</p>";
+    } else {
+      grid.setAttribute("data-count", String(list.length));
+      grid.classList.toggle("is-single", list.length === 1);
+      grid.innerHTML = list.map(videoCardHtml).join("");
+    }
+    bumpHeight();
+  }
+  function setVideoDate(d) {
+    if (!d || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+    state.videoDate = d;
+    renderVideos();
+  }
+  function stepVideoDay(step) {
+    var dates = state.videoDates || [];
+    if (!dates.length) return;
+    var idx = dates.indexOf(state.videoDate);
+    var target;
+    if (idx >= 0) target = idx + step;
+    else {
+      /* chosen date has no videos: jump to the nearest day with videos in that direction */
+      if (step > 0) { target = dates.length; for (var i = 0; i < dates.length; i++) { if (dates[i] < state.videoDate) { target = i; break; } } }
+      else { target = -1; for (var j = dates.length - 1; j >= 0; j--) { if (dates[j] > state.videoDate) { target = j; break; } } }
+    }
+    if (target < 0 || target >= dates.length) return;
+    setVideoDate(dates[target]);
+  }
+  function bindVideoControls() {
+    var input = $("[data-video-date]");
+    if (input) input.addEventListener("change", function () { if (input.value) setVideoDate(input.value); });
+    $all("[data-vstep]").forEach(function (btn) {
+      btn.addEventListener("click", function () { stepVideoDay(Number(btn.getAttribute("data-vstep"))); });
+    });
+    var chips = $("[data-video-chips]");
+    if (chips) chips.addEventListener("click", function (ev) {
+      var b = ev.target && ev.target.closest ? ev.target.closest("[data-video-day]") : null;
+      if (b) setVideoDate(b.getAttribute("data-video-day"));
+    });
+    /* In-page jumps (#videos / #notas): the page is embedded in an IONOS iframe sized to its content,
+       so scrollIntoView moves the parent page too. */
+    $all("[data-jump]").forEach(function (a) {
+      a.addEventListener("click", function (ev) {
+        var el = document.getElementById(a.getAttribute("data-jump"));
+        if (!el) return;
+        ev.preventDefault();
+        scrollToSection(el);
+      });
+    });
+  }
+  function scrollToSection(el) {
+    try { el.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { try { el.scrollIntoView(); } catch (e2) {} }
+  }
+  /* Deep link from the home page: /page-2?seccion=videos|notas is forwarded by the IONOS page into the iframe
+     as ?seccion=...; standalone links can also use #videos / #notas. */
+  function anchorParam() {
+    try {
+      var p = new URLSearchParams(window.location.search);
+      var v = (p.get("seccion") || p.get("section") || "").toLowerCase();
+      if (v === "videos" || v === "notas" || v === "notes") return v === "videos" ? "videos" : "notas";
+      var h = (window.location.hash || "").replace(/^#/, "").toLowerCase();
+      if (h === "videos" || h === "notas" || h === "notes") return h === "videos" ? "videos" : "notas";
+    } catch (e) {}
+    return "";
+  }
+  function scrollToAnchor() {
+    var a = anchorParam();
+    if (!a) return;
+    var el = document.getElementById(a);
+    if (!el) return;
+    [0, 600, 1600, 3200].forEach(function (ms) { setTimeout(function () { scrollToSection(el); }, ms); });
+  }
+  function boot() {
+    root = document.getElementById("ceafe-notas");
+    if (!root || root.getAttribute("data-ready") === "1") return;
+    root.setAttribute("data-ready", "1");
+    state = { uiLang: preferredLang(), manifest: null, dates: [], dayIndex: 0, edIndex: 0 };
+    $all("[data-logo]").forEach(function (img) {
+      if (CONFIG.LOGO_URL) img.src = CONFIG.LOGO_URL;
+      else img.style.display = "none";
+    });
+    $all("[data-set-lang]").forEach(function (btn) {
+      btn.addEventListener("click", function () { setLang(btn.getAttribute("data-set-lang")); });
+    });
+    $all("[data-daystep]").forEach(function (btn) {
+      btn.addEventListener("click", function () { stepDay(Number(btn.getAttribute("data-daystep"))); });
+    });
+    bindVideoControls();
+    window.addEventListener("resize", postHeight);
+    $("[data-sections]").innerHTML = '<p class="cn-muted">' + esc(I18N[state.uiLang].loading) + "</p>";
+    postHeight();
+    fetch(CONFIG.MANIFEST_URL + (CONFIG.MANIFEST_URL.indexOf("?") < 0 ? "?" : "&") + "v=" + Math.floor(Date.now() / 60000),
+          { credentials: "omit", mode: "cors", cache: "no-store" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (manifest) {
+        state.manifest = manifest || {};
+        renderVideos();
+        scrollToAnchor();
+        state.dates = newsActualDates();
+        state.dayIndex = 0;
+        setLang(state.uiLang, false);
+        if (sectionParam()) {
+          [800, 1800, 3200].forEach(function (ms) {
+            setTimeout(function () {
+              if (!window.__ceafeInitialSectionScrolled && document.querySelector("[data-secview]")) {
+                window.__ceafeInitialSectionScrolled = true;
+                scrollToSection(document.getElementById("notas"));
+              }
+            }, ms);
+          });
+        }
+        setTimeout(postHeight, 200);
+        scheduleReleaseRefresh();
+      })
+      .catch(function () {
+        $("[data-sections]").innerHTML = '<p class="cn-error">' + esc(I18N[state.uiLang].loadError) + "</p>";
+        state.manifestFailed = true;
+        setLang(state.uiLang, false);
+      });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();
+</script>
+<footer id="ceafe-notas-footer">
+  <div class="cf-in">
+    <span class="cf-copy">&copy; <span id="ceafe-notas-year">2026</span> CEAFE &middot; Zaragoza (Spain)</span>
+    <span class="cf-right">
+      <a class="cf-priv" id="ceafe-notas-priv" href="https://www.ceafe.eu/privacy4ace34bb" target="_top">Privacidad</a>
+      <a class="cf-mail" href="mailto:info@ceafe.eu" aria-label="Email"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+    </span>
+  </div>
+</footer>
+<script>
+(function () {
+  var standalone = true;
+  try { standalone = (window.top === window.self); } catch (e) { standalone = false; }
+  var node = document.getElementById("ceafe-notas");
+  if (node && standalone) node.setAttribute("data-standalone", "1");
+  if (node && !standalone) node.setAttribute("data-embed", "1");
+  if (standalone) {
+    document.body.classList.add("ceafe-standalone");
+    var y = document.getElementById("ceafe-notas-year"); if (y) y.textContent = String(new Date().getFullYear());
+    var p = document.getElementById("ceafe-notas-priv");
+    var setPriv = function () {
+      var isEn = document.documentElement.lang === "en";
+      p.textContent = isEn ? "Privacy" : "Privacidad";
+      p.setAttribute("href", isEn ? "https://www.ceafe.eu/en-gb/privacy4ace34bb" : "https://www.ceafe.eu/privacy4ace34bb");
+    };
+    setPriv();
+    document.addEventListener("click", function () { setTimeout(setPriv, 80); });
+  }
+  /* Auto-height for the IONOS iframe: post the page height (message type "ceafe-notas-height", as today). */
+  function postHeight() {
+    if (standalone || !node) return;
+    var h = Math.max(400, Math.ceil(node.getBoundingClientRect().height + 4));
+    try { window.parent.postMessage({ type: "ceafe-notas-height", height: h }, "*"); } catch (e) {}
+  }
+  window.addEventListener("load", postHeight);
+  window.addEventListener("resize", postHeight);
+  if (window.ResizeObserver && node) { try { new ResizeObserver(postHeight).observe(node); } catch (e) {} }
+  if (window.ResizeObserver) { try { new ResizeObserver(postHeight).observe(document.body); } catch (e) {} }
+  document.addEventListener("load", function (ev) { if (ev.target && ev.target.tagName === "IMG") postHeight(); }, true);
+  try { if (document.fonts && document.fonts.ready) document.fonts.ready.then(postHeight); } catch (e) {}
+  setInterval(postHeight, 2000);
+  [500, 1500, 4000, 8000].forEach(function (t) { setTimeout(postHeight, t); });
+})();
+</script>
+<!-- CEAFE inline Nota reader (27 Dec 2026, owner request: Notas open as HTML in the same view, PDF only as a download button) -->
+<style id="ceafe-newspaper-css">
+/* ===== CEAFE newspaper redesign (27 Dec 2026) ===== */
+#ceafe-notas .ceafe-depth-label { display: block; font-family: var(--font-head); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #003399; margin: 0 0 4px; line-height: 1.2; }
+#ceafe-notas .np-kicker { display: block; font-family: var(--font-head); font-size: 11.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); margin: 0 0 10px; line-height: 1.2; }
+#ceafe-notas .np-kicker a { color: var(--blue) !important; text-decoration: none; }
+#ceafe-notas .np-kicker a:hover { text-decoration: underline; }
+#ceafe-notas .np-lead { padding: 4px 0 34px; border-bottom: 1px solid var(--rule); }
+#ceafe-notas .np-lead .cn-note { border: 0; padding: 0; }
+#ceafe-notas .np-lead .cn-card { display: grid; grid-template-columns: minmax(0, 1.62fr) minmax(0, 1fr); gap: 40px; align-items: center; flex-direction: row; }
+#ceafe-notas .np-lead .cn-thumb { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 30%; flex: none; }
+#ceafe-notas .np-lead .cn-thumb.chart { object-fit: contain; }
+#ceafe-notas .np-lead .cn-note-body { display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+#ceafe-notas .np-lead .cn-note-h, #ceafe-notas .np-lead .cn-note:first-child .cn-note-h { font-family: var(--font-serif); font-weight: 700; font-size: clamp(30px, 3.1vw, 46px); line-height: 1.08; letter-spacing: -.01em; margin: 0 0 18px; display: block; overflow: visible; }
+#ceafe-notas .np-lead .cn-note-sum { font-family: var(--font-serif); font-size: 19px; line-height: 1.5; color: #3d4552; -webkit-line-clamp: 5; text-indent: 0; text-align: left; }
+#ceafe-notas .np-lead .cn-note-foot { margin-top: 10px; }
+#ceafe-notas .np-secondary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 30px 0 6px; }
+#ceafe-notas .np-secondary .cn-note { padding: 0 28px; border: 0; border-left: 1px solid var(--rule); border-bottom: 0; }
+#ceafe-notas .np-secondary .cn-note:first-child { padding-left: 0; border-left: 0; }
+#ceafe-notas .np-secondary .cn-note:last-child { padding-right: 0; }
+#ceafe-notas .np-secondary .cn-card { display: flex; flex-direction: column; gap: 14px; }
+#ceafe-notas .np-secondary .cn-thumb { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 30%; flex: none; }
+#ceafe-notas .np-secondary .cn-thumb.chart { object-fit: contain; }
+#ceafe-notas .np-secondary .cn-note-h, #ceafe-notas .np-secondary .cn-note:first-child .cn-note-h { font-family: var(--font-serif); font-weight: 700; font-size: 23px; line-height: 1.2; margin: 0 0 10px; }
+#ceafe-notas .np-secondary .cn-note-sum { font-size: 15px; line-height: 1.48; -webkit-line-clamp: 3; text-indent: 0; }
+#ceafe-notas .np-secondary .np-kicker { margin-bottom: 8px; }
+#ceafe-notas .np-morebar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 30px; padding: 14px 0; border-top: 1px solid var(--ink); }
+#ceafe-notas .np-filters { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: baseline; }
+#ceafe-notas .np-filter { font-family: var(--font-head); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); padding: 4px 0; border-bottom: 2px solid transparent; background: none; border-top: 0; border-left: 0; border-right: 0; cursor: pointer; }
+#ceafe-notas .np-filter:hover { color: var(--blue); }
+#ceafe-notas .np-filter[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--blue); }
+#ceafe-notas .np-toggle { font-family: var(--font-head); font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); padding: 6px 0; white-space: nowrap; background: none; border: 0; cursor: pointer; }
+#ceafe-notas .np-toggle:hover { text-decoration: underline; text-underline-offset: 3px; }
+#ceafe-notas .np-rest { margin-top: 4px; }
+#ceafe-notas .np-rest[hidden] { display: none !important; }
+#ceafe-notas .np-rest .cn-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 56px; }
+#ceafe-notas .np-rest .cn-box { border-top: 0; padding-top: 22px; }
+#ceafe-notas .np-rest .cn-box[hidden] { display: none !important; }
+#ceafe-notas .np-rest .cn-box-head { padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+#ceafe-notas .np-rest .cn-box h2 { font-size: 13px !important; letter-spacing: .12em !important; text-transform: uppercase; }
+#ceafe-notas .np-rest .cn-card { flex-direction: row; align-items: flex-start; gap: 20px; }
+#ceafe-notas .np-rest .cn-thumb { width: 200px; flex: none; aspect-ratio: 3 / 2; }
+#ceafe-notas .np-rest .cn-note { padding: 18px 0; border-bottom: 1px solid var(--rule); }
+#ceafe-notas .np-rest .cn-note-h, #ceafe-notas .np-rest .cn-note:first-child .cn-note-h { font-family: var(--font-serif); font-weight: 700; font-size: 19px; line-height: 1.24; }
+#ceafe-notas .np-rest .cn-note-sum { font-size: 14.5px; line-height: 1.45; -webkit-line-clamp: 2; }
+#ceafe-notas .cn-box { border-top-width: 1px; }
+@media (max-width: 999px) {
+  #ceafe-notas .np-lead .cn-card { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  #ceafe-notas .np-secondary { grid-template-columns: minmax(0, 1fr); padding-top: 8px; }
+  #ceafe-notas .np-secondary .cn-note { padding: 20px 0; border-left: 0; border-bottom: 1px solid var(--rule); }
+  #ceafe-notas .np-secondary .cn-card { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; }
+  #ceafe-notas .np-secondary .cn-thumb { width: 150px; aspect-ratio: 4 / 3; }
+  #ceafe-notas .np-secondary .cn-note-h, #ceafe-notas .np-secondary .cn-note:first-child .cn-note-h { font-size: 19px; }
+  #ceafe-notas .np-rest .cn-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}
+@media (max-width: 599px) {
+  #ceafe-notas .np-lead { padding-bottom: 22px; }
+  #ceafe-notas .np-lead .cn-note-h, #ceafe-notas .np-lead .cn-note:first-child .cn-note-h { font-size: 28px; margin-bottom: 12px; }
+  #ceafe-notas .np-lead .cn-note-sum { font-size: 16.5px; }
+  #ceafe-notas .np-secondary .cn-card { grid-template-columns: 118px minmax(0, 1fr); gap: 14px; }
+  #ceafe-notas .np-secondary .cn-thumb { width: 118px; }
+  #ceafe-notas .np-secondary .cn-note-h, #ceafe-notas .np-secondary .cn-note:first-child .cn-note-h { font-size: 17.5px; margin-bottom: 6px; }
+  #ceafe-notas .np-secondary .cn-note-sum { display: none; }
+  #ceafe-notas .np-rest .cn-thumb { width: 112px; }
+  #ceafe-notas .np-rest .cn-note-h, #ceafe-notas .np-rest .cn-note:first-child .cn-note-h { font-size: 16.5px; }
+  #ceafe-notas .np-morebar { margin-top: 18px; }
+}
+</style>
+<style id="ceafe-nota-reader-css">
+  .ceafe-reading > *:not(header.cmw-mast):not(#ceafe-nota-reader) { display: none !important; }
+  #ceafe-nota-reader { display: block; max-width: 1180px; margin: 0 auto; padding: 0 4px 8px; font-family: "Source Sans Pro", "Montserrat", Arial, sans-serif; color: #1c1c1c; }
+  #ceafe-nota-reader[hidden] { display: none !important; }
+  #ceafe-nota-reader .cnr-bar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 10px 2px; border-bottom: 1px solid #d9d9d9; }
+  #ceafe-nota-reader .cnr-bottom { border-bottom: 0; border-top: 1px solid #d9d9d9; margin-top: 6px; justify-content: space-between; }
+  #ceafe-nota-reader .cnr-back { font: inherit; font-weight: 700; font-size: 14px; letter-spacing: .02em; color: #003399; background: none; border: 0; padding: 6px 0; cursor: pointer; }
+  #ceafe-nota-reader .cnr-back:hover { text-decoration: underline; }
+  #ceafe-nota-reader .cnr-meta { flex: 1 1 auto; text-align: center; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: #5a5a5a; font-weight: 600; }
+  #ceafe-nota-reader .cnr-pdf { display: inline-block; font-weight: 700; font-size: 13px; letter-spacing: .03em; color: #fff; background: #003399; border: 1px solid #003399; padding: 7px 14px; text-decoration: none; border-radius: 2px; white-space: nowrap; }
+  #ceafe-nota-reader .cnr-pdf:hover { background: #00267a; }
+  #ceafe-nota-reader .cnr-pdf[hidden] { display: none !important; }
+  #ceafe-nota-reader .cnr-frame { display: block; width: 100%; border: 0; min-height: 480px; background: #fff; overflow: hidden; }
+  #ceafe-nota-reader .cnr-status { padding: 28px 4px; color: #5a5a5a; font-size: 15px; }
+  #ceafe-nota-reader .cnr-status[hidden] { display: none !important; }
+  @media (max-width: 640px) {
+    #ceafe-nota-reader .cnr-bar { gap: 8px; }
+    #ceafe-nota-reader .cnr-meta { order: 3; flex-basis: 100%; text-align: left; }
+  }
+
+/* CEAFE Notas (27 Dec 2026, Félix): no filter / "More briefs" bar; the edition's notes are shown expanded by section from the start. */
+#ceafe-notas .np-morebar { display: none !important; }
+#ceafe-notas .np-rest { margin-top: 26px; }
+</style>
+<script id="ceafe-newspaper-js">
+/* CEAFE newspaper layout (27 Dec 2026): lead + 3 secondary stories, remaining notes behind section filters / "Ver más notas".
+   Notes are MOVED (not cloned), so every note stays a single a.cn-card and the inline reader keeps working. */
+(function () {
+  "use strict";
+  var root = document.getElementById("ceafe-notas");
+  if (!root) return;
+  var box = root.querySelector("[data-sections]");
+  if (!box) return;
+  var TXT = {
+    es: { all: "Todas", more: "Ver más noticias", less: "Ver menos noticias" },
+    en: { all: "All", more: "More briefs", less: "Fewer briefs" }
+  };
+  var expanded = true, filter = "";
+  function lang() { return (root.getAttribute("data-lang") || "es").toLowerCase().indexOf("en") === 0 ? "en" : "es"; }
+  function hasImg(n) { var i = n.querySelector("img.cn-thumb"); return !!(i && i.getAttribute("src")); }
+  function kicker(note, g) {
+    var body = note.querySelector(".cn-card .cn-note-body");
+    if (!body || body.querySelector(".np-kicker")) return;
+    var k = document.createElement("span");
+    k.className = "np-kicker";
+    var a = document.createElement("a");
+    a.className = "np-kicker-link";
+    a.href = g.href || "#";
+    a.setAttribute("target", "_top");
+    a.textContent = g.title;
+    k.appendChild(a);
+    body.insertBefore(k, body.firstChild);
+  }
+  function apply() {
+    var rest = box.querySelector(".np-rest");
+    if (!rest) return;
+    var L = TXT[lang()];
+    rest.hidden = !(expanded || !!filter);
+    rest.querySelectorAll(".cn-box").forEach(function (c) {
+      var notes = c.querySelectorAll(".cn-notes > .cn-note");
+      var older = c.querySelector(".cn-older");
+      var empty = !notes.length && !(older && older.children.length);
+      c.hidden = empty || (!!filter && c.getAttribute("data-slug") !== filter);
+    });
+    box.querySelectorAll(".np-filter").forEach(function (b) { b.setAttribute("aria-pressed", (b.getAttribute("data-np-filter") || "") === filter ? "true" : "false"); });
+    var tg = box.querySelector(".np-toggle");
+    if (tg) {
+      tg.hidden = !!filter;
+      tg.textContent = (expanded ? L.less : L.more) + (expanded ? " \u2212" : " +");
+      tg.setAttribute("aria-expanded", expanded ? "true" : "false");
+    }
+  }
+  function arrange() {
+    if (box.querySelector("[data-news-layout]")) return;
+    if (box.querySelector(".np-front")) return;
+    var grid = box.querySelector(":scope > .cn-grid");
+    if (!grid) return;
+    var boxes = Array.prototype.filter.call(grid.children, function (c) { return c.classList && c.classList.contains("cn-box"); });
+    if (!boxes.length) return;
+    var groups = boxes.map(function (c) {
+      var link = c.querySelector("a.cn-sec-link");
+      return { box: c, slug: c.getAttribute("data-slug") || "", href: link ? link.getAttribute("href") : "", title: link ? link.textContent.replace(/\s*\u2192\s*$/, "").trim() : "", notes: Array.prototype.slice.call(c.querySelectorAll(".cn-notes > .cn-note")) };
+    });
+    var all = [];
+    groups.forEach(function (g) { g.notes.forEach(function (n) { all.push({ n: n, g: g }); }); });
+    if (all.length < 2) return;
+    var chronological = all.some(function (x) { return x.n.hasAttribute("data-news-continuous"); });
+    var noteTime = function (n) {
+      var v = n.getAttribute("data-news-time");
+      return v !== null && v !== "" && isFinite(Number(v)) ? Number(v) : -Infinity;
+    };
+    if (chronological) {
+      all.sort(function (a, b) { var x = noteTime(a.n), y = noteTime(b.n); return x === y ? 0 : (y > x ? 1 : -1); });
+      var groupTime = function (g) {
+        return g.notes.reduce(function (best, n) { return Math.max(best, noteTime(n)); }, -Infinity);
+      };
+      /* Move the newest subject section first, preserving the existing grid layout. */
+      groups.slice().sort(function (a, b) { var x = groupTime(a), y = groupTime(b); return x === y ? 0 : (y > x ? 1 : -1); })
+        .forEach(function (g) { grid.appendChild(g.box); });
+    }
+    var leadIdx = 0;
+    if (!chronological) {
+      for (var i = 0; i < all.length; i++) { if (hasImg(all[i].n)) { leadIdx = i; break; } }
+    }
+    var lead = all[leadIdx];
+    var pool = all.filter(function (x, i) { return i !== leadIdx; });
+    var sec = [], usedG = {};
+    pool.forEach(function (x) { var gi = groups.indexOf(x.g); if (sec.length < 3 && x.g !== lead.g && !usedG[gi]) { usedG[gi] = true; sec.push(x); } });
+    pool.forEach(function (x) { if (sec.length < 3 && sec.indexOf(x) < 0) sec.push(x); });
+    sec = chronological ? pool.slice(0, 3) : sec.filter(function (x) { return hasImg(x.n); }).concat(sec.filter(function (x) { return !hasImg(x.n); }));
+    var front = document.createElement("div");
+    front.className = "np-front";
+    var leadWrap = document.createElement("div");
+    leadWrap.className = "np-lead";
+    lead.n.classList.add("np-lead-note");
+    kicker(lead.n, lead.g);
+    leadWrap.appendChild(lead.n);
+    front.appendChild(leadWrap);
+    if (sec.length) {
+      var secWrap = document.createElement("div");
+      secWrap.className = "np-secondary";
+      sec.forEach(function (x) { x.n.classList.add("np-sec-note"); kicker(x.n, x.g); secWrap.appendChild(x.n); });
+      front.appendChild(secWrap);
+    }
+    /* 27 Dec 2026 (Félix): filter / "More briefs" bar removed; remaining notes shown by section from the start. */
+    var rest = document.createElement("div");
+    rest.className = "np-rest";
+    rest.appendChild(grid);
+    /* 28 Dec 2026 (Felix): breaking Nota on the US strike on Cuba leads the front; the previous lead
+       (Actualidad 1, chip export-control law) moves to the second position, first card of the next row. */
+    try {
+      var leadA = lead.n.matches("a[href]") ? lead.n : lead.n.querySelector("a[href]");
+      var leadHref = leadA ? (leadA.getAttribute("href") || "") : "";
+      if (leadHref.indexOf("0-ultima-hora-estados-unidos-ataca-cuba") >= 0) {
+        var prev = null;
+        Array.prototype.forEach.call(rest.querySelectorAll("a[href]"), function (a) {
+          if (!prev && (a.getAttribute("href") || "").indexOf("/actualidad/1-update-trump-lets-the-chip-export-control-law") >= 0) prev = a.classList.contains("cn-note") ? a : a.closest(".cn-note");
+        });
+        var secWrap2 = front.querySelector(".np-secondary");
+        if (prev && secWrap2 && prev !== lead.n) {
+          prev.classList.remove("np-low-note");
+          prev.classList.add("np-sec-note");
+          secWrap2.insertBefore(prev, secWrap2.firstChild);
+        }
+      }
+    } catch (e) {}
+    front.appendChild(rest);
+    box.appendChild(front);
+    apply();
+  }
+  try { new MutationObserver(function () { arrange(); }).observe(box, { childList: true }); } catch (e) {}
+  /* "Más" loads older editions into a section: make sure that section is visible */
+  box.addEventListener("click", function (ev) {
+    var b = ev.target && ev.target.closest ? ev.target.closest("[data-loadmore]") : null;
+    if (!b) return;
+    expanded = true;
+    setTimeout(apply, 0);
+  }, true);
+  arrange();
+})();
+</script>
+<script id="ceafe-nota-reader-js">
+(function () {
+  "use strict";
+  if (window.__ceafeNotaReader) return;
+  window.__ceafeNotaReader = true;
+  var BASE = "https://fceafe.github.io/ceafe-media/";
+  var roots = ["ceafe-notas", "ceafe-mw", "ceafe-temas"];
+  var root = null;
+  for (var i = 0; i < roots.length; i++) { root = document.getElementById(roots[i]); if (root) break; }
+  if (!root) return;
+  var PAGE = root.id === "ceafe-mw" ? "home" : (root.id === "ceafe-temas" ? "temas" : "notas");
+  var TXT = {
+    es: { home: "\u2190 Volver a portada", notas: "\u2190 Volver a Noticias", temas: "\u2190 Volver a Temas", pdf: "Descargar PDF", loading: "Cargando la noticia\u2026", error: "No se ha podido cargar la noticia." },
+    en: { home: "\u2190 Back to Home", notas: "\u2190 Back to News", temas: "\u2190 Back to Topics", pdf: "Download PDF", loading: "Loading the brief\u2026", error: "The brief could not be loaded." }
+  };
+  function lang() {
+    var l = (root.getAttribute("data-lang") || document.documentElement.lang || "es").toLowerCase();
+    return l.indexOf("en") === 0 ? "en" : "es";
+  }
+  var reader = document.createElement("section");
+  reader.id = "ceafe-nota-reader";
+  reader.hidden = true;
+  reader.setAttribute("aria-live", "polite");
+  reader.innerHTML =
+    '<div class="cnr-bar cnr-top">' +
+      '<button type="button" class="cnr-back" data-cnr-back></button>' +
+      '<span class="cnr-meta" data-cnr-meta></span>' +
+      '<a class="cnr-pdf" data-cnr-pdf href="#" download hidden></a>' +
+    '</div>' +
+    '<p class="cnr-status" data-cnr-status hidden></p>' +
+    '<iframe class="cnr-frame" data-cnr-frame title="CEAFE" scrolling="no" loading="eager"></iframe>' +
+    '<div class="cnr-bar cnr-bottom">' +
+      '<button type="button" class="cnr-back" data-cnr-back></button>' +
+      '<a class="cnr-pdf" data-cnr-pdf href="#" download hidden></a>' +
+    '</div>';
+  root.appendChild(reader);
+  var frame = reader.querySelector("[data-cnr-frame]");
+  var status = reader.querySelector("[data-cnr-status]");
+  var open = false, pushed = false, current = "", savedScroll = 0, ro = null, timers = [];
+
+  function labels() {
+    var L = TXT[lang()];
+    reader.querySelectorAll("[data-cnr-back]").forEach(function (b) { b.textContent = L[PAGE]; });
+    reader.querySelectorAll("[data-cnr-pdf]").forEach(function (a) { a.textContent = L.pdf; });
+    reader.setAttribute("aria-label", lang() === "en" ? "CEAFE brief" : "Noticia CEAFE");
+  }
+  /* Article pages exist per story (notas/<edition>/<section>/<n>-<slug>[_es].html). A legacy PDF link is
+     mapped to the edition HTML (briefs-sections/<section>/<stem>.html) with the story anchor kept. */
+  function normalize(href) {
+    var u;
+    try { u = new URL(href, window.location.href); } catch (e) { return null; }
+    if (u.origin !== "https://fceafe.github.io") return null;
+    if (/\/notas\//.test(u.pathname) && /\.html$/.test(u.pathname)) return { url: u.href, kind: "article" };
+    if (/\/briefs-sections\//.test(u.pathname) && /\.pdf$/.test(u.pathname)) {
+      var anchor = (u.hash.match(/nameddest=(s\d+)/) || [])[1] || "";
+      return { url: u.origin + u.pathname.replace(/\.pdf$/, ".html") + (anchor ? "#" + anchor : ""), kind: "edition", pdf: u.origin + u.pathname };
+    }
+    if (/\/briefs-sections\//.test(u.pathname) && /\.html$/.test(u.pathname)) return { url: u.href, kind: "edition" };
+    return null;
+  }
+  function paramNota() {
+    try { return new URL(window.location.href).searchParams.get("nota") || ""; } catch (e) { return ""; }
+  }
+  function urlWith(nota) {
+    var u = new URL(window.location.href);
+    if (nota) u.searchParams.set("nota", nota); else u.searchParams.delete("nota");
+    return u.pathname + u.search + u.hash;
+  }
+  function relOf(url) { return url.indexOf(BASE) === 0 ? url.slice(BASE.length) : url; }
+  function absOf(rel) { return /^https?:/.test(rel) ? rel : BASE.replace(/\/+$/, "") + "/" + rel.replace(/^\/+/, ""); }
+
+  function scrollParentTop() {
+    try { window.scrollTo(0, 0); } catch (e) {}
+    try { if (window.parent !== window) window.parent.postMessage({ type: "ceafe-scroll-to", offset: 0 }, "*"); } catch (e) {}
+  }
+  function fit() {
+    try {
+      var d = frame.contentDocument;
+      if (!d || !d.body) return;
+      var h = Math.max(d.body.scrollHeight, d.documentElement.scrollHeight, d.body.offsetHeight, d.documentElement.offsetHeight);
+      if (h > 100) frame.style.height = (h + 4) + "px";
+    } catch (e) {}
+  }
+  function setPdf(href) {
+    reader.querySelectorAll("[data-cnr-pdf]").forEach(function (a) {
+      if (href) {
+        var clean = href.split("#")[0];
+        a.href = href;
+        a.setAttribute("download", clean.split("/").pop() || "ceafe.pdf");
+        a.hidden = false;
+      } else { a.hidden = true; }
+    });
+  }
+  function decorate() {
+    var d;
+    try { d = frame.contentDocument; } catch (e) { d = null; }
+    if (!d || !d.body) return;
+    try {
+      if (!d.getElementById("ceafe-inline-reader-style")) {
+        var st = d.createElement("style");
+        st.id = "ceafe-inline-reader-style";
+        st.textContent = "html,body{overflow:hidden!important;background:#fff!important}" +
+          ".masthead{display:none!important}.steel-footer,.steel-footer-spacer{display:none!important}" +
+          ".topnav{display:none!important}.page{padding-top:10px!important}" +
+          ".actions{display:none!important}";
+        (d.head || d.documentElement).appendChild(st);
+      }
+      /* links inside the Nota (sources, X posts) open in a new tab so the reader itself never navigates away */
+      d.querySelectorAll("a[href]").forEach(function (a) {
+        var h = a.getAttribute("href") || "";
+        if (/^(#|mailto:)/i.test(h)) return;
+        if (a.classList.contains("alt")) { a.setAttribute("target", "_self"); return; } /* language switch stays in the reader */
+        a.setAttribute("target", "_blank");
+        a.setAttribute("rel", "noopener noreferrer");
+      });
+      if (!d.documentElement.getAttribute("data-cnr-langswitch")) {
+        d.documentElement.setAttribute("data-cnr-langswitch", "1");
+        d.addEventListener("click", function (ev) {
+          var a = ev.target && ev.target.closest ? ev.target.closest("a.alt") : null;
+          if (!a) return;
+          ev.preventDefault();
+          var next = new URL(a.getAttribute("href"), d.location.href).href;
+          current = next;
+          try { history.replaceState(history.state, "", urlWith(relOf(next))); } catch (e) {}
+          load(next, true);
+        }, true);
+      }
+      var kicker = d.querySelector(".kicker"), dl = d.querySelector(".dateline");
+      var meta = "";
+      if (kicker || dl) meta = [kicker && kicker.textContent.trim(), dl && dl.textContent.trim()].filter(Boolean).join("  \u00b7  ");
+      else {
+        var lt = d.querySelector(".list-title"), ld = d.querySelector(".list-date");
+        meta = [lt && lt.textContent.trim(), ld && ld.textContent.trim()].filter(Boolean).join("  \u00b7  ");
+      }
+      reader.querySelector("[data-cnr-meta]").textContent = meta;
+      var pdf = "";
+      var pb = d.querySelector('.actions a.btn[href*=".pdf"]');
+      if (pb) pdf = pb.href;
+      if (!pdf && /\/briefs-sections\//.test(d.location.pathname)) pdf = d.location.origin + d.location.pathname.replace(/\.html$/, ".pdf");
+      setPdf(pdf);
+      if (d.location.hash) {
+        var t = d.getElementById(d.location.hash.slice(1));
+        if (t) { try { t.scrollIntoView(); } catch (e) {} }
+      }
+    } catch (e) {}
+    fit();
+    if (ro) { try { ro.disconnect(); } catch (e) {} }
+    if (window.ResizeObserver) {
+      try { ro = new ResizeObserver(fit); ro.observe(d.body); ro.observe(d.documentElement); } catch (e) {}
+    }
+    timers.forEach(clearTimeout);
+    timers = [300, 900, 1800, 3500, 6000].map(function (ms) { return setTimeout(fit, ms); });
+  }
+  function load(url, replace) {
+    status.hidden = false;
+    status.textContent = TXT[lang()].loading;
+    frame.style.height = "";
+    /* replace=true (language switch inside the Nota) must not add a history entry, so Back still returns to the list */
+    try {
+      if (replace && frame.contentWindow && frame.getAttribute("src") && frame.getAttribute("src") !== "about:blank") { frame.contentWindow.location.replace(url); frame.setAttribute("src", url); return; }
+    } catch (e) {}
+    try {
+      if (frame.getAttribute("data-loaded") === "1" && frame.contentWindow) { frame.contentWindow.location.replace(url); frame.setAttribute("src", url); return; }
+    } catch (e) {}
+    frame.setAttribute("data-loaded", "1");
+    frame.src = url;
+  }
+  frame.addEventListener("load", function () {
+    if (!open) return;
+    var d = null;
+    try { d = frame.contentDocument; } catch (e) {}
+    if (!d || !d.body || /\/ceafe-media\/?$/.test((d.location && d.location.pathname) || "")) {
+      status.hidden = false; status.textContent = TXT[lang()].error;
+    } else { status.hidden = true; }
+    try { current = d && d.location ? d.location.href : current; } catch (e) {}
+    decorate();
+  });
+
+  function show(url, push) {
+    labels();
+    if (!open) {
+      savedScroll = window.pageYOffset || 0;
+      open = true;
+      root.classList.add("ceafe-reading");
+      reader.hidden = false;
+    }
+    current = url;
+    setPdf("");
+    if (push) {
+      try { history.pushState({ ceafeNota: relOf(url) }, "", urlWith(relOf(url))); pushed = true; } catch (e) {}
+    }
+    load(url);
+    scrollParentTop();
+    setTimeout(scrollParentTop, 250);
+  }
+  function hide(restoreScroll) {
+    if (!open) return;
+    open = false;
+    reader.hidden = true;
+    root.classList.remove("ceafe-reading");
+    if (ro) { try { ro.disconnect(); } catch (e) {} }
+    timers.forEach(clearTimeout);
+    /* keep the iframe document: resetting it to about:blank would add history entries and break Back */
+    if (restoreScroll) { try { window.scrollTo(0, savedScroll); } catch (e) {} }
+  }
+  function back() {
+    if (pushed && paramNota()) { pushed = false; history.back(); return; }
+    if (paramNota()) { try { history.replaceState(history.state, "", urlWith("")); } catch (e) {} }
+    hide(true);
+  }
+  reader.querySelectorAll("[data-cnr-back]").forEach(function (b) { b.addEventListener("click", back); });
+  document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && open) back(); });
+
+  document.addEventListener("click", function (ev) {
+    if (ev.defaultPrevented && ev.button !== 0) return;
+    if (ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (!a || reader.contains(a)) return;
+    if (!(a.matches("a.cn-card") || a.matches("a.cmw-note") || a.matches("a.cn-story"))) return;
+    var n = normalize(a.href);
+    if (!n) return;
+    ev.preventDefault();
+    ev.stopPropagation();
+    show(n.url, true);
+  }, true);
+
+  window.addEventListener("popstate", function () {
+    var n = paramNota();
+    if (n) {
+      var url = absOf(n);
+      if (!open || url !== current) { pushed = true; show(url, false); }
+    } else if (open) { pushed = false; hide(true); }
+  });
+  /* language switch of the host page: refresh the reader labels */
+  try {
+    new MutationObserver(function () { if (open) labels(); }).observe(root, { attributes: true, attributeFilter: ["data-lang"] });
+  } catch (e) {}
+  window.addEventListener("resize", function () { if (open) fit(); });
+
+  var initial = paramNota();
+  if (initial) {
+    var n0 = normalize(absOf(initial));
+    if (n0) { pushed = false; show(n0.url, false); }
+  }
+})();
+</script>
+<style id="ceafe-bottom-spacing">
+/* CEAFE bottom spacing (27 Dec 2026, Félix): until there is advertising (banner), the same tight distance from the end of the page content to the footer on every page. */
+#ceafe-notas { padding-bottom: 24px !important; }
+/* the hidden inline reader follows the Notas section, so its 38px section margin stayed below the last note */
+#ceafe-notas > .cn-sec#notas { margin-bottom: 0 !important; }
+</style>
+<style id="ceafe-full-headlines-css">
+/* 29 Dec 2026 (Félix): every news headline is shown in full; font size adapts automatically. */
+#ceafe-notas :is(.cmw-note-h, .cn-note-h, .cmw-lead-h, a.cmw-story, [data-latest] li a, [data-latest] li > div > span:not(.cmw-tag)) {
+  display: block !important;
+  -webkit-line-clamp: unset !important;
+  line-clamp: unset !important;
+  -webkit-box-orient: initial !important;
+  text-overflow: clip !important;
+  overflow: visible !important;
+  height: auto !important;
+  max-height: none !important;
+  white-space: normal !important;
+  overflow-wrap: break-word;
+  word-break: normal;
+  min-width: 0;
+  max-width: 100%;
+  flex-shrink: 0 !important;
+}
+</style>
+<script id="ceafe-full-headlines-js">
+(function () {
+  "use strict";
+  var root = document.getElementById("ceafe-notas");
+  if (!root) return;
+  var SELECTOR = '.cmw-note-h, .cn-note-h, .cmw-lead-h, a.cmw-story, [data-latest] li a, [data-latest] li > div > span:not(.cmw-tag)';
+  var state = new WeakMap();
+  var widths = new WeakMap();
+  var observed = new Set();
+  var timer = null, forceNext = false;
+  var ro = window.ResizeObserver ? new ResizeObserver(function (entries) {
+    var changed = false;
+    entries.forEach(function (en) {
+      var w = en.contentRect.width;
+      var old = widths.get(en.target);
+      widths.set(en.target, w);
+      if (old === undefined || Math.abs(old - w) > 0.5) changed = true;
+    });
+    if (changed) schedule(false);
+  }) : null;
+
+  function fits(e, lines) {
+    var s = getComputedStyle(e);
+    var fs = parseFloat(s.fontSize);
+    var lh = parseFloat(s.lineHeight);
+    if (!isFinite(lh)) lh = fs * 1.25;
+    var pad = (parseFloat(s.paddingTop) || 0) + (parseFloat(s.paddingBottom) || 0);
+    var h = e.getBoundingClientRect().height - pad;
+    return h <= lines * lh + 1 && e.scrollWidth <= e.clientWidth + 1;
+  }
+
+  function setSize(e, size) {
+    e.style.setProperty("font-size", size + "px", "important");
+  }
+
+  function fit(e, force) {
+    if (e.matches(".cmw-note-h, .cn-note-h")) {
+      var adaptiveLead=e.closest(".np-lead");
+      if(adaptiveLead){
+        var ai=adaptiveLead.querySelector(".cmw-note-thumb,.cn-thumb");
+        var ab=adaptiveLead.querySelector(".cmw-note-body,.cn-note-body");
+        if(ai&&ab&&!ai.classList.contains("chart")&&ab.getBoundingClientRect().left>=ai.getBoundingClientRect().right-1&&ai.getBoundingClientRect().width>0){
+          state.delete(e);
+          return;
+        }
+      }
+    }
+    if (!e.getClientRects().length || !e.parentElement || !e.parentElement.getBoundingClientRect().width) {
+      state.delete(e);
+      return;
+    }
+    var parent = e.parentElement;
+    var area = e.closest(".np-lead, .np-secondary, .np-lower, .np-rest");
+    var lead = !!(e.closest(".np-lead"));
+    var card = e.closest(".cmw-note, .cn-note");
+    var sig = [e.textContent, Math.round(parent.getBoundingClientRect().width * 10), window.innerWidth,
+      area ? area.className : "", card ? card.className : "", document.documentElement.lang].join("|");
+    if (!force && state.get(e) === sig) return;
+    e.style.removeProperty("font-size");
+    e.style.removeProperty("line-height");
+    e.style.removeProperty("overflow-wrap");
+    var min = lead ? 20 : 16;
+    var base = parseFloat(getComputedStyle(e).fontSize) || min;
+    if (base < min) base = min;
+    var lines = lead ? 5 : (e.closest(".np-rest") ? 3 : 4);
+    setSize(e, base);
+    // Ensure the line box contains the font's ascenders and descenders.
+    var s = getComputedStyle(e);
+    if (e.scrollHeight > e.clientHeight) {
+      var ratio = parseFloat(s.lineHeight) / parseFloat(s.fontSize);
+      if (!isFinite(ratio)) ratio = 1.2;
+      for (var r = Math.max(ratio, 1.2); r <= 1.61; r += 0.04) {
+        e.style.setProperty("line-height", r.toFixed(2), "important");
+        if (e.scrollHeight <= e.clientHeight) break;
+      }
+    }
+    if (!fits(e, lines)) {
+      var size = base;
+      while (size > min) {
+        size = Math.max(min, Math.ceil(size - 1) === size ? size - 1 : Math.floor(size - 0.0001));
+        if (size === base) size = Math.max(min, base - 1);
+        setSize(e, size);
+        if (fits(e, lines)) break;
+      }
+    }
+    if (e.scrollWidth > e.clientWidth + 1) e.style.setProperty("overflow-wrap", "anywhere", "important");
+    if (e.scrollHeight > e.clientHeight) {
+      var st = getComputedStyle(e);
+      var rt = parseFloat(st.lineHeight) / parseFloat(st.fontSize);
+      if (!isFinite(rt)) rt = 1.2;
+      for (var rr = rt + 0.04; rr <= 1.8; rr += 0.04) {
+        e.style.setProperty("line-height", rr.toFixed(2), "important");
+        if (e.scrollHeight <= e.clientHeight) break;
+      }
+    }
+    state.set(e, sig);
+  }
+
+  function run(force) {
+    var all = Array.prototype.slice.call(root.querySelectorAll(SELECTOR));
+    all.forEach(function (e) {
+      if (ro && e.parentElement && !observed.has(e.parentElement)) {
+        observed.add(e.parentElement);
+        ro.observe(e.parentElement);
+      }
+      fit(e, force);
+    });
+    observed.forEach(function (p) {
+      if (!p.isConnected) { ro.unobserve(p); observed.delete(p); }
+    });
+  }
+  function schedule(force) {
+    forceNext = forceNext || !!force;
+    if (timer !== null) return;
+    timer = setTimeout(function () {
+      timer = null;
+      var f = forceNext;
+      forceNext = false;
+      run(f);
+    }, 30);
+  }
+  function relevant(m) {
+    var t = m.target.nodeType === 1 ? m.target : m.target.parentElement;
+    if (!t) return false;
+    if (t.closest("[data-xwall], .cmw-xwall")) return false;
+    if (m.type === "attributes" || m.type === "characterData") return true;
+    if (t.closest(SELECTOR) || t.closest(".cmw-note-body, .cn-note-body")) return true;
+    var nodes = Array.prototype.slice.call(m.addedNodes || []);
+    return nodes.some(function (n) {
+      return n.nodeType === 1 && (n.matches(SELECTOR) || !!n.querySelector(SELECTOR) ||
+        n.matches(".np-front, .np-lead, .np-secondary, .np-lower, .np-rest, .cmw-note, .cn-note"));
+    });
+  }
+  new MutationObserver(function (ms) {
+    if (ms.some(relevant)) schedule(false);
+  }).observe(root, {childList: true, subtree: true, characterData: true, attributes: true,
+    attributeFilter: ["hidden", "class", "data-lang", "lang"]});
+  new MutationObserver(function () { schedule(true); })
+    .observe(document.documentElement, {attributes: true, attributeFilter: ["lang"]});
+  window.addEventListener("resize", function () { schedule(true); });
+  window.addEventListener("pageshow", function () { schedule(true); });
+  window.addEventListener("load", function () { schedule(true); });
+  if (document.fonts) {
+    if (document.fonts.ready) document.fonts.ready.then(function () { schedule(true); });
+    if (document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", function () { schedule(true); });
+  }
+  document.addEventListener("toggle", function () { schedule(false); }, true);
+  run(true);
+})();
+</script>
+<!-- CEAFE share tools (30 Dec 2026): PDF icon + X / WhatsApp / email / copy link. No third-party scripts. -->
+<style id="cf-tools-css">
+.cf-tools{display:flex;align-items:center;flex-wrap:wrap;gap:2px;margin:2px 0 14px;padding:0;font-family:"Source Sans Pro","Source Sans 3",Montserrat,Arial,sans-serif;position:relative;text-align:left;text-indent:0}
+.cf-tools[hidden]{display:none!important}
+.cf-tools .cf-tool{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;min-width:36px;padding:0;margin:0;border:0;border-radius:50%;background:transparent;color:#003399!important;cursor:pointer;text-decoration:none!important;line-height:0;-webkit-appearance:none;appearance:none;transition:background-color .15s}
+.cf-tools .cf-tool:hover{background:#e8eefb}
+.cf-tools .cf-tool:focus{outline:none}
+.cf-tools .cf-tool:focus-visible{outline:2px solid #003399;outline-offset:2px;background:#e8eefb}
+.cf-tools .cf-tool svg{width:21px;height:21px;display:block;fill:currentColor;pointer-events:none}
+.cf-tools .cf-tool-pdf svg{width:25px;height:25px}
+.cf-tools .cf-sep{display:inline-block;width:1px;height:20px;background:#c9d1e3;margin:0 6px}
+.cf-tools .cf-tool[hidden],.cf-tools .cf-sep[hidden]{display:none!important}
+.cf-tools .cf-status{font-size:13px;font-weight:600;color:#003399;margin-left:6px;line-height:1.2;white-space:nowrap}
+.cf-tools .cf-status:empty{display:none}
+.cf-tools .cf-manual{flex-basis:100%;display:flex;align-items:center;gap:8px;margin-top:6px;font-size:13px;color:#333}
+.cf-tools .cf-manual[hidden]{display:none!important}
+.cf-tools .cf-manual input{flex:1 1 auto;min-width:0;max-width:520px;font:inherit;font-size:13px;padding:6px 8px;border:1px solid #003399;border-radius:3px;color:#1c1c1c;background:#fff}
+.cf-tools-inline{margin:0 0 0 4px;display:inline-flex;vertical-align:middle}
+.cf-tools-inline .cf-tool{width:32px;height:32px;min-width:32px}
+@media (max-width:767px),(pointer:coarse){
+  .cf-tools .cf-tool,.cf-tools-inline .cf-tool{width:44px;height:44px;min-width:44px}
+  .cf-tools .cf-tool svg{width:23px;height:23px}
+  .cf-tools .cf-tool-pdf svg{width:27px;height:27px}
+}
+.cf-tools{flex-direction:row;flex-wrap:nowrap;white-space:nowrap}
+.cf-tools .cf-tool,.cf-tools .cf-sep{flex-shrink:0}
+.cf-tools .cf-share-links:not([hidden]),.cf-tools .cf-share-native:not([hidden]){display:inline-flex;flex-direction:row;flex-wrap:nowrap;align-items:center;flex:0 0 auto;white-space:nowrap}
+.cf-tools:has(>.cf-manual:not([hidden])),.cf-tools:has(>.cf-status:not(:empty)){flex-wrap:wrap}
+@media (max-width:1024px){
+#ceafe-mw [data-video-pane] .cmw-pane-top{display:grid;grid-template-columns:minmax(0,1fr) auto;row-gap:2px}
+#ceafe-mw [data-video-pane] .cmw-pane-top>.cmw-nav{justify-self:end;white-space:nowrap}
+#ceafe-mw [data-video-pane] .cmw-pane-top>.cf-tools{grid-column:1 / -1;grid-row:2;width:100%;display:flex;margin:0}
+}
+@media (max-width:600px){
+#ceafe-mw [data-video-pane] .cmw-pane-top{grid-template-columns:minmax(0,1fr) auto;column-gap:8px}
+#ceafe-mw [data-video-pane] .cmw-pane-top>.cmw-kicker{grid-column:1 / -1;grid-row:1}
+#ceafe-mw [data-video-pane] .cmw-pane-top>.cf-tools{grid-column:1;grid-row:2}
+#ceafe-mw [data-video-pane] .cmw-pane-top>.cmw-nav{grid-column:2;grid-row:2}
+#ceafe-mw [data-video-pane] .cmw-pane-top>.cf-tools{flex-wrap:nowrap}
+#ceafe-mw [data-video-pane] .cmw-pane-top>.cf-tools .cf-status{white-space:normal;min-width:0;flex:1 1 0;font-size:11px;margin-left:2px}
+}
+@media print{.cf-tools{display:none!important}}
+</style>
+<script id="cf-tools-js">
+(function () {
+  "use strict";
+  if (window.CEAFETools) return;
+  /* Set to false to remove WhatsApp everywhere (order stays PDF, X, email, copy link). */
+  var WHATSAPP = true;
+  var SITE = "https://www.ceafe.eu";
+  var MEDIA = "https://fceafe.github.io/ceafe-media/";
+
+  var ICON = {
+    pdf: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 1.5h8.2L19.5 6.8V22.5H6z" fill="#fff" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M14 1.5v5.5h5.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><rect x="2.2" y="11.2" width="16.2" height="7.2" rx="1.2" fill="currentColor"/><text x="10.3" y="16.7" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="5.6" fill="#fff" letter-spacing=".2">PDF</text></svg>',
+    x: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
+    wa: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>',
+    mail: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.4 2L12 12.3 19.6 7zM20 8.7l-7.4 5.2a1 1 0 0 1-1.2 0L4 8.7V17h16z"/></svg>',
+    link: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a3 3 0 0 1 4.2 4.2l-2 2a3 3 0 0 1-3.5.6l1.6-1.6a1 1 0 0 0 .5-.3l2-2a1 1 0 0 0-1.4-1.4l-3.5 3.5a1 1 0 0 1-1.4 0zm2.8-2.8a1 1 0 0 1 0 1.4l-3.5 3.5a3 3 0 0 1-4.2-4.2l2-2a3 3 0 0 1 3.5-.6L9.6 10.3a1 1 0 0 0-.5.3l-2 2a1 1 0 0 0 1.4 1.4l3.5-3.5a1 1 0 0 1 1.4 0z"/></svg>',
+    share: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6l4.2 4.2-1.4 1.4L13 6.4V15h-2V6.4L9.2 8.2 7.8 6.8zM5 10h4v2H6v8h12v-8h-3v-2h4a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1z"/></svg>'
+  };
+  var TXT = {
+    es: { pdf: "Descargar PDF", sectionPdf: "Descargar el PDF de la secci\u00f3n", x: "Compartir en X", wa: "Compartir por WhatsApp", mail: "Compartir por email", copy: "Copiar enlace", copied: "Enlace copiado", manual: "Copia este enlace:", share: "Compartir", group: "PDF y compartir" },
+    en: { pdf: "Download PDF", sectionPdf: "Download the section PDF", x: "Share on X", wa: "Share on WhatsApp", mail: "Share by email", copy: "Copy link", copied: "Link copied", manual: "Copy this link:", share: "Share", group: "PDF and sharing" }
+  };
+  function L(lang) { return TXT[lang === "en" ? "en" : "es"]; }
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;"); }
+  function clean(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").trim(); }
+
+  /* Policy check: inside the IONOS iframe, web-share / clipboard-write are only allowed if the iframe has allow="..." */
+  function allowed(feature) {
+    try {
+      var fp = document.featurePolicy || document.permissionsPolicy;
+      if (fp && fp.allowsFeature) return fp.allowsFeature(feature);
+    } catch (e) {}
+    return true;
+  }
+  function isMobile() {
+    try { return window.matchMedia("(max-width: 767px), (pointer: coarse)").matches; } catch (e) { return false; }
+  }
+  function nativeShareOK() {
+    return isMobile() && typeof navigator.share === "function" && allowed("web-share");
+  }
+
+  function links(title, url) {
+    var text = clean(title);
+    var both = text ? text + " " + url : url;
+    return {
+      x: "https://x.com/intent/post?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(url),
+      wa: "https://wa.me/?text=" + encodeURIComponent(both),
+      mail: "mailto:?subject=" + encodeURIComponent(text) + "&body=" + encodeURIComponent(both)
+    };
+  }
+
+  function btn(tag, cls, label, icon, attrs) {
+    return "<" + tag + ' class="cf-tool ' + cls + '" ' + (attrs || "") + ' aria-label="' + esc(label) + '" title="' + esc(label) + '">' + icon + "</" + tag + ">";
+  }
+
+  /* opts: {lang, title, url, pdf, pdfLabel, native} ; native=false disables the native-share button (reader inside iframe) */
+  function html(o) {
+    var t = L(o.lang), u = links(o.title, o.url), h = "";
+    if (o.pdf) {
+      var pl = o.pdfLabel || t.pdf;
+      h += btn("a", "cf-tool-pdf", pl, ICON.pdf, 'href="' + esc(o.pdf) + '" download="' + esc((o.pdf.split("#")[0].split("?")[0].split("/").pop()) || "ceafe.pdf") + '" data-cf-pdf');
+      h += '<span class="cf-sep" aria-hidden="true"></span>';
+    }
+    var native = o.native !== false && nativeShareOK();
+    h += '<span class="cf-share-links"' + (native ? " hidden" : "") + ">";
+    h += btn("a", "cf-tool-x", t.x, ICON.x, 'href="' + esc(u.x) + '" target="_blank" rel="noopener noreferrer" data-cf-x');
+    if (WHATSAPP) h += btn("a", "cf-tool-wa", t.wa, ICON.wa, 'href="' + esc(u.wa) + '" target="_blank" rel="noopener noreferrer" data-cf-wa');
+    h += btn("a", "cf-tool-mail", t.mail, ICON.mail, 'href="' + esc(u.mail) + '" target="_blank" rel="noopener noreferrer" data-cf-mail');
+    h += btn("button", "cf-tool-copy", t.copy, ICON.link, 'type="button" data-cf-copy');
+    h += "</span>";
+    h += '<span class="cf-share-native"' + (native ? "" : " hidden") + ">" + btn("button", "cf-tool-native", t.share, ICON.share, 'type="button" data-cf-native') + "</span>";
+    h += '<span class="cf-status" role="status" aria-live="polite" data-cf-status></span>';
+    h += '<span class="cf-manual" data-cf-manual hidden><label>' + esc(t.manual) + ' <input type="text" readonly data-cf-manual-input></label></span>';
+    return h;
+  }
+
+  function fill(el, o) {
+    var lang = o.lang === "en" ? "en" : "es";
+    el.setAttribute("data-lang", lang);
+    el.setAttribute("data-title", clean(o.title));
+    el.setAttribute("data-url", o.url);
+    el.setAttribute("role", "group");
+    el.setAttribute("aria-label", L(lang).group);
+    if (o.native === false) el.setAttribute("data-native", "0");
+    el.innerHTML = html({ lang: lang, title: o.title, url: o.url, pdf: o.pdf, pdfLabel: o.pdfLabel, native: o.native });
+    el.hidden = false;
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;";
+    document.body.appendChild(ta);
+    var ok = false;
+    try { ta.select(); ta.setSelectionRange(0, text.length); ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function showManual(box, url) {
+    var m = box.querySelector("[data-cf-manual]");
+    if (!m) return;
+    m.hidden = false;
+    var inp = m.querySelector("input");
+    inp.value = url;
+    try { inp.focus(); inp.select(); } catch (e) {}
+  }
+  function copied(box, lang) {
+    var st = box.querySelector("[data-cf-status]");
+    if (!st) return;
+    st.textContent = L(lang).copied;
+    clearTimeout(box.__cfT);
+    box.__cfT = setTimeout(function () { st.textContent = ""; }, 2500);
+  }
+  function doCopy(box) {
+    var url = box.getAttribute("data-url") || "";
+    var lang = box.getAttribute("data-lang") || "es";
+    var done = function () { copied(box, lang); };
+    var fail = function () { if (fallbackCopy(url)) done(); else showManual(box, url); };
+    if (navigator.clipboard && navigator.clipboard.writeText && allowed("clipboard-write")) {
+      try { navigator.clipboard.writeText(url).then(done, fail); } catch (e) { fail(); }
+    } else fail();
+  }
+  function doNative(box) {
+    var url = box.getAttribute("data-url") || "";
+    var title = box.getAttribute("data-title") || "";
+    try {
+      navigator.share({ title: title, text: title, url: url }).catch(function (err) {
+        if (err && err.name === "AbortError") return;
+        revealLinks(box);
+      });
+    } catch (e) { revealLinks(box); }
+  }
+  function revealLinks(box) {
+    var a = box.querySelector(".cf-share-links"), n = box.querySelector(".cf-share-native");
+    if (a) a.hidden = false;
+    if (n) n.hidden = true;
+  }
+
+  document.addEventListener("click", function (ev) {
+    var t = ev.target && ev.target.closest ? ev.target.closest("[data-cf-copy],[data-cf-native]") : null;
+    if (!t) return;
+    var box = t.closest(".cf-tools");
+    if (!box) return;
+    ev.preventDefault();
+    ev.stopPropagation();
+    if (t.hasAttribute("data-cf-copy")) doCopy(box); else doNative(box);
+  }, false);
+
+  /* Upgrade server-rendered rows in article pages (links are already in the HTML; JS only swaps in native share on mobile). */
+  function enhanceStatic() {
+    var boxes = document.querySelectorAll(".cf-tools[data-cf-static]");
+    for (var i = 0; i < boxes.length; i++) {
+      var box = boxes[i];
+      if (!WHATSAPP) { var w = box.querySelector(".cf-tool-wa"); if (w && w.parentNode) w.parentNode.removeChild(w); }
+      if (box.getAttribute("data-native") !== "0" && nativeShareOK()) {
+        var a = box.querySelector(".cf-share-links"), n = box.querySelector(".cf-share-native");
+        if (a && n) { a.hidden = true; n.hidden = false; }
+      }
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", enhanceStatic); else enhanceStatic();
+
+  /* ---------- share URLs ---------- */
+  function sitePath(lang, page) {
+    var en = lang === "en";
+    if (page === "analisis") return SITE + (en ? "/en-gb/analisis" : "/analisis");
+    if (page === "notas") return SITE + (en ? "/en-gb/page-2" : "/page-2");
+    if (page === "temas") return SITE + (en ? "/en-gb/temas" : "/temas");
+    return SITE + (en ? "/en-gb" : "/");
+  }
+  /* News: the story's own article page (has its own og:title / og:image). Always the github.io URL of that page. */
+  function articleUrl(href) {
+    try { var u = new URL(href, MEDIA); return MEDIA + u.pathname.replace(/^\/+/, "").replace(/^ceafe-media\//, ""); } catch (e) { return href; }
+  }
+  function langOf(doc) {
+    var l = "";
+    try { l = (doc.documentElement.getAttribute("lang") || "").toLowerCase(); } catch (e) {}
+    return l.indexOf("en") === 0 ? "en" : "es";
+  }
+
+  window.CEAFETools = { fill: fill, html: html, links: links, sitePath: sitePath, articleUrl: articleUrl, langOf: langOf, whatsapp: WHATSAPP, nativeShareOK: nativeShareOK, allowed: allowed };
+})();
+</script>
+<script id="cf-tools-reader">
+/* CEAFE reader (30 Dec 2026): the article page inside the reader already carries the PDF/share row under its date.
+   Hide the reader's own blue PDF buttons, and add the row if an older article page does not have it yet. */
+(function () {
+  "use strict";
+  var T = window.CEAFETools;
+  var reader = document.getElementById("ceafe-nota-reader");
+  if (!T || !reader) return;
+  var frame = reader.querySelector("[data-cnr-frame]");
+  if (!frame) return;
+  function rootLang() {
+    var r = reader.parentNode;
+    var l = (r && r.getAttribute && r.getAttribute("data-lang")) || document.documentElement.lang || "es";
+    return l.toLowerCase().indexOf("en") === 0 ? "en" : "es";
+  }
+  function sync() {
+    var d;
+    try { d = frame.contentDocument; } catch (e) { return; }
+    if (!d || !d.body || !d.querySelector("#cf-story")) return;
+    reader.querySelectorAll("[data-cnr-pdf]").forEach(function (a) { a.hidden = true; a.setAttribute("data-cf-replaced", "1"); });
+    if (d.querySelector(".cf-tools")) return;
+    var dl = d.querySelector(".dateline");
+    if (!dl) return;
+    if (!d.getElementById("cf-tools-css")) {
+      var css = document.getElementById("cf-tools-css");
+      if (css) d.head.appendChild(d.importNode(css, true));
+    }
+    var lang = T.langOf(d) === "en" ? "en" : rootLang();
+    var h1 = d.querySelector("h1.headline");
+    var canon = d.querySelector('link[rel="canonical"]');
+    var url = canon ? canon.href : T.articleUrl(d.location.href);
+    var pb = d.querySelector('.actions a.btn[href*=".pdf"]');
+    var pdf = pb ? pb.getAttribute("href") : "";
+    var pdfLabel = pb ? pb.textContent.trim() : "";
+    if (pb) pb.parentNode.removeChild(pb);
+    var box = d.createElement("div");
+    box.className = "cf-tools";
+    dl.parentNode.insertBefore(box, dl.nextSibling);
+    T.fill(box, { lang: lang, title: h1 ? h1.textContent : d.title, url: url, pdf: pdf, pdfLabel: pdfLabel, native: false });
+    box.addEventListener("click", function (ev) {
+      var t = ev.target && ev.target.closest ? ev.target.closest("[data-cf-copy]") : null;
+      if (!t) return;
+      /* copy handled by this page's listener only if the event reaches it; the child document has no listener, so copy here */
+      var u = box.getAttribute("data-url");
+      var st = box.querySelector("[data-cf-status]");
+      var ok = function () { st.textContent = lang === "en" ? "Link copied" : "Enlace copiado"; setTimeout(function () { st.textContent = ""; }, 2500); };
+      if (navigator.clipboard && navigator.clipboard.writeText && T.allowed("clipboard-write")) navigator.clipboard.writeText(u).then(ok, function () { fallback(d, box, u, ok); });
+      else fallback(d, box, u, ok);
+    });
+  }
+  function fallback(d, box, u, ok) {
+    var ta = d.createElement("textarea");
+    ta.value = u; d.body.appendChild(ta); ta.select();
+    var done = false;
+    try { done = d.execCommand("copy"); } catch (e) {}
+    d.body.removeChild(ta);
+    if (done) return ok();
+    var m = box.querySelector("[data-cf-manual]");
+    if (m) { m.hidden = false; m.querySelector("input").value = u; }
+  }
+  frame.addEventListener("load", function () { setTimeout(sync, 0); setTimeout(sync, 400); });
+  new MutationObserver(function () { if (!reader.hidden) sync(); }).observe(reader, { attributes: true, attributeFilter: ["hidden"] });
+})();
+</script>
+<style id="cf-tools-reader-css">
+  #ceafe-nota-reader .cnr-pdf[data-cf-replaced] { display: none !important; }
+</style>
+<script id="cf-tools-notas">
+/* CEAFE Notas & Videos diarios (30 Dec 2026): share row on each daily video card, next to "Ver en YouTube". */
+(function () {
+  "use strict";
+  var T = window.CEAFETools;
+  var root = document.getElementById("ceafe-notas");
+  if (!T || !root) return;
+  function lang() { return (root.getAttribute("data-lang") || "es").indexOf("en") === 0 ? "en" : "es"; }
+  function refresh() {
+    var l = lang();
+    root.querySelectorAll(".cv-card").forEach(function (card) {
+      var a = card.querySelector("a.cv-yt[href*='watch?v=']");
+      var foot = card.querySelector(".cv-foot");
+      if (!a || !foot) return;
+      var m = /[?&]v=([A-Za-z0-9_-]{6,})/.exec(a.getAttribute("href") || "");
+      if (!m) return;
+      var vl = card.getAttribute("data-video-lang") === "en" ? "en" : (card.getAttribute("data-video-lang") === "es" ? "es" : l);
+      var tEl = card.querySelector(".cv-title");
+      var title = tEl ? tEl.textContent : "";
+      var key = "cv|" + vl + "|" + m[1];
+      var box = foot.querySelector(".cf-tools");
+      if (box && box.getAttribute("data-key") === key) return;
+      if (box) box.parentNode.removeChild(box);
+      box = document.createElement("div");
+      box.className = "cf-tools cf-tools-inline";
+      box.setAttribute("data-key", key);
+      foot.appendChild(box);
+      T.fill(box, { lang: vl, title: title, url: "https://www.youtube.com/watch?v=" + encodeURIComponent(m[1]) });
+    });
+  }
+  var pending = false;
+  function schedule() { if (pending) return; pending = true; setTimeout(function () { pending = false; refresh(); }, 40); }
+  new MutationObserver(schedule).observe(root, { childList: true, subtree: true, attributes: true, attributeFilter: ["data-lang"] });
+  schedule();
+})();
+</script>
+<style id="cf-tools-notas-css">
+  #ceafe-notas .cv-foot { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+  #ceafe-notas .cv-foot .cf-tools-inline { margin: 0; }
+</style>
+<style id="ceafe-separate-card-links-css">
+.ceafe-split-card{cursor:pointer}
+.ceafe-split-card a.ceafe-story-title{color:inherit!important;text-decoration:none;cursor:pointer}
+.ceafe-split-card a.ceafe-card-section{color:var(--blue,#003399)!important;text-decoration:none;cursor:pointer;position:relative;z-index:1}
+.ceafe-split-card a.ceafe-card-section:hover,.ceafe-split-card a.ceafe-card-section:focus-visible,
+.ceafe-split-card a.ceafe-story-title:hover{text-decoration:underline;text-underline-offset:3px}
+.ceafe-split-card a:focus-visible{outline:2px solid #003399;outline-offset:3px}
+#ceafe-notas #notas>.cn-sec-head{align-items:center;justify-content:flex-start;gap:10px 28px}
+#ceafe-notas .cn-news-sections{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding-left:24px;border-left:1px solid var(--rule)}
+#ceafe-notas .cn-news-sections a{font-family:var(--font-head,sans-serif);font-size:14px;font-weight:700;line-height:1.4;color:var(--blue,#003399);text-decoration:none}
+#ceafe-notas .cn-news-sections a:hover,#ceafe-notas .cn-news-sections a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+#ceafe-notas .cn-news-sections a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+@media(max-width:760px){#ceafe-notas .cn-news-sections{padding:0;border-left:0;gap:6px 16px}}
+#ceafe-notas [hidden],#ceafe-notas .cn-dates[hidden]{display:none!important}
+#ceafe-notas .np-front[data-news-layout] .np-rest{display:block}
+@media(min-width:761px){#ceafe-notas .np-front[data-news-layout] .np-rest .cn-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}}
+#ceafe-notas .ceafe-lead-block{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin:0 0 14px}
+#ceafe-notas .ceafe-lead-block .ceafe-live-topic{display:block!important;flex:1 1 auto;min-width:0;font-family:var(--font-head,sans-serif);font-size:30px;font-weight:800;line-height:1.15;color:#102a56;margin:0;text-align:left;text-transform:none;letter-spacing:normal}
+#ceafe-notas .ceafe-lead-section{display:block;margin-left:auto;font-family:var(--font-head,sans-serif);font-size:13px;font-weight:700;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;color:var(--blue,#003399);text-align:right;white-space:nowrap}
+#ceafe-notas .ceafe-live-prefix{color:#c00018!important}
+#ceafe-notas .cn-note[data-lead-special] .cn-note-h{margin-bottom:12px}
+@media(max-width:640px){#ceafe-notas .ceafe-lead-block{display:block}#ceafe-notas .ceafe-lead-section{margin:6px 0 0;text-align:left}#ceafe-notas .ceafe-lead-block .ceafe-live-topic{font-size:25px}}
+</style>
+<script id="ceafe-separate-card-links-js">
+(function(){
+ "use strict";
+ var home=!!document.getElementById("ceafe-mw");
+ var root=document.getElementById(home?"ceafe-mw":"ceafe-notas");
+ if(!root)return;
+ var names={
+  es:{conflictos:"Conflictos",actualidad:"Actualidad","industria-defensa":"Industria de Defensa",economia:"Economía"},
+  en:{conflictos:"Conflicts",actualidad:"World","industria-defensa":"Defence Industry",economia:"Economy"}
+ };
+ function lang(){return (root.getAttribute("data-lang")||document.documentElement.lang||"es").toLowerCase().indexOf("en")===0?"en":"es";}
+ function sectionOf(card){
+   var n=home?card:card.closest(".cn-note");
+   var s=n&&(n.getAttribute("data-news-section")||n.getAttribute("data-np-sec"));
+   if(s&&names.es[s])return s;
+   var parent=card.closest(".cn-box,.cmw-card");
+   if(parent){
+     s=parent.getAttribute("data-slug")||parent.getAttribute("data-np-slug");
+     if(s&&names.es[s])return s;
+     var l=parent.querySelector("a.cmw-sec-link,a.cn-sec-link");
+     if(l){try{s=new URL(l.href,location.href).searchParams.get("seccion");if(s&&names.es[s])return s;}catch(e){}}
+   }
+   var href=card.getAttribute("data-story-href")||card.getAttribute("href")||"";
+   var m=href.match(/\/(?:notas\/[^/]+|briefs-sections)\/([^/]+)\//);
+   return m&&names.es[m[1]]?m[1]:"";
+ }
+ function sectionUrl(slug){
+   var l=lang();
+   if(home)return (l==="en"?"https://www.ceafe.eu/en-gb/page-2":"https://www.ceafe.eu/page-2")+"?seccion="+encodeURIComponent(slug);
+   var p=new URLSearchParams(location.search);
+   p.set("lang",l);p.set("seccion",slug);p.delete("section");
+   return location.pathname+"?"+p.toString();
+ }
+ function split(card){
+   var slug=sectionOf(card), l=lang();
+   if(card.tagName==="A"&&card.hasAttribute("href")){
+     var href=card.getAttribute("href");
+     var div=document.createElement("div");
+     Array.prototype.forEach.call(card.attributes,function(a){
+       if(a.name!=="href"&&a.name!=="target"&&a.name!=="rel")div.setAttribute(a.name,a.value);
+     });
+     div.setAttribute("data-story-href",href);
+     div.classList.add("ceafe-split-card");
+     while(card.firstChild)div.appendChild(card.firstChild);
+     card.parentNode.replaceChild(div,card);
+     card=div;
+     var h=card.querySelector(home?".cmw-note-h":".cn-note-h");
+     if(h){
+       var title=document.createElement("a");
+       title.className="cn-story ceafe-story-title";
+       title.setAttribute("href",href);
+       while(h.firstChild)title.appendChild(h.firstChild);
+       h.appendChild(title);
+     }
+   }
+   if(!slug)return;
+   var body=card.querySelector(home?".cmw-note-body":".cn-note-body");
+   if(!body)return;
+   var special=body.querySelector(".ceafe-lead-section");
+   var holder=special||body.querySelector(".np-kicker");
+   if(!holder){
+     holder=document.createElement("span");
+     holder.className="np-kicker";
+     body.insertBefore(holder,body.firstChild);
+   }else if(special){
+     body.querySelectorAll(".np-kicker").forEach(function(k){k.remove();});
+   }
+   var link=holder.querySelector("a[data-card-section-link]");
+   if(!link){
+     link=document.createElement("a");
+     link.className="ceafe-card-section";
+     link.setAttribute("data-card-section-link",slug);
+     holder.textContent="";
+     holder.appendChild(link);
+   }
+   var url=sectionUrl(slug), text=names[l][slug];
+   if(link.getAttribute("href")!==url)link.setAttribute("href",url);
+   if(link.textContent!==text)link.textContent=text;
+   var target=home?"_top":"_self";
+   if(link.getAttribute("target")!==target)link.setAttribute("target",target);
+ }
+ function run(){
+   var cards=root.querySelectorAll(home?".cmw-note":".cn-card");
+   Array.prototype.forEach.call(cards,split);
+   if(home){
+     root.querySelectorAll("a.cmw-sec-link, .np-secmore a").forEach(function(a){
+       var slug=a.getAttribute("data-np-secmore");
+       if(!slug){try{slug=new URL(a.href,location.href).searchParams.get("seccion");}catch(e){}}
+       if(slug&&names.es[slug]){
+         a.setAttribute("data-card-section-link",slug);
+         var url=sectionUrl(slug);
+         if(a.getAttribute("href")!==url)a.setAttribute("href",url);
+         if(a.getAttribute("target")!=="_top")a.setAttribute("target","_top");
+       }
+     });
+   }
+ }
+ window.ceafeSeparateCardLinks=run;
+ window.addEventListener("click",function(ev){
+   var t=ev.target&&ev.target.closest?ev.target:null;
+   if(!t)return;
+   var sec=t.closest("a[data-card-section-link]");
+   if(sec&&root.contains(sec)){
+     ev.stopImmediatePropagation();
+     if(ev.button!==0||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
+     var slug=sec.getAttribute("data-card-section-link");
+     if(!home&&window.ceafeOpenNewsSection){
+       ev.preventDefault();
+       window.ceafeOpenNewsSection(slug);
+     }else{
+       /* Follow the section's own link in the top-level window. */
+       ev.preventDefault();
+       var url=sectionUrl(slug);
+       try{window.top.location.href=url;}catch(e){window.location.href=url;}
+     }
+     return;
+   }
+   var card=t.closest(".ceafe-split-card");
+   if(card&&root.contains(card)){
+     if(t.closest("a,button,input,select,textarea,[data-pdf]"))return;
+     if(ev.button!==0||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
+     var selection=window.getSelection&&window.getSelection();
+     if(selection&&String(selection).length)return;
+     var title=card.querySelector("a.ceafe-story-title");
+     if(title){title.click();}
+   }
+ },true);
+ var observer=new MutationObserver(function(muts){
+   var relevant=muts.some(function(m){return m.type==="attributes"||(m.addedNodes&&m.addedNodes.length);});
+   if(!relevant)return;
+   observer.disconnect();
+   try{run();}finally{observe();}
+ });
+ function observe(){observer.observe(root,{childList:true,subtree:true,attributes:true,attributeFilter:["data-lang"]});}
+ run();observe();
+})();
+</script>
+
+<style id="ceafe-lead-section-placement">
+@media(min-width:641px){
+#ceafe-notas .ceafe-lead-block{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:6px 10px}
+#ceafe-notas .ceafe-lead-block .ceafe-live-topic{grid-column:1;grid-row:1;margin:0}
+#ceafe-notas .ceafe-lead-block .ceafe-lead-section{display:block;grid-column:2;grid-row:1;margin:0;padding-top:8px;text-align:right;font-size:11px;letter-spacing:.05em}
+}
+@media(max-width:640px){
+#ceafe-notas .ceafe-lead-block{display:block}
+#ceafe-notas .ceafe-lead-block .ceafe-lead-section{display:block;margin:6px 0 0;text-align:left}
+}
+</style><style id="ceafe-compact-lead-css">
+#ceafe-notas .np-lead .cmw-note,#ceafe-notas .np-lead .cmw-note-first,#ceafe-notas .np-lead .cn-card{align-items:start!important;align-content:start!important}
+#ceafe-notas .np-lead .cmw-note-thumb,#ceafe-notas .np-lead .cn-thumb{align-self:start!important;margin-top:0!important}
+#ceafe-notas .np-lead .cmw-note-body,#ceafe-notas .np-lead .cn-note-body{align-self:start!important;justify-content:flex-start!important;margin-top:0!important;padding-top:0!important}
+#ceafe-notas .ceafe-lead-block{display:block!important;margin:0 0 8px!important}
+#ceafe-notas .ceafe-lead-block .ceafe-live-topic{display:block!important;font-family:var(--font-head,sans-serif)!important;font-size:20px;font-weight:800;line-height:1.2!important;color:#c00018!important;margin:0 0 6px!important;padding:0!important;text-align:left!important;white-space:nowrap!important;letter-spacing:normal!important;text-transform:none!important}
+#ceafe-notas .ceafe-lead-block .ceafe-lead-meta{display:flex!important;flex-wrap:nowrap!important;align-items:baseline!important;justify-content:space-between!important;gap:12px!important;width:100%;white-space:nowrap!important;margin:0!important}
+#ceafe-notas .ceafe-lead-block .ceafe-lead-meta .ceafe-live-updated{display:block!important;flex:0 0 auto;font-size:13px;font-weight:600;line-height:1.4;margin:0!important;padding:0!important;white-space:nowrap!important;text-align:left!important;color:#465364!important}
+#ceafe-notas .ceafe-lead-block .ceafe-lead-meta .ceafe-lead-section{display:block!important;flex:0 0 auto;margin:0 0 0 auto!important;padding:0!important;text-align:right!important;font-size:11px;line-height:1.4;white-space:nowrap!important;letter-spacing:.05em!important}
+#ceafe-notas .np-lead .cmw-note .cmw-note-body:has(.ceafe-lead-block) .cmw-note-h,
+#ceafe-notas .np-lead .cn-note .cn-note-body:has(.ceafe-lead-block) .cn-note-h{font-size:clamp(28px,2.2vw,32px)!important;line-height:1.12!important;margin:0 0 8px!important}
+#ceafe-notas .np-lead .cmw-note-body:has(.ceafe-lead-block) .cmw-note-sum{font-size:17px;line-height:1.4}
+</style>
+<script id="ceafe-compact-lead-js">
+(function(){
+ "use strict";
+ var article=!!document.getElementById("cf-story");
+ var root=document.getElementById("ceafe-mw")||document.getElementById("ceafe-notas")||document.getElementById("cf-story");
+ if(!root)return;
+ var pending=false, observer=null;
+ function lang(){
+   var l=(root.getAttribute("data-lang")||document.documentElement.lang||"es").toLowerCase();
+   return l.indexOf("en")===0?"en":"es";
+ }
+ function widthOf(e){
+   var r=document.createRange();r.selectNodeContents(e);
+   return r.getBoundingClientRect().width;
+ }
+ function setSize(e,n){
+   var v=n.toFixed(1)+"px";
+   if(e.style.getPropertyValue("font-size")!==v)e.style.setProperty("font-size",v,"important");
+ }
+ function formatted(ms){
+   var l=lang(),d=new Date(ms);
+   var time=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Madrid",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(d);
+   var parts={};
+   new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Madrid",year:"numeric",month:"numeric",day:"numeric"}).formatToParts(d).forEach(function(p){parts[p.type]=p.value;});
+   var es=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+   var en=["January","February","March","April","May","June","July","August","September","October","November","December"];
+   var m=Number(parts.month)-1;
+   var tz=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Madrid",timeZoneName:"short"}).formatToParts(d).filter(function(p){return p.type==="timeZoneName";})[0].value;
+   if(tz==="GMT+1")tz="CET";if(tz==="GMT+2")tz="CEST";
+   return (l==="en"?"Updated: ":"Actualizado: ")+time+" "+tz+" · "+Number(parts.day)+(l==="en"?" ":" de ")+(l==="en"?en[m]:es[m])+(l==="en"?" ":" de ")+parts.year;
+ }
+ function arrange(){
+   if(article)return;
+   root.querySelectorAll(".ceafe-lead-block").forEach(function(block){
+     var body=block.parentElement;
+     if(!body)return;
+     var row=block.querySelector(".ceafe-lead-meta");
+     if(!row){
+       row=document.createElement("span");row.className="ceafe-lead-meta";
+       var sec=block.querySelector(".ceafe-lead-section");
+       var time=body.querySelector(".ceafe-live-updated");
+       if(!time){
+         time=document.createElement("span");time.className="ceafe-live-updated";
+         var note=block.closest(".cn-note,.cmw-note");
+         var ms=note&&Number(note.getAttribute("data-news-time"));
+         if(ms&&isFinite(ms))time.textContent=formatted(ms);
+       }
+       row.appendChild(time);
+       if(sec)row.appendChild(sec);
+       block.appendChild(row);
+     }
+     body.querySelectorAll(".ceafe-live-updated").forEach(function(t){
+       if(t.parentElement!==row)t.remove();
+     });
+     var shortened=row.querySelector(".ceafe-live-updated");
+     if(shortened){
+       var value=shortened.textContent.trim();
+       var cut=value.indexOf(" · ");
+       if(cut>=0){
+         var prefix=value.slice(0,cut);
+         if(prefix.indexOf("Updated:")===0||prefix.indexOf("Actualizado:")===0)shortened.textContent=prefix;
+       }
+     }
+   });
+ }
+ function fit(){
+   pending=false;
+   if(observer)observer.disconnect();
+   try{
+     arrange();
+     root.querySelectorAll(article?".lead-block-head":".ceafe-lead-block").forEach(function(block){
+       var width=block.clientWidth;
+       if(!width)return;
+       var title=block.querySelector(article?".live-topic":".ceafe-live-topic");
+       var row=block.querySelector(article?".lead-meta-row":".ceafe-lead-meta");
+       if(title){
+         var max=article?24:20;
+         setSize(title,max);
+         var w=widthOf(title);
+         if(w>width)setSize(title,Math.max(1,Math.floor(max*(width-2)/w*10)/10));
+       }
+       if(row){
+         var children=Array.prototype.slice.call(row.children);
+         if(!children.length)return;
+         var sizes=children.map(function(c,i){return i===0?(article?14:13):(article?12:11);});
+         children.forEach(function(c,i){setSize(c,sizes[i]);});
+         var total=children.reduce(function(sum,c){return sum+widthOf(c);},0);
+         var available=width-12;
+         if(total>available){
+           var f=available/total;
+           children.forEach(function(c,i){setSize(c,Math.max(1,Math.floor(sizes[i]*f*10)/10));});
+         }
+       }
+     });
+   }finally{observe();}
+ }
+ function schedule(){if(!pending){pending=true;requestAnimationFrame(fit);}}
+ function observe(){
+   if(!observer)observer=new MutationObserver(function(ms){
+     if(ms.some(function(m){return m.type==="attributes"||(m.addedNodes&&m.addedNodes.length);}))schedule();
+   });
+   observer.observe(root,{childList:true,subtree:true,attributes:true,attributeFilter:["data-lang"]});
+ }
+ fit();
+ window.addEventListener("resize",schedule);
+ window.addEventListener("load",schedule);
+ if(window.ResizeObserver)new ResizeObserver(schedule).observe(root);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(schedule);
+})();
+</script><style id="ceafe-lead-balance-css">
+@media(min-width:1000px){
+#ceafe-mw .np-lead .cmw-note,#ceafe-mw .np-lead .cmw-note-first{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:26px;align-items:start!important}
+#ceafe-mw .np-lead .cmw-note-thumb:not(.chart),#ceafe-mw .np-lead .cmw-note-first .cmw-note-thumb:not(.chart){aspect-ratio:4/3;object-fit:cover;object-position:50% 40%}
+#ceafe-notas .np-lead .cn-thumb:not(.chart){object-fit:cover;object-position:50% 40%}
+#ceafe-notas .np-lead .cmw-note .cmw-note-body .cmw-note-h,
+#ceafe-notas .np-lead .cn-note .cn-note-body .cn-note-h{font-size:28px!important;line-height:1.12!important;margin-bottom:8px!important}
+#ceafe-notas .np-lead .cmw-note .cmw-note-body .cmw-note-sum,
+#ceafe-notas .np-lead .cn-note .cn-note-body .cn-note-sum{font-size:16px!important;line-height:1.35!important}
+}
+</style>
+<style id="ceafe-news-lead-summary-css">
+#ceafe-notas .np-lead .cn-note-sum.ceafe-lead-summary{display:block!important;font-family:var(--font-serif);font-size:18px;line-height:1.44;color:#3d4552;margin:0;text-indent:0;text-align:left;-webkit-line-clamp:unset!important;line-clamp:unset!important;overflow:visible!important}
+</style><style id="ceafe-lead-continuation-css">
+#ceafe-mw .ceafe-lead-continuation,#ceafe-notas .ceafe-lead-continuation{position:absolute;display:block;box-sizing:border-box;font-family:var(--font-serif);line-height:1.4;color:#3d4552;margin:0;padding:0;text-align:left;text-indent:0}
+@media(max-width:999px){#ceafe-mw .ceafe-lead-continuation,#ceafe-notas .ceafe-lead-continuation{display:none}}
+</style><script id="ceafe-lead-balance-js">
+(function(){
+ "use strict";
+ var home=!!document.getElementById("ceafe-mw");
+ var root=document.getElementById(home?"ceafe-mw":"ceafe-notas");
+ if(!root)return;
+ var pending=false, observer=null;
+
+ function set(e,p,v){
+   if(!e)return;
+   if(v===null){if(e.style.getPropertyValue(p))e.style.removeProperty(p);return;}
+   if(e.style.getPropertyValue(p)!==v || e.style.getPropertyPriority(p)!=="important")e.style.setProperty(p,v,"important");
+ }
+ function ensureNewsSummary(card,body){
+   if(home||body.querySelector(".cn-note-sum"))return;
+   var note=card.closest(".cn-note");
+   var detail=note&&note.querySelector(".cn-detail");
+   if(!detail)return;
+   var ps=[];
+   for(var i=0;i<detail.children.length;i++){
+     var el=detail.children[i];
+     if(el.tagName==="P")ps.push(el.textContent.trim());
+     else if(ps.length)break;
+   }
+   var text=ps.filter(Boolean).join(" ");
+   if(!text)return;
+   var sum=document.createElement("span");
+   sum.className="cn-note-sum ceafe-lead-summary";
+   sum.textContent=text;
+   body.appendChild(sum);
+ }
+ function typography(h,sum,fonts){
+   set(h,"font-size",fonts?fonts[0]+"px":null);
+   set(h,"line-height",fonts?fonts[2]:null);
+   set(sum,"font-size",fonts?fonts[1]+"px":null);
+   set(sum,"line-height",fonts?fonts[3]:null);
+ }
+ var splits=new WeakMap();
+ function restore(card,sum){
+   var old=splits.get(card);
+   if(!old)return;
+   if(old.sum===sum && sum.textContent===old.first)sum.textContent=old.full;
+   old.below.remove();
+   splits.delete(card);
+ }
+ function sentences(text){
+   if(window.Intl&&Intl.Segmenter){
+     var seg=new Intl.Segmenter(document.documentElement.lang||"es",{granularity:"sentence"});
+     return Array.from(seg.segment(text),function(x){return x.segment;});
+   }
+   return [text];
+ }
+ function fitHeader(body){
+   var block=body.querySelector(".ceafe-lead-block");
+   if(!block||!block.clientWidth)return;
+   function width(e){var r=document.createRange();r.selectNodeContents(e);return r.getBoundingClientRect().width;}
+   var title=block.querySelector(".ceafe-live-topic"),row=block.querySelector(".ceafe-lead-meta");
+   if(title){
+     set(title,"font-size","20px");
+     var w=width(title);
+     if(w>block.clientWidth)set(title,"font-size",Math.max(1,Math.floor(20*(block.clientWidth-2)/w*10)/10)+"px");
+   }
+   if(row){
+     var cs=Array.from(row.children);
+     cs.forEach(function(c,i){set(c,"font-size",(i===0?13:11)+"px");});
+     var total=cs.reduce(function(n,c){return n+width(c);},0),available=block.clientWidth-12;
+     if(total>available)cs.forEach(function(c,i){set(c,"font-size",Math.max(1,Math.floor((i===0?13:11)*available/total*10)/10)+"px");});
+   }
+ }
+ function sync(){
+  pending=false;
+  if(observer)observer.disconnect();
+  try{
+  root.querySelectorAll(".np-lead").forEach(function(lead){
+   var card=lead.querySelector(home?".cmw-note":".cn-card");
+   if(!card)return;
+   var img=card.querySelector(home?".cmw-note-thumb":".cn-thumb");
+   var body=card.querySelector(home?".cmw-note-body":".cn-note-body");
+   if(!img||!body)return;
+   ensureNewsSummary(card,body);
+   var h=body.querySelector(home?".cmw-note-h":".cn-note-h");
+   var sum=body.querySelector(home?".cn-note-sum":".cmw-note-sum");
+   sum=body.querySelector(home?".cmw-note-sum":".cn-note-sum");
+   restore(card,sum);
+   set(card,"grid-template-columns",null);
+   set(card,"position",null);
+   ["min-height","display","flex-direction","justify-content","box-sizing"].forEach(function(p){set(body,p,null);});
+   var ir=img.getBoundingClientRect(),br=body.getBoundingClientRect();
+   var side=br.left>=ir.right-1 && ir.width>0;
+   if(!side || img.classList.contains("chart") || !h){
+     ["height","margin-top","max-height"].forEach(function(p){set(img,p,null);});
+     typography(h,sum,null);
+     set(h,"font-weight",null);
+     return;
+   }
+
+   var ratios=[1.1,1.25,1.4,1.55];
+   var fonts=[
+     [34,19,"1.14","1.48"],
+     [32,18.5,"1.13","1.46"],
+     [30,18,"1.13","1.44"],
+     [28,17,"1.12","1.42"],
+     [26,16,"1.12","1.4"],
+     [24,16,"1.12","1.38"],
+     [38,20,"1.16","1.5"]
+   ];
+   var natural=0.69;
+   var best=null;
+   set(h,"font-weight","700");
+   ratios.forEach(function(ratio){
+     set(card,"grid-template-columns","minmax(0,"+ratio+"fr) minmax(0,1fr)");
+     var iw=img.getBoundingClientRect().width;
+     fonts.forEach(function(f,fi){
+       typography(h,sum,f);
+       var bh=body.getBoundingClientRect().height;
+       var r=(bh-48)/iw;
+       var score=Math.abs(r-natural)*100;
+       if(r<0.55)score+=(0.55-r)*350;
+       if(r>0.86)score+=(r-0.86)*350;
+       score+=fi===6?5:(fi===0?1:(fi===3?3:(fi===4?6:(fi===5?10:0))));
+       score+=(1.55-ratio)*35;
+       if(ratio<1)score+=8;
+       var lines=h.getBoundingClientRect().height/(f[0]*Number(f[2]));
+       if(lines>5.2)score+=(lines-5)*8;
+       if(!best||score<best.score)best={score:score,ratio:ratio,f:f,r:r};
+     });
+   });
+
+   /* Very long summaries: move complete trailing sentences beneath the photo. */
+   var below=null;
+   if(best.r>0.86 && sum && !sum.children.length){
+     var full=sum.textContent;
+     var parts=sentences(full);
+     if(parts.length>1){
+       var chosen=null;
+       var splitFonts=[fonts[1],fonts[2],fonts[3]];
+       [1.25,1.4].forEach(function(ratio){
+         set(card,"grid-template-columns","minmax(0,"+ratio+"fr) minmax(0,1fr)");
+         var iw=img.getBoundingClientRect().width;
+         splitFonts.forEach(function(f){
+           typography(h,sum,f);
+           for(var k=1;k<parts.length;k++){
+             sum.textContent=parts.slice(0,k).join("").trim();
+             if(!below){
+               below=document.createElement("span");
+               below.className="ceafe-lead-continuation";
+               card.appendChild(below);
+             }
+             below.textContent=parts.slice(k).join("").trim();
+             set(below,"font-size",f[1]+"px");
+             set(below,"width",iw+"px");
+             var bh=body.getBoundingClientRect().height;
+             var available=bh-20-14-below.getBoundingClientRect().height;
+             var r=available/iw;
+             var score=Math.abs(r-natural)*100+(r<0.55?(0.55-r)*400:0)+(r>0.86?(r-0.86)*400:0);
+             var lines=h.getBoundingClientRect().height/(f[0]*Number(f[2]));
+             if(lines>5.2)score+=(lines-5)*8;
+             if(!chosen||score<chosen.score)chosen={score:score,ratio:ratio,f:f,k:k};
+           }
+         });
+       });
+       if(chosen){
+         best=chosen;
+         var first=parts.slice(0,chosen.k).join("").trim();
+         sum.textContent=first;
+         below.textContent=parts.slice(chosen.k).join("").trim();
+         splits.set(card,{sum:sum,full:full,first:first,below:below});
+       }
+     }
+   }
+
+   set(card,"grid-template-columns","minmax(0,"+best.ratio+"fr) minmax(0,1fr)");
+   typography(h,sum,best.f);
+   fitHeader(body);
+   ir=img.getBoundingClientRect();br=body.getBoundingClientRect();
+   var top=Math.round(Math.min(28,Math.max(18,br.height*0.055)));
+   var height=br.height-2*top;
+
+   if(below){
+     set(card,"position","relative");
+     set(below,"font-size",best.f[1]+"px");
+     set(below,"width",ir.width+"px");
+     var continuationHeight=below.getBoundingClientRect().height;
+     top=20;
+     height=Math.max(ir.width*0.5,br.height-top-14-continuationHeight);
+     var cr=card.getBoundingClientRect(),cs=getComputedStyle(card);
+     set(below,"left",(ir.left-cr.left-(parseFloat(cs.borderLeftWidth)||0))+"px");
+     set(below,"top",(br.top-cr.top-(parseFloat(cs.borderTopWidth)||0)+top+Math.round(height)+14)+"px");
+   }else if(height<ir.width*0.55){
+     height=ir.width*0.55;
+     top=20;
+     /* Short stories use larger type and distribute the existing text elements. */
+     set(body,"display","flex");
+     set(body,"flex-direction","column");
+     set(body,"justify-content","space-between");
+     set(body,"box-sizing","content-box");
+     set(body,"min-height",Math.round(height+top)+"px");
+   }
+   set(img,"max-height","none");
+   set(img,"height",Math.round(height)+"px");
+   set(img,"margin-top",top+"px");
+  });
+  }finally{observe();}
+ }
+ function schedule(){if(!pending){pending=true;requestAnimationFrame(sync);}}
+ function observe(){
+   if(!observer)observer=new MutationObserver(schedule);
+   observer.observe(root,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:["data-lang"]});
+ }
+ if(window.ResizeObserver){
+   var lastWidth=0;
+   new ResizeObserver(function(){
+     var w=Math.round(root.getBoundingClientRect().width);
+     if(w!==lastWidth){lastWidth=w;schedule();}
+   }).observe(root);
+ }
+ window.addEventListener("resize",schedule);
+ window.addEventListener("load",schedule);
+ root.addEventListener("load",schedule,true);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(schedule);
+ setTimeout(schedule,300);
+ sync();
+})();
+</script>
+</body>
+</html>

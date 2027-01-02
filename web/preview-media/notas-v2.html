@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CEAFE — Notas de Actualidad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <style>
+    /* CEAFE NOTAS v2 (preview, 14 Dec 2026): same look as home v2 — wide layout min(94vw,1440px), four section columns,
+       every note a small press article (real story image, headline, one-line summary, PDF link). */
+    html, body { margin: 0; background: #fff; }
+    #ceafe-notas {
+      --blue: #003399; --blue-dk: #002266; --blue-lt: #e8eef9;
+      --silver: #999999; --ink: #14181f; --muted: #5b6472; --slate: #6D7B8D; --rule: #d9dde3; --wash: #f4f6f9; --paper: #fff;
+      --font-head: Montserrat, Cabin, "Source Sans Pro", Karla, Arial, Helvetica, sans-serif;
+      --font-body: "Source Sans Pro", "Source Sans 3", Montserrat, Cabin, Karla, Arial, Helvetica, sans-serif;
+      --font-serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+      box-sizing: border-box;
+      width: min(94vw, 1440px);
+      margin: 0 auto;
+      padding: 0 0 36px;
+      color: var(--ink); background: var(--paper);
+      font-family: var(--font-body); font-size: 16px; line-height: 1.42; text-align: left; min-width: 0;
+    }
+    #ceafe-notas[data-embed="1"] { width: 100%; max-width: 1440px; }
+    #ceafe-notas *, #ceafe-notas *::before, #ceafe-notas *::after { box-sizing: border-box; }
+    #ceafe-notas a { color: var(--blue); text-decoration: none; }
+    #ceafe-notas a:hover { text-decoration: underline; }
+    #ceafe-notas button { font-family: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+    #ceafe-notas button:focus-visible, #ceafe-notas a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    #ceafe-notas img { max-width: 100%; height: auto; display: block; }
+    #ceafe-notas h1, #ceafe-notas h2, #ceafe-notas h3 { margin: 0; text-transform: none; }
+    #ceafe-notas h2, #ceafe-notas h3 { font-family: var(--font-head) !important; color: var(--ink) !important; font-weight: 700 !important; }
+
+    /* Masthead: only when opened on its own (inside IONOS the site header is already shown) */
+    #ceafe-notas .cmw-mast { display: none; }
+    #ceafe-notas[data-standalone="1"] .cmw-mast { display: block; border-bottom: 4px solid var(--blue); background: #fff; }
+    #ceafe-notas .cmw-mast-row { display: flex; align-items: center; gap: 18px; padding: 18px 0 14px; }
+    #ceafe-notas .cmw-mast-logo { width: 78px; height: 78px; flex: none; }
+    #ceafe-notas .cmw-mast-name { font-family: var(--font-head); font-weight: 800; font-size: clamp(34px, 5vw, 56px); letter-spacing: .04em; line-height: 1; color: var(--blue); margin: 0; }
+    #ceafe-notas .cmw-mast-tag { font-family: var(--font-serif); font-style: italic; font-size: clamp(14px, 1.6vw, 19px); color: var(--muted); margin: 6px 0 0; }
+    #ceafe-notas .cmw-mast-nav { display: flex; gap: 4px; flex-wrap: wrap; border-top: 1px solid var(--rule); }
+    #ceafe-notas .cmw-mast-nav a { font-family: var(--font-head); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); padding: 11px 16px; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+    #ceafe-notas .cmw-mast-nav a:hover { text-decoration: none; color: var(--blue); border-bottom-color: var(--silver); }
+    #ceafe-notas .cmw-mast-nav a[aria-current="page"] { color: var(--blue); border-bottom-color: var(--blue); }
+
+    /* Page head */
+    #ceafe-notas .cn-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 28px; flex-wrap: wrap; padding: 22px 0 6px; }
+    #ceafe-notas .cn-title { font-family: var(--font-serif) !important; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 700; color: var(--ink); margin: 0; }
+    #ceafe-notas .cn-head-right { display: flex; align-items: center; gap: 18px; margin-left: auto; }
+    #ceafe-notas .cn-archive-link { margin: 0; font-family: var(--font-head); font-size: 13px; font-weight: 600; letter-spacing: .03em; white-space: nowrap; }
+    #ceafe-notas .cn-lang { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; background: var(--wash); }
+    #ceafe-notas .cn-lang button { padding: 5px 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: var(--muted); }
+    #ceafe-notas .cn-lang button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+    #ceafe-notas .cn-lede { margin: 0 0 16px; color: var(--muted); font-size: 15px; max-width: 80ch; }
+
+    /* Date chips (last 7 days) */
+    #ceafe-notas .cn-dates { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+    #ceafe-notas .cn-arrow { width: 32px; height: 32px; border-radius: 50%; background: #6D7B8D; color: #fff; font-size: 18px; line-height: 1; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    #ceafe-notas .cn-arrow:hover { background: #5a6a7a; }
+    #ceafe-notas .cn-arrow:disabled { background: #c5c9ce; color: #f3f3f3; cursor: default; }
+    #ceafe-notas .cn-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    #ceafe-notas .cn-chip { padding: 5px 12px; border: 1px solid var(--rule); border-radius: 999px; background: var(--wash); font-size: 13px; font-weight: 600; color: var(--muted); }
+    #ceafe-notas .cn-chip:hover { border-color: var(--blue); color: var(--blue); }
+    #ceafe-notas .cn-chip[aria-pressed="true"] { background: var(--blue); color: #fff; border-color: var(--blue); }
+
+    /* Edition bar */
+    #ceafe-notas .cn-edbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; margin: 0 0 18px; }
+    #ceafe-notas .cn-edlabel { font-family: var(--font-head); font-weight: 700; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); }
+    #ceafe-notas .cn-audio { display: flex; align-items: center; gap: 8px; flex: 1 1 16em; min-width: 0; }
+    #ceafe-notas .cn-audio-label { font-family: var(--font-head); font-weight: 700; font-size: 13px; color: var(--blue); white-space: nowrap; }
+    #ceafe-notas .cn-audio audio { height: 32px; flex: 1 1 220px; min-width: 160px; max-width: 380px; }
+    #ceafe-notas .cn-edchips { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    #ceafe-notas .cn-edchips .cn-edhint { font-size: 13px; color: var(--muted); margin-right: 2px; }
+
+    /* Four section columns: 4 at >=1280px, 2 below, 1 on mobile; generous gutters */
+    #ceafe-notas .cn-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px 40px; align-items: start; }
+    #ceafe-notas .cn-box { display: flex; flex-direction: column; min-width: 0; border-top: 5px solid var(--blue); padding-top: 10px; }
+    /* Section header (Defense News style, 15 Dec 2026): thick blue rule on top (on .cn-box), title in blue, sentence case,
+       ~20 px, followed by «→»; the title + arrow links to the section view. Thin blue rule under the title. */
+    #ceafe-notas .cn-box-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--blue); }
+    #ceafe-notas .cn-box h2 { font-size: 20px !important; line-height: 1.25 !important; font-weight: 700 !important; letter-spacing: 0; text-transform: none; color: var(--blue) !important; margin: 0 !important; }
+    #ceafe-notas .cn-box h2 a.cn-sec-link { color: var(--blue) !important; text-decoration: none; display: inline-flex; align-items: baseline; gap: 7px; cursor: pointer; }
+    #ceafe-notas .cn-box h2 a.cn-sec-link .cn-arrow-r { font-weight: 600; transition: transform .15s ease; display: inline-block; }
+    #ceafe-notas .cn-box h2 a.cn-sec-link:hover, #ceafe-notas .cn-box h2 a.cn-sec-link:focus-visible { text-decoration: underline; text-underline-offset: 3px; color: var(--blue-dk) !important; }
+    #ceafe-notas .cn-box h2 a.cn-sec-link:hover .cn-arrow-r { transform: translateX(3px); }
+    /* «Más» / «More»: centred solid button (Defense News «Load More» style) in CEAFE dark blue */
+    #ceafe-notas .cn-morewrap { display: flex; justify-content: center; margin: 18px 0 4px; }
+    #ceafe-notas button.cn-loadmore { display: inline-block; background: var(--blue) !important; color: #fff !important; font-family: var(--font-head) !important; font-size: 17px !important; font-weight: 700; line-height: 1.2; padding: 8px 18px; border-radius: 4px; border: 0; cursor: pointer; }
+    #ceafe-notas button.cn-loadmore:hover { background: var(--blue-dk) !important; }
+    #ceafe-notas button.cn-loadmore[disabled] { opacity: .65; cursor: default; }
+    #ceafe-notas .cn-older { margin-top: 4px; }
+    #ceafe-notas .cn-older-label { font-family: var(--font-head); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--slate); margin: 0 0 12px; padding: 10px 0 0; border-top: 1px solid var(--rule); }
+    #ceafe-notas .cn-older .cn-note:first-child .cn-note-h { font-size: 18px; }
+    /* Section view (?seccion=<slug>): one section, newest first, 2 columns of cards with the image on the left */
+    #ceafe-notas .cn-back { display: inline-block; font-family: var(--font-head); font-weight: 600; font-size: 14px; margin: 0 0 12px; }
+    #ceafe-notas .cn-secview .cn-box { border-top-width: 5px; }
+    #ceafe-notas .cn-secview .cn-box h2 { font-size: 26px !important; }
+    #ceafe-notas .cn-secgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 44px; align-items: start; }
+    #ceafe-notas .cn-secgrid .cn-edgroup { grid-column: 1 / -1; }
+    #ceafe-notas .cn-secgrid .cn-card { flex-direction: row; align-items: flex-start; gap: 16px; }
+    #ceafe-notas .cn-secgrid .cn-thumb { width: 220px; flex: none; aspect-ratio: 4 / 3; }
+    #ceafe-notas .cn-secgrid .cn-note:first-child .cn-note-h { font-size: 18px; }
+    #ceafe-notas .cn-secgrid .cn-note { height: calc(100% - 14px); }
+    @media (max-width: 999px) { #ceafe-notas .cn-secgrid .cn-thumb { width: 170px; } #ceafe-notas .cn-secgrid { gap: 0 28px; } }
+    @media (max-width: 759px) {
+      #ceafe-notas .cn-secgrid { grid-template-columns: minmax(0, 1fr); }
+      #ceafe-notas .cn-secgrid .cn-thumb { width: 116px; }
+      #ceafe-notas .cn-box h2 { font-size: 19px !important; }
+      #ceafe-notas .cn-secview .cn-box h2 { font-size: 23px !important; }
+      #ceafe-notas button.cn-loadmore { font-size: 16px !important; }
+    }
+    #ceafe-notas .cn-stamp { font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap; margin: 0; }
+
+    /* Every note = small press article. 4-column layout: image on top, then headline, one-line summary, PDF */
+    #ceafe-notas .cn-notes { display: flex; flex-direction: column; }
+    #ceafe-notas .cn-note { padding: 0 0 14px; margin: 0 0 14px; border-bottom: 1px solid var(--rule); }
+    #ceafe-notas .cn-note:last-child { border-bottom: 0; margin-bottom: 0; }
+    #ceafe-notas .cn-card { display: flex; flex-direction: column; gap: 9px; color: inherit; }
+    #ceafe-notas .cn-card:hover { text-decoration: none; }
+    #ceafe-notas .cn-card:hover .cn-note-h { color: var(--blue); }
+    #ceafe-notas .cn-thumb { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 25%; background: var(--wash); }
+    #ceafe-notas .cn-thumb.chart { object-fit: contain; background: #fff; border: 1px solid var(--rule); }
+    #ceafe-notas .cn-thumb.ph { display: flex; align-items: flex-end; justify-content: flex-start; background: #e9edf3; border-bottom: 3px solid #c9d3e3; color: #7b8798; font: 700 10px/1 var(--font-head); letter-spacing: .12em; padding: 8px; }
+    #ceafe-notas .cn-note-body { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+    #ceafe-notas .cn-note-h { font-family: var(--font-serif); font-size: 18px; line-height: 1.26; font-weight: 600; color: var(--ink); }
+    #ceafe-notas .cn-note:first-child .cn-note-h { font-size: 20px; line-height: 1.24; }
+    #ceafe-notas .cn-note-sum { font-size: 14px; line-height: 1.38; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    #ceafe-notas .cn-note-foot { display: flex; align-items: center; gap: 14px; margin-top: 2px; }
+    #ceafe-notas .cn-note-pdf { font-family: var(--font-head); font-size: 11px; letter-spacing: .08em; color: var(--blue); font-weight: 700; }
+    #ceafe-notas .cn-more-btn { font-family: var(--font-head) !important; font-weight: 600; font-size: 11.5px !important; letter-spacing: .03em; color: var(--slate) !important; }
+    #ceafe-notas .cn-more-btn:hover { color: var(--blue) !important; text-decoration: underline; }
+    #ceafe-notas .cn-detail { margin-top: 10px; padding: 10px 12px; background: var(--wash); border-left: 3px solid var(--blue); font-size: 14.5px; line-height: 1.45; }
+    #ceafe-notas .cn-detail p { margin: 0 0 8px; }
+    #ceafe-notas .cn-detail p:last-child { margin-bottom: 0; }
+    #ceafe-notas .cn-why, #ceafe-notas .cn-watch { margin: 8px 0 0; padding: 8px 10px; background: #fff; border-left: 3px solid var(--blue); font-size: 14px; color: var(--ink); }
+    #ceafe-notas .cn-watch { border-left-color: var(--silver); }
+    #ceafe-notas .cn-label { font-family: var(--font-head); font-weight: 700; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate); display: block; margin-bottom: 2px; }
+    #ceafe-notas .cn-muted { color: var(--muted); font-size: 14px; }
+    #ceafe-notas .cn-error { color: #8a1f1f; }
+
+    /* 2 columns (760–1279 px): wider columns, thumbnail on the left like the home cards */
+    @media (max-width: 1279px) {
+      #ceafe-notas .cn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 44px; }
+      #ceafe-notas .cn-card { flex-direction: row; align-items: flex-start; gap: 16px; }
+      #ceafe-notas .cn-thumb { width: 200px; flex: none; aspect-ratio: 4 / 3; }
+      #ceafe-notas .cn-note-h { font-size: 18px; }
+    }
+    @media (max-width: 999px) {
+      #ceafe-notas .cn-grid { gap: 28px 30px; }
+      #ceafe-notas .cn-thumb { width: 150px; }
+    }
+    /* 1 column (mobile) */
+    @media (max-width: 759px) {
+      #ceafe-notas { width: 100%; padding: 0 12px 28px; }
+      #ceafe-notas .cn-grid { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+      #ceafe-notas .cn-card { gap: 12px; }
+      #ceafe-notas .cn-thumb { width: 116px; }
+      #ceafe-notas .cn-note-h, #ceafe-notas .cn-note:first-child .cn-note-h { font-size: 16.5px; }
+      #ceafe-notas .cn-note-sum { font-size: 13.5px; -webkit-line-clamp: 2; }
+      #ceafe-notas .cn-head { padding-top: 14px; }
+      #ceafe-notas .cn-head-right { gap: 12px; }
+      #ceafe-notas .cn-archive-link { white-space: normal; }
+      /* date chips on one wrapping block, arrows beside them */
+      #ceafe-notas .cn-dates { flex-wrap: nowrap; align-items: flex-start; }
+      #ceafe-notas .cn-dates .cn-arrow { margin-top: 0; }
+      #ceafe-notas .cn-chips { flex: 1 1 auto; }
+      #ceafe-notas .cmw-mast-logo { width: 52px; height: 52px; }
+      #ceafe-notas .cmw-mast-row { gap: 12px; padding: 12px 0 10px; }
+      #ceafe-notas .cmw-mast-nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+      #ceafe-notas .cmw-mast-nav a { padding: 9px 9px; font-size: 11px; letter-spacing: .03em; white-space: nowrap; }
+    }
+    #ceafe-notas .cn-grid, #ceafe-notas .cn-box, #ceafe-notas .cn-note, #ceafe-notas .cn-edbar { min-width: 0; max-width: 100%; }
+    @media (prefers-reduced-motion: reduce) { #ceafe-notas * { transition: none !important; } }
+
+    /* standalone footer (same as home v2): copyright left, centre empty, Privacidad + email right */
+    #ceafe-notas-footer { display: none; background: #fff; border-top: 1px solid #d9dde3; font-family: Montserrat, Arial, sans-serif; }
+    body.ceafe-standalone #ceafe-notas-footer { display: block; }
+    #ceafe-notas-footer .cf-in { width: min(94vw, 1440px); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px 0; }
+    #ceafe-notas-footer .cf-copy { color: #5b6472; font-size: 13px; letter-spacing: .02em; }
+    #ceafe-notas-footer .cf-right { display: inline-flex; align-items: center; gap: 16px; margin-left: auto; }
+    #ceafe-notas-footer .cf-priv { color: #003399; font-size: 13px; font-weight: 600; text-decoration: none; }
+    #ceafe-notas-footer .cf-mail { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #6b7785; text-decoration: none; }
+    @media (max-width: 600px) { #ceafe-notas-footer .cf-in { gap: 12px; padding: 14px 0; } #ceafe-notas-footer .cf-copy { font-size: 12px; } }
+  </style>
+</head>
+<body>
+<div id="ceafe-notas" data-lang="es">
+  <header class="cmw-mast" data-mast>
+    <div class="cmw-mast-row">
+      <svg class="cmw-mast-logo" viewBox="0 0 100 100" role="img" aria-label="CEAFE" fill="#003399"><polygon points="50.0,4.8 52.1,10.1 57.8,10.5 53.4,14.1 54.8,19.6 50.0,16.6 45.2,19.6 46.6,14.1 42.2,10.5 47.9,10.1"/><polygon points="68.5,9.8 70.6,15.0 76.3,15.4 71.9,19.1 73.3,24.6 68.5,21.6 63.7,24.6 65.1,19.1 60.7,15.4 66.4,15.0"/><polygon points="82.0,23.3 84.2,28.6 89.8,29.0 85.5,32.6 86.9,38.1 82.0,35.1 77.2,38.1 78.6,32.6 74.2,29.0 79.9,28.6"/><polygon points="87.0,41.8 89.1,47.1 94.8,47.5 90.4,51.1 91.8,56.6 87.0,53.6 82.2,56.6 83.6,51.1 79.2,47.5 84.9,47.1"/><polygon points="82.0,60.3 84.2,65.6 89.8,66.0 85.5,69.6 86.9,75.1 82.0,72.1 77.2,75.1 78.6,69.6 74.2,66.0 79.9,65.6"/><polygon points="68.5,73.8 70.6,79.1 76.3,79.5 71.9,83.2 73.3,88.7 68.5,85.6 63.7,88.7 65.1,83.2 60.7,79.5 66.4,79.1"/><polygon points="50.0,78.8 52.1,84.1 57.8,84.5 53.4,88.1 54.8,93.6 50.0,90.6 45.2,93.6 46.6,88.1 42.2,84.5 47.9,84.1"/><polygon points="31.5,73.8 33.6,79.1 39.3,79.5 34.9,83.2 36.3,88.7 31.5,85.6 26.7,88.7 28.1,83.2 23.7,79.5 29.4,79.1"/><polygon points="18.0,60.3 20.1,65.6 25.8,66.0 21.4,69.6 22.8,75.1 18.0,72.1 13.1,75.1 14.5,69.6 10.2,66.0 15.8,65.6"/><polygon points="13.0,41.8 15.1,47.1 20.8,47.5 16.4,51.1 17.8,56.6 13.0,53.6 8.2,56.6 9.6,51.1 5.2,47.5 10.9,47.1"/><polygon points="18.0,23.3 20.1,28.6 25.8,29.0 21.4,32.6 22.8,38.1 18.0,35.1 13.1,38.1 14.5,32.6 10.2,29.0 15.8,28.6"/><polygon points="31.5,9.8 33.6,15.0 39.3,15.4 34.9,19.1 36.3,24.6 31.5,21.6 26.7,24.6 28.1,19.1 23.7,15.4 29.4,15.0"/><text x="50" y="57" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-weight="800" font-size="17" fill="#6b7480" letter-spacing=".5">CEAFE</text></svg>
+      <div>
+        <p class="cmw-mast-name">CEAFE</p>
+        <p class="cmw-mast-tag" data-i18n="tagline">Centro de Estudios y Análisis sobre el Futuro de Europa</p>
+      </div>
+    </div>
+    <nav class="cmw-mast-nav" aria-label="CEAFE">
+      <a href="https://www.ceafe.eu/" data-nav="home" data-i18n="navHome">Inicio</a>
+      <a href="https://www.ceafe.eu/page-2" data-nav="notes" aria-current="page" data-i18n="navNotes">Notas diarias</a>
+      <a href="https://www.ceafe.eu/analisis" data-nav="analysis" data-i18n="navAnalysis">Análisis</a>
+      <a href="https://www.ceafe.eu/page-3" data-nav="pubs" data-i18n="navPubs">CEAFE Yearbook</a>
+      <a href="https://www.ceafe.eu/page-1" data-nav="about" data-i18n="navAbout">Quiénes somos</a>
+    </nav>
+  </header>
+
+  <div class="cn-head">
+    <h1 class="cn-title" data-i18n="title">Notas de Actualidad</h1>
+    <div class="cn-head-right">
+      <div class="cn-lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+  <p class="cn-lede" data-i18n="lede">Resumen diario en cuatro secciones: tres ediciones los días laborables (8:30, 14:30 y 20:30) y dos los fines de semana (14:30 y 20:30). Elija una fecha de los últimos siete días.</p>
+  <div class="cn-dates">
+    <button type="button" class="cn-arrow" data-daystep="-1" aria-label="Día más reciente" disabled>&lsaquo;</button>
+    <div class="cn-chips" data-chips></div>
+    <button type="button" class="cn-arrow" data-daystep="1" aria-label="Día anterior" disabled>&rsaquo;</button>
+  </div>
+  <div data-sections></div>
+</div>
+<script>
+(function () {
+  "use strict";
+  var CONFIG = {
+    MANIFEST_URL: "https://fceafe.github.io/ceafe-media/manifest.json",
+    LOGO_URL: "https://cdn.website-editor.net/f7c65aed80b742b0abbdff1644ff11b2/dms3rep/multi/Logo+CEAFE.jpg",
+    DEFAULT_LANG: "es",
+    LANG_STORAGE_KEY: "ceafe-lang"
+  };
+  try {
+    var params = new URLSearchParams(window.location.search);
+    if (params.get("manifest")) CONFIG.MANIFEST_URL = params.get("manifest");
+    if (params.get("lang")) CONFIG.URL_LANG = params.get("lang");
+    if (CONFIG.URL_LANG === "en" || CONFIG.URL_LANG === "es") {
+      var tg = document.querySelector("#ceafe-notas .cn-lang");   /* site-wide switch handles the language */
+      if (tg) tg.style.display = "none";
+    }
+    if (params.get("logo")) CONFIG.LOGO_URL = params.get("logo");
+  } catch (e) {}
+
+  var I18N = {
+    es: {
+      title: "Notas de Actualidad",
+      tagline: "Centro de Estudios y Análisis sobre el Futuro de Europa",
+      navHome: "Inicio", navNotes: "Notas diarias", navAnalysis: "Análisis", navPubs: "CEAFE Yearbook", navAbout: "Quiénes somos",
+      lede: "Resumen diario en cuatro secciones: tres ediciones los días laborables (8:30, 14:30 y 20:30) y dos los fines de semana (14:30 y 20:30). Elija una fecha de los últimos siete días.",
+      edition: "Edición de las {t}",
+      noEdition: "Sin novedades de esta sección en esta edición.",
+      readMore: "Leer más",
+      readLess: "Leer menos",
+      otherEditions: "Ediciones del día:",
+      listen: "Escuchar",
+      moreBtn: "Más",
+      backAll: "← Todas las secciones",
+      loadingMore: "Cargando…",
+      openPdf: "Abrir PDF completo",
+      loading: "Cargando…",
+      loadError: "No se han podido cargar las notas.",
+      noDay: "No hay notas para esta fecha.",
+      why: "Por qué importa para Europa",
+      watch: "Qué vigilar",
+      newer: "Día más reciente",
+      older: "Día anterior",
+      months: ["ene","feb","mar","abr","may","jun","jul","ago","sept","oct","nov","dic"]
+    },
+    en: {
+      title: "Daily Notes",
+      tagline: "Centre for Studies and Analysis on the Future of Europe",
+      navHome: "Home", navNotes: "Daily Notes", navAnalysis: "Analysis", navPubs: "CEAFE Yearbook", navAbout: "About us",
+      lede: "A daily briefing in four sections: three editions on weekdays (08:30, 14:30 and 20:30) and two at weekends (14:30 and 20:30). Choose a date from the last seven days.",
+      edition: "{t} edition",
+      noEdition: "No new items in this section in this edition.",
+      readMore: "Read more",
+      readLess: "Show less",
+      otherEditions: "Editions of the day:",
+      listen: "Listen",
+      moreBtn: "More",
+      backAll: "← All sections",
+      loadingMore: "Loading…",
+      openPdf: "Open full PDF",
+      loading: "Loading…",
+      loadError: "The notes could not be loaded.",
+      noDay: "There are no notes for this date.",
+      why: "Why it matters for Europe",
+      watch: "What to watch",
+      newer: "Newer day",
+      older: "Older day",
+      months: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sept","Oct","Nov","Dec"]
+    }
+  };
+
+  var root, state;
+
+  function t(key) {
+    var lang = (state && state.uiLang) || "es";
+    return (I18N[lang] && I18N[lang][key]) || I18N.es[key] || key;
+  }
+  function $(sel, base) { return (base || root).querySelector(sel); }
+  function $all(sel, base) { return Array.prototype.slice.call((base || root).querySelectorAll(sel)); }
+  function esc(value) {
+    return String(value == null ? "" : value)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+  function formatDay(ymd, lang, short) {
+    if (!ymd) return "";
+    var parts = String(ymd).split("-");
+    if (parts.length !== 3) return ymd;
+    var months = (I18N[lang] || I18N.es).months;
+    var month = months[Number(parts[1]) - 1] || parts[1];
+    if (short) return Number(parts[2]) + " " + month;
+    return Number(parts[2]) + " " + month + " " + parts[0];
+  }
+  function preferredLang() {
+    if (CONFIG.URL_LANG === "en" || CONFIG.URL_LANG === "es") return CONFIG.URL_LANG;
+    try {
+      var saved = localStorage.getItem(CONFIG.LANG_STORAGE_KEY || "ceafe-lang");
+      if (saved === "en" || saved === "es") return saved;
+    } catch (e) {}
+    try {
+      var nav = (navigator.language || navigator.userLanguage || "").toLowerCase();
+      if (nav.indexOf("en") === 0) return "en";
+    } catch (e) {}
+    return CONFIG.DEFAULT_LANG === "en" ? "en" : "es";
+  }
+  function persistLang(lang) {
+    try { localStorage.setItem(CONFIG.LANG_STORAGE_KEY || "ceafe-lang", lang); } catch (e) {}
+  }
+  function sectionStore() {
+    return (state.manifest && (state.manifest.sections || state.manifest.briefs)) || {};
+  }
+  function sectionMeta() {
+    if (state.manifest && Array.isArray(state.manifest.section_list) && state.manifest.section_list.length) {
+      return state.manifest.section_list;
+    }
+    if (state.manifest && Array.isArray(state.manifest.lists) && state.manifest.lists.length) {
+      return state.manifest.lists;
+    }
+    return Object.keys(sectionStore()).map(function (id) {
+      return { id: id, slug: id, short_en: id, short_es: id, title_en: id, title_es: id };
+    });
+  }
+  function pad2(n) { return (n < 10 ? "0" : "") + n; }
+  function nowDate() { return new Date(); }
+
+  /* Civil time in Europe/Madrid (CET/CEST), same helper as the home widget. */
+  function madridCivil(ymd, hour, minute) {
+    var want = pad2(hour) + ":" + pad2(minute);
+    var offsets = ["+01:00", "+02:00"];
+    for (var i = 0; i < offsets.length; i++) {
+      var d = new Date(ymd + "T" + want + ":00" + offsets[i]);
+      if (isNaN(d.getTime())) continue;
+      var parts = {};
+      new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Europe/Madrid",
+        year: "numeric", month: "2-digit", day: "2-digit",
+        hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+      }).formatToParts(d).forEach(function (p) { parts[p.type] = p.value; });
+      if (parts.year + "-" + parts.month + "-" + parts.day === ymd &&
+          parts.hour + ":" + parts.minute === want) return d;
+    }
+    return new Date(ymd + "T" + want + ":00+01:00");
+  }
+
+  /* An edition goes public at publish_at, or at its edition time that day
+     in Europe/Madrid. Items already in the manifest with no time are treated
+     as public (the server already applied the embargo). */
+  function itemPublishAt(item) {
+    if (!item) return null;
+    if (item.publish_at) {
+      var d = new Date(item.publish_at);
+      if (!isNaN(d.getTime())) return d;
+    }
+    if (item.date) {
+      var hh, mm, got = false;
+      if (item.edition && String(item.edition).length === 4) {
+        hh = parseInt(String(item.edition).slice(0, 2), 10);
+        mm = parseInt(String(item.edition).slice(2), 10);
+        got = !isNaN(hh) && !isNaN(mm);
+      }
+      if (!got && item.time && String(item.time).indexOf(":") >= 0) {
+        var parts = String(item.time).split(":");
+        hh = parseInt(parts[0], 10);
+        mm = parseInt(parts[1], 10);
+        got = !isNaN(hh) && !isNaN(mm);
+      }
+      if (!got) return null;
+      return madridCivil(item.date, hh, mm);
+    }
+    return null;
+  }
+
+  function isItemReleased(item, now) {
+    var at = itemPublishAt(item);
+    if (!at) return true;
+    return at.getTime() <= (now || nowDate()).getTime();
+  }
+
+  /* Only dates that already have at least one released edition. A Sunday or
+     Monday morning with no 07:30/08:30 edition therefore keeps Saturday (or
+     Sunday evening) instead of an empty "today". */
+  function allDates() {
+    var now = nowDate();
+    var seen = {};
+    var dates = [];
+    function add(d) { if (d && !seen[d]) { seen[d] = true; dates.push(d); } }
+    var store = sectionStore();
+    Object.keys(store).forEach(function (slug) {
+      ["en", "es"].forEach(function (lang) {
+        (((store[slug] || {})[lang] || {}).items || []).forEach(function (item) {
+          if (item && item.date && isItemReleased(item, now)) add(item.date);
+        });
+      });
+    });
+    dates.sort();
+    dates.reverse();
+    return dates.slice(0, 7);
+  }
+  function currentDate() {
+    var dates = state.dates || [];
+    var idx = state.dayIndex || 0;
+    if (!dates.length) return "";
+    if (idx < 0) idx = 0;
+    if (idx > dates.length - 1) idx = dates.length - 1;
+    state.dayIndex = idx;
+    return dates[idx];
+  }
+  /* Items are sorted newest edition first; legacy single daily items have edition "". */
+  function sectionItem(slug, lang, date, edition) {
+    var block = sectionStore()[slug] || {};
+    var items = (block[lang] || {}).items || [];
+    var now = nowDate();
+    for (var i = 0; i < items.length; i++) {
+      if (!items[i] || items[i].date !== date) continue;
+      if (!isItemReleased(items[i], now)) continue;
+      if (edition === undefined || (items[i].edition || "") === edition) return items[i];
+    }
+    return null;
+  }
+  /* All published editions of a day, newest first: [{edition, time, audio}]. */
+  function editionsFor(date) {
+    var seen = {};
+    var out = [];
+    function add(ed, time, audio) {
+      ed = ed || "";
+      if (seen[ed]) {
+        if (audio && !seen[ed].audio) seen[ed].audio = audio;
+        return;
+      }
+      var rec = { edition: ed, time: time || "", audio: audio || null };
+      seen[ed] = rec;
+      out.push(rec);
+    }
+    var now = nowDate();
+    ((state.manifest && state.manifest.editions) || []).forEach(function (e) {
+      if (e && e.date === date && isItemReleased(e, now)) add(e.edition, e.time, e.audio);
+    });
+    var store = sectionStore();
+    Object.keys(store).forEach(function (slug) {
+      ["en", "es"].forEach(function (lang) {
+        (((store[slug] || {})[lang] || {}).items || []).forEach(function (item) {
+          if (item && item.date === date && isItemReleased(item, now)) add(item.edition, item.time, item.audio);
+        });
+      });
+    });
+    out.sort(function (a, b) {
+      var x = a.edition || "0000", y = b.edition || "0000";
+      return x < y ? 1 : x > y ? -1 : 0;
+    });
+    return out;
+  }
+  function storyPdfHref(item, art, index) {
+    if (art && art.pdf) return art.pdf;
+    var base = (item && item.pdf) || "";
+    if (!base) return "";
+    var id = (art && art.id) || ("s" + (index + 1));
+    var page = art && art.page;
+    var parts = [];
+    if (page) parts.push("page=" + page);
+    if (id) parts.push("nameddest=" + id);
+    return parts.length ? base.replace(/#.*$/, "") + "#" + parts.join("&") : base;
+  }
+  function paraHtml(text) {
+    return (text || "").split(/\n\n+/).map(function (p) {
+      return "<p>" + esc(p).replace(/\*\*([^*]+?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>") + "</p>";
+    }).join("");
+  }
+  function postHeight() {
+    try {
+      var h = Math.max(
+        document.documentElement.scrollHeight,
+        document.body ? document.body.scrollHeight : 0,
+        root ? root.scrollHeight : 0,
+        400
+      );
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({ type: "ceafe-notas-height", height: h }, "*");
+      }
+    } catch (e) {}
+  }
+  function setLang(lang, persist) {
+    state.uiLang = lang === "en" ? "en" : "es";
+    if (persist !== false) persistLang(state.uiLang);
+    root.setAttribute("data-lang", state.uiLang);
+    root.lang = state.uiLang;
+    try { document.documentElement.lang = state.uiLang; } catch (e) {}
+    try { document.title = "CEAFE — " + t("title"); } catch (e) {}
+    $all("[data-set-lang]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-set-lang") === state.uiLang ? "true" : "false");
+    });
+    $all("[data-i18n]").forEach(function (el) {
+      el.textContent = t(el.getAttribute("data-i18n"));
+    });
+    var newer = $('[data-daystep="-1"]');
+    var older = $('[data-daystep="1"]');
+    if (newer) newer.setAttribute("aria-label", t("newer"));
+    if (older) older.setAttribute("aria-label", t("older"));
+    render();
+  }
+  /* ---- Notas v2: images, one-line summaries, card rendering ---- */
+  var PAGES_BASE = "https://fceafe.github.io/ceafe-media/";
+  /* Built-in table for 14 Dec 2026 20:30 (same as home v2), used only if the manifest has no image. */
+  var STORY_MEDIA = {
+    "2026-12-14 2030": {"actualidad-1": {"image": "home-v2/img/actualidad-1.jpg"}, "actualidad-2": {"image": "home-v2/img/actualidad-2.jpg"}, "actualidad-3": {"image": "home-v2/img/actualidad-3.jpg"}, "actualidad-4": {"image": "home-v2/img/actualidad-4.jpg"}, "actualidad-5": {"image": "home-v2/img/actualidad-5.jpg"}, "actualidad-6": {"image": "home-v2/img/actualidad-6.jpg"}, "conflictos-1": {"image": "home-v2/img/conflictos-1.jpg"}, "conflictos-2": {"image": "home-v2/img/conflictos-2.jpg"}, "conflictos-3": {"image": "home-v2/img/conflictos-3.jpg"}, "conflictos-4": {"image": "home-v2/img/conflictos-4.jpg"}, "industria-defensa-1": {"image": "home-v2/img/industria-defensa-1.jpg"}, "industria-defensa-2": {"image": "home-v2/img/industria-defensa-2.jpg"}, "industria-defensa-3": {"image": "home-v2/img/industria-defensa-3.jpg"}, "industria-defensa-4": {"image": "home-v2/img/industria-defensa-4.jpg"}, "industria-defensa-5": {"image": "home-v2/img/industria-defensa-5.jpg"}, "industria-defensa-6": {"image": "home-v2/img/industria-defensa-6.jpg"}, "economia-1": {"image": "home-v2/img/economia-1.jpg"}, "economia-2": {"image": "home-v2/img/economia-2.jpg"}, "economia-3": {"image": "home-v2/img/economia-3.jpg", "chart": true}, "economia-4": {"image": "home-v2/img/economia-4.jpg"}, "economia-5": {"image": "home-v2/img/economia-5.jpg", "chart": true}}
+  };
+  var SEC_TILES = {
+    es: { "actualidad": "ACTUALIDAD", "conflictos": "CONFLICTOS", "industria-defensa": "INDUSTRIA", "economia": "ECONOM\u00cdA" },
+    en: { "actualidad": "WORLD", "conflictos": "CONFLICTS", "industria-defensa": "DEFENCE", "economia": "ECONOMY" }
+  };
+  function absUrl(u) {
+    u = String(u || "").trim();
+    if (!u) return "";
+    if (/^(https?:)?\/\//i.test(u) || /^data:/i.test(u)) return u;
+    return PAGES_BASE + u.replace(/^\.?\//, "");
+  }
+  /* Never use RT or Sputnik images. */
+  function bannedImage(u) { return /(^|\/\/|\.)rt\.com\/|sputnik/i.test(String(u || "")); }
+  function firstSentence(txt) {
+    txt = String(txt || "").replace(/\*\*([^*]+?)\*\*/g, "$1").replace(/\s+/g, " ").trim();
+    if (!txt) return "";
+    var m = txt.match(/^(.{20,}?[.!?])(\s|$)/);
+    var s = m ? m[1] : txt;
+    return s.length > 170 ? s.slice(0, 167).replace(/\s+\S*$/, "") + "\u2026" : s;
+  }
+  /* Image order (same as home v2): article.image from the manifest (+ article.chart only when the manifest
+     marks a genuine chart), the built-in 14 Dec 20:30 table, article.og_image, else a neutral section tile. */
+  function noteMedia(art, slug, k, item) {
+    var key = slug + "-" + (k + 1);
+    var mediaFor = STORY_MEDIA[(item.date || "") + " " + (item.edition || "")] || {};
+    var m = null;
+    if (art && art.image && !bannedImage(art.image)) m = { image: art.image, chart: art.chart === true };
+    else if (mediaFor[key]) m = { image: mediaFor[key].image, chart: mediaFor[key].chart === true };
+    else if (art && art.og_image && !bannedImage(art.og_image)) m = { image: art.og_image, chart: false };
+    if (m && art && art.chart === true) m.chart = true;
+    return m;
+  }
+  function applyNav() {
+    var en = state.uiLang === "en";
+    var base = en ? "https://www.ceafe.eu/en-gb" : "https://www.ceafe.eu";
+    var map = { home: en ? base + "/" : base + "/", notes: base + "/page-2", analysis: base + "/analisis", pubs: base + "/page-3", about: base + "/page-1" };
+    $all("[data-nav]").forEach(function (a) { a.href = map[a.getAttribute("data-nav")]; });
+  }
+  function postHeight() {
+    try {
+      var node = root || document.getElementById("ceafe-notas");
+      var h = Math.ceil((node ? node.getBoundingClientRect().height : 0) + 4);
+      h = Math.max(h, 400);
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({ type: "ceafe-notas-height", height: h }, "*");
+      }
+    } catch (e) {}
+  }
+  function setLang(lang, persist) {
+    state.uiLang = lang === "en" ? "en" : "es";
+    if (persist !== false) persistLang(state.uiLang);
+    root.setAttribute("data-lang", state.uiLang);
+    root.lang = state.uiLang;
+    try { document.documentElement.lang = state.uiLang; } catch (e) {}
+    try { document.title = "CEAFE \u2014 " + t("title"); } catch (e) {}
+    $all("[data-set-lang]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-set-lang") === state.uiLang ? "true" : "false");
+    });
+    $all("[data-i18n]").forEach(function (el) {
+      el.textContent = t(el.getAttribute("data-i18n"));
+    });
+    var newer = $('[data-daystep="-1"]');
+    var older = $('[data-daystep="1"]');
+    if (newer) newer.setAttribute("aria-label", t("newer"));
+    if (older) older.setAttribute("aria-label", t("older"));
+    applyNav();
+    render();
+  }
+  function renderNav() {
+    var dates = state.dates || [];
+    var idx = state.dayIndex || 0;
+    var lang = state.uiLang;
+    $all("[data-daystep]").forEach(function (btn) {
+      var step = Number(btn.getAttribute("data-daystep"));
+      btn.disabled = !dates.length || (step < 0 && idx <= 0) || (step > 0 && idx >= dates.length - 1);
+    });
+    $("[data-chips]").innerHTML = dates.map(function (d, i) {
+      return '<button type="button" class="cn-chip" data-day="' + i + '" aria-pressed="' +
+        (i === idx ? "true" : "false") + '">' + esc(formatDay(d, lang, true)) + "</button>";
+    }).join("");
+    $all("[data-day]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.dayIndex = Number(btn.getAttribute("data-day"));
+        state.edIndex = 0;
+        render();
+      });
+    });
+  }
+  /* ---- «Más» / section views (15 Dec 2026) ----
+     Older editions come from manifest.json (last days, with images) plus notas-history.json (all approved
+     editions back to the start of the archive, loaded lazily on the first «Más» click or section view). */
+  var HISTORY_URL = PAGES_BASE + "notas-history.json";
+  var SECTION_ALIASES = {
+    "actualidad": "actualidad", "world": "actualidad",
+    "conflictos": "conflictos", "conflicts": "conflictos",
+    "industria-defensa": "industria-defensa", "industria": "industria-defensa", "defence-industry": "industria-defensa", "defense-industry": "industria-defensa",
+    "economia": "economia", "economía": "economia", "economy": "economia"
+  };
+  function edKey(date, edition) { return (date || "") + " " + (edition || ""); }
+  function sectionParam() {
+    try {
+      var p = new URLSearchParams(window.location.search);
+      var v = (p.get("seccion") || p.get("section") || "").toLowerCase();
+      if (!v && window.location.hash) {
+        var h = window.location.hash.replace(/^#/, "");
+        var m = h.match(/(?:^|&)(?:seccion|section)=([^&]+)/);
+        if (m) v = decodeURIComponent(m[1]).toLowerCase();
+      }
+      return SECTION_ALIASES[v] || "";
+    } catch (e) { return ""; }
+  }
+  function viewUrl(slug) {
+    var p;
+    try { p = new URLSearchParams(window.location.search); } catch (e) { p = new URLSearchParams(); }
+    p.set("lang", state.uiLang);
+    if (slug) p.set("seccion", slug); else { p.delete("seccion"); p.delete("section"); }
+    return window.location.pathname + "?" + p.toString();
+  }
+  function sectionTitle(slug) {
+    var metas = sectionMeta();
+    for (var i = 0; i < metas.length; i++) {
+      var m = metas[i];
+      if ((m.id || m.slug) === slug) return state.uiLang === "en" ? (m.title_en || m.short_en || slug) : (m.title_es || m.short_es || slug);
+    }
+    return slug;
+  }
+  function loadHistory(cb) {
+    if (state.history || state.historyFailed) { cb(); return; }
+    if (state.historyWaiters) { state.historyWaiters.push(cb); return; }
+    state.historyWaiters = [cb];
+    var done = function () {
+      var w = state.historyWaiters || [];
+      state.historyWaiters = null;
+      w.forEach(function (f) { try { f(); } catch (e) {} });
+    };
+    fetch(HISTORY_URL + "?v=" + Math.floor(Date.now() / 600000), { credentials: "omit", mode: "cors" })
+      .then(function (res) { if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); })
+      .then(function (h) { state.history = h || {}; done(); })
+      .catch(function () { state.historyFailed = true; done(); });
+  }
+  /* All editions of one section, newest first: [{key, date, edition, time, item, lang}].
+     Manifest items win over history items for the same edition. Unreleased editions are skipped. */
+  function sectionEditions(slug) {
+    var lang = state.uiLang;
+    var now = nowDate();
+    var map = {};
+    function add(src, preferLang, override) {
+      if (!src) return;
+      [preferLang, preferLang === "es" ? "en" : "es"].forEach(function (l, idx) {
+        var items = ((src[slug] || {})[l] || {}).items || [];
+        items.forEach(function (item) {
+          if (!item || !item.date || !isItemReleased(item, now)) return;
+          var k = edKey(item.date, item.edition);
+          if (map[k] && (!override || map[k].rank <= idx)) return;
+          if (map[k] && map[k].fromManifest && !override) return;
+          map[k] = { key: k, date: item.date, edition: item.edition || "", time: item.time || "", item: item, rank: idx, fromManifest: !!override };
+        });
+      });
+    }
+    add(state.history && state.history.sections, lang, false);
+    add(sectionStore(), lang, true);
+    var out = Object.keys(map).map(function (k) { return map[k]; });
+    out.sort(function (a, b) {
+      if (a.date !== b.date) return a.date < b.date ? 1 : -1;
+      var x = a.edition || "0000", y = b.edition || "0000";
+      return x < y ? 1 : x > y ? -1 : 0;
+    });
+    return out;
+  }
+  function itemArticles(item) {
+    return item.articles && item.articles.length
+      ? item.articles
+      : (item.headlines || []).map(function (h) { return { headline: h, summary: "", why: "", watch: "" }; });
+  }
+  function noteHtml(item, art, k, slug, uid) {
+    var lang = state.uiLang;
+    var href = storyPdfHref(item, art, k);
+    var m = noteMedia(art, slug, k, item);
+    var tile = (SEC_TILES[lang] && SEC_TILES[lang][slug]) || (SEC_TILES[lang] || SEC_TILES.es).actualidad;
+    var thumb = m
+      ? '<img class="cn-thumb' + (m.chart ? " chart" : "") + '" src="' + esc(absUrl(m.image)) + '" alt="" loading="lazy" decoding="async" data-tile="' + esc(tile) + '">'
+      : '<span class="cn-thumb ph" aria-hidden="true">' + esc(tile) + "</span>";
+    var sum = art.card_summary || firstSentence(art.summary || "");
+    var headline = esc(art.headline || "");
+    var tag = href ? "a" : "div";
+    var card = "<" + tag + ' class="cn-card"' + (href ? ' href="' + esc(href) + '" target="_blank" rel="noopener noreferrer"' : "") + ">" +
+      thumb + '<span class="cn-note-body"><span class="cn-note-h">' + headline + "</span>" +
+      (sum ? '<span class="cn-note-sum">' + esc(sum) + "</span>" : "") +
+      "</span></" + tag + ">";
+    var full = paraHtml(art.summary || "");
+    var why = art.why ? '<div class="cn-why"><span class="cn-label">' + esc(t("why")) + "</span>" + esc(art.why) + "</div>" : "";
+    var watch = art.watch ? '<div class="cn-watch"><span class="cn-label">' + esc(t("watch")) + "</span>" + esc(art.watch) + "</div>" : "";
+    var detail = full + why + watch;
+    var did = "cn-d-" + uid + "-" + slug + "-" + k;
+    var foot = (href || detail)
+      ? '<div class="cn-note-foot">' + (href ? '<a class="cn-note-pdf" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">PDF</a>' : "") +
+        (detail ? '<button type="button" class="cn-more-btn" data-more="' + did + '" aria-expanded="false" aria-controls="' + did + '">' + esc(t("readMore")) + " \u25BE</button>" : "") + "</div>"
+      : "";
+    return '<article class="cn-note">' + card + foot +
+      (detail ? '<div class="cn-detail" id="' + did + '" hidden>' + detail + "</div>" : "") + "</article>";
+  }
+  function editionLabel(e) {
+    return formatDay(e.date, state.uiLang, true) + (e.time ? " \u00b7 " + e.time : "");
+  }
+  function batchHtml(e, slug, withLabel, groupClass) {
+    var arts = itemArticles(e.item);
+    var uid = (e.date + "-" + (e.edition || "x")).replace(/[^0-9a-z-]/gi, "");
+    var notes = arts.map(function (art, k) { return noteHtml(e.item, art, k, slug, uid); }).join("");
+    if (!notes) return "";
+    return (withLabel ? '<p class="cn-older-label' + (groupClass ? " " + groupClass : "") + '">' + esc(editionLabel(e)) + "</p>" : "") + notes;
+  }
+  function moreButtonHtml(slug) {
+    return '<div class="cn-morewrap"><button type="button" class="cn-loadmore" data-loadmore="' + esc(slug) + '">' +
+      esc(t("moreBtn")) + ' <span aria-hidden="true">\u2192</span></button></div>';
+  }
+  function bindNoteInteractions(scope) {
+    $all("[data-more]", scope).forEach(function (btn) {
+      if (btn.getAttribute("data-bound") === "1") return;
+      btn.setAttribute("data-bound", "1");
+      btn.addEventListener("click", function () {
+        var d = document.getElementById(btn.getAttribute("data-more"));
+        if (!d) return;
+        var open = d.hidden;
+        d.hidden = !open;
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        btn.textContent = t(open ? "readLess" : "readMore") + (open ? " \u25B4" : " \u25BE");
+        setTimeout(postHeight, 50);
+      });
+    });
+    $all("img.cn-thumb", scope).forEach(function (img) {
+      if (img.getAttribute("data-bound") === "1") return;
+      img.setAttribute("data-bound", "1");
+      img.addEventListener("error", function () {
+        var sp = document.createElement("span");
+        sp.className = "cn-thumb ph";
+        sp.setAttribute("aria-hidden", "true");
+        sp.textContent = img.getAttribute("data-tile") || "";
+        if (img.parentNode) img.parentNode.replaceChild(sp, img);
+        postHeight();
+      });
+      img.addEventListener("load", postHeight);
+    });
+  }
+  function bumpHeight() {
+    postHeight();
+    [60, 250, 800, 1800].forEach(function (ms) { setTimeout(postHeight, ms); });
+  }
+  /* Next older edition (of this section) after cursor key; returns index or -1. */
+  function nextOlderIndex(list, cursorKey) {
+    if (!list.length) return -1;
+    if (!cursorKey) return 0;
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].key === cursorKey) return i + 1 < list.length ? i + 1 : -1;
+    }
+    /* cursor edition not in this section's list: first edition older than the cursor */
+    var cd = cursorKey.split(" ")[0], ce = cursorKey.split(" ")[1] || "0000";
+    for (var j = 0; j < list.length; j++) {
+      var e = list[j], ee = e.edition || "0000";
+      if (e.date < cd || (e.date === cd && ee < ce)) return j;
+    }
+    return -1;
+  }
+  function updateMoreButton(slug, container) {
+    var st = state.more[slug];
+    var wrap = container.querySelector('[data-loadmore="' + slug + '"]');
+    wrap = wrap ? wrap.parentNode : null;
+    if (!wrap) return;
+    var list = sectionEditions(slug);
+    var nx = nextOlderIndex(list, st.cursor);
+    if (nx < 0 && (state.history || state.historyFailed)) wrap.hidden = true;
+    else wrap.hidden = false;
+  }
+  function bindMoreButtons(scope) {
+    $all("[data-loadmore]", scope).forEach(function (btn) {
+      if (btn.getAttribute("data-bound") === "1") return;
+      btn.setAttribute("data-bound", "1");
+      btn.addEventListener("click", function () {
+        var slug = btn.getAttribute("data-loadmore");
+        btn.disabled = true;
+        var label = btn.innerHTML;
+        btn.textContent = t("loadingMore");
+        loadHistory(function () {
+          btn.disabled = false;
+          btn.innerHTML = label;
+          appendOlder(slug);
+        });
+      });
+    });
+  }
+  function appendOlder(slug) {
+    var st = state.more[slug];
+    if (!st) return;
+    var list = sectionEditions(slug);
+    var nx = nextOlderIndex(list, st.cursor);
+    var target = document.querySelector('[data-older="' + slug + '"]');
+    if (nx >= 0 && target) {
+      var e = list[nx];
+      var html;
+      if (state.section) {
+        html = batchHtml(e, slug, true, "cn-edgroup");
+      } else {
+        html = batchHtml(e, slug, true, "");
+      }
+      if (html) target.insertAdjacentHTML("beforeend", html);
+      st.cursor = e.key;
+      bindNoteInteractions(target);
+    }
+    var holder = target ? target.parentNode : document;
+    updateMoreButton(slug, holder);
+    bumpHeight();
+  }
+  function bindSectionLinks(scope) {
+    $all("a[data-sec]", scope).forEach(function (a) {
+      a.addEventListener("click", function (ev) {
+        if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button) return;
+        ev.preventDefault();
+        var slug = a.getAttribute("data-sec");
+        try { history.pushState({ seccion: slug }, "", viewUrl(slug || "")); } catch (e) {}
+        state.section = slug || "";
+        if (state.section) loadHistory(function () { render(); scrollTopView(); });
+        else { render(); scrollTopView(); }
+      });
+    });
+  }
+  function scrollTopView() {
+    try { window.scrollTo(0, 0); } catch (e) {}
+    try { if (window.parent !== window) window.parent.postMessage({ type: "ceafe-notas-scrolltop" }, "*"); } catch (e) {}
+  }
+  function renderSectionView(box, slug) {
+    var lang = state.uiLang;
+    var list = sectionEditions(slug);
+    var title = sectionTitle(slug);
+    state.more = {};
+    var inner = "";
+    var cursor = "";
+    if (list.length) {
+      inner = batchHtml(list[0], slug, true, "cn-edgroup");
+      cursor = list[0].key;
+    }
+    state.more[slug] = { cursor: cursor };
+    var stamp = list.length ? editionLabel(list[0]) : "";
+    box.innerHTML = '<div class="cn-secview" data-secview="' + esc(slug) + '">' +
+      '<a class="cn-back" href="' + esc(viewUrl("")) + '" data-sec="">' + esc(t("backAll")) + "</a>" +
+      '<section class="cn-box" data-slug="' + esc(slug) + '">' +
+      '<div class="cn-box-head"><h2>' + esc(title) + '</h2><p class="cn-stamp">' + esc(stamp) + "</p></div>" +
+      (inner ? '<div class="cn-secgrid" data-older="' + esc(slug) + '">' + inner + "</div>" : '<p class="cn-muted">' + esc(t("noDay")) + "</p>") +
+      moreButtonHtml(slug) + "</section></div>";
+    bindNoteInteractions(box);
+    bindMoreButtons(box);
+    bindSectionLinks(box);
+    var sec = box.querySelector(".cn-box");
+    if (sec) updateMoreButton(slug, sec);
+    try { document.title = "CEAFE \u2014 " + title; } catch (e) {}
+    bumpHeight();
+  }
+
+  function render() {
+    renderNav();
+    var box = $("[data-sections]");
+    var lang = state.uiLang;
+    state.section = sectionParam();
+    if (state.section) {
+      if (!state.history && !state.historyFailed) {
+        box.innerHTML = '<p class="cn-muted">' + esc(t("loading")) + "</p>";
+        loadHistory(function () { render(); });
+        return;
+      }
+      renderSectionView(box, state.section);
+      return;
+    }
+    var date = currentDate();
+    var metas = sectionMeta();
+    var editions = date ? editionsFor(date) : [];
+    if (date && !editions.length) {
+      var dates = state.dates || [];
+      for (var i = 0; i < dates.length; i++) {
+        var fallback = editionsFor(dates[i]);
+        if (fallback.length) {
+          state.dayIndex = i;
+          state.edIndex = 0;
+          date = dates[i];
+          editions = fallback;
+          renderNav();
+          break;
+        }
+      }
+    }
+    if (!date || !metas.length) {
+      box.innerHTML = '<p class="cn-muted">' + esc(t("noDay")) + "</p>";
+      postHeight();
+      return;
+    }
+    if (!editions.length) editions = [{ edition: "", time: "" }];
+    var edIdx = state.edIndex || 0;
+    if (edIdx < 0 || edIdx > editions.length - 1) edIdx = 0;
+    state.edIndex = edIdx;
+    var ed = editions[edIdx];
+    var stamp = formatDay(date, lang, true) + (ed.time ? " \u00b7 " + ed.time : "");
+    var curKey = edKey(date, ed.edition);
+    state.more = {};
+    function boxHtml(meta) {
+      var slug = meta.id || meta.slug;
+      var title = lang === "en" ? (meta.title_en || meta.short_en || slug) : (meta.title_es || meta.short_es || slug);
+      var head = '<div class="cn-box-head"><h2><a class="cn-sec-link" href="' + esc(viewUrl(slug)) + '" data-sec="' + esc(slug) +
+        '" title="' + esc(title) + '">' + esc(title) + ' <span class="cn-arrow-r" aria-hidden="true">\u2192</span></a></h2><p class="cn-stamp">' + esc(stamp) + "</p></div>";
+      var item = sectionItem(slug, lang, date, ed.edition) || (lang === "es" ? sectionItem(slug, "en", date, ed.edition) : null);
+      var body = "";
+      if (item) {
+        var uid = (date + "-" + (ed.edition || "x")).replace(/[^0-9a-z-]/gi, "");
+        body = itemArticles(item).map(function (art, k) { return noteHtml(item, art, k, slug, uid); }).join("");
+      }
+      if (!body) body = '<p class="cn-muted">' + esc(t(ed.edition ? "noEdition" : "noDay")) + "</p>";
+      state.more[slug] = { cursor: curKey };
+      return '<section class="cn-box" data-slug="' + esc(slug) + '">' + head + '<div class="cn-notes">' + body + "</div>" +
+        '<div class="cn-older" data-older="' + esc(slug) + '"></div>' + moreButtonHtml(slug) + "</section>";
+    }
+    var label = ed.time ? t("edition").replace("{t}", ed.time) + " \u00b7 " + formatDay(date, lang) : formatDay(date, lang);
+    var audioUrl = ed.audio && (ed.audio[lang] || ed.audio.en || ed.audio.es) || "";
+    var player = audioUrl
+      ? '<div class="cn-audio"><span class="cn-audio-label">' + esc(t("listen")) + "</span>" +
+        '<audio controls preload="none" src="' + esc(audioUrl) + '"></audio></div>'
+      : "";
+    var chips = editions.length > 1
+      ? '<div class="cn-edchips"><span class="cn-edhint">' + esc(t("otherEditions")) + "</span>" +
+        editions.map(function (e, i) {
+          return '<button type="button" class="cn-chip" data-ed="' + i + '" aria-pressed="' + (i === edIdx ? "true" : "false") + '">' +
+            esc(e.time || formatDay(date, lang, true)) + "</button>";
+        }).join("") + "</div>"
+      : "";
+    box.innerHTML = '<div class="cn-edbar"><span class="cn-edlabel">' + esc(label) + "</span>" + player + chips + "</div>" +
+      '<div class="cn-grid">' + metas.map(boxHtml).join("") + "</div>";
+    $all("[data-ed]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.edIndex = Number(btn.getAttribute("data-ed"));
+        render();
+      });
+    });
+    bindNoteInteractions(box);
+    bindMoreButtons(box);
+    bindSectionLinks(box);
+    $all(".cn-box", box).forEach(function (sec) { updateMoreButton(sec.getAttribute("data-slug"), sec); });
+    bumpHeight();
+  }
+  function scheduleReleaseRefresh() {
+    if (state._publishTimer) {
+      clearTimeout(state._publishTimer);
+      state._publishTimer = null;
+    }
+    var now = nowDate().getTime();
+    var next = null;
+    function consider(item) {
+      var at = itemPublishAt(item);
+      if (!at) return;
+      var ts = at.getTime();
+      if (ts > now && (next === null || ts < next)) next = ts;
+    }
+    ((state.manifest && state.manifest.editions) || []).forEach(consider);
+    var store = sectionStore();
+    Object.keys(store).forEach(function (slug) {
+      ["en", "es"].forEach(function (lang) {
+        (((store[slug] || {})[lang] || {}).items || []).forEach(consider);
+      });
+    });
+    if (next === null) return;
+    var wait = Math.max(0, next - now + 750);
+    if (wait > 2147483647) wait = 2147483647;
+    state._publishTimer = setTimeout(function () {
+      state._publishTimer = null;
+      var keep = (state.dayIndex || 0) === 0 ? null : currentDate();
+      state.dates = allDates();
+      if (keep) {
+        var idx = state.dates.indexOf(keep);
+        state.dayIndex = idx >= 0 ? idx : 0;
+      } else {
+        state.dayIndex = 0;
+        state.edIndex = 0;
+      }
+      render();
+      scheduleReleaseRefresh();
+    }, wait);
+  }
+  window.addEventListener("popstate", function () { if (state && state.manifest) { state.section = sectionParam(); render(); } });
+  function stepDay(step) {
+    var dates = state.dates || [];
+    if (!dates.length) return;
+    var next = (state.dayIndex || 0) + step;
+    if (next < 0 || next >= dates.length) return;
+    state.dayIndex = next;
+    state.edIndex = 0;
+    render();
+  }
+  function boot() {
+    root = document.getElementById("ceafe-notas");
+    if (!root || root.getAttribute("data-ready") === "1") return;
+    root.setAttribute("data-ready", "1");
+    state = { uiLang: preferredLang(), manifest: null, dates: [], dayIndex: 0, edIndex: 0 };
+    $all("[data-logo]").forEach(function (img) {
+      if (CONFIG.LOGO_URL) img.src = CONFIG.LOGO_URL;
+      else img.style.display = "none";
+    });
+    $all("[data-set-lang]").forEach(function (btn) {
+      btn.addEventListener("click", function () { setLang(btn.getAttribute("data-set-lang")); });
+    });
+    $all("[data-daystep]").forEach(function (btn) {
+      btn.addEventListener("click", function () { stepDay(Number(btn.getAttribute("data-daystep"))); });
+    });
+    window.addEventListener("resize", postHeight);
+    $("[data-sections]").innerHTML = '<p class="cn-muted">' + esc(I18N[state.uiLang].loading) + "</p>";
+    postHeight();
+    fetch(CONFIG.MANIFEST_URL + (CONFIG.MANIFEST_URL.indexOf("?") < 0 ? "?" : "&") + "v=" + Math.floor(Date.now() / 60000),
+          { credentials: "omit", mode: "cors", cache: "no-store" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (manifest) {
+        state.manifest = manifest || {};
+        state.dates = allDates();
+        state.dayIndex = 0;
+        setLang(state.uiLang, false);
+        setTimeout(postHeight, 200);
+        scheduleReleaseRefresh();
+      })
+      .catch(function () {
+        $("[data-sections]").innerHTML = '<p class="cn-error">' + esc(I18N[state.uiLang].loadError) + "</p>";
+        setLang(state.uiLang, false);
+      });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();
+</script>
+<footer id="ceafe-notas-footer">
+  <div class="cf-in">
+    <span class="cf-copy">&copy; <span id="ceafe-notas-year">2026</span> CEAFE &middot; Zaragoza (Spain)</span>
+    <span class="cf-right">
+      <a class="cf-priv" id="ceafe-notas-priv" href="https://www.ceafe.eu/privacy4ace34bb" target="_top">Privacidad</a>
+      <a class="cf-mail" href="mailto:info@ceafe.eu" aria-label="Email"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+    </span>
+  </div>
+</footer>
+<script>
+(function () {
+  var standalone = true;
+  try { standalone = (window.top === window.self); } catch (e) { standalone = false; }
+  var node = document.getElementById("ceafe-notas");
+  if (node && standalone) node.setAttribute("data-standalone", "1");
+  if (node && !standalone) node.setAttribute("data-embed", "1");
+  if (standalone) {
+    document.body.classList.add("ceafe-standalone");
+    var y = document.getElementById("ceafe-notas-year"); if (y) y.textContent = String(new Date().getFullYear());
+    var p = document.getElementById("ceafe-notas-priv");
+    var setPriv = function () {
+      var isEn = document.documentElement.lang === "en";
+      p.textContent = isEn ? "Privacy" : "Privacidad";
+      p.setAttribute("href", isEn ? "https://www.ceafe.eu/en-gb/privacy4ace34bb" : "https://www.ceafe.eu/privacy4ace34bb");
+    };
+    setPriv();
+    document.addEventListener("click", function () { setTimeout(setPriv, 80); });
+  }
+  /* Auto-height for the IONOS iframe: post the page height (message type "ceafe-notas-height", as today). */
+  function postHeight() {
+    if (standalone || !node) return;
+    var h = Math.max(400, Math.ceil(node.getBoundingClientRect().height + 4));
+    try { window.parent.postMessage({ type: "ceafe-notas-height", height: h }, "*"); } catch (e) {}
+  }
+  window.addEventListener("load", postHeight);
+  window.addEventListener("resize", postHeight);
+  if (window.ResizeObserver && node) { try { new ResizeObserver(postHeight).observe(node); } catch (e) {} }
+  if (window.ResizeObserver) { try { new ResizeObserver(postHeight).observe(document.body); } catch (e) {} }
+  document.addEventListener("load", function (ev) { if (ev.target && ev.target.tagName === "IMG") postHeight(); }, true);
+  try { if (document.fonts && document.fonts.ready) document.fonts.ready.then(postHeight); } catch (e) {}
+  setInterval(postHeight, 2000);
+  [500, 1500, 4000, 8000].forEach(function (t) { setTimeout(postHeight, t); });
+})();
+</script>
+</body>
+</html>

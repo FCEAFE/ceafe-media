@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMÍA — lunes, 28 de diciembre de 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMÍA</h1>
+      <p class="list-date">lunes, 28 de diciembre de 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Actualización: Pekín afirma que la ley estadounidense de exportación de chips rompe el consenso entre los líderes y cita la oposición europea</h2>
+<p>La portavoz del Ministerio de Asuntos Exteriores chino, Mao Ning, afirmó el lunes que la ley estadounidense de control de exportaciones de chips «se desvía gravemente» del consenso alcanzado por los dos jefes de Estado y de lo acordado en las consultas económicas y comerciales entre China y Estados Unidos, y que «socava gravemente» la relación bilateral. Respondía así a la decisión de Donald Trump de dejar que la Export Controls Modernization Act se convierta en ley sin su firma, y acusó a Washington de dañar la soberanía y los intereses de desarrollo de otros países, aliados incluidos, para preservar su hegemonía tecnológica; China Daily recoge su frase: «Nadie, ni siquiera el propio Estados Unidos, sale ganando con medidas tan impopulares». La disputa se viene gestando desde la semana pasada, cuando China instó a Estados Unidos a no promulgar la ley y amenazó con contramedidas firmes, y Japón, Corea del Sur y Europa se opusieron a los controles. Si Pekín trata la ley como una ruptura de la tregua comercial, ¿recaerán sus represalias solo sobre productos estadounidenses o también sobre los proveedores europeos de equipos para fabricar chips a los que la ley pide alinearse? Global Times (medio estatal chino) sostiene que las declaraciones llegan tras la oposición de dirigentes de Países Bajos, la UE y otros, que alegaron que las restricciones minan la autonomía política y obligan a las empresas europeas a pagar por las políticas de Estados Unidos. La ley entra en vigor el 1 de enero y presiona a los aliados para restringir la exportación de herramientas de fabricación de chips, lo que sitúa en la línea de fuego a ASML y a sus proveedores alemanes. Mao repitió además que Taiwán es un asunto interno de China y que Washington debe respetar el principio de una sola China y los tres comunicados conjuntos. Sin embargo, las palabras del lunes salieron del atril de Exteriores, no del Ministerio de Comercio, que la semana pasada amenazó con medidas que perturbarían las cadenas de suministro de semiconductores, y todavía no se ha anunciado ninguna contramedida concreta. CEAFE señala que, sin una base industrial, tecnológica y de defensa común, Europa seguirá dependiendo de decisiones tomadas en Washington o en Pekín.</p>
+<p class="sources"><a href="https://x.com/i/status/2137460300727382128">X</a> · <a href="https://x.com/i/status/2137452059624362050">X</a> · <a href="https://x.com/i/status/2137474941813719084">X</a> · <a href="https://x.com/i/status/2137483701168857574">X</a> · <a href="https://x.com/i/status/2137456742174978164">X</a> · <a href="https://www.globaltimes.cn/page/202612/1377035.shtml">Global Times</a> · <a href="https://x.com/i/status/2136558224727781812">X</a> · <a href="https://x.com/i/status/2136909073547211097">X</a></p>
+<h2 id="s2">La ley de chips y el ataque a Cuba golpean a las bolsas asiáticas, la soja y el euro</h2>
+<p>El KOSPI de Seúl cayó el lunes un 2,05 %, hasta 5.139,09 puntos, al descontar los inversores los controles estadounidenses a la exportación de chips; SK hynix bajó un 3,74 % y Samsung Electronics un 2,72 %, según The Korea Times. El Hang Seng de Hong Kong perdió un 1,4 % y el Nikkei de Tokio un 0,5 %, según los datos de mercado de AFP hacia las 07:00 GMT. Los futuros de soja de Chicago cayeron un 2,23 %, hasta 12,48 dólares por bushel, camino de su mayor caída diaria desde el 28 de septiembre, ante el temor de que China responda a la ley de chips frenando sus compras agrícolas a Estados Unidos, informó Reuters. Si una ley sobre chips mueve en horas el precio del grano, ¿hasta qué punto están expuestos los exportadores europeos a una represalia china que ni siquiera va dirigida contra ellos? Bloomberg informó de que las bolsas y divisas emergentes cayeron y los futuros de la renta variable estadounidense retrocedieron tras el ataque de Estados Unidos contra Cuba y la decisión de Trump sobre la ley de chips. AFP situó el Brent un 0,4 % más alto, en 91,20 dólares por barril, y el euro en 1,0677 dólares frente a 1,0705 el viernes, mientras el dólar se cambiaba a 162,77 yenes. Según Reuters, China está cerca de cumplir su compromiso de comprar 25 millones de toneladas de soja estadounidense en la campaña 2026/27, y a los operadores les quedan por adquirir entre 2,5 y 3 millones de toneladas, según sus estimaciones. Sin embargo, el mercado de fiestas es estrecho y exagera los movimientos, y Londres estaba cerrado. Aun así, un euro más débil encarece para los importadores europeos cada barril pagado en dólares en los últimos días del año.</p>
+<p class="sources"><a href="https://x.com/i/status/2137494029768012278">X</a> · <a href="https://x.com/i/status/2137506861645533443">X</a> · <a href="https://x.com/i/status/2137486479160950963">X</a> · <a href="https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears">Koreatimes</a> · <a href="https://www.zawya.com/en/business/chicago-soybeans-fall-as-us-china-trade-concerns-cloud-demand-outlook-3298227">Zawya</a> · <a href="https://www.afp.com/en/stocks-hit-us-chip-bill-become-law-trump-announces-cuba-strikes">AFP</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower">Bloomberg</a></p>
+<h2 id="s3">El proyecto chino de ley bancaria permitiría a las empresas demandar por sanciones extranjeras</h2>
+<p>Un proyecto de reforma de la Ley de Supervisión y Regulación Bancaria de China, presentado el lunes al Comité Permanente de la Asamblea Popular Nacional para su tercera lectura, permitiría a ciudadanos, empresas y otras organizaciones chinas demandar ante los tribunales chinos para frenar, y obtener compensación por, los daños causados por la aplicación de medidas discriminatorias impuestas por países o regiones extranjeros, o por la colaboración en su aplicación, informó Xinhua a través de Global Times. ¿Podría un banco europeo que congele la cuenta de un cliente chino para cumplir sanciones secundarias de Estados Unidos acabar como demandado en China? Global Times (medio estatal chino) enmarca la disposición en el arsenal de Pekín contra las sanciones unilaterales y la jurisdicción extraterritorial, junto a la Ley contra Sanciones Extranjeras vigente desde junio de 2021, y recuerda la orden de bloqueo del Ministerio de Comercio de mayo frente a las sanciones estadounidenses a cinco empresas chinas por supuestas operaciones con petróleo iraní. El proyecto llegó al legislativo el mismo día en que Pekín condenó la ley estadounidense de chips, un día después de que el mismo comité diera primera lectura a la primera ley integral de inteligencia artificial de China. Sin embargo, el texto sigue siendo un proyecto, y su redacción y alcance definitivos solo se conocerán cuando el Comité Permanente lo apruebe. Para la banca europea, el dilema de obedecer a Washington o a Pekín pasa de la teoría a la ley bancaria.</p>
+<p class="sources"><a href="https://x.com/i/status/2137428091333116313">X</a> · <a href="https://www.globaltimes.cn/page/202612/1377024.shtml">Global Times</a> · <a href="https://x.com/i/status/2137450790499602681">X</a></p>
+<h2 id="s4">China rebajará desde el 1 de enero los aranceles provisionales de importación de 936 productos</h2>
+<p>La Comisión de Aranceles Aduaneros del Consejo de Estado de China publicó el lunes su plan de ajuste arancelario para 2027: desde el 1 de enero se aplicarán a 936 productos tipos provisionales de importación inferiores a los de nación más favorecida, entre ellos capas de difusión de gas para pilas de combustible, insumos minerales como la celestina y las ferroaleaciones de niobio, productos médicos y materias primas agrícolas y de la industria ligera. Al mismo tiempo, Pekín restablece los tipos NMF completos allí donde considera suficiente la capacidad nacional, como los telares de agujas de alta velocidad, los sustratos de vidrio para pantallas LCD y el nitrato de bario. ¿Qué proveedores europeos ganan con las rebajas y cuáles pierden un mercado a medida que China sustituye importaciones por producción propia? Siguen vigentes los tipos convencionales de 25 acuerdos de libre comercio o preferenciales para determinados productos de 35 países o regiones, y el arancel cero para 42 países menos adelantados y otros 21 países africanos, según Global Times. Nuevas subpartidas nacionales, entre ellas las baterías de iones de sodio, elevan el arancel a 8.982 líneas. El Economic Daily News de Taiwán señala que siguen aplicándose los tipos preferenciales del ECFA, aunque las suspensiones anteriores dejan a cero 393 de los 539 productos originales de la cosecha temprana. Sin embargo, la UE no tiene acuerdo comercial con China, de modo que sus exportadores solo se benefician de las rebajas generales. La lista funciona como un mapa de dónde China aún necesita tecnología extranjera y dónde cree que ya no.</p>
+<p class="sources"><a href="https://x.com/i/status/2137478852083585123">X</a> · <a href="https://money.udn.com/money/story/5603/9966731">UDN</a></p>
+<h2 id="s5">Un ciberataque grave paraliza parte del Gobierno de la Federación Valonia-Bruselas</h2>
+<p>El gabinete de la ministra-presidenta Elisabeth Degryse anunció el domingo por la noche un incidente grave de ciberseguridad en la Federación Valonia-Bruselas, el Gobierno de la comunidad francófona de Bélgica, que alteró varios sistemas informáticos y dejó algunos servicios inaccesibles o difíciles de utilizar, informaron Reuters y medios belgas. Su socio informático, ETNIC, creó una célula de crisis, y el gabinete aseguró que las nóminas del personal y de los docentes no corren peligro. Tras los incidentes navideños en Vodafone, Mistral AI y Springer Nature, ¿se enfrenta Europa a una campaña de fiestas más que a una serie de casualidades? La Federación gestiona la enseñanza, la cultura, el deporte, la ayuda a la juventud, la investigación científica y las casas de justicia de los francófonos de Valonia y Bruselas, y ETNIC centraliza buena parte de su informática, de modo que una sola brecha alcanza a muchos servicios a la vez. Bruxelles Today informó de que la web de la Federación estaba inaccesible el domingo por la noche. Sin embargo, el gabinete no ha dicho quién está detrás del ataque ni si se robaron datos. Las administraciones públicas siguen siendo el flanco débil de la soberanía digital europea.</p>
+<p class="sources"><a href="https://x.com/i/status/2137506374321918453">X</a> · <a href="https://www.reuters.com/legal/government/belgiums-french-speaking-regions-government-hit-by-major-cybersecurity-incident-2026-12-28/">Reuters</a> · <a href="https://time.news/degryses-cabinet-announces-major-cyber-incident-federation-wallonie-bruxelles/">Time</a></p>
+<h2 id="s6">La china Pony.ai amplía sus pruebas de robotaxis en Zagreb</h2>
+<p>La empresa china de conducción autónoma Pony.ai amplía sus pruebas comerciales de robotaxis en Zagreb con la empresa croata de movilidad Verne, de la ruta original del aeropuerto a recorridos urbanos como Trnje y Novi Zagreb, informó China Science en X, que añade que las rutas superan ya los 100 km. ¿Quién controlará los datos de conducción y cartografía que los robotaxis chinos recogen en las calles de una capital de la UE? El paso llega cuando Washington avanza en la dirección contraria, hacia una prohibición prolongada de los coches chinos y de su software de vehículo conectado, como recogió la edición de esta mañana, y mientras las empresas chinas buscan en Europa puntos de apoyo regulatorios para la conducción autónoma. Sin embargo, se trata todavía de pruebas en rutas limitadas, no de un servicio comercial completo. La pregunta para Bruselas es si las normas de datos que aplica a los equipos de telecomunicaciones chinos deben alcanzar también al coche.</p>
+<p class="sources"><a href="https://x.com/i/status/2137471113144029438">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

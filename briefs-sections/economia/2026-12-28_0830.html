@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Monday, 28 December 2026 · 08:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Monday, 28 December 2026 · 08:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: Singapore charges Megaspeed over $161.8 million of Nvidia servers</h2>
+<p>The Singapore Police Force charged data-centre company Megaspeed International on Monday with two counts under anti-criminal-proceeds legislation over the illegal transfer of 576 servers containing Nvidia chips worth about $161.8 million. Police say Megaspeed conspired with cloud company Aperia International to pass the servers to IT hardware firm Superphi; The Japan Times notes the firm is under investigation over claims it diverted Nvidia AI chips to China in breach of US export controls. If one Singapore company could move 576 servers, how many AI chips reached China through third countries before Washington&rsquo;s new location-tracking requirement?</p>
+<p>Singapore has now charged five individuals and seven companies in the case, and Al Jazeera says it is the first jurisdiction to charge Megaspeed itself. The charges come days before the US chip law enters into force.</p>
+<p>However, the companies did not respond to requests for comment, and the counts concern criminal proceeds rather than US export rules as such. Enforcement is moving faster in Singapore than in Washington.</p>
+<p class="sources"><a href="https://x.com/i/status/2137408718916538865">X</a> · <a href="https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips">Al Jazeera</a></p>
+<h2 id="s2">DeepSeek and Moonshot AI turn to Huawei&rsquo;s Ascend chips to cut their reliance on Nvidia</h2>
+<p>China&rsquo;s DeepSeek said it trained its newest AI model on Huawei Ascend accelerators alongside Nvidia GPUs, and DeepSeek and Moonshot AI are deepening their collaboration with Huawei to reduce their dependence on Nvidia, Nikkei Asia reported. Does a US law designed to slow China&rsquo;s AI instead speed up a complete Chinese stack from chip to model? China&rsquo;s National Data Administration, cited by Xinhua and Global Times (Chinese state media), says daily AI token use in China passed 1.2 quadrillion at the end of November, more than double the 500 trillion of June.</p>
+<p>For Europe, which trains its AI on Nvidia hardware and has no accelerator of its own at comparable scale, a split into two stacks means choosing between two technologies it does not control.</p>
+<p>However, Nikkei says Nvidia GPUs remain part of DeepSeek&rsquo;s training mix, so the decoupling is still partial. The contest is now over who controls the compute, not just the models.</p>
+<p class="sources"><a href="https://x.com/i/status/2137246081247232206">X</a> · <a href="https://x.com/i/status/2137379013299679688">X</a> · <a href="https://x.com/i/status/2137214545768628525">X</a> · <a href="https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance">Nikkei</a> · <a href="https://www.globaltimes.cn/page/202612/1376957.shtml">Global Times</a></p>
+<h2 id="s3">China sends its first comprehensive AI law to the National People&rsquo;s Congress</h2>
+<p>China&rsquo;s draft artificial intelligence law was submitted on Monday to the Standing Committee of the National People&rsquo;s Congress for its first reading, Xinhua and China Daily reported. The 81-article text creates a national AI coordination mechanism, a tiered and classified governance framework, general rules on AI ethics and safety and legal liability for actions that create security risks, and it calls for a &lsquo;fair and reasonable&rsquo; global AI regulatory system. Will Beijing offer its law to the Global South as an alternative to the EU AI Act?</p>
+<p>The EU AI Act has been in force since August 2024, with obligations phasing in; until now China regulated AI through targeted rules on recommendation algorithms, deep synthesis and generative AI.</p>
+<p>However, the draft is only at first reading, and Chinese laws usually pass through several readings before adoption. CEAFE notes that the contest over AI standards is becoming as strategic as the contest over chips.</p>
+<p class="sources"><a href="https://x.com/i/status/2137415771865202800">X</a> · <a href="https://www.chinadaily.com.cn/a/202612/28/WS6b31ec00e4b03ebf851a4bc2.html">China Daily</a> · <a href="https://www.zaobao.com.sg/news/china/story20261228-10212384">Zaobao</a></p>
+<h2 id="s4">Insurance against AI borrowers&rsquo; default hits a record as hyperscaler debt heads for $940 billion</h2>
+<p>Five-year credit default swaps on hyperscalers and big AI borrowers reached record levels in 2026, the Financial Times reported: protection on Oracle costs more than 420 basis points, or $420,000 a year per $10 million insured, and on SpaceX more than 300, with hedging demand also rising for Alphabet, Amazon, Meta, Broadcom, Nvidia and CoreWeave. Morgan Stanley expects AI-linked debt issuance to reach about $940 billion in 2027, up from about $650 billion in 2026. Is the AI build-out now being financed on credit that its own lenders are rushing to insure?</p>
+<p>Weekly trading in hyperscaler-linked CDS topped $9 billion in September, from under $2 billion in July, and Apollo&rsquo;s chief economist Torsten Sløk has warned of a debt-financed capex cycle with rising leverage and uncertain payback on fast-depreciating assets. European banks, insurers and pension funds that buy this debt would share any correction.</p>
+<p>However, rising CDS volumes also reflect hedging by banks that lend to these companies, not only bets on default. The bill for the AI boom is starting to show up in the credit market.</p>
+<p class="sources"><a href="https://x.com/i/status/2137237830099251225">X</a> · <a href="https://x.com/i/status/2137379050263835061">X</a> · <a href="https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html">Yahoo</a> · <a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de">FT</a></p>
+<h2 id="s5">Hackers reached Samsung&rsquo;s chip division through a vendor&rsquo;s stolen certificate</h2>
+<p>South Korean lawmaker Kim Hyung-yun said on Monday, citing the government cybersecurity agency, that hackers used a security certificate stolen from a Samsung Electronics vendor to breach the company&rsquo;s cloud systems and reach its Device Solutions division, the chipmaking arm, taking more than 1,600 telephone numbers and 145 staff names. If the country&rsquo;s biggest cybersecurity spender can be entered through a supplier, how protected are Europe&rsquo;s own chip and telecom supply chains, already hit this Christmas by incidents at Vodafone and Mistral AI?</p>
+<p>Kim said attackers are increasingly targeting firms that work for large conglomerates to bypass their defences. The Personal Information Protection Commission has opened an investigation, and Samsung says it is awaiting the result.</p>
+<p>However, the data reported so far is personal information on staff, with no sign that chip designs or production systems were touched. Supply chains have become the weakest link in corporate security.</p>
+<p class="sources"><a href="https://x.com/i/status/2137385575430734002">X</a> · <a href="https://www.straitstimes.com/asia/east-asia/hackers-breached-samsungs-systems-by-infiltrating-vendor-says-south-korean-lawmaker">Straitstimes</a> · <a href="https://www.livemint.com/technology/tech-news/samsung-data-breach-how-hackers-used-a-vendor-to-steal-1-600-employee-phone-numbers-and-145-names-11798431272871.html">Livemint</a></p>
+<h2 id="s6">Brent slips below $90 as Washington seeks direct talks with Iran, while Iraq counts $700 million in tanker losses</h2>
+<p>Brent crude fell 55 cents, or 0.61%, on Monday morning in Asia as US efforts to open direct talks with Iran eased fears in the Middle East, Reuters reported; CNBC-TV18 put Brent at $89.86 a barrel in early trade, with WTI near $80, while the US blockade of Iranian ports continues. Does a few cents&rsquo; relief change anything for European importers while tankers keep being hit in the Gulf? Iraqi government spokesman Haider al-Aboudi said last week that 13 drones launched from outside Iraq struck tankers in Iraqi waters at an estimated cost of $700 million, and a senior Iraqi official told Al Jazeera on 27 December that Iran denies any involvement in the Basra attacks.</p>
+<p>Higher freight and insurance costs on Gulf routes feed straight into Europe&rsquo;s energy bill at a time when EU gas storage is at its lowest since 2012, according to the US EIA.</p>
+<p>However, Iran has ruled out meaningful talks, and prices had steadied overnight as the attacks continued. Diplomacy is moving the price by cents, the war by dollars.</p>
+<p class="sources"><a href="https://x.com/i/status/2137420833530228750">X</a> · <a href="https://x.com/i/status/2137284887837286513">X</a> · <a href="https://www.cnbctv18.com/market/commodities/crude-oil-prices-brent-wti-west-asia-trump-economic-pressure-iran-hormuz-tanker-attacks-20061174.htm">Cnbctv18</a> · <a href="https://shafaq.com/en/Iraq/Tanker-attacks-cost-Iraq-700-million-government-says">Shafaq</a> · <a href="https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert">Al Jazeera</a></p>
+<h2 id="s7">China enters 2027 with weak consumers and a growing dependence on exports as the US moves to ban its cars for 15 years</h2>
+<p>China&rsquo;s economy is entering 2027 burdened by cautious consumers, with retail sales up just 1% and GDP expected to grow 4.5%, leaving Beijing increasingly reliant on exports as protectionism rises, Al Jazeera reported. Where will those exports go if the US closes its market? Xinhua (Chinese state media) on Monday called the proposed 15-year US ban on Chinese vehicles &lsquo;trade protectionism under the guise of national security&rsquo;, quoting a South China Morning Post editorial, after the US Senate passed the measure this month.</p>
+<p>With the US door shutting on top of 100% tariffs on Chinese electric vehicles, the European market, where the EU applies lower countervailing duties, becomes the obvious outlet for Chinese carmakers&rsquo; surplus capacity.</p>
+<p>However, a weaker domestic market also gives Beijing reasons to keep negotiating, as its extension of the trade truce with Washington to July 2027 shows. Europe will feel China&rsquo;s slowdown through its own ports.</p>
+<p class="sources"><a href="https://x.com/i/status/2137420781948948760">X</a> · <a href="https://x.com/i/status/2137386726650007964">X</a> · <a href="https://x.com/i/status/2137373295704150096">X</a> · <a href="https://cnevpost.com/2026/12/17/us-senate-passes-chinese-car-ban/">Cnevpost</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

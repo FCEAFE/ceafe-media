@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — domingo, 27 de diciembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">domingo, 27 de diciembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Actualización: El bloque caribeño se ofrece a mediar entre Cuba y Estados Unidos mientras Trinidad y Tobago se desmarca</h2>
+<p>La Comunidad del Caribe (CARICOM) se ofreció este domingo a mediar entre Cuba y Estados Unidos ante la intensificación de la campaña de presión de la Administración Trump sobre La Habana, y afirmó que su liderazgo está dispuesto a actuar como «interlocutor» para facilitar un «proceso diplomático constructivo» que rebaje la tensión, evite un enfrentamiento militar y favorezca la normalización económica y política de Cuba, según informó Associated Press. ¿Puede un bloque regional abrir un canal diplomático cuando sus propios miembros están divididos ante la campaña de Washington? El bloque de 15 miembros pidió a las «fuerzas externas» que se abstengan de hacer nada que desestabilice la región y expresó su preocupación por los nacionales de la CARICOM que viven en Cuba, aunque reconoció que sus miembros no comparten el mismo enfoque: Trinidad y Tobago dijo haberse «desvinculado» del comunicado, días después de anunciar que rebajará sus relaciones diplomáticas con Cuba, y Guyana mantiene una posición «reservada». En Washington, el senador republicano Eric Schmitt sostuvo que la presión económica sobre Cuba está funcionando y reduce los argumentos para una acción militar, mientras el líder de la minoría demócrata en la Cámara de Representantes, Hakeem Jeffries, advirtió al presidente Trump contra un ataque a la isla en medio de una creciente oposición en el Congreso. Sin embargo, la oferta llega después de que la República Dominicana incautara, con ayuda de dos agencias estadounidenses, 265.740 litros de gasóleo con destino a Cuba, de que al menos 22 aviones cisterna estadounidenses se reposicionaran en Florida y de que se avistara un buque de guerra de EE. UU. frente a la costa cubana, mientras el presidente cubano, Miguel Díaz-Canel, repite que «aquí no habrá rendición». La mediación es la primera iniciativa diplomática regional de la crisis, pero su peso dependerá de que Washington, que hasta ahora ha marcado el ritmo de la confrontación, quiera utilizarla.</p>
+<p class="sources"><a href="https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate">PBS</a> · <a href="https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate">SCMP</a> · <a href="https://x.com/i/status/2137227522412544432">X</a> · <a href="https://x.com/i/status/2137224499854528529">X</a></p>
+<h2 id="s2">El Kremlin amenaza con perseguir a quien participe en la incautación de activos rusos después de que Burnham pida a Europa liberarlos para Ucrania</h2>
+<p>El portavoz del Kremlin, Dmitri Peskov, afirmó este domingo que Rusia perseguirá y llevará ante la justicia a cualquiera que participe en intentos de incautar sus activos, «a nivel estatal, empresarial o de otro tipo», recurriendo a «todos los fundamentos del derecho, mercantil, internacional, etcétera», después de que el primer ministro británico, Andy Burnham, instara a los países europeos a buscar «soluciones creativas» para liberar los activos rusos sancionados en favor de Ucrania. ¿Eleva la amenaza de Moscú el coste para los gobiernos europeos y para Euroclear, el depositario con sede en Bruselas que custodia la mayor parte de los fondos congelados? En un artículo en The Sunday Times, Burnham escribió que Rusia debe «pagar por el daño que está causando» y que dar a Ucrania acceso al valor total de los activos soberanos rusos, 223.000 millones de libras en el conjunto del G7, de los que hasta 179.000 millones están inmovilizados en la UE, «podría cambiar las reglas del juego» del esfuerzo bélico ucraniano; reconoció que las dificultades son «reales», pidió un «nuevo esfuerzo» en 2027 y añadió que Londres estudia participar en una segunda ronda de préstamos devueltos con los beneficios que generan esos activos. Peskov dijo que Londres «intenta acercarse» a los activos y que «lo más probable es que, en efecto, lo haga». La UE congeló de forma indefinida unos 210.000 millones de euros en activos rusos en diciembre de 2025, pero sus líderes no lograron ese año acordar su uso como garantía de un gran préstamo a Kiev, porque Bélgica alegó el riesgo de cargar con lo peor de una represalia rusa. Sin embargo, el Reino Unido ya ha prestado a Ucrania 2.260 millones de libras respaldados por los beneficios de los activos congelados, que Kiev destinó a comprar misiles de defensa aérea, y el grueso del principal está en la UE, no en Gran Bretaña: Londres presiona y Bruselas asume el riesgo jurídico. Si la UE vuelve a plantearse el uso del principal antes del quinto aniversario de la invasión a gran escala, en febrero de 2027, se verá hasta dónde están dispuestas a llegar las capitales europeas pese a las advertencias de Moscú.</p>
+<p class="sources"><a href="https://x.com/i/status/2137229775831785824">X</a> · <a href="https://www.rbc.ru/politics/27/12/2026/6b311ed01024fa5b190daecd">RBC</a> · <a href="https://www.politico.eu/article/andy-burnham-urges-europe-to-release-frozen-russian-assets-for-ukraine/">Politico</a> · <a href="https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv">Theguardian</a> · <a href="https://x.com/i/status/2137140393007317019">X</a></p>
+<h2 id="s3">Actualización: La Fiscalía polaca afirma que el dron caído cerca de Hrubieszów era probablemente un Geran-5 a reacción con cabeza explosiva</h2>
+<p>La Fiscalía polaca afirmó este domingo que el dron que violó el espacio aéreo polaco el sábado por la tarde y cayó en Miętkie-Kolonia, 13 kilómetros al sur de Hrubieszów, era «con alta probabilidad» un Geran-5 a reacción y llevaba una cabeza de combate que estalló, dejando un cráter y daños en las ventanas de tres granjas. ¿Qué gravedad tiene una incursión en la que un dron armado detona en territorio de la UE y de la OTAN, aunque no haya heridos? Marcin Kozak, portavoz de la Fiscalía regional de Lublin, explicó que los investigadores han recuperado partes del motor, de la cabeza de combate, del fuselaje y de la estructura, y que los análisis de laboratorio determinarán el tipo de explosivo y el diseño exacto de la carga; la Fiscalía investiga también si la entrada en el espacio aéreo polaco fue deliberada y aún no ha establecido si la explosión se produjo con el impacto o antes de la caída. El aparato recorrió unos 20 kilómetros en unos dos minutos y medio, y el Ejército polaco ha señalado que los sistemas de guerra electrónica ucranianos pudieron desviarlo. Sin embargo, los restos no llevaban un número de serie como el hallado en el misil de crucero Kh-101 que Finlandia derribó el 23 de diciembre, lo que dificulta saber dónde y cuándo se fabricó el dron. Los resultados del laboratorio dirán si Varsovia trata el incidente como un accidente de la guerra electrónica o como una provocación deliberada.</p>
+<p class="sources"><a href="https://www.polsatnews.pl/wiadomosc/2026-12-27/eksplozja-drona-na-lubelszczyznie-prokuratura-podala-nowe-informacje/">Polsatnews</a> · <a href="https://kurierlubelski.pl/dron-z-glowica-bojowa-spadl-pod-hrubieszowem-prokuratura-przekazala-najnowsze-ustalenia/ar/c1p2-29641997">Kurierlubelski</a> · <a href="https://x.com/i/status/2137209435428626482">X</a></p>
+<h2 id="s4">El jefe nuclear iraní asegura que Teherán seguirá con su actividad nuclear «más fuerte que antes» y condiciona las inspecciones</h2>
+<p>Mohammad Eslami, presidente de la Organización de Energía Atómica de Irán, afirmó este domingo que su país continuará su actividad nuclear «más fuerte que antes» y declaró a los medios estatales que «no hay absolutamente ninguna duda de que somos más fuertes que antes y seguiremos nuestro camino», según Reuters. ¿Qué capacidad de presión le queda a la comunidad internacional sobre el programa nuclear iraní mientras sigan bloqueadas las inspecciones de las instalaciones atacadas en la guerra? Eslami aseguró que «el volumen de nuestras actividades no ha disminuido y, sin duda, ninguna amenaza nos detendrá», y sostuvo que las inspecciones del Organismo Internacional de Energía Atómica en las instalaciones atacadas por EE. UU. e Israel no podrán reanudarse hasta que se establezcan protocolos específicos y se garantice la seguridad de los emplazamientos y de la información nuclear sensible, porque, según él, las normas del organismo no prevén inspecciones de instalaciones atacadas. El 8 de diciembre ya había dicho que la actividad nuclear iraní «nunca se ha detenido y nunca se detendrá». Sus palabras llegan cuando la guerra entre Irán y Estados Unidos e Israel cumple 300 días, cuando el presidente Masud Pezeshkian propone elevar la defensa al 12,9 % de un proyecto de presupuesto público de 38.000 millones de dólares que da por hecha una exportación de 600.000 barriles diarios de crudo pese al bloqueo naval estadounidense, con una inflación del 91 % en noviembre, y cuando el ministro de Exteriores iraní ha reconocido que no hay negociaciones serias de alto el fuego con Washington. Sin embargo, las condiciones impuestas a las inspecciones dejan al OIEA sin información verificada sobre las instalaciones dañadas, de modo que las afirmaciones de Teherán sobre la fortaleza de su programa no pueden comprobarse de forma independiente. Sin inspectores sobre el terreno, el expediente nuclear queda reducido a un intercambio de declaraciones.</p>
+<p class="sources"><a href="https://x.com/i/status/2137191811051389315">X</a> · <a href="https://www.kurdistan24.net/en/story/963124">Kurdistan24</a> · <a href="https://x.com/i/status/2137193093661139413">X</a> · <a href="https://clashreport.com/world/articles/iran-s-pezeshkian-presents-38-billion-budget-lifts-defense-to-12-9-gond45bru5">Clashreport</a></p>
+<h2 id="s5">Trump ordena prohibir las remesas de Estados Unidos a Somalia</h2>
+<p>El presidente Donald Trump anunció este domingo que ha ordenado a su Administración prohibir las transferencias de dinero desde Estados Unidos a Somalia, las llamadas remesas, una medida que, según dijo, «pronto se aplicará plenamente mediante una próxima orden ejecutiva». ¿Qué supone cortar ese salvavidas financiero a un país cuya economía depende en gran medida del dinero que envía su diáspora? En un mensaje en Truth Social, publicado también por la Casa Blanca en X, Trump acusó a la anterior Administración de haber «importado a cientos de miles de ESTAFADORES somalíes» que habrían «saqueado MILES DE MILLONES en ayudas sociales», afirmó que el dinero enviado a Somalia «acaba habitualmente en manos de criminales, terroristas y yihadistas radicales» y presentó la prohibición como una medida para «proteger la seguridad nacional estadounidense». El anuncio extiende a los flujos financieros una campaña centrada en las comunidades somalíes de Estados Unidos, en un momento en que Somalia sigue amenazada por Al Shabab. Sin embargo, las remesas son una fuente de ingresos esencial para los hogares somalíes, una prohibición general golpearía también a familias sin relación alguna con el fraude o la militancia, y el alcance jurídico de la orden aún no se ha publicado. Washington vuelve a usar el acceso al sistema del dólar como instrumento de presión sobre terceros países, y el texto de la orden ejecutiva mostrará hasta dónde llega ese alcance.</p>
+<p class="sources"><a href="https://truthsocial.com/@realDonaldTrump/117859348987577600">Truthsocial</a> · <a href="https://x.com/i/status/2137234060124504459">X</a> · <a href="https://x.com/i/status/2137243400210419856">X</a></p>
+<h2 id="s6">Actualización: La participación en las presidenciales serbias cae muy por debajo de la de las legislativas de octubre y Saičić rechaza culpar a Rusia de las explosiones de Barič</h2>
+<p>La participación en las elecciones presidenciales anticipadas de Serbia era del 19,25 % a las 14:00 hora local, frente al 46,53 % a la misma hora en las legislativas de octubre, según la Comisión Electoral de la República, en unos comicios en los que se enfrentan el candidato respaldado por los estudiantes, Radomir Saičić, el líder socialista y ministro del Interior en funciones, Ivica Dačić, y el empresario Bogoljub Karić. ¿Amenaza el boicot del Partido Progresista Serbio la legitimidad de un resultado que debería confirmar el cambio de poder iniciado en octubre? Una encuesta de Latenta publicada el 22 de diciembre atribuía a Saičić un 76,7 % de apoyo, frente al 11,9 % de Dačić y el 7,6 % de Karić, aunque más de una cuarta parte de los encuestados estaba indecisa; más de 6,4 millones de personas estaban llamadas a votar, los colegios cerraron a las 20:00 hora local y, si ningún candidato supera el 50 %, habrá segunda vuelta en un plazo de 15 días. Saičić afirmó que la causa de las explosiones del 12 de diciembre en la fábrica estatal de explosivos Prva Iskra, en Barič, que causaron al menos 20 muertos y casi 1.800 heridos, sigue sin conocerse y que es un error culpar a Rusia, después de que The New York Times informara de que los servicios de inteligencia estadounidenses atribuyen las explosiones a un sabotaje del GRU ruso, acusación que Moscú niega; ninguna investigación oficial ha confirmado hasta ahora ninguna hipótesis. Sin embargo, la Lista Estudiantil obtuvo en octubre 140 de los 250 escaños del Parlamento, por lo que una baja participación provocada por el boicot no bastaría por sí sola para revertir el alejamiento del bando de Aleksandar Vučić. El recuento de esta noche medirá el mandato con el que los nuevos dirigentes de Belgrado sopesarán su candidatura a la UE frente a sus lazos con Moscú.</p>
+<p class="sources"><a href="https://kyivindependent.com/serbia-votes-in-presidential-election-after-opposition-ends-vucics-14-year-political-dominance/">Kyivindependent</a> · <a href="https://x.com/i/status/2137247146223063136">X</a> · <a href="https://x.com/i/status/2137210647041495343">X</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

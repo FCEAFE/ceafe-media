@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Monday, 28 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Monday, 28 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Update: The United States bombs Havana&rsquo;s naval shipyard and Europe splits between Macron&rsquo;s condemnation and Brussels&rsquo; silence</h2>
+<p>President Donald Trump announced on Monday that, at his direction, US Southern Command had launched &ldquo;a precision strike against Cuba to eliminate its offensive drone and missile program&rdquo;, destroying &ldquo;the Military Facility and Naval Shipyard in the Port of Havana&rdquo;, and warned that any Cuban move against the United States would bring &ldquo;a much more powerful and severe attack&rdquo;; he told Fox News that US F-35s dropped 32 precision-guided bombs, while Secretary of State Marco Rubio is holding direct talks with the Cuban leadership. The strike follows days of pressure that @F_CEAFE had been tracking: on 27 December an AFP analysis showed a wave of US military aircraft positioning near Cuba, and this morning&rsquo;s edition reported Mexican calls on Trump not to attack the island. Washington has given no figure for the drones it says it destroyed, and CNN notes that the number, type and capabilities of Cuba&rsquo;s drones remain unclear, so the question is whether the strike answers a threat or opens a policy of forced regime change: Trump has called Cuba &ldquo;a brutal dictatorship that should not be allowed to stand&rdquo;. President Miguel Díaz-Canel called the pretext &ldquo;completely slanderous and false&rdquo; and said Cuba neither has nor will develop offensive weapons against US territory. Emmanuel Macron was the first major European leader to speak: the action &ldquo;was carried out in violation of international law&rdquo;, France &ldquo;deplores&rdquo; it because &ldquo;military interference never produces the change that only peoples bring about for themselves&rdquo;, and he asked Washington for restraint while urging Havana to meet Cubans&rsquo; aspirations to freedom. Switzerland demanded respect for the UN Charter, Italy&rsquo;s Antonio Tajani voiced concern, Poland limited itself to consular advice, German Social Democrats called the strikes illegal, and in Spain the acting minister Mónica García condemned them as &ldquo;a very serious violation of international law&rdquo; while Vox leader Santiago Abascal backed them. Russia&rsquo;s Foreign Ministry condemned an &ldquo;entirely unprovoked unlawful use of force&rdquo;, Beijing demanded an end to &ldquo;military operations, blockade and sanctions&rdquo;, Iran&rsquo;s Abbas Araghchi called the US &ldquo;a significant and urgent threat to international peace and security&rdquo;, Brazil said attacking Cuba is attacking &ldquo;the sovereignty of all of Latin America&rdquo;, Mexico demanded an immediate halt and Colombia&rsquo;s Gustavo Petro asked for an emergency session of the UN General Assembly. However, the EU, which two months ago told the General Assembly it backed a diplomatic solution and respect for sovereignty, and which holds a political dialogue and cooperation agreement with Havana, had by midday issued no common position, and a statement by the Twenty-Seven foreign ministers was reported to be in preparation. CEAFE notes that the speed of the EU27 statement will show whether the Union can speak as one on its main ally&rsquo;s use of force, or only one capital at a time.</p>
+<p class="sources"><a href="https://x.com/i/status/2137449081597247667">X</a> · <a href="https://truthsocial.com/@realDonaldTrump/117862674195337436">Truthsocial</a> · <a href="https://x.com/i/status/2137479756392349733">X</a> · <a href="https://x.com/i/status/2137511507051139147">X</a> · <a href="https://x.com/i/status/2137513826819965213">X</a> · <a href="https://x.com/i/status/2137470241596748261">X</a> · <a href="https://www.gov.pl/web/diplomacy/mfa-position-on-the-situation-in-cuba">gov.pl</a> · <a href="https://www.elmundo.es/espana/2026/12/28/6b3226ce21efa0ae098b4587.html">Elmundo</a> · <a href="https://x.com/i/status/2137511324670120151">X</a> · <a href="https://x.com/i/status/2137491719050391558">X</a> · <a href="https://x.com/i/status/2137511596687843385">X</a> · <a href="https://x.com/i/status/2137493726226231499">X</a> · <a href="https://x.com/i/status/2137495101303562419">X</a> · <a href="https://www.democrata.es/en/europe/what-does-europe-say-about-trump-s-attack-on-cuba-brussels-has-not-yet-spoken-out-about-the-bombing/">Democrata</a> · <a href="https://x.com/i/status/2137507300214530131">X</a> · <a href="https://x.com/i/status/2137124179845820780">X</a></p>
+<p>Document: MFA position on the situation in Cuba Ministry of Foreign Affairs Republic of Poland — <a href="https://www.gov.pl/web/diplomacy/mfa-position-on-the-situation-in-cuba">MFA position on the situation in Cuba Ministry of Foreign Affairs Republic of Poland</a></p>
+<h2 id="s2">Fico tells Putin in Moscow that &ldquo;the European Union needs Russia&rdquo; and rejects the EU gas cut-off</h2>
+<p>Slovak Prime Minister Robert Fico met Vladimir Putin in Moscow on Monday and told him: &ldquo;I reject any philosophy of creating a new Iron Curtain between Europe and the Russian Federation… the European Union needs Russia and Russia needs the European Union&rdquo;, adding that Bratislava did not support the decision to halt Russian gas supplies to Europe and Slovakia in October 2027 and expects a similar one on oil. It is not Fico&rsquo;s first trip to the Kremlin: he held talks with Putin in Moscow in December 2024, and in May he complained that &ldquo;I meet with Putin and everyone criticizes&rdquo;. A head of government of an EU and NATO member openly disowning, on Russian soil, a decision the Union has taken raises the question of how much the Twenty-Seven&rsquo;s energy and sanctions front can withstand when the price of gas becomes a domestic matter. Putin replied that the visit was Fico&rsquo;s &ldquo;personal decision&rdquo; but &ldquo;may pave the way for rebuilding relations with Europe&rdquo;, according to TASS, on a day when Sergei Lavrov ruled out a permanent ceasefire and Russia&rsquo;s foreign intelligence service accused Germany of using Poland and Romania as a &ldquo;human shield&rdquo;. However, Fico speaks for a small, landlocked country, and his bilateral channel gives Moscow a voice inside EU decisions rather than a seat at a negotiation that includes Brussels. CEAFE notes that no member state, on its own, has the scale of the powers it hopes to sit beside at the same table.</p>
+<p class="sources"><a href="https://x.com/i/status/2137493660895695358">X</a> · <a href="https://x.com/i/status/2137494432568287332">X</a> · <a href="https://x.com/i/status/2137510197530656973">X</a> · <a href="https://x.com/i/status/2137496321888035261">X</a> · <a href="https://x.com/i/status/2137502878717604244">X</a> · <a href="https://x.com/i/status/1870931401148911804">X</a> · <a href="https://x.com/i/status/2050264301915508894">X</a></p>
+<h2 id="s3">Update: Taipei answers Trump that &ldquo;Taiwan is Taiwan&rdquo; and Beijing seizes on his words</h2>
+<p>Taiwan&rsquo;s Foreign Ministry said on Monday that &ldquo;relevant erroneous remarks do nothing to help Taiwan and the US jointly secure global leadership in the AI democratic supply chain&rdquo;, that Taiwan and China are not subordinate to each other and that &ldquo;made in Taiwan means made in Taiwan&rdquo;, after Donald Trump wrote on Truth Social that &ldquo;almost all Chips are made in China (Taiwan!)&rdquo; and, according to Axios, told Republican lawmakers by text that Taiwan &ldquo;is considered by everyone to be a part of China, whether you like it or not&rdquo;. On 18 December Trump had already named China as the global centre of semiconductor manufacturing, in what was read as a subtle blow to Taiwan&rsquo;s reputation. For the second time in under two weeks the US president has used Beijing&rsquo;s language on the island, which leaves Taipei wondering whether its security is now a bargaining chip in the chip-export dispute with China. China&rsquo;s Foreign Ministry repeated that &ldquo;Taiwan is part of China&rdquo; and that Washington must &ldquo;handle the Taiwan question with prudence&rdquo;, the state-run Global Times wrote that &ldquo;no amount of political spin&rdquo; can change the words, and Taipei separately denounced the harassment of commercial cargo ships in its exclusive economic zone by a Chinese government vessel. However, Taipei insisted that its partnership with Washington remains &ldquo;the most vital deterrent&rdquo; against Beijing&rsquo;s &ldquo;authoritarian expansionism&rdquo; and recalled its growing investments in the US. The president who wants allies to pay for protection has just given the most protected of them a reason to doubt it.</p>
+<p class="sources"><a href="https://www.straitstimes.com/world/united-states/trump-calls-taiwan-part-of-china-in-social-media-post">Straitstimes</a> · <a href="https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227">Taipeitimes</a> · <a href="https://x.com/i/status/2137512710489448902">X</a> · <a href="https://x.com/i/status/2137518072709931394">X</a> · <a href="https://x.com/i/status/2137508516873265422">X</a> · <a href="https://x.com/i/status/2137516428454490388">X</a> · <a href="https://x.com/i/status/2134064912963916103">X</a></p>
+<h2 id="s4">Update: Tehran confirms Washington proposed a meeting and rejects direct talks</h2>
+<p>Iran confirmed on Monday that the United States had proposed a direct meeting and turned it down, IRNA reported, saying direct talks are &ldquo;meaningless&rdquo; without addressing sanctions, a day after Reuters and Axios revealed the letter signed by JD Vance and Scott Bessent offering talks without mediators. The refusal leaves the question of who will carry messages between the two capitals, and whether the indirect channels Tehran prefers, in the Gulf and Oman, will once again leave Europe outside the room. The answer came on a day when Iran&rsquo;s Revolutionary Guard reported two more oil tankers exploding north of Khasab, west of the Strait of Hormuz, and Abbas Araghchi used the strike on Cuba to call the United States a threat to international peace. However, Trump said on Sunday that indirect talks continue, and Brent edged lower as hopes of negotiation offset the attacks on shipping. For European refiners and shipowners, the price of Hormuz is still being set in conversations to which their governments are not invited.</p>
+<p class="sources"><a href="https://x.com/i/status/2137472520085266492">X</a> · <a href="https://x.com/i/status/2137473469004574775">X</a> · <a href="https://x.com/i/status/2137505640259948622">X</a> · <a href="https://x.com/i/status/2137493726226231499">X</a></p>
+<h2 id="s5">Update: Lavrov rules out a permanent ceasefire as Stubb tells Zelensky the downed missile was Russian</h2>
+<p>Russian Foreign Minister Sergei Lavrov said on Monday that Moscow rules out a permanent ceasefire &ldquo;regardless of the talks&rdquo; and that &ldquo;with no agreements reached, the military&rsquo;s work on the ground will continue&rdquo;, repeating the line he set out on Sunday, when TASS reported that Russian forces would keep operating &ldquo;on the ground&rdquo; regardless of negotiations until agreements are reached. Finnish President Alexander Stubb briefed Volodymyr Zelensky on the investigation into the missile Finland shot down: &ldquo;All the available information points to it being a Russian missile… cooperation among all of us in Europe needs to go even further.&rdquo; A Russian missile over EU territory, with no ceasefire in sight, puts the question of air defence for the whole Union back on the table, not just for frontline states. Zelensky said Ukraine is &ldquo;ready to offer whatever help may be needed&rdquo;, and Vladimir Putin claimed that &ldquo;we were not the ones who curtailed our ties with Europe&rdquo;. However, Trump told POLITICO he has a &ldquo;gut feeling&rdquo; Putin wants to stop the fighting, a view few in Europe share after a night in which Russian attacks killed at least ten people across Ukraine. The gap between Washington&rsquo;s intuition and Lavrov&rsquo;s words is the space Europeans will have to fill with their own capabilities.</p>
+<p class="sources"><a href="https://x.com/i/status/2137491626683514920">X</a> · <a href="https://x.com/i/status/2137483587351953765">X</a> · <a href="https://x.com/i/status/2137493301679022581">X</a> · <a href="https://x.com/i/status/2137435306710258157">X</a> · <a href="https://x.com/i/status/2137498475948372129">X</a> · <a href="https://x.com/i/status/2137405085387022706">X</a></p>
+<h2 id="s6">The US Congress&rsquo;s own research service confirms Washington wants its troops in Korea for China, not only for Pyongyang</h2>
+<p>The Congressional Research Service writes in its 23 December update on South Korea that the Trump Administration &ldquo;has aimed to expand the geographic focus of USFK—as well as the U.S.-ROK alliance—beyond defending South Korea to dealing with regional challenges such as those posed by China&rdquo;, and that Trump has publicly raised withdrawing the roughly 28,500 US troops unless Seoul reduces its trade surplus and pays more for their stationing; a December summit with President Lee Jae Myung announced no progress on outstanding issues. If the bases are meant to project force across the region, the question is why the host country should pay for them as if they only guarded its border. The 2025 trade deal capped US tariffs on most Korean goods at 15% in exchange for a $350 billion investment pledge, $150 billion of it for US shipbuilding; in December Washington warned it may raise tariffs to 25%, and Lee has pledged to lift defence spending from 2.3% of GDP in 2025 to 3.5%, reportedly by 2035. The CRS also records that the US delayed agreements on nuclear-powered submarines and enrichment, curtailed joint exercises without consulting Seoul and asked for Korean warships to help reopen Hormuz; on 26 December Reuters reported that South Korea would begin work on a nuclear-powered submarine and seek US fuel. However, Seoul keeps paying, in arms purchases, investment and diplomatic backing, the bill of the only power with a global military deployment. Europe, which also hosts US bases, is reading the same invoice in Korean.</p>
+<p class="sources"><a href="https://www.congress.gov/crs-product/IF10165">Congress</a> · <a href="https://x.com/i/status/2136727647745151204">X</a></p>
+<p>Document: www.congress.gov — <a href="https://www.congress.gov/crs-product/IF10165">www.congress.gov</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

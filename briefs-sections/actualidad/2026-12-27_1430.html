@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WORLD — Sunday, 27 December 2026 · 14:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 6mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 6.5mm 0 2.6mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.2mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Last-line sources: left-aligned so long raw URLs cannot stretch the line. */
+p.sources,
+article p.sources {
+  text-align: left;
+  text-align-last: left;
+  text-justify: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #666;
+  margin: 1.2mm 0 0;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer: a thin rule after the last story, then (in print) the steel bar
+   is stamped at the bottom of this same page. No institutional text line.
+   Keep the rule with the preceding content; it must never open a new page. */
+.doc-footer {
+  margin-top: 3mm;
+  margin-bottom: 0;
+  padding-top: 2mm;
+  padding-bottom: 0;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.35;
+  color: #888;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  page-break-before: avoid;
+  break-before: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .page {
+    max-width: none;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    box-shadow: none;
+  }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+  .doc-footer {
+    margin-top: 3mm;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 8mm;
+    page-break-before: avoid;
+    break-before: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 8mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">WORLD</h1>
+      <p class="list-date">Sunday, 27 December 2026 · 14:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<h2 id="s1">Putin says Russia is ready to restore &ldquo;full-fledged&rdquo; relations with Europe &ldquo;whenever they want it&rdquo; and professes trust in Trump</h2>
+<p>Russian President Vladimir Putin said on Sunday that Moscow is ready to restore &ldquo;full-fledged&rdquo; relations with Europe &ldquo;to the extent that, and whenever, they want it&rdquo;, in an interview with Vesti journalist Pavel Zarubin broadcast ahead of the New Year. Can Europe afford to leave every channel to Moscow in Washington&rsquo;s hands, when the Russian leader pairs his offer to Europeans with open professions of trust in Donald Trump? Putin said he and Trump share &ldquo;a certain chemistry&rdquo;, that &ldquo;I trust President Trump, and I hope he trusts me too&rdquo;, and admitted that &ldquo;we have not been able to resolve many of the issues&rdquo; as quickly as both would like, while hoping peace in Ukraine would come &ldquo;the sooner, the better&rdquo;. In the same interview series Foreign Minister Sergei Lavrov said Moscow does not rule out cooperation with the West but sees &ldquo;no prospects for cooperation with these elites&rdquo;, and a day earlier Finnish President Alexander Stubb argued that &ldquo;unless you engage directly with Putin, this war is not going to end&rdquo;. However, the words arrive in a week in which, according to President Volodymyr Zelenskyy, Russia launched more than 1,750 attack drones, nearly 1,000 guided bombs and 87 missiles at Ukraine despite 48 hours of silence. CEAFE notes that a lasting peace on the continent requires restoring peaceful coexistence with Russia, and that Europe will only shape it if it engages directly instead of waiting for terms agreed between Washington and Moscow. Whether any European capital picks up the offer will show if the continent wants a voice in the settlement that defines its own security.</p>
+<p class="sources"><a href="https://x.com/i/status/2137138397525229890">X</a> · <a href="https://x.com/i/status/2137156731905994888">X</a> · <a href="https://ria.ru/20261227/putin-2141629106.html">RIA</a> · <a href="https://x.com/i/status/2136906600052883770">X</a> · <a href="https://x.com/i/status/2137154805470474476">X</a></p>
+<h2 id="s2">Update: Russian drone crashes in eastern Poland, a Geran-type drone explodes in Moldova and Turkish F-16s scramble from Romania</h2>
+<p>A Russian drone entered Polish airspace on Saturday evening during a large-scale Russian attack on Ukraine and crashed about 12 kilometres south of the eastern town of Hrubieszów, Poland&rsquo;s Operational Command said, adding that the incursion was likely caused by Ukrainian electronic-warfare measures. How long can the eastern flank absorb repeated drone and missile spillover before an incident causes casualties on allied soil? Poland&rsquo;s Government Security Centre issued an air-attack alert for the eastern regions at around 20:00 local time and Prime Minister Donald Tusk confirmed that a drone, likely Russian, had violated Polish airspace, a day after Polish jets intercepted a Russian Il-20 reconnaissance aircraft over the Baltic and four days after Finland shot down an object over its territory. Early on Sunday a drone resembling a Russian Geran crashed and exploded on farmland outside the Moldovan village of Mihăileni, in the Briceni district, leaving a crater about five metres wide in one of at least three unauthorised overflights of Moldova overnight, and Romania&rsquo;s Defence Ministry said two Turkish F-16s on NATO air-policing duty scrambled from Fetești after radar detected a target about 120 kilometres east of Iași. However, the Polish military&rsquo;s own reading points to Ukrainian jamming as the reason the drone strayed off course, and Poland&rsquo;s no-fly zone along its eastern border, announced in November, will not exist before early 2027. From the Gulf of Finland to Moldova, every case is still handled by a national command on its own.</p>
+<p class="sources"><a href="https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/">Kyivindependent</a> · <a href="https://x.com/i/status/2136995503560688115">X</a> · <a href="https://x.com/F_CEAFE/status/2137135315408068745">@F_CEAFE</a> · <a href="https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations">Al Jazeera</a> · <a href="https://eualive.net/russian-geran-drone-crashes-near-moldovan-village-turkish-f-16s-scrambled-from-romania/">Eualive</a></p>
+<h2 id="s3">OSCE agrees four-year chairmanship lineup of Norway, Azerbaijan, Austria and Armenia to avert a leadership gap</h2>
+<p>The 57 participating States of the Organization for Security and Co-operation in Europe agreed on Saturday evening in Vienna on a four-year chairmanship sequence, Norway in 2027, Azerbaijan in 2028, Austria in 2029 and Armenia in 2030, and opened a silence procedure that will make the decision final on 31 December unless a state objects, outgoing Chairman-in-Office and Swiss Foreign Minister Ignazio Cassis announced. Can an organisation that needs consensus among states at war with one another still serve as a channel for European security dialogue? The deal follows the failure of the December ministerial meeting in Lugano to choose a successor and a deadlock over 2027, for which Cyprus and Georgia had been the leading candidates; Azerbaijan&rsquo;s Foreign Minister Jeyhun Bayramov said the United States proposed the four-country package, and US Ambassador to the OSCE Darrell Owens described it as a joint US–Swiss effort to provide &ldquo;multi-year predictability&rdquo;. Cassis called it &ldquo;a major step towards ensuring the OSCE&rsquo;s continuity and ability to act&rdquo;, and the presence of both Azerbaijan and Armenia was presented as a sign of the peace process between the two neighbours. However, the package was brokered from Washington rather than by the EU member states that make up the bulk of the organisation, and keeping the institution alive does not restore its capacity to monitor conflicts. The OSCE remains one of the few rooms where Russia, Ukraine and the West still sit together, and New Year&rsquo;s Eve will confirm whether that room stays open.</p>
+<p class="sources"><a href="https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock">Euronews</a> · <a href="https://x.com/i/status/2137005598956814558">X</a> · <a href="https://x.com/i/status/2136971571335999891">X</a> · <a href="https://x.com/i/status/2137142123078009325">X</a></p>
+<h2 id="s4">Update: Kataib Hezbollah tells fighters to hold off as Baghdad presses arrests and Iran urges calm</h2>
+<p>Iraq&rsquo;s Kataib Hezbollah ordered its fighters at dawn on Sunday to &ldquo;hold off from commencing action until new orders are issued&rdquo; by its secretary-general, while urging them to keep &ldquo;full readiness&rdquo;, as mediation continued to defuse the militia&rsquo;s confrontation with Prime Minister Ali al-Zaidi&rsquo;s government, The National reported. Can the Iraqi state impose its authority on an Iran-backed faction without the internal conflict that Tehran itself says it wants to avoid? The standoff began when the government launched arrests of Kataib Hezbollah leaders on Saturday, hours after the group claimed a drone attack on a US base in Kuwait, and after al-Zaidi ordered the militia out of its stronghold at Jurf al-Sakhar, south of Baghdad; a political source said mediation &ldquo;at high levels&rdquo; was under way, with the group demanding the release of its detained members. Iran&rsquo;s Foreign Ministry expressed concern and stressed &ldquo;the importance of maintaining calm and national cohesion&rdquo;, a senior Iranian security official said Tehran would not let the United States undermine its ties with Iraq, and Yemen&rsquo;s Houthi authorities condemned the arrests. However, the militia&rsquo;s threats against the US Embassy and against banks linked to the prime minister have not been withdrawn, and Iraq&rsquo;s security forces remain on their highest nationwide alert. The pause is an order to wait, not to stand down.</p>
+<p class="sources"><a href="https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat">Thenationalnews</a> · <a href="https://x.com/i/status/2137135618044133428">X</a> · <a href="https://x.com/i/status/2136986228688113879">X</a> · <a href="https://x.com/i/status/2137114977932595621">X</a> · <a href="https://x.com/i/status/2137114500264280259">X</a></p>
+<h2 id="s5">Lebanon&rsquo;s President Aoun condemns Israeli strikes on the Bekaa as a &ldquo;flagrant violation&rdquo; after Hezbollah&rsquo;s chief of staff is killed</h2>
+<p>Lebanese President Joseph Aoun condemned Israeli air raids on the eastern Bekaa Valley on Sunday as &ldquo;a dangerous escalation and a flagrant violation of Lebanon&rsquo;s sovereignty and territorial integrity&rdquo;, a day after an Israeli strike south of Beirut killed Hezbollah&rsquo;s chief of staff, Bilal Abu Issa, also known as Mohammad Ali Sharaf or Hajj Abu Issa. Does the first killing of a commander of that rank since 2025 mark a new strategy under Prime Minister Gadi Eisenkot, in office since 10 December, and what does it mean for the European soldiers serving with UNIFIL in the south, among them Spanish, Italian and French contingents? One strike destroyed a building in Nabi Chit after the Israeli army issued its first evacuation warning in Lebanon in months, wounding several civil defence workers; Eisenkot and Defence Minister Avigdor Liberman praised the operation, and Iran&rsquo;s Foreign Ministry called it a &ldquo;terrorist attack&rdquo;. Hezbollah confirmed the death and held the funeral on Sunday afternoon, and flights at Beirut&rsquo;s airport resumed after its supporters lifted their road blockade. However, Aoun reaffirmed Lebanon&rsquo;s commitment to diplomacy even as the strikes reached residential areas, and the Lebanese state still struggles to assert its authority over both Hezbollah and Israeli operations on its soil. The next Israeli moves in the Bekaa will show whether the June ceasefire still has limits anyone respects.</p>
+<p class="sources"><a href="https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander">Al Jazeera</a> · <a href="https://x.com/i/status/2137089554741903807">X</a> · <a href="https://x.com/i/status/2137151534576062623">X</a> · <a href="https://x.com/i/status/2137157215928623585">X</a> · <a href="https://x.com/F_CEAFE/status/2137135273045852332">@F_CEAFE</a> · <a href="https://x.com/i/status/2137146479613530446">X</a></p>
+<h2 id="s6">Update: Serbia votes for president with the Student List candidate as frontrunner and Vučić&rsquo;s party out of the race</h2>
+<p>Serbs voted on Sunday in a snap presidential election in which Radomir Saičić, the candidate of the Student List that won October&rsquo;s parliamentary elections, is the clear frontrunner against outgoing Interior Minister Ivica Dačić, a longtime ally of Aleksandar Vučić, and businessman Bogoljub Karić, while Vučić&rsquo;s Serbian Progressive Party neither fielded nor endorsed a candidate. Will the vote complete the transfer of power begun in October, or open a period of institutional friction in a candidate country central to EU enlargement in the Western Balkans? Only three candidates are standing, the smallest field in nearly 25 years, and a runoff will follow within 15 days if nobody passes 50 percent; campaigning was suspended after the 12 December blasts at the state-owned Prva Iskra explosives factory in Barič, which killed at least 20 people and injured nearly 1,800, and which The New York Times reported US intelligence had attributed to Russian military intelligence, a charge Moscow denies and Serbian investigators have not confirmed. Unverified local media reports said the Serbian armed forces shot down an unidentified drone inside the restricted zone around the same plant during the campaign. However, Saičić himself warned against prematurely blaming Russia for the blasts, a sign that a change at the top would not automatically mean a rapid geopolitical realignment. Turnout and the margin will measure the mandate Serbia&rsquo;s next president carries into Brussels.</p>
+<p class="sources"><a href="https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts">Al Jazeera</a> · <a href="https://x.com/i/status/2137067309298569546">X</a> · <a href="https://x.com/i/status/2137095301022314829">X</a> · <a href="https://x.com/i/status/2137098312167690635">X</a> · <a href="https://x.com/F_CEAFE/status/2137017849634001073">@F_CEAFE</a></p>
+    </article>
+    <footer class="doc-footer">
+
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>
